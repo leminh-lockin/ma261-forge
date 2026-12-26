@@ -1,0 +1,302 @@
+[
+ {
+  "id": "pd_partials.mixed_at_origin#0",
+  "family": "pd_partials.mixed_at_origin",
+  "question": "On $\\mathbb R^2$, define $f(0,0)=0$ and $f(x,y)=\\frac{4 x y \\left(x^{2} - y^{2}\\right)}{x^{2} + y^{2}} - 3 x y$ when $(x,y)\\ne(0,0)$. Use $f_{xy}=\\partial_y(f_x)$ and $f_{yx}=\\partial_x(f_y)$. Which statement is correct?",
+  "choices": {
+   "A": "$(f_{xy}(0,0),f_{yx}(0,0))=\\left( 1, \\  1\\right)$",
+   "B": "$(f_{xy}(0,0),f_{yx}(0,0))=\\left( -7, \\  1\\right)$",
+   "C": "$(f_{xy}(0,0),f_{yx}(0,0))=\\left( 1, \\  -7\\right)$",
+   "D": "$(f_{xy}(0,0),f_{yx}(0,0))=\\left( -7, \\  -7\\right)$",
+   "E": "$(f_{xy}(0,0),f_{yx}(0,0))=\\left( -3, \\  -3\\right)$"
+  }
+ },
+ {
+  "id": "muse_curves.speed_from_normal_acceleration#0",
+  "family": "muse_curves.speed_from_normal_acceleration",
+  "question": "A bead on a wire moves along a curve. At one instant its tangential acceleration is $a_T=4$, its normal acceleration is $a_N=3$, and the curvature of the curve there is $\\kappa=\\frac{3}{4}$. Find its speed $u$ at that instant.",
+  "choices": {
+   "A": "$2$",
+   "B": "$\\frac{2 \\sqrt{15}}{3}$",
+   "C": "$\\frac{4 \\sqrt{3}}{3}$",
+   "D": "$\\frac{3}{2}$",
+   "E": "$4$"
+  }
+ },
+ {
+  "id": "surf_stokes.enough_information#0",
+  "family": "surf_stokes.enough_information",
+  "question": "Let $\\mathbf F=\\langle 4 z, - 3 x, y\\rangle$. A simple closed curve $C$ lies in the plane $2 x - 2 y + z=d$, where $d$ is an unknown constant. Which single extra fact is enough to find $\\left|\\oint_C\\mathbf F\\cdot d\\mathbf r\\right|$?",
+  "choices": {
+   "A": "The length of $C$",
+   "B": "The value of $d$",
+   "C": "The largest distance between two points of $C$",
+   "D": "The centroid of the region enclosed by $C$",
+   "E": "The area of the region enclosed by $C$"
+  }
+ },
+ {
+  "id": "vec_curl_div.defined_expressions#0",
+  "family": "vec_curl_div.defined_expressions",
+  "question": "Let $u$ be a smooth scalar function and $\\mathbf{F}, \\mathbf{G}$ be smooth vector fields on $\\mathbb{R}^3$. Here $\\nabla$ denotes the gradient of a scalar function, $\\nabla\\cdot$ denotes divergence, and $\\nabla\\times$ denotes curl. Which of the following expressions is NOT defined?",
+  "choices": {
+   "A": "$\\nabla(\\nabla u)$",
+   "B": "$\\nabla\\cdot(\\nabla\\times \\mathbf{F})$",
+   "C": "$(\\nabla u)\\cdot(\\nabla\\times \\mathbf{F})$",
+   "D": "$\\nabla\\times(\\nabla\\times \\mathbf{F})$",
+   "E": "$\\nabla\\times(u\\mathbf{F})$"
+  }
+ },
+ {
+  "id": "pd_functions.limit_find_error#0",
+  "family": "pd_functions.limit_find_error",
+  "question": "A student tries to prove $\\lim_{(x,y)\\to(0,0)} \\dfrac{4 x y}{x^{2} + y^{2}} = 0$ as follows: Step 1: Compute $\\lim_{x\\to 0}\\left(\\lim_{y\\to 0} f(x,y)\\right) = \\lim_{x\\to 0} 0 = 0$. Step 2: Compute $\\lim_{y\\to 0}\\left(\\lim_{x\\to 0} f(x,y)\\right) = \\lim_{y\\to 0} 0 = 0$. Step 3: Since both iterated limits equal $0$, conclude $\\lim_{(x,y)\\to(0,0)} f(x,y) = 0$. Which statement best identifies the error?",
+  "choices": {
+   "A": "Step 3 gives the wrong value: the two-variable limit exists and equals $2$.",
+   "B": "Steps 1 and 2 actually give different values, so the iterated limits do not agree.",
+   "C": "Step 3 is invalid: equal iterated limits do not guarantee the two-variable limit exists; along $y = x$, $f(x,x) = 2 \\ne 0$.",
+   "D": "Step 1 is wrong: $\\lim_{x\\to 0}(\\lim_{y\\to 0} f(x,y))$ actually equals $2$.",
+   "E": "There is no error: when both iterated limits exist and agree, the two-variable limit always equals that common value."
+  }
+ },
+ {
+  "id": "pd_partials.implicit_second#0",
+  "family": "pd_partials.implicit_second",
+  "question": "For $x>0$ and $y>0$, let $z=z(x,y)>0$ be the positive solution of $xz+yz^2=10$. This branch is smooth since $x+2yz>0$. Find $z_{xy}=\\partial_y(z_x)$ at $(x,y,z)=(1,2,2)$.",
+  "choices": {
+   "A": "$- \\frac{76}{729}$",
+   "B": "$0$",
+   "C": "$\\frac{40}{729}$",
+   "D": "$\\frac{4}{27}$",
+   "E": "$\\frac{76}{729}$"
+  }
+ },
+ {
+  "id": "int_double.paraboloid_lens#0",
+  "family": "int_double.paraboloid_lens",
+  "question": "Find the ordinary geometric volume of the bounded solid between $z=- x^{2} - y^{2} + 36$ (upper surface) and $z=x^{2} + y^{2} + 4$ (lower surface). The shadow consists of all points where the upper surface is at least the lower surface.",
+  "choices": {
+   "A": "$512 \\pi$",
+   "B": "$- 256 \\pi$",
+   "C": "$256 \\pi$",
+   "D": "$16 \\pi$",
+   "E": "$384 \\pi$"
+  }
+ },
+ {
+  "id": "int_polar.annulus_radial#0",
+  "family": "int_polar.annulus_radial",
+  "question": "Evaluate $\\iint_R \\sqrt{x^2 + y^2}\\,dA$, where $R$ is the region $1 \\le x^2 + y^2 \\le 4$ in the first quadrant ($x \\ge 0,\\ y \\ge 0$).",
+  "choices": {
+   "A": "$\\frac{21 \\pi}{2}$",
+   "B": "$\\frac{14 \\pi}{3}$",
+   "C": "$\\frac{7 \\pi}{6}$",
+   "D": "$\\frac{3 \\pi}{4}$",
+   "E": "$\\frac{4 \\pi}{3}$"
+  }
+ },
+ {
+  "id": "surf_stokes.first_error#0",
+  "family": "surf_stokes.first_error",
+  "question": "The curve $C$ is the intersection of the plane $z=- 3 x - 3 y + 9$ and the cylinder $x^2+y^2=25$, counterclockwise from above. For $\\mathbf F=\\langle - 2 z, x, - 2 y\\rangle$, a student finds $\\oint_C\\mathbf F\\cdot d\\mathbf r$ with Stokes' theorem:\n\nStep 1: $\\nabla\\times\\mathbf F=\\langle -2, -2, 1\\rangle$.\n\nStep 2: For the part of the plane inside the cylinder, $\\mathbf n\\,dS=\\mathbf N\\,dA$ with $\\mathbf N=\\langle 3, 3, 1\\rangle$.\n\nStep 3: $(\\nabla\\times\\mathbf F)\\cdot\\mathbf N=-11$.\n\nStep 4: The shadow in the $xy$-plane has area $25 \\pi$, so $\\oint_C\\mathbf F\\cdot d\\mathbf r=(-11)\\cdot25 \\pi=- 275 \\pi$.\n\nWhich statement about this work is true?",
+  "choices": {
+   "A": "The first wrong step is step 3.",
+   "B": "All four steps are correct.",
+   "C": "The first wrong step is step 2.",
+   "D": "The first wrong step is step 1.",
+   "E": "The first wrong step is step 4."
+  }
+ },
+ {
+  "id": "curves_motion.speed_rate_vs_accel#0",
+  "family": "curves_motion.speed_rate_vs_accel",
+  "question": "A particle moves along $\\mathbf r(t) = \\langle t^{2} + 7 t, - 3 t^{2} + 8 t - 2, - t^{2} - 4 t\\rangle$ for $t \\in \\mathbb{R}$. Find the rate of change of its speed, $\\left.\\frac{d}{dt}\\lVert\\mathbf v(t)\\rVert\\right|_{t=1}$.",
+  "choices": {
+   "A": "$\\frac{18}{121}$",
+   "B": "$\\frac{18}{11}$",
+   "C": "$18$",
+   "D": "$2 \\sqrt{11}$",
+   "E": "$11$"
+  }
+ },
+ {
+  "id": "int_spherical.triple_tetrahedron#0",
+  "family": "int_spherical.triple_tetrahedron",
+  "question": "Evaluate $\\iiint_E z\\,dV$, where $E$ is the tetrahedron in the first octant ($x \\ge 0$, $y \\ge 0$, $z \\ge 0$) bounded by the coordinate planes and the plane $3 x + 2 y + z = 6$.",
+  "choices": {
+   "A": "$18$",
+   "B": "$54$",
+   "C": "$9$",
+   "D": "$3$",
+   "E": "$6$"
+  }
+ },
+ {
+  "id": "geom_quadrics.level_through_point#0",
+  "family": "geom_quadrics.level_through_point",
+  "question": "Let $f(x,y,z)=2 x^{2} + 2 y^{2} - z^{2} - 2$ on $\\mathbb{R}^3$. Find the level value $k$ whose level surface $f(x,y,z)=k$ contains $P\\left( -1, \\  2, \\  -2\\right)$.",
+  "choices": {
+   "A": "$-4$",
+   "B": "$4$",
+   "C": "$12$",
+   "D": "$6$",
+   "E": "$2$"
+  }
+ },
+ {
+  "id": "vec_line.level_curve_gradient#0",
+  "family": "vec_line.level_curve_gradient",
+  "question": "Consider the family of level curves $\\varphi(x,y)=c$ given by the parabolas $- 5 x^{2} + y = c$. Which vector field $\\mathbf F(x,y)$ is orthogonal to every level curve (where $\\nabla\\varphi\\ne\\mathbf 0$) and points in the direction of increasing $c$?",
+  "choices": {
+   "A": "$\\mathbf F(x,y) = \\langle 10 x, -1\\rangle$",
+   "B": "$\\mathbf F(x,y) = \\langle 10 x, 1\\rangle$",
+   "C": "$\\mathbf F(x,y) = \\langle 1, 10 x\\rangle$",
+   "D": "$\\mathbf F(x,y) = \\langle - 10 x, 1\\rangle$",
+   "E": "$\\mathbf F(x,y) = \\langle - 5 x, 1\\rangle$"
+  }
+ },
+ {
+  "id": "vec_curl_div.curl_formula#0",
+  "family": "vec_curl_div.curl_formula",
+  "question": "Find the curl $\\nabla\\times\\mathbf{F}$ of the vector field $\\mathbf{F}(x,y,z)=\\langle 3 x + y e^{z}, - 3 x \\cos{\\left(z \\right)} + y, - x y + z\\rangle$.",
+  "choices": {
+   "A": "$\\langle - x \\left(3 \\sin{\\left(z \\right)} + 1\\right), - y \\left(e^{z} + 1\\right), - e^{z} - 3 \\cos{\\left(z \\right)}\\rangle$",
+   "B": "$\\langle - x \\left(3 \\sin{\\left(z \\right)} + 1\\right), y \\left(e^{z} + 1\\right), - e^{z} - 3 \\cos{\\left(z \\right)}\\rangle$",
+   "C": "$\\langle x \\left(3 \\sin{\\left(z \\right)} - 1\\right), y \\left(e^{z} - 1\\right), e^{z} - 3 \\cos{\\left(z \\right)}\\rangle$",
+   "D": "$\\langle 3, 1, 1\\rangle$",
+   "E": "$\\langle x \\left(3 \\sin{\\left(z \\right)} + 1\\right), - y \\left(e^{z} + 1\\right), e^{z} + 3 \\cos{\\left(z \\right)}\\rangle$"
+  }
+ },
+ {
+  "id": "pd_partials.chain_table#0",
+  "family": "pd_partials.chain_table",
+  "question": "Suppose $f$ is continuously differentiable on an open neighborhood of $(1,-1)$, and $x(t),y(t)$ are differentiable for real $t$ near $0$. The local data are:\n\n| Quantity | Value |\n|---|---|\n| $x(0)$ | $1$ |\n| $y(0)$ | $-1$ |\n| $x'(0)$ | $1$ |\n| $y'(0)$ | $-3$ |\n| $f_x(1,-1)$ | $-1$ |\n| $f_y(1,-1)$ | $3$ |\n\nFind $\\left.\\dfrac{d}{dt}f(x(t),y(t))\\right|_{t=0}$.",
+  "choices": {
+   "A": "$-9$",
+   "B": "$6$",
+   "C": "$-10$",
+   "D": "$-1$",
+   "E": "$8$"
+  }
+ },
+ {
+  "id": "muse_curves.accel_magnitude_from_speed_function#0",
+  "family": "muse_curves.accel_magnitude_from_speed_function",
+  "question": "A particle moves along a plane curve of constant curvature $\\kappa=\\frac{1}{8}$. Its speed is $v(t)=14 - 6 t$ for $t$ near $1$. Find the magnitude of its acceleration at $t=1$.",
+  "choices": {
+   "A": "$\\sqrt{37}$",
+   "B": "$10$",
+   "C": "$8$",
+   "D": "$8 \\sqrt{2}$",
+   "E": "$14$"
+  }
+ },
+ {
+  "id": "vec_curl_div.radial_div#0",
+  "family": "vec_curl_div.radial_div",
+  "question": "Let $\\mathbf{r}=\\langle x,y,z\\rangle$ and $r=\\lVert\\mathbf{r}\\rVert=\\sqrt{x^2+y^2+z^2}$ on $\\mathbb{R}^3\\setminus\\{\\mathbf{0}\\}$. Find $\\nabla\\cdot\\mathbf{F}$ at the point $P(0, 3, -4)$ for the radial field $\\mathbf{F}(\\mathbf{r})=r^{2}\\mathbf{r}$.",
+  "choices": {
+   "A": "$125$",
+   "B": "$50$",
+   "C": "$75$",
+   "D": "$25$",
+   "E": "$100$"
+  }
+ },
+ {
+  "id": "curves_motion.projectile_target_speed#0",
+  "family": "curves_motion.projectile_target_speed",
+  "question": "A projectile is launched from the origin $(0, 0)$ in a vertical $xy$-plane ($y$-axis pointing up, distances in feet) at an angle $\\theta$ above the horizontal with $\\cos\\theta = \\frac{5}{13}$ and $\\sin\\theta = \\frac{12}{13}$. Take $g = 32\\text{ ft/s}^2$ and neglect air resistance. Find the initial speed $v_0$ (in ft/s) needed for the projectile to pass through the target point $(225, 396)$.",
+  "choices": {
+   "A": "$195 \\sqrt{2}$",
+   "B": "$195$",
+   "C": "$26 \\sqrt{15}$",
+   "D": "$75$",
+   "E": "$\\frac{390 \\sqrt{11}}{11}$"
+  }
+ },
+ {
+  "id": "surf_param.identify#0",
+  "family": "surf_param.identify",
+  "question": "A surface is parametrized by $\\mathbf r(u,v)=\\langle 4\\cos u,\\ v,\\ 4\\sin u\\rangle$ for $0\\le u\\le 2\\pi$, $0\\le v\\le 2$. Which equation is satisfied by every point of the surface?",
+  "choices": {
+   "A": "$x^2+y^2=16$",
+   "B": "$x^2+y^2+z^2=16$",
+   "C": "$x^2+z^2=16$",
+   "D": "$x^2+z^2=4$",
+   "E": "$y^2+z^2=16$"
+  }
+ },
+ {
+  "id": "vec_line.circ_vs_flux_circle#0",
+  "family": "vec_line.circ_vs_flux_circle",
+  "question": "Let $\\mathbf F(x,y)=\\langle - 2 x + 3 y, - 4 x + y\\rangle$ and let $C$ be the circle $x^2+y^2=4$ oriented counterclockwise with outward unit normal $\\mathbf n$. Find the ordered pair $(\\text{circulation},\\,\\text{outward flux})$ given by $\\left(\\oint_C \\mathbf F\\cdot\\mathbf T\\,ds,\\;\\oint_C \\mathbf F\\cdot\\mathbf n\\,ds\\right)$.",
+  "choices": {
+   "A": "$\\left( - 4 \\pi, \\  - 12 \\pi\\right)$",
+   "B": "$\\left( - 28 \\pi, \\  - 4 \\pi\\right)$",
+   "C": "$\\left( - 4 \\pi, \\  - 28 \\pi\\right)$",
+   "D": "$\\left( - 14 \\pi, \\  - 2 \\pi\\right)$",
+   "E": "$\\left( - 28 \\pi, \\  4 \\pi\\right)$"
+  }
+ },
+ {
+  "id": "surf_flux.missing_orientation#0",
+  "family": "surf_flux.missing_orientation",
+  "question": "A problem asks for $\\iint_S \\mathbf F \\cdot \\mathbf n\\,dS$ where $\\mathbf F = \\langle - 4 x, - 4 y, - 4 z\\rangle$ and $S$ is the sphere $x^2 + y^2 + z^2 = 36$, but the problem forgets to state whether $S$ is oriented outward or inward. Which statement is correct?",
+  "choices": {
+   "A": "The flux integral is undefined because $\\mathbf F$ has a singularity on $S$.",
+   "B": "Enough information is given: the flux is uniquely determined and equals $0$.",
+   "C": "Not enough information: the magnitude of the flux depends on the unspecified positive dimension of $S$.",
+   "D": "Not enough information: only the magnitude is determined, because the orientation of $S$ is missing.",
+   "E": "Enough information is given: the flux is uniquely determined and nonzero."
+  }
+ },
+ {
+  "id": "surf_param.plane_integral#0",
+  "family": "surf_param.plane_integral",
+  "question": "Let $S$ be the part of the plane $z=x + 2 y + 2$ over the rectangle $0\\le x\\le 4$, $0\\le y\\le 2$. Evaluate $\\iint_S (4x+z)\\,dS$.",
+  "choices": {
+   "A": "$80 \\sqrt{6}$",
+   "B": "$112 \\sqrt{6}$",
+   "C": "$672$",
+   "D": "$112$",
+   "E": "$112 \\sqrt{5}$"
+  }
+ },
+ {
+  "id": "surf_divergence.sphere_flux_orientation#0",
+  "family": "surf_divergence.sphere_flux_orientation",
+  "question": "Find the flux $\\iint_S \\mathbf{F}\\cdot\\mathbf{n}\\,dS$ of $\\mathbf{F}(x,y,z)=\\langle 2 x^{3} - 3 x + 2 y z, - 2 x z + 2 y^{3} - 3 y, x y + 2 z^{3} - 3 z\\rangle$ across the closed sphere $S: x^2+y^2+z^2=9$, oriented outward (pointing away from the origin).",
+  "choices": {
+   "A": "$\\frac{4212 \\pi}{5}$",
+   "B": "$108 \\pi$",
+   "C": "$1620 \\pi$",
+   "D": "$\\frac{1404 \\pi}{5}$",
+   "E": "$- \\frac{4212 \\pi}{5}$"
+  }
+ },
+ {
+  "id": "repair.square_equivalent#0",
+  "family": "repair.square_equivalent",
+  "question": "Which expression equals $-3x^2+18x+8$ for every real $x$?",
+  "choices": {
+   "A": "$-3(x+3)^2+35$",
+   "B": "$-3(x-3)^2+35$",
+   "C": "$-3(x-6)^2+116$",
+   "D": "$-3(x-3)^2+8$",
+   "E": "$-3(x-3)^2-1$"
+  }
+ },
+ {
+  "id": "vec_green.singular_point#0",
+  "family": "vec_green.singular_point",
+  "question": "Let $\\mathbf F=\\frac{4}{x^2+y^2}\\langle -y,x\\rangle$. Let $C$ be the circle $\\left(x - 1\\right)^{2}+\\left(y + 3\\right)^{2}=16$, oriented counterclockwise, and let $R$ be the closed disk that it bounds. Which statement is correct?",
+  "choices": {
+   "A": "$\\oint_C\\mathbf F\\cdot d\\mathbf r=8 \\pi$, because $\\mathbf F$ is undefined at a point of $R$, although $g_x-f_y=0$ elsewhere in $R$.",
+   "B": "$\\oint_C\\mathbf F\\cdot d\\mathbf r=8 \\pi$, because $\\mathbf F$ is smooth on all of $R$ and $g_x-f_y$ is not zero there.",
+   "C": "$\\oint_C\\mathbf F\\cdot d\\mathbf r=0$, because $\\mathbf F$ is smooth on all of $R$ and $g_x-f_y=0$ there.",
+   "D": "$\\oint_C\\mathbf F\\cdot d\\mathbf r=0$, because $g_x-f_y=0$ in $R$ except at one point where $\\mathbf F$ is undefined, and one point does not matter.",
+   "E": "$\\oint_C\\mathbf F\\cdot d\\mathbf r=- 8 \\pi$, because $\\mathbf F$ is undefined at a point of $R$, although $g_x-f_y=0$ elsewhere in $R$."
+  }
+ }
+]

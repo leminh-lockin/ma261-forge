@@ -1,0 +1,209 @@
+{
+  "s2024-final-1": {
+    "answer": "C",
+    "skills": ["vector-functions", "cylinders-traces"],
+    "steps": [
+      "The cylinder $x^2+y^2=16$ has radius $4$, so take $x=4\\cos t$ and $y=4\\sin t$.",
+      "Substitute into the plane: $z=2x+3y=8\\cos t+12\\sin t$.",
+      "So $\\vec r(t)=\\langle 4\\cos t,\\,4\\sin t,\\,8\\cos t+12\\sin t\\rangle$."
+    ],
+    "note": ""
+  },
+  "s2024-final-2": {
+    "answer": "B",
+    "skills": ["curvature", "vector-derivatives"],
+    "steps": [
+      "Differentiate: $\\vec r'(t)=\\langle e^t+te^t,\\,3t^2,\\,t^{-1/2}\\rangle$.",
+      "At $t=1$: $\\vec r'(1)=\\langle 2e,3,1\\rangle$.",
+      "Its length is $|\\vec r'(1)|=\\sqrt{4e^2+9+1}=\\sqrt{4e^2+10}$.",
+      "So $\\vec T(1)=\\dfrac{1}{\\sqrt{4e^2+10}}\\langle 2e,3,1\\rangle$."
+    ],
+    "note": ""
+  },
+  "s2024-final-3": {
+    "answer": "D",
+    "skills": ["line-plane-relations", "cross-product"],
+    "steps": [
+      "The line is perpendicular to both normals, so its direction is $\\langle 1,-1,2\\rangle\\times\\langle 2,0,-1\\rangle=\\langle 1,5,2\\rangle$.",
+      "For a point on both planes set $z=0$: $2x=1$ gives $x=\\frac12$, and $x-y=1$ gives $y=-\\frac12$.",
+      "The line is $\\langle \\frac12,-\\frac12,0\\rangle+t\\langle 1,5,2\\rangle$."
+    ],
+    "note": ""
+  },
+  "s2024-final-4": {
+    "answer": "B",
+    "skills": ["implicit-diff", "partials"],
+    "steps": [
+      "Let $F=6x^2z+yz^2$. Then $F_x=12xz$, $F_y=z^2$, $F_z=6x^2+2yz$.",
+      "At $(1,1,1)$: $F_x=12$, $F_y=1$, $F_z=8$.",
+      "Use $\\frac{\\partial z}{\\partial x}=-\\frac{F_x}{F_z}=-\\frac{12}{8}$ and $\\frac{\\partial z}{\\partial y}=-\\frac{F_y}{F_z}=-\\frac18$.",
+      "The sum is $-\\frac{12}{8}-\\frac18=-\\frac{13}{8}$."
+    ],
+    "note": ""
+  },
+  "s2024-final-5": {
+    "answer": "C",
+    "skills": ["projectiles"],
+    "steps": [
+      "The position is $\\vec r(t)=\\langle 15t,\\;19.6-4.9t^2\\rangle$.",
+      "The ball lands when $19.6-4.9t^2=0$, so $t^2=4$ and $t=2$ seconds.",
+      "The horizontal distance is $15\\cdot 2=30$ meters."
+    ],
+    "note": ""
+  },
+  "s2024-final-6": {
+    "answer": "E",
+    "skills": ["conservative-test"],
+    "steps": [
+      "Compute $\\frac{\\partial f}{\\partial y}=4e^{4y}\\sin(-4x)$.",
+      "Compute $\\frac{\\partial g}{\\partial x}=e^{4y}\\cdot(-\\sin(-4x))\\cdot(-4)=4e^{4y}\\sin(-4x)$.",
+      "Since $\\frac{\\partial f}{\\partial y}=\\frac{\\partial g}{\\partial x}$ on all of $\\mathbb{R}^2$, which is simply connected, $\\vec F$ is conservative."
+    ],
+    "note": ""
+  },
+  "s2024-final-7": {
+    "answer": "A",
+    "skills": ["lagrange"],
+    "steps": [
+      "Set $\\nabla f=\\lambda\\nabla g$: $\\langle 2,4,4\\rangle=\\lambda\\langle 2x,2y,2z\\rangle$, so $(x,y,z)=\\frac1\\lambda(1,2,2)$.",
+      "The constraint gives $\\frac{1+4+4}{\\lambda^2}=9$, so $\\lambda=\\pm1$.",
+      "The points are $(1,2,2)$ and $(-1,-2,-2)$.",
+      "Then $f(1,2,2)=2+8+8=18$ is the maximum and $f(-1,-2,-2)=-18$ is the minimum."
+    ],
+    "note": ""
+  },
+  "s2024-final-8": {
+    "answer": "B",
+    "skills": ["stokes", "work-integrals"],
+    "steps": [
+      "The boundary of $S$ is the circle $x^2+y^2=9$, $z=0$, counterclockwise from above: $\\vec r(t)=\\langle 3\\cos t,3\\sin t,0\\rangle$.",
+      "On it, $\\vec F\\cdot\\vec r'=\\langle -3\\sin t,3\\cos t,5\\rangle\\cdot\\langle -3\\sin t,3\\cos t,0\\rangle=9$.",
+      "By Stokes' theorem the integral is $\\int_0^{2\\pi}9\\,dt=18\\pi$."
+    ],
+    "note": ""
+  },
+  "s2024-final-9": {
+    "answer": "A",
+    "skills": ["gradient", "directional"],
+    "steps": [
+      "The partials are $f_x=(2xy+x^2y^2)e^{xy}$ and $f_y=(x^2+x^3y)e^{xy}$.",
+      "At $(1,-1)$: $f_x=(-2+1)e^{-1}=-\\frac1e$ and $f_y=(1-1)e^{-1}=0$.",
+      "Steepest descent is along $-\\nabla f=\\langle \\frac1e,0\\rangle$, which has the direction of $\\langle 1,0\\rangle$."
+    ],
+    "note": ""
+  },
+  "s2024-final-10": {
+    "answer": "A",
+    "skills": ["second-derivative-test", "critical-points"],
+    "steps": [
+      "Set $f_x=(x^2-y^2+2x)e^x=0$ and $f_y=-2ye^x=0$. Then $y=0$ and $x(x+2)=0$, so the critical points are $(0,0)$ and $(-2,0)$.",
+      "At a point with $y=0$: $f_{xx}=(x^2+4x+2)e^x$, $f_{yy}=-2e^x$, $f_{xy}=0$.",
+      "At $(0,0)$: $D=(2)(-2)=-4<0$, a saddle point.",
+      "At $(-2,0)$: $D=(-2e^{-2})(-2e^{-2})=4e^{-4}>0$ and $f_{xx}<0$, a local maximum.",
+      "So $f$ has a local maximum and a saddle point."
+    ],
+    "note": ""
+  },
+  "s2024-final-11": {
+    "answer": "A",
+    "skills": ["cylindrical", "triple-integrals"],
+    "steps": [
+      "The base is the upper half disk of radius $2$: $0\\le\\theta\\le\\pi$, $0\\le r\\le2$, with $0\\le z\\le3$.",
+      "The integral becomes $\\int_0^\\pi\\int_0^2\\int_0^3\\frac{1}{1+r^2}\\,r\\,dz\\,dr\\,d\\theta=3\\pi\\int_0^2\\frac{r}{1+r^2}\\,dr$.",
+      "Since $\\int_0^2\\frac{r}{1+r^2}\\,dr=\\frac12\\ln5$, the value is $\\frac32\\pi\\ln5$."
+    ],
+    "note": ""
+  },
+  "s2024-final-12": {
+    "answer": "E",
+    "skills": ["spherical", "triple-integrals"],
+    "steps": [
+      "In spherical coordinates $D$ is $1\\le\\rho\\le2$, $0\\le\\phi\\le\\frac\\pi2$, $0\\le\\theta\\le2\\pi$.",
+      "The integrand times the Jacobian is $\\frac1\\rho\\cdot\\rho^2\\sin\\phi=\\rho\\sin\\phi$.",
+      "So the integral is $2\\pi\\cdot\\int_0^{\\pi/2}\\sin\\phi\\,d\\phi\\cdot\\int_1^2\\rho\\,d\\rho=2\\pi\\cdot1\\cdot\\frac32=3\\pi$."
+    ],
+    "note": ""
+  },
+  "s2024-final-13": {
+    "answer": "D",
+    "skills": ["surface-area", "surface-param"],
+    "steps": [
+      "The tangent vectors are $\\vec r_u=\\langle 2u,v,0\\rangle$ and $\\vec r_v=\\langle 0,u,v\\rangle$.",
+      "Their cross product is $\\vec r_u\\times\\vec r_v=\\langle v^2,-2uv,2u^2\\rangle$.",
+      "Its length is $\\sqrt{v^4+4u^2v^2+4u^4}=v^2+2u^2$.",
+      "The area is $\\int_0^3\\int_0^1(v^2+2u^2)\\,du\\,dv=\\int_0^3\\left(v^2+\\frac23\\right)dv=9+2=11$."
+    ],
+    "note": ""
+  },
+  "s2024-final-14": {
+    "answer": "B",
+    "skills": ["polar-integrals"],
+    "steps": [
+      "The region $0\\le x\\le\\frac12$, $\\sqrt3x\\le y\\le\\sqrt{1-x^2}$ lies between the line $y=\\sqrt3x$ ($\\theta=\\frac\\pi3$) and the $y$-axis ($\\theta=\\frac\\pi2$), inside the unit circle.",
+      "In polar coordinates $5(x^2+y^2)^{3/2}\\,dy\\,dx=5r^3\\cdot r\\,dr\\,d\\theta$.",
+      "The integral is $\\int_{\\pi/3}^{\\pi/2}\\int_0^1 5r^4\\,dr\\,d\\theta=\\left(\\frac\\pi2-\\frac\\pi3\\right)\\cdot1=\\frac\\pi6$."
+    ],
+    "note": "The top of the picture is cropped through the upper limits. They were read as 1/2 (only the bar and denominator 2 are visible) and sqrt(1-x^2) (partly visible, and garbled in the text). This is consistent: y = sqrt(3)x meets the unit circle at x = 1/2."
+  },
+  "s2024-final-15": {
+    "answer": "C",
+    "skills": ["limits-2d", "continuity-2d"],
+    "steps": [
+      "For $A$, approach along the positive $x$-axis ($y=0$, $x\\to0^+$): $\\frac{4x}{|x|}\\to4$.",
+      "Approach along the negative $x$-axis ($x\\to0^-$): $\\frac{4x}{|x|}\\to-4$. The values differ, so $A$ does not exist.",
+      "For $B$, the denominator at $(0,0)$ is $2-e^0=1\\ne0$, so the function is continuous there and $B=\\frac{e^0}{2-e^0}=1$."
+    ],
+    "note": ""
+  },
+  "s2024-final-16": {
+    "answer": "D",
+    "skills": ["higher-partials", "partials"],
+    "steps": [
+      "By the chain rule, $f_x=\\frac{yz}{1+(xyz)^2}$.",
+      "Differentiate again in $x$: $f_{xx}=-\\frac{yz\\cdot2xy^2z^2}{(1+(xyz)^2)^2}$.",
+      "So $f_{xx}=\\frac{-2x(yz)^3}{(1+(xyz)^2)^2}$."
+    ],
+    "note": ""
+  },
+  "s2024-final-17": {
+    "answer": "E",
+    "skills": ["greens-circulation"],
+    "steps": [
+      "With $P=-y$ and $Q=x$, $Q_x-P_y=1-(-1)=2$.",
+      "By Green's theorem (counterclockwise curve), $\\int_C\\vec F\\cdot d\\vec r=\\iint_D2\\,dA=2\\cdot\\text{Area}(D)$.",
+      "The triangle has base $2$ and height $2$, so its area is $2$ and the integral is $4$."
+    ],
+    "note": ""
+  },
+  "s2024-final-18": {
+    "answer": "E",
+    "skills": ["arc-length"],
+    "steps": [
+      "Differentiate: $\\vec r'(t)=\\langle e^t,\\sqrt2,-e^{-t}\\rangle$.",
+      "The speed is $\\sqrt{e^{2t}+2+e^{-2t}}=\\sqrt{(e^t+e^{-t})^2}=e^t+e^{-t}$.",
+      "The length is $\\int_0^{\\ln2}(e^t+e^{-t})\\,dt=\\left[e^t-e^{-t}\\right]_0^{\\ln2}=2-\\frac12=\\frac32$."
+    ],
+    "note": ""
+  },
+  "s2024-final-19": {
+    "answer": "E",
+    "skills": ["surface-flux", "polar-integrals"],
+    "steps": [
+      "Use $y,z$ as parameters with $x=y^2+z^2$. The normal with positive $x$-component gives $\\vec n\\,dS=\\langle 1,-2y,-2z\\rangle\\,dy\\,dz$.",
+      "On $S$: $\\vec F\\cdot\\langle 1,-2y,-2z\\rangle=4(y^2+z^2)-2y^2-2z^2=2(y^2+z^2)$.",
+      "The domain is the disk $y^2+z^2\\le3$, so in polar coordinates the flux is $\\int_0^{2\\pi}\\int_0^{\\sqrt3}2r^2\\cdot r\\,dr\\,d\\theta$.",
+      "This equals $2\\pi\\cdot\\frac{(\\sqrt3)^4}{2}=9\\pi$."
+    ],
+    "note": ""
+  },
+  "s2024-final-20": {
+    "answer": "A",
+    "skills": ["curl-div-identities", "surface-flux"],
+    "steps": [
+      "The function $\\phi=xe^{xyz}$ is smooth everywhere, so its mixed second partials are equal.",
+      "The curl of a gradient is therefore zero: $\\nabla\\times\\nabla\\phi=\\vec0$.",
+      "So $\\iint_S(\\nabla\\times\\nabla\\phi)\\cdot\\vec n\\,dS=\\iint_S0\\,dS=0$."
+    ],
+    "note": ""
+  }
+}

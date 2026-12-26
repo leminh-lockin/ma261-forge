@@ -1,0 +1,10 @@
+[
+ {"skill": "divergence-theorem", "start": 225.36, "end": 495.42, "type": "explain", "what": "States the divergence theorem: the triple integral of the divergence over a volume equals the flux through its closed boundary, illustrated with the six faces of a cube."},
+ {"skill": "divergence-theorem", "start": 496.68, "end": 886.06, "type": "explain", "what": "Physical intuition for the divergence theorem using a small box whose net outflow matches the divergence inside."},
+ {"skill": "divergence-theorem", "start": 2123.53, "end": 2298.36, "type": "example", "what": "Finds the outward flux of (x, y, z) through a closed hemisphere of radius 3 with one triple integral, giving 54 pi."},
+ {"skill": "divergence-theorem", "start": 1001.98, "end": 1626.37, "type": "example", "what": "Checking the theorem on the closed hemisphere directly, part one: identifies the two surfaces and finds the outward normal on the dome."},
+ {"skill": "divergence-theorem", "start": 1629.39, "end": 2112.25, "type": "example", "what": "Checking the theorem on the closed hemisphere directly, part two: handles the flat base with its downward normal and sets up both flux integrals, which total 54 pi."},
+ {"skill": "divergence-theorem", "start": 2389.8, "end": 2871.37, "type": "example", "what": "Flux of (-y^3, z^2 x^4, 4xy^2) through the closed surface made by x^2 + y^2 = 1, z = 10 - y and z = 0, which is zero because the divergence is zero."},
+ {"skill": "divergence-open", "start": 2884.99, "end": 2945.43, "type": "explain", "what": "How to use the divergence theorem when a surface is open: close it, apply the theorem, then subtract the flux through the missing piece."},
+ {"skill": "theorem-selection", "start": 925.8, "end": 1001.98, "type": "explain", "what": "Telling the two theorems apart: the divergence theorem needs a closed surface, while Stokes' theorem needs an opening."}
+]

@@ -1,0 +1,264 @@
+{
+ "s2017-final-1": {
+  "answer": "E",
+  "skills": [
+   "planes",
+   "cross-product"
+  ],
+  "steps": [
+   "The plane's normal must be perpendicular to both given normals $\\langle 2,1,-2\\rangle$ and $\\langle 1,0,3\\rangle$.",
+   "Take the cross product: $\\langle 2,1,-2\\rangle\\times\\langle 1,0,3\\rangle=\\langle 3,-8,-1\\rangle$.",
+   "Use the point $(2,1,1)$: $3(2)-8(1)-1=-3$, so the plane is $3x-8y-z=-3$."
+  ],
+  "note": ""
+ },
+ "s2017-final-2": {
+  "answer": "A",
+  "skills": [
+   "polar-integrals"
+  ],
+  "steps": [
+   "The region is the quarter disk $0\\le r\\le 3$, $0\\le\\theta\\le\\frac{\\pi}{2}$.",
+   "In polar coordinates the integral is $\\int_0^{\\pi/2}\\int_0^3\\sqrt{9-r^2}\\,r\\,dr\\,d\\theta$.",
+   "The inner integral is $\\left[-\\frac13(9-r^2)^{3/2}\\right]_0^3=9$.",
+   "Multiply by the angle: $9\\cdot\\frac{\\pi}{2}=\\frac{9\\pi}{2}$."
+  ],
+  "note": ""
+ },
+ "s2017-final-3": {
+  "answer": "E",
+  "skills": [
+   "surface-area",
+   "double-general"
+  ],
+  "steps": [
+   "The partials are $z_x=-2y^3\\cos x\\sin x$ and $z_y=3y^2\\cos^2 x$.",
+   "The area element is $\\sqrt{z_x^2+z_y^2+1}=\\sqrt{4y^6\\cos^2x\\sin^2x+9y^4\\cos^4x+1}$.",
+   "The triangle is bounded by $x=1$, $y=3$ and the line $y=x-1$, so $1\\le x\\le y+1$ and $0\\le y\\le 3$.",
+   "Area $=\\int_0^3\\int_1^{y+1}\\sqrt{4y^6\\cos^2x\\sin^2x+9y^4\\cos^4x+1}\\,dx\\,dy$."
+  ],
+  "note": ""
+ },
+ "s2017-final-4": {
+  "answer": "C",
+  "skills": [
+   "cylindrical",
+   "volume-between"
+  ],
+  "steps": [
+   "In cylindrical coordinates the solid is $4\\le r\\le 5$, $-\\sqrt{25-r^2}\\le z\\le\\sqrt{25-r^2}$, and $y\\ge 0$ gives $0\\le\\theta\\le\\pi$.",
+   "So $V=\\int_0^{\\pi}\\int_4^5 2r\\sqrt{25-r^2}\\,dr\\,d\\theta$.",
+   "The inner integral is $\\left[-\\frac23(25-r^2)^{3/2}\\right]_4^5=\\frac23\\cdot 27=18$.",
+   "Therefore $V=18\\pi$."
+  ],
+  "note": ""
+ },
+ "s2017-final-5": {
+  "answer": "E",
+  "skills": [
+   "curl-div-identities",
+   "curl"
+  ],
+  "steps": [
+   "Curl and divergence act on vector fields only, so $\\text{curl} f$ of a scalar $f$ is not defined.",
+   "$\\nabla f$ is a vector field, so $\\text{div}(\\nabla f)$ is meaningful.",
+   "$\\text{div}\\,\\mathbf F$ is a scalar, so the cross product $(\\nabla f)\\times\\text{div}\\,\\mathbf F$ is not defined.",
+   "$\\text{curl}\\,\\mathbf F$ is a vector field, so $\\text{curl}(\\text{curl}\\,\\mathbf F)$ is meaningful. Only ii and iv work."
+  ],
+  "note": ""
+ },
+ "s2017-final-6": {
+  "answer": "B",
+  "skills": [
+   "ftli",
+   "potentials"
+  ],
+  "steps": [
+   "Find a potential: $\\phi(x,y)=e^{xy}+\\sin y$, since $\\phi_x=ye^{xy}$ and $\\phi_y=xe^{xy}+\\cos y$.",
+   "By the fundamental theorem for line integrals, $\\int_C\\mathbf F\\cdot d\\mathbf r=\\phi(0,2)-\\phi(1,0)$.",
+   "This equals $(1+\\sin 2)-(1+0)=\\sin 2$."
+  ],
+  "note": ""
+ },
+ "s2017-final-7": {
+  "answer": "B",
+  "skills": [
+   "greens-circulation",
+   "double-general"
+  ],
+  "steps": [
+   "With $P=xy^2$ and $Q=2x^2y$, $Q_x-P_y=4xy-2xy=2xy$.",
+   "The triangle is $0\\le x\\le 2$, $x\\le y\\le 2x$.",
+   "Green's theorem gives $\\int_0^2\\int_x^{2x}2xy\\,dy\\,dx=\\int_0^2 x(4x^2-x^2)\\,dx$.",
+   "This is $\\int_0^2 3x^3\\,dx=12$."
+  ],
+  "note": ""
+ },
+ "s2017-final-8": {
+  "answer": "A",
+  "skills": [
+   "second-derivative-test",
+   "critical-points"
+  ],
+  "steps": [
+   "$f_x=6xy$ and $f_y=3y^2-3+3x^2$. Setting both to zero gives $(0,1)$, $(0,-1)$, $(1,0)$ and $(-1,0)$.",
+   "$D=f_{xx}f_{yy}-f_{xy}^2=36y^2-36x^2$ with $f_{xx}=6y$.",
+   "At $(0,1)$, $D>0$ and $f_{xx}>0$: local min. At $(0,-1)$, $D>0$ and $f_{xx}<0$: local max.",
+   "At $(\\pm1,0)$, $D=-36<0$: two saddle points."
+  ],
+  "note": ""
+ },
+ "s2017-final-9": {
+  "answer": "D",
+  "skills": [
+   "absolute-extrema",
+   "critical-points"
+  ],
+  "steps": [
+   "Inside $D$ the only critical point is $(0,1)$, where $f=-2$.",
+   "On $y=0$, $f=0$. On $y=2$, $f=2+6x^2$ runs from $2$ to $26$.",
+   "On $x=\\pm2$, $f=y^3+9y$ runs from $0$ to $26$.",
+   "So $m=-2$ and $M=26$."
+  ],
+  "note": ""
+ },
+ "s2017-final-10": {
+  "answer": "B",
+  "skills": [
+   "linear-approx"
+  ],
+  "steps": [
+   "The differential is $dA=(6\\pi r+2\\pi h)\\,dr+2\\pi r\\,dh$.",
+   "At $r=8$, $h=20$ this is $dA=88\\pi\\,dr+16\\pi\\,dh$.",
+   "With the largest errors $dr=\\frac14$ and $dh=\\frac12$: $dA=22\\pi+8\\pi=30\\pi$."
+  ],
+  "note": ""
+ },
+ "s2017-final-11": {
+  "answer": "E",
+  "skills": [
+   "tangent-planes",
+   "implicit-diff"
+  ],
+  "steps": [
+   "Let $F=xyz-2x\\ln y-z^2$. The surface is the level surface $F=2$, so $\\nabla F$ is normal to it.",
+   "$F_x=yz-2\\ln y$, $F_y=xz-\\frac{2x}{y}$, $F_z=xy-2z$, so $\\nabla F(3,1,1)=\\langle 1,-3,1\\rangle$.",
+   "The tangent plane is $(x-3)-3(y-1)+(z-1)=0$, which is $z+x-3y=1$."
+  ],
+  "note": ""
+ },
+ "s2017-final-12": {
+  "answer": "B",
+  "skills": [
+   "surface-param",
+   "cross-product"
+  ],
+  "steps": [
+   "$\\mathbf r_u=\\langle v,2u,1\\rangle$ and $\\mathbf r_v=\\langle u,-2v,2\\rangle$.",
+   "At $(u,v)=(1,2)$: $\\mathbf r_u=\\langle 2,2,1\\rangle$ and $\\mathbf r_v=\\langle 1,-4,2\\rangle$.",
+   "$\\mathbf r_u\\times\\mathbf r_v=\\langle 8,-3,-10\\rangle$, which points downward.",
+   "Reverse the sign to get the upward normal $\\langle -8,3,10\\rangle$."
+  ],
+  "note": ""
+ },
+ "s2017-final-13": {
+  "answer": "C",
+  "skills": [
+   "surface-scalar"
+  ],
+  "steps": [
+   "For $z=xy$, $dS=\\sqrt{1+z_x^2+z_y^2}\\,dA=\\sqrt{1+y^2+x^2}\\,dA$.",
+   "On the surface, $xyz=xy(xy)=x^2y^2$.",
+   "So $g=x^2y^2\\sqrt{1+x^2+y^2}=\\sqrt{x^4y^4(1+x^2+y^2)}=\\sqrt{x^4y^6+x^6y^4+x^4y^4}$."
+  ],
+  "note": ""
+ },
+ "s2017-final-14": {
+  "answer": "A",
+  "skills": [
+   "chain-rule"
+  ],
+  "steps": [
+   "At $u=-2$, $v=1$, $w=2$: $x=5$, $y=0$, $t=-8$.",
+   "The chain rule gives $z_v=z_xx_v+z_yy_v+z_tt_v=e^{ty}(1)+xte^{ty}(w)+xye^{ty}(0)$.",
+   "Substitute: $z_v=1+(5)(-8)(2)=-79$."
+  ],
+  "note": ""
+ },
+ "s2017-final-15": {
+  "answer": "D",
+  "skills": [
+   "spherical"
+  ],
+  "steps": [
+   "In spherical coordinates $z=\\rho\\cos\\phi$, $dV=\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$, with $1\\le\\rho\\le 2$, $0\\le\\phi\\le\\frac{\\pi}{2}$, $0\\le\\theta\\le\\frac{\\pi}{2}$.",
+   "The integral splits as $\\int_0^{\\pi/2}d\\theta\\int_0^{\\pi/2}\\cos\\phi\\sin\\phi\\,d\\phi\\int_1^2\\rho^3\\,d\\rho$.",
+   "This is $\\frac{\\pi}{2}\\cdot\\frac12\\cdot\\frac{15}{4}=\\frac{15\\pi}{16}$."
+  ],
+  "note": ""
+ },
+ "s2017-final-16": {
+  "answer": "C",
+  "skills": [
+   "vector-derivatives",
+   "lines-space"
+  ],
+  "steps": [
+   "From $2t=-2$, the point $(-2,1,-3)$ occurs at $t=-1$.",
+   "$\\mathbf r'(t)=\\langle 2,2t,2-2t\\rangle$, so $\\mathbf r'(-1)=\\langle 2,-2,4\\rangle$.",
+   "The tangent line is $\\langle -2+2s,\\,1-2s,\\,-3+4s\\rangle$.",
+   "The $yz$-plane is $x=0$, so $s=1$ and the point is $\\langle 0,-1,1\\rangle$."
+  ],
+  "note": ""
+ },
+ "s2017-final-17": {
+  "answer": "D",
+  "skills": [
+   "arc-length"
+  ],
+  "steps": [
+   "$\\mathbf r'(t)=\\langle 2,2t,\\frac1t\\rangle$.",
+   "$|\\mathbf r'(t)|=\\sqrt{4+4t^2+\\frac1{t^2}}=\\sqrt{\\left(2t+\\frac1t\\right)^2}=2t+\\frac1t$.",
+   "$L=\\int_1^2\\left(2t+\\frac1t\\right)dt=\\left[t^2+\\ln t\\right]_1^2=3+\\ln 2$."
+  ],
+  "note": "Choices A and B are printed identically ($3+\\sqrt2$) in the original; this does not affect the answer."
+ },
+ "s2017-final-18": {
+  "answer": "D",
+  "skills": [
+   "surface-scalar"
+  ],
+  "steps": [
+   "The plane through the points is $x+\\frac y2+\\frac z4=1$, so $z=4-4x-2y$.",
+   "$dS=\\sqrt{1+(-4)^2+(-2)^2}\\,dA=\\sqrt{21}\\,dA$.",
+   "The shadow in the $xy$-plane is $0\\le x\\le 1$, $0\\le y\\le 2-2x$.",
+   "$\\sqrt{21}\\int_0^1 x(2-2x)\\,dx=\\sqrt{21}\\left(1-\\frac23\\right)=\\frac{\\sqrt{21}}{3}$."
+  ],
+  "note": ""
+ },
+ "s2017-final-19": {
+  "answer": "C",
+  "skills": [
+   "stokes"
+  ],
+  "steps": [
+   "The boundary of $S$ is the unit circle $x^2+y^2=1$, $z=0$, counterclockwise from above: $\\mathbf r(t)=\\langle\\cos t,\\sin t,0\\rangle$.",
+   "By Stokes' theorem, $\\iint_S\\text{curl}\\,\\mathbf F\\cdot\\mathbf n\\,dS=\\oint_C x^2\\,dx+y^2\\,dy$, because $z=0$ and $dz=0$ on $C$.",
+   "The field $\\langle x^2,y^2\\rangle$ is the gradient of $\\frac{x^3+y^3}{3}$, so its integral around a closed curve is $0$."
+  ],
+  "note": ""
+ },
+ "s2017-final-20": {
+  "answer": "A",
+  "skills": [
+   "divergence-theorem",
+   "triple-integrals"
+  ],
+  "steps": [
+   "$\\text{div}\\,\\mathbf F=2xyz+2xyz+2xyz=6xyz$.",
+   "By the divergence theorem the flux is $\\int_0^1\\int_0^2\\int_0^2 6xyz\\,dz\\,dy\\,dx$.",
+   "This is $6\\cdot\\frac12\\cdot 2\\cdot 2=12$."
+  ],
+  "note": ""
+ }
+}

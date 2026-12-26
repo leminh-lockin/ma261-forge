@@ -1,0 +1,302 @@
+[
+ {
+  "id": "vec_green.inner_to_outer#0",
+  "family": "vec_green.inner_to_outer",
+  "question": "A field $\\mathbf F=\\langle f,g\\rangle$ has continuous partial derivatives everywhere except at the origin, and $g_x-f_y=1$ at every other point. On the circle $C_1$: $x^2+y^2=1$, oriented counterclockwise, $\\oint_{C_1}\\mathbf F\\cdot d\\mathbf r=6 \\pi$. Let $C_2$ be the square with vertices $(\\pm 5,\\pm 5)$, also oriented counterclockwise. Find $\\oint_{C_2}\\mathbf F\\cdot d\\mathbf r$.",
+  "choices": {
+   "A": "$6 \\pi + 100$",
+   "B": "$100 - \\pi$",
+   "C": "$5 \\pi + 100$",
+   "D": "$7 \\pi + 100$",
+   "E": "$100 - 7 \\pi$"
+  }
+ },
+ {
+  "id": "geom_lines_planes.same_side_of_plane#0",
+  "family": "geom_lines_planes.same_side_of_plane",
+  "question": "Consider the plane $\\Pi: 3x + y - 2z = -5$ with normal vector $\\mathbf{n} = \\langle 3, 1, -2\\rangle$, and the points $A(-3, -4, -4)$ and $B(-1, 2, 1)$. Which statement is true about $A$, $B$, and the line segment $AB$?",
+  "choices": {
+   "A": "$A$ and $B$ both lie on the side of $\\Pi$ opposite to $\\mathbf{n}$, so the segment $AB$ does not meet $\\Pi$.",
+   "B": "$A$ and $B$ lie on opposite sides of $\\Pi$, so the segment $AB$ crosses $\\Pi$ at an interior point.",
+   "C": "$A$ and $B$ both lie on the side of $\\Pi$ toward which $\\mathbf{n}$ points, so the segment $AB$ does not meet $\\Pi$.",
+   "D": "Both $A$ and $B$ lie on $\\Pi$, so the entire segment $AB$ lies in $\\Pi$.",
+   "E": "Exactly one of $A$ or $B$ lies on $\\Pi$, so the segment $AB$ meets $\\Pi$ only at an endpoint."
+  }
+ },
+ {
+  "id": "pd_gradient.steepest_descent_unit#0",
+  "family": "pd_gradient.steepest_descent_unit",
+  "question": "Find the unit vector in the direction of steepest decrease (steepest descent) of $f(x,y)=2 y^{2} + 12 y - 15 \\ln{\\left(x \\right)}$ (for $x>0$) at the point $(1,-1)$.",
+  "choices": {
+   "A": "$\\left( \\frac{15}{17}, \\  - \\frac{8}{17}\\right)$",
+   "B": "$\\left( - \\frac{8}{17}, \\  - \\frac{15}{17}\\right)$",
+   "C": "$\\left( - \\frac{15}{17}, \\  \\frac{8}{17}\\right)$",
+   "D": "$\\left( \\frac{15}{289}, \\  - \\frac{8}{289}\\right)$",
+   "E": "$\\left( 15, \\  -8\\right)$"
+  }
+ },
+ {
+  "id": "surf_param.sphere_quadratic#0",
+  "family": "surf_param.sphere_quadratic",
+  "question": "Let $S$ be the whole sphere $x^2+y^2+z^2=16$. Evaluate $\\iint_S \\left(4 x^{2}+y^{2}+4 z^{2}- 4 x y\\right)dS$.",
+  "choices": {
+   "A": "$3072 \\pi$",
+   "B": "$192 \\pi$",
+   "C": "$9216 \\pi$",
+   "D": "$\\frac{12288 \\pi}{5}$",
+   "E": "$\\frac{5120 \\pi}{3}$"
+  }
+ },
+ {
+  "id": "opt_lagrange.candidate_count#0",
+  "family": "opt_lagrange.candidate_count",
+  "question": "Let $f(x,y) = 4 x + y^{2}$ and $g(x,y) = x^{2} + y^{2}$. How many distinct real points $(x,y)$ on the curve $g(x,y) = 25$ satisfy $\\nabla f = \\lambda \\nabla g$ for some real number $\\lambda$?",
+  "choices": {
+   "A": "$3$",
+   "B": "$2$",
+   "C": "$1$",
+   "D": "$6$",
+   "E": "$4$"
+  }
+ },
+ {
+  "id": "surf_stokes.open_box#0",
+  "family": "surf_stokes.open_box",
+  "question": "A box has $0\\le x\\le 3$, $0\\le y\\le 4$, $0\\le z\\le 1$. Let $S$ be its four sides and its bottom, without the top face. The normal $\\mathbf n$ points out of the box. For $\\mathbf F=\\langle y z, 2 x^{2}, 3 x y\\rangle$, find $\\iint_S(\\nabla\\times\\mathbf F)\\cdot\\mathbf n\\,dS$.",
+  "choices": {
+   "A": "$-84$",
+   "B": "$0$",
+   "C": "$-60$",
+   "D": "$60$",
+   "E": "$-72$"
+  }
+ },
+ {
+  "id": "opt_lagrange.product_constraint_3d#0",
+  "family": "opt_lagrange.product_constraint_3d",
+  "question": "Find the absolute minimum value of $f(x,y,z) = 2 x + y + 4 z$ subject to the constraint $xyz = 64$ for $x > 0$, $y > 0$, $z > 0$.",
+  "choices": {
+   "A": "$28$",
+   "B": "$8$",
+   "C": "$42$",
+   "D": "$16$",
+   "E": "$24$"
+  }
+ },
+ {
+  "id": "pd_partials.polynomial_partials#0",
+  "family": "pd_partials.polynomial_partials",
+  "question": "Let $f(x,y)=x^{2} y - 3 x + 3 y^{2}$ on $\\mathbb R^2$. Find $(f_x(-2,-1),f_y(-2,-1))$.",
+  "choices": {
+   "A": "$\\left( -1, \\  -1\\right)$",
+   "B": "$\\left( -2, \\  1\\right)$",
+   "C": "$\\left( -1, \\  1\\right)$",
+   "D": "$\\left( 1, \\  -2\\right)$",
+   "E": "$\\left( 1, \\  -6\\right)$"
+  }
+ },
+ {
+  "id": "vec_curl_div.div_error#0",
+  "family": "vec_curl_div.div_error",
+  "question": "A student attempts to compute $\\nabla\\cdot\\mathbf{F}$ for $\\mathbf{F}(x,y,z)=\\langle 3 x^{2} y - 3 z, 3 x + 2 y^{3}, 2 x z^{2}\\rangle$ and obtains $\\nabla\\cdot\\mathbf{F}=\\langle 6 x y, 6 y^{2}, 4 x z\\rangle$. Which statement accurately identifies the student's mistake?",
+  "choices": {
+   "A": "The student left the divergence as a vector instead of summing the three partial derivatives into a scalar.",
+   "B": "The student differentiated each component with respect to the wrong variable, computing $f_y+g_z+h_x$ instead of $f_x+g_y+h_z$.",
+   "C": "The student dropped the power-rule factor of $2$ when differentiating the first component with respect to $x$.",
+   "D": "The student added the components of $\\mathbf{F}$ directly without differentiating them.",
+   "E": "The student subtracted the $y$-partial derivative instead of adding all three partial derivatives."
+  }
+ },
+ {
+  "id": "geom_lines_planes.distance_point_plane#0",
+  "family": "geom_lines_planes.distance_point_plane",
+  "question": "Find the shortest distance from the point $P(0, -1, -1)$ to the plane $3y - 4z = -4$.",
+  "choices": {
+   "A": "$\\frac{1}{5}$",
+   "B": "$5$",
+   "C": "$\\frac{3}{5}$",
+   "D": "$1$",
+   "E": "$\\frac{5 \\sqrt{2}}{2}$"
+  }
+ },
+ {
+  "id": "geom_vectors.sphere_slice#0",
+  "family": "geom_vectors.sphere_slice",
+  "question": "Consider the surface $\\left(x - 1\\right)^{2} + \\left(y - 3\\right)^{2} + \\left(z - 3\\right)^{2}=4$ in $\\mathbb R^3$. Within the plane $x=2$, which condition describes exactly its intersection with that plane?",
+  "choices": {
+   "A": "$\\left(y - 3\\right)^{2} + \\left(z - 3\\right)^{2} = 3$",
+   "B": "$\\left(y - 3\\right)^{2} + \\left(z - 3\\right)^{2} = 4$",
+   "C": "$\\left(y - 3\\right)^{2} + \\left(z - 3\\right)^{2} = 1$",
+   "D": "$\\left(y - 3\\right)^{2} + \\left(z - 3\\right)^{2} = 5$",
+   "E": "$\\left(y - 3\\right)^{2} + \\left(z - 3\\right)^{2} \\leq 3$"
+  }
+ },
+ {
+  "id": "mixed.two_boxes#0",
+  "family": "mixed.two_boxes",
+  "question": "The boxes $D_1=[0,3]\\times[0,1]\\times[0,1]$ and $D_2=[3,4]\\times[0,1]\\times[0,1]$ share a face, and $D$ is their union. The field $\\mathbf F$ has continuous partial derivatives on all of space. Its outward flux is $6$ through the whole boundary of $D_1$ and $6$ through the whole boundary of $D_2$. Its flux through the shared face, from $D_1$ into $D_2$, is $1$. Which statement must be true?",
+  "choices": {
+   "A": "The outward flux of $\\mathbf F$ through the boundary of $D$ is $11$.",
+   "B": "At every point of $D_1$, $\\nabla\\cdot\\mathbf F>0$.",
+   "C": "At every point of $D$, $\\nabla\\cdot\\mathbf F=3$.",
+   "D": "At some point of $D$, $\\nabla\\cdot\\mathbf F=3$.",
+   "E": "At the center of $D_1$, $\\nabla\\cdot\\mathbf F=2$."
+  }
+ },
+ {
+  "id": "int_polar.cyl_paraboloid_cone#0",
+  "family": "int_polar.cyl_paraboloid_cone",
+  "question": "Find the volume of the solid $D$ bounded below by $z = 2\\sqrt{x^2 + y^2}$ and above by $z = 8 - (x^2 + y^2)$.",
+  "choices": {
+   "A": "$\\frac{56 \\pi}{3}$",
+   "B": "$\\frac{40 \\pi}{3}$",
+   "C": "$\\frac{104 \\pi}{3}$",
+   "D": "$\\frac{20 \\pi}{3}$",
+   "E": "$24 \\pi$"
+  }
+ },
+ {
+  "id": "geom_lines_planes.param_line_parallel_plane#0",
+  "family": "geom_lines_planes.param_line_parallel_plane",
+  "question": "Find the value of the constant $k$ for which the line $L: \\mathbf{r}(t) = \\langle -3 - 2t, 2 + 4t, 1 + kt \\rangle$ is parallel to the plane $x - 2y - z = 1$.",
+  "choices": {
+   "A": "$-11$",
+   "B": "$10$",
+   "C": "$-10$",
+   "D": "$-19$",
+   "E": "$2$"
+  }
+ },
+ {
+  "id": "muse_line_integrals.ftli_endpoints#0",
+  "family": "muse_line_integrals.ftli_endpoints",
+  "question": "Let $F(x,y)=\\langle 4 x y - y^{2} - 1, 2 x^{2} - 2 x y\\rangle$ on the whole plane, and let $C$ be a smooth curve from $A(2,0)$ to $B(1,-2)$ that winds around several times on the way. Compute $\\int_C F\\cdot dr$.",
+  "choices": {
+   "A": "$-7$",
+   "B": "$7$",
+   "C": "$2$",
+   "D": "$-11$",
+   "E": "$-9$"
+  }
+ },
+ {
+  "id": "muse_surfaces.annulus_inner_boundary#0",
+  "family": "muse_surfaces.annulus_inner_boundary",
+  "question": "Let $\\mathbf F(x,y,z)=\\langle - y, x, -2\\rangle$ and let $S$ be the flat annulus $1^2\\le x^2+y^2\\le 4^2$ in the plane $z=0$, oriented upward. Find the circulation of $\\mathbf F$ around the inner boundary circle $x^2+y^2=1$, traversed in the direction induced by the orientation of $S$.",
+  "choices": {
+   "A": "$- 2 \\pi$",
+   "B": "$2 \\pi$",
+   "C": "$0$",
+   "D": "$32 \\pi$",
+   "E": "$30 \\pi$"
+  }
+ },
+ {
+  "id": "int_double.rectangle_product#0",
+  "family": "int_double.rectangle_product",
+  "question": "Let $R=[0,3]\\times[0,3]$. Evaluate $\\iint_R \\left(x + 1\\right) \\left(y + 4\\right)\\,dA$.",
+  "choices": {
+   "A": "$\\frac{495}{4}$",
+   "B": "$\\frac{495}{2}$",
+   "C": "$\\frac{81}{4}$",
+   "D": "$24$",
+   "E": "$\\frac{55}{4}$"
+  }
+ },
+ {
+  "id": "curves_motion.ivp_position#0",
+  "family": "curves_motion.ivp_position",
+  "question": "A particle has acceleration $\\mathbf a(t) = \\langle 2 - 6 t, 12 t + 6, 6 t - 4\\rangle$ with $\\mathbf v(0) = \\langle 3, 1, 1\\rangle$ and $\\mathbf r(0) = \\langle -1, -2, 3\\rangle$. Find its position $\\mathbf r(2)$ as an ordered triple $(x, y, z)$.",
+  "choices": {
+   "A": "$\\left( 2, \\  30, \\  2\\right)$",
+   "B": "$\\left( 1, \\  28, \\  5\\right)$",
+   "C": "$\\left( -5, \\  26, \\  3\\right)$",
+   "D": "$\\left( -3, \\  25, \\  7\\right)$",
+   "E": "$\\left( -2, \\  27, \\  4\\right)$"
+  }
+ },
+ {
+  "id": "curves_motion.intersection_curve#0",
+  "family": "curves_motion.intersection_curve",
+  "question": "Which vector function $\\mathbf r(t)$, for $0 \\le t \\le 2\\pi$, parametrizes the curve of intersection of the cylinder $x^2 + y^2 = 4$ and the surface $- 3 x + 2 y + z = -3$, oriented counterclockwise when viewed from above (from the positive $z$-axis)?",
+  "choices": {
+   "A": "$\\mathbf r(t) = \\langle 2 \\cos{\\left(t \\right)}, 2 \\sin{\\left(t \\right)}, - 4 \\sin{\\left(t \\right)} + 6 \\cos{\\left(t \\right)} + 3\\rangle$",
+   "B": "$\\mathbf r(t) = \\langle 2 \\sin{\\left(t \\right)}, 2 \\cos{\\left(t \\right)}, 6 \\sin{\\left(t \\right)} - 4 \\cos{\\left(t \\right)} - 3\\rangle$",
+   "C": "$\\mathbf r(t) = \\langle 2 \\cos{\\left(t \\right)}, 2 \\sin{\\left(t \\right)}, 4 \\sin{\\left(t \\right)} - 6 \\cos{\\left(t \\right)} - 3\\rangle$",
+   "D": "$\\mathbf r(t) = \\langle 2 \\cos{\\left(t \\right)}, 2 \\sin{\\left(t \\right)}, - 4 \\sin{\\left(t \\right)} + 6 \\cos{\\left(t \\right)} - 3\\rangle$",
+   "E": "$\\mathbf r(t) = \\langle 4 \\cos{\\left(t \\right)}, 4 \\sin{\\left(t \\right)}, - 8 \\sin{\\left(t \\right)} + 12 \\cos{\\left(t \\right)} - 3\\rangle$"
+  }
+ },
+ {
+  "id": "int_double.rectangle_average#0",
+  "family": "int_double.rectangle_average",
+  "question": "Find the average value of $f(x,y)=5 x^{2} + 2 y$ on $R=[0,3]\\times[0,2]$ with respect to area.",
+  "choices": {
+   "A": "$17$",
+   "B": "$49$",
+   "C": "$\\frac{102}{5}$",
+   "D": "$\\frac{53}{4}$",
+   "E": "$102$"
+  }
+ },
+ {
+  "id": "opt_lagrange.linear_on_sphere#0",
+  "family": "opt_lagrange.linear_on_sphere",
+  "question": "Find the point $(x,y,z)$ on the sphere $x^2 + y^2 + z^2 = 4$ where $f(x,y,z) = - 2 x + y - 2 z$ attains its absolute minimum value.",
+  "choices": {
+   "A": "$\\left( \\frac{4}{9}, \\  - \\frac{2}{9}, \\  \\frac{4}{9}\\right)$",
+   "B": "$\\left( 2, \\  -1, \\  2\\right)$",
+   "C": "$\\left( - \\frac{4}{3}, \\  \\frac{2}{3}, \\  - \\frac{4}{3}\\right)$",
+   "D": "$\\left( \\frac{8}{3}, \\  - \\frac{4}{3}, \\  \\frac{8}{3}\\right)$",
+   "E": "$\\left( \\frac{4}{3}, \\  - \\frac{2}{3}, \\  \\frac{4}{3}\\right)$"
+  }
+ },
+ {
+  "id": "geom_quadrics.rotated_long_axis#0",
+  "family": "geom_quadrics.rotated_long_axis",
+  "question": "The real ellipsoid $z^{2} + \\frac{\\left(x - y\\right)^{2}}{16} + \\frac{\\left(x + y\\right)^{2}}{100}=1$ uses the usual Euclidean distance in Cartesian coordinates. Find the length of its longest semiaxis.",
+  "choices": {
+   "A": "$2 \\sqrt{2}$",
+   "B": "$5$",
+   "C": "$1$",
+   "D": "$10$",
+   "E": "$5 \\sqrt{2}$"
+  }
+ },
+ {
+  "id": "vec_line.scalar_orientation_reparam#0",
+  "family": "vec_line.scalar_orientation_reparam",
+  "question": "Suppose $f$ is a continuous positive function on a smooth curve $\\Gamma$ parametrized once by $\\mathbf r(t)$ for $a\\le t\\le b$, and $\\int_{\\Gamma} f\\,ds = 8$. A second parametrization traverses the same curve once in the opposite direction at $2$ times the speed, giving the reversed curve $-\\Gamma$. What is $\\int_{-\\Gamma} f\\,ds$?",
+  "choices": {
+   "A": "$-8$, because reversing the orientation of the curve negates any line integral.",
+   "B": "$8$, because a scalar line integral is independent of both orientation and the speed of parametrization.",
+   "C": "$-16$, because reversing direction changes the sign and moving $2$ times as fast multiplies the value by $2$.",
+   "D": "$16$, because moving $2$ times as fast multiplies $ds=\\lVert\\mathbf r'(t)\\rVert\\,dt$ by $2$.",
+   "E": "$4$, because moving $2$ times as fast shrinks the parameter interval by a factor of $2$."
+  }
+ },
+ {
+  "id": "int_double.patch_average#0",
+  "family": "int_double.patch_average",
+  "question": "A region $R$ is the union of two patches with disjoint interiors and a shared boundary of area zero. Their areas are $6$ and $2$, and their area averages of an integrable function $f$ are $6$ and $4$, respectively. Find the area average of $f$ on $R$.",
+  "choices": {
+   "A": "$4$",
+   "B": "$\\frac{11}{3}$",
+   "C": "$44$",
+   "D": "$5$",
+   "E": "$\\frac{11}{2}$"
+  }
+ },
+ {
+  "id": "muse_line_integrals.find_k_conservative#0",
+  "family": "muse_line_integrals.find_k_conservative",
+  "question": "For which constant $k$ is $F(x,y)=\\langle - 6 x^{2} y^{2} - 3 y, k x^{3} y - 3 x\\rangle$ conservative on the whole plane?",
+  "choices": {
+   "A": "$4$",
+   "B": "$-12$",
+   "C": "$-6$",
+   "D": "$-2$",
+   "E": "$-4$"
+  }
+ }
+]

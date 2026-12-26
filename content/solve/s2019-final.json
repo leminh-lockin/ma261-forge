@@ -1,0 +1,257 @@
+{
+  "s2019-final-1": {
+    "answer": "C",
+    "skills": [
+      "planes",
+      "cross-product"
+    ],
+    "steps": [
+      "The line passes through $Q=(2,1,-2)$ with direction $\\mathbf d=\\langle1,1,2\\rangle$.",
+      "With $P=(1,2,-3)$, a normal is $\\mathbf d\\times(P-Q)=\\langle-3,-1,2\\rangle$.",
+      "The plane is $-3(x-1)-(y-2)+2(z+3)=0$, or $3x+y-2z=11$."
+    ],
+    "note": ""
+  },
+  "s2019-final-2": {
+    "answer": "D",
+    "skills": [
+      "quadrics",
+      "pre-algebra"
+    ],
+    "steps": [
+      "Complete the square: $x^2+y^2-(z-1)^2+1=0$.",
+      "Thus $(z-1)^2-x^2-y^2=1$, a hyperboloid of two sheets along the vertical axis."
+    ],
+    "note": ""
+  },
+  "s2019-final-3": {
+    "answer": "A",
+    "skills": [
+      "ftli",
+      "potentials"
+    ],
+    "steps": [
+      "A potential is $\\Phi(x,y)=x^2e^y+x$, since $\\nabla\\Phi=\\mathbf F$.",
+      "The endpoints are $\\mathbf r(0)=(1,0)$ and $\\mathbf r(\\pi)=(-1,0)$.",
+      "The work is $\\Phi(-1,0)-\\Phi(1,0)=0-2=-2$."
+    ],
+    "note": ""
+  },
+  "s2019-final-4": {
+    "answer": "A",
+    "skills": [
+      "greens-circulation",
+      "double-general"
+    ],
+    "steps": [
+      "Green's theorem gives $\\oint_C P\\,dx+Q\\,dy=\\iint_D(Q_x-P_y)\\,dA$, with $Q_x-P_y=14y-2y=12y$.",
+      "The region has bounds $0\\le y\\le1$ and $0\\le x\\le y-y^2$.",
+      "The integral is $\\int_0^1 12y(y-y^2)\\,dy=12(1/3-1/4)=1$."
+    ],
+    "note": ""
+  },
+  "s2019-final-5": {
+    "answer": "E",
+    "skills": [
+      "linear-approx",
+      "partials"
+    ],
+    "steps": [
+      "For $f=y\\sqrt{x}$, the derivatives are $f_x=y/(2\\sqrt{x})$ and $f_y=\\sqrt{x}$.",
+      "At $(4,1)$, $f=2$, $f_x=1/4$, and $f_y=2$.",
+      "Therefore $L(x,y)=2+\\frac14(x-4)+2(y-1)=\\frac14x+2y-1$."
+    ],
+    "note": ""
+  },
+  "s2019-final-6": {
+    "answer": "C",
+    "skills": [
+      "curl"
+    ],
+    "steps": [
+      "Use $\\nabla\\times\\mathbf F=\\langle R_y-Q_z,P_z-R_x,Q_x-P_y\\rangle$.",
+      "This gives $\\nabla\\times\\mathbf F=\\langle-y,-\\cos x,-1\\rangle$.",
+      "At $(\\pi,1,1)$, the curl is $\\langle-1,1,-1\\rangle$."
+    ],
+    "note": ""
+  },
+  "s2019-final-7": {
+    "answer": "E",
+    "skills": [
+      "higher-partials"
+    ],
+    "steps": [
+      "Differentiate first in the second variable: $f_y=2x^2y\\cos(xy^2)$.",
+      "Then $f_{yx}=4xy\\cos(xy^2)-2x^2y^3\\sin(xy^2)$.",
+      "Evaluating gives $f_{yx}(\\pi,1)=4\\pi\\cos\\pi-2\\pi^2\\sin\\pi=-4\\pi$."
+    ],
+    "note": ""
+  },
+  "s2019-final-8": {
+    "answer": "D",
+    "skills": [
+      "directional",
+      "gradient"
+    ],
+    "steps": [
+      "The gradient is $\\nabla f=\\langle1/y,-x/y^2-z,-y\\rangle$.",
+      "At $(4,1,1)$, $\\nabla f=\\langle1,-5,-1\\rangle$ and $\\|\\nabla f\\|=\\sqrt{27}$.",
+      "The direction of fastest decrease is $-\\nabla f/\\|\\nabla f\\|=\\langle-1,5,1\\rangle/\\sqrt{27}$."
+    ],
+    "note": ""
+  },
+  "s2019-final-9": {
+    "answer": "D",
+    "skills": [
+      "absolute-extrema"
+    ],
+    "steps": [
+      "Rewrite the function as $f=(x-1)^2+y^2+2$. Its minimum on the disk is $m=2$ at $(1,0)$.",
+      "Every point in the unit disk is at most distance $2$ from $(1,0)$, attained at $(-1,0)$, so $M=2^2+2=6$.",
+      "Therefore $M+m=6+2=8$."
+    ],
+    "note": ""
+  },
+  "s2019-final-10": {
+    "answer": "A",
+    "skills": [
+      "double-general",
+      "pre-integration"
+    ],
+    "steps": [
+      "The triangular region is $0\\le x\\le\\sqrt{\\pi}$, $0\\le y\\le x$.",
+      "Integrating in the second variable gives $I=\\int_0^{\\sqrt{\\pi}}2\\pi x\\sin(x^2)\\,dx$.",
+      "With $u=x^2$, $I=\\pi\\int_0^\\pi\\sin u\\,du=2\\pi$."
+    ],
+    "note": ""
+  },
+  "s2019-final-11": {
+    "answer": "D",
+    "skills": [
+      "polar-integrals"
+    ],
+    "steps": [
+      "The region is the upper unit half-disk: $0\\le r\\le1$, $0\\le\\theta\\le\\pi$.",
+      "Using $dA=r\\,dr\\,d\\theta$, the integral becomes $\\int_0^\\pi\\int_0^1 2e^{r^2}r\\,dr\\,d\\theta$.",
+      "The radial integral is $[e^{r^2}]_0^1=e-1$, giving $I=\\pi(e-1)$."
+    ],
+    "note": ""
+  },
+  "s2019-final-12": {
+    "answer": "B",
+    "skills": [
+      "triple-integrals"
+    ],
+    "steps": [
+      "The first-octant bounds are $0\\le x\\le2$, $0\\le y\\le2-x$, $0\\le z\\le2-x-y$.",
+      "Integrating in the last two variables gives $I=\\int_0^2\\int_0^{2-x}3y(2-x-y)\\,dy\\,dx=\\frac12\\int_0^2(2-x)^3\\,dx$.",
+      "Therefore $I=\\frac12\\cdot\\frac{2^4}{4}=2$."
+    ],
+    "note": ""
+  },
+  "s2019-final-13": {
+    "answer": "C",
+    "skills": [
+      "cylindrical"
+    ],
+    "steps": [
+      "The projection is the right half-disk $x^2+y^2\\le2$, so $-\\pi/2\\le\\theta\\le\\pi/2$ and $0\\le r\\le\\sqrt2$.",
+      "The vertical bounds become $\\sqrt3\\,r\\le z\\le\\sqrt{8-r^2}$.",
+      "Substitute $x=r\\cos\\theta$, $y=r\\sin\\theta$, and $dV=r\\,dz\\,dr\\,d\\theta$ to obtain $xy^2z\\,dV=r^4z\\cos\\theta\\sin^2\\theta\\,dz\\,dr\\,d\\theta$.",
+      "Thus $I=\\int_{-\\pi/2}^{\\pi/2}\\int_0^{\\sqrt2}\\int_{\\sqrt3\\,r}^{\\sqrt{8-r^2}}r^4z\\cos\\theta\\sin^2\\theta\\,dz\\,dr\\,d\\theta$, choice C."
+    ],
+    "note": ""
+  },
+  "s2019-final-14": {
+    "answer": "D",
+    "skills": [
+      "spherical"
+    ],
+    "steps": [
+      "The solid lies above $z=\\sqrt{x^2+y^2}$, inside $x^2+y^2+z^2=8$, and in $y\\ge0$.",
+      "Taking the polar angle from the positive vertical axis gives $0\\le\\phi\\le\\pi/4$, $0\\le\\rho\\le2\\sqrt2$, $0\\le\\theta\\le\\pi$.",
+      "The integral is $I=\\int_0^\\pi\\int_0^{\\pi/4}\\int_0^{2\\sqrt2}3\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$.",
+      "Evaluate to get $I=\\pi(16\\sqrt2)(1-\\sqrt2/2)=16(\\sqrt2-1)\\pi$."
+    ],
+    "note": ""
+  },
+  "s2019-final-15": {
+    "answer": "C",
+    "skills": [
+      "work-integrals"
+    ],
+    "steps": [
+      "Parametrize the curve by $\\mathbf r(t)=\\langle t,t^2\\rangle$, $0\\le t\\le1$.",
+      "Then $\\mathbf F(\\mathbf r(t))=\\langle t^3,t+t^2\\rangle$ and $\\mathbf r\\prime(t)=\\langle1,2t\\rangle$.",
+      "The work is $\\int_0^1(3t^3+2t^2)\\,dt=3/4+2/3=17/12$."
+    ],
+    "note": ""
+  },
+  "s2019-final-16": {
+    "answer": "D",
+    "skills": [
+      "surface-area",
+      "polar-integrals"
+    ],
+    "steps": [
+      "For $z=xy+1$, $z_x=y$ and $z_y=x$, so $dS=\\sqrt{1+x^2+y^2}\\,dA$.",
+      "Over the unit disk, $A=\\int_0^{2\\pi}\\int_0^1\\sqrt{1+r^2}\\,r\\,dr\\,d\\theta$.",
+      "Thus $A=\\frac{2\\pi}{3}[(1+r^2)^{3/2}]_0^1=\\frac{4\\sqrt2}{3}\\pi-\\frac23\\pi$."
+    ],
+    "note": ""
+  },
+  "s2019-final-17": {
+    "answer": "D",
+    "skills": [
+      "surface-area",
+      "surface-param"
+    ],
+    "steps": [
+      "The tangent vectors are $\\mathbf r_u=\\langle2u,v,0\\rangle$ and $\\mathbf r_v=\\langle0,u,v\\rangle$.",
+      "Their cross product is $\\langle v^2,-2uv,2u^2\\rangle$, with magnitude $\\sqrt{(v^2+2u^2)^2}=v^2+2u^2$.",
+      "The area is $\\int_0^3\\int_0^1(v^2+2u^2)\\,dv\\,du=\\int_0^3(1/3+2u^2)\\,du=19$."
+    ],
+    "note": ""
+  },
+  "s2019-final-18": {
+    "answer": "D",
+    "skills": [
+      "stokes",
+      "surface-flux"
+    ],
+    "steps": [
+      "For $\\mathbf F=\\langle y,z,x\\rangle$, $\\nabla\\times\\mathbf F=\\langle-1,-1,-1\\rangle$.",
+      "Choose the planar disk $z=5-x-y$ above $x^2+y^2\\le1$. The required upward vector area is $d\\mathbf S=\\langle1,1,1\\rangle\\,dA$.",
+      "Stokes' theorem gives $\\oint_C\\mathbf F\\cdot d\\mathbf r=\\iint_D(-3)\\,dA=-3\\pi$."
+    ],
+    "note": ""
+  },
+  "s2019-final-19": {
+    "answer": "B",
+    "skills": [
+      "divergence-theorem",
+      "divergence"
+    ],
+    "steps": [
+      "The divergence is $\\nabla\\cdot\\mathbf F=3y^2+3z^2$.",
+      "By the divergence theorem, the outward flux is $\\iiint_E3(y^2+z^2)\\,dV$.",
+      "Use polar coordinates in the transverse disk: $y=r\\cos\\theta$, $z=r\\sin\\theta$, $0\\le r\\le\\sqrt2$.",
+      "The flux is $\\int_1^3\\int_0^{2\\pi}\\int_0^{\\sqrt2}3r^3\\,dr\\,d\\theta\\,dx=12\\pi$."
+    ],
+    "note": ""
+  },
+  "s2019-final-20": {
+    "answer": "C",
+    "skills": [
+      "motion",
+      "lines-space"
+    ],
+    "steps": [
+      "At shutdown time $t$, the velocity is $\\mathbf r\\prime(t)=\\langle2t,-1,0\\rangle$.",
+      "After coasting for $s\\ge0$, docking requires $\\langle t^2,-t,6\\rangle+s\\langle2t,-1,0\\rangle=\\langle16,-5,6\\rangle$.",
+      "The second coordinate gives $s=5-t$; the first gives $t^2+2t(5-t)=16$, or $(t-2)(t-8)=0$.",
+      "The root $t=8$ would require $s=-3$, so shutdown must occur at $t=2$ with $s=3$."
+    ],
+    "note": ""
+  }
+}

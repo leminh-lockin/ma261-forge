@@ -1,0 +1,127 @@
+{
+  "int_polar.missing_r_error#0": {
+    "answer": "C",
+    "why": "The disk x^2 + y^2 <= 9 has radius 3 so Step 1 should be 0 <= r <= 3 (while 0 <= theta <= pi, the integrand 2r*r = 2r^2, and the evaluation 486*pi of the Step 2 integral are all consistent).",
+    "issue": ""
+  },
+  "surf_divergence.open_box_missing_face#0": {
+    "answer": "A",
+    "why": "Since div(F) = -1 - 2 + 3 = 0, the Divergence Theorem gives flux_S = -flux_{y=3} = -int_0^2 int_0^1 (-xz - 3) dz dx = -(-1 - 6) = 7.",
+    "issue": ""
+  },
+  "muse_line_integrals.rectangle_green#0": {
+    "answer": "C",
+    "why": "By Green's Theorem with clockwise orientation, the line integral is -int_0^3 int_0^4 (4x - 2y) dx dy = -(96 - 36) = -60.",
+    "issue": ""
+  },
+  "curves_length.integral_choice#0": {
+    "answer": "C",
+    "why": "Since r'(t) = <1, 3t^2, 5t>, the speed is ||r'(t)|| = sqrt(1 + 9t^4 + 25t^2), giving L = int_0^2 sqrt(9t^4 + 25t^2 + 1) dt.",
+    "issue": ""
+  },
+  "opt_lagrange.two_constraints_3d#0": {
+    "answer": "C",
+    "why": "Substituting z = -2 - 2x + y into f gives f = -5x - 12y + 2, whose maximum on x^2 + y^2 = 4 by Cauchy-Schwarz is sqrt(5^2 + 12^2)*2 + 2 = 26 + 2 = 28.",
+    "issue": ""
+  },
+  "repair.root_sign#0": {
+    "answer": "C",
+    "why": "We have sqrt(16 - 16*sin^2(t)) = 4|cos(t)|, and since cos(t) < 0 for pi < t < 3pi/2, this simplifies to -4*cos(t).",
+    "issue": ""
+  },
+  "curves_motion.central_force_plane#0": {
+    "answer": "B",
+    "why": "Under a central force r(t) x v(t) is constant, so r(t) stays perpendicular to r(0) x v(0) = <-5, 3, 7>, giving the plane 5x - 3y - 7z = 0.",
+    "issue": ""
+  },
+  "curves_length.unit_speed_circle#0": {
+    "answer": "B",
+    "why": "Differentiating r(s) = <5*sin(ks) - 1, -5*cos(ks) - 2, 0> yields speed 5|k|, which equals 1 when k = 1/5.",
+    "issue": ""
+  },
+  "curves_motion.constant_speed_facts#0": {
+    "answer": "A",
+    "why": "Differentiating r(t).r(t) = 9 twice gives r.v = 0 and then v.v + r.a = 0, so r(t).a(t) = -||v(t)||^2.",
+    "issue": ""
+  },
+  "muse_geometry.line_plane_relation#0": {
+    "answer": "E",
+    "why": "The direction <-2, -2, 2> and normal <2, -1, -2> have dot product -6 != 0 and are not parallel, so the line meets the plane at one point and is not perpendicular to it.",
+    "issue": ""
+  },
+  "geom_quadrics.parameter_cylinder#0": {
+    "answer": "E",
+    "why": "Completing the square gives (x + 4y)^2 + (lambda - 16)y^2 + z^2 = 1, which is an elliptic cylinder with an infinite axis precisely when lambda = 16.",
+    "issue": ""
+  },
+  "pd_gradient.local_vs_finite_step#0": {
+    "answer": "A",
+    "why": "Because D_u f(P) = ||grad f(P)|| = 5 > 0, f(P + t*u) > f(P) for sufficiently small t > 0, but local derivative data cannot guarantee f(P + 3*u) > f(P).",
+    "issue": ""
+  },
+  "int_spherical.missing_info_com#0": {
+    "answer": "D",
+    "why": "Computing M = 16(c + 2d) and M_xy = 32(c + 8d/3) gives z_bar = 2(1 + (8/3)(d/c)) / (1 + 2(d/c)), which depends solely on the ratio d/c.",
+    "issue": ""
+  },
+  "vec_line.work_circle_trig#0": {
+    "answer": "B",
+    "why": "Parameterizing r(t) = <3*cos(t), 3*sin(t)> for 0 <= t <= pi gives int_0^pi (-9*sin^2(t) + 36*cos^2(t)) dt = 27*pi/2.",
+    "issue": ""
+  },
+  "surf_flux.zero_by_symmetry#0": {
+    "answer": "C",
+    "why": "With outward unit normal n = <x/3, y/3, 0>, the field <4xz, 4yz, 4> has F.n = 4(x^2+y^2)z/3 = 12z, whose integral over z in [-3, 3] vanishes by odd symmetry.",
+    "issue": ""
+  },
+  "mixed.max_work_to_ellipse#0": {
+    "answer": "C",
+    "why": "F = grad(3xy) is conservative, and on x^2/4 + y^2/9 = 2 we have max(xy) = 6 (at (2, 3)), so the maximum work is 3(6) - 3(-1)(2) = 18 + 6 = 24.",
+    "issue": ""
+  },
+  "muse_surfaces.determined_by_closing#0": {
+    "answer": "B",
+    "why": "Since div(F) = 0 on the upper half-ball, the outward flux through the upper hemisphere plus the downward flux (+pi) through the equatorial disk equals 0, so the upper hemisphere flux is -pi.",
+    "issue": ""
+  },
+  "surf_flux.const_field_plane#0": {
+    "answer": "A",
+    "why": "The downward surface normal element for z = -3x - 3y - 3 is <-3, -3, -1> dA, so the flux is (<2, 2, -3>.<-3, -3, -1>) * Area([0,3]x[0,2]) = (-9)(6) = -54.",
+    "issue": ""
+  },
+  "curves_length.graph_curvature#0": {
+    "answer": "B",
+    "why": "For y = x^2 + 2x we have y'(0) = 2 and y''(0) = 2, so kappa(0) = |2| / (1 + 2^2)^(3/2) = 2 / (5*sqrt(5)) = 2*sqrt(5)/25.",
+    "issue": ""
+  },
+  "surf_stokes.cylinder_two_rims#0": {
+    "answer": "B",
+    "why": "We have curl(F) = <z - 2x, -2y, 4z - 2>, so on x^2 + y^2 = 9 with n = <x/3, y/3, 0> we get curl(F).n = xz/3 - 6, integrating over the lateral area 12*pi to -72*pi.",
+    "issue": ""
+  },
+  "surf_stokes.bowl_outward#0": {
+    "answer": "B",
+    "why": "By Stokes' Theorem with the downward-oriented disk x^2 + y^2 <= 4 at z = 0 and (curl F)_z = 6(x^2 + y^2), the flux is -int_0^{2pi} int_0^2 6r^3 dr dtheta = -48*pi.",
+    "issue": ""
+  },
+  "pd_partials.continuous_partials#0": {
+    "answer": "B",
+    "why": "Both f_x(x,y) = -1 + 3*sgn(x)*|x|^(1/2) and f_y(x,y) = -2 are continuous at (0,0) so f is differentiable there, while (f_x(h,0) - f_x(0,0))/h = 3/|h|^(1/2) -> infinity so f_xx(0,0) does not exist.",
+    "issue": ""
+  },
+  "muse_partials.max_rate_from_perp_directional#0": {
+    "answer": "D",
+    "why": "Since u and v are orthonormal, grad f(2,3) = -12u + 9v and the maximum rate of increase is ||grad f(2,3)|| = sqrt((-12)^2 + 9^2) = 15.",
+    "issue": ""
+  },
+  "muse_optimization.flawed_d_zero_minimum#0": {
+    "answer": "E",
+    "why": "At (1, -2) the second derivative test has D = 0 and is inconclusive, whereas f(x,y) = (x-1)^4 + 3(y+2)^4 >= 0 = f(1,-2) directly shows (1, -2) is an absolute minimum.",
+    "issue": ""
+  },
+  "vec_curl_div.curl_rotation_sign#0": {
+    "answer": "B",
+    "why": "The curl of F = <3x, 3y - z, y - 3z> is <1 - (-1), 0, 0> = <2, 0, 0>, so the paddlewheel spins fastest in the positive sense along u = <1, 0, 0>.",
+    "issue": ""
+  }
+}

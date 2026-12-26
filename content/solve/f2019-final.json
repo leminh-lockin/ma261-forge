@@ -1,0 +1,255 @@
+{
+  "f2019-final-1": {
+    "answer": "A",
+    "skills": [
+      "planes",
+      "dot-product"
+    ],
+    "steps": [
+      "Two planes are orthogonal when their normal vectors have dot product $0$.",
+      "For A, the normals are $\\langle3,2,1\\rangle$ and $\\langle1,1,-5\\rangle$.",
+      "Their dot product is $3+2-5=0$, so A describes orthogonal planes."
+    ],
+    "note": ""
+  },
+  "f2019-final-2": {
+    "answer": "D",
+    "skills": [
+      "quadrics",
+      "vector-functions"
+    ],
+    "steps": [
+      "The coordinates satisfy $x^2+z^2=t^2(\\sin^2t+\\cos^2t)=t^2$.",
+      "Since $y=3t^2$, eliminate the parameter to get $y=3(x^2+z^2)$, a paraboloid."
+    ],
+    "note": ""
+  },
+  "f2019-final-3": {
+    "answer": "B",
+    "skills": [
+      "arc-length"
+    ],
+    "steps": [
+      "Differentiate: $\\mathbf r\\prime(t)=\\langle6\\cos(2t),0,-6\\sin(2t)\\rangle$.",
+      "The speed is $\\|\\mathbf r\\prime(t)\\|=6$.",
+      "The length is $L=\\int_0^{\\pi/3}6\\,dt=2\\pi$."
+    ],
+    "note": ""
+  },
+  "f2019-final-4": {
+    "answer": "C",
+    "skills": [
+      "directional",
+      "gradient"
+    ],
+    "steps": [
+      "The maximum rate of change is $\\|\\nabla f\\|$, where $\\nabla f=\\frac{\\langle-x,-y\\rangle}{\\sqrt{7-x^2-y^2}}$.",
+      "At the given point, $\\nabla f(-2,1)=\\langle2,-1\\rangle/\\sqrt2$.",
+      "Thus the maximum rate is $\\sqrt{(4+1)/2}=\\sqrt{10}/2$."
+    ],
+    "note": ""
+  },
+  "f2019-final-5": {
+    "answer": "E",
+    "skills": [
+      "tangent-planes",
+      "gradient"
+    ],
+    "steps": [
+      "For $F=x^2-y^2+z^2+2$, a normal is $\\nabla F(1,2,1)=\\langle2,-4,2\\rangle$.",
+      "The tangent plane is $2(x-1)-4(y-2)+2(z-1)=0$.",
+      "Simplifying gives $x-2y+z=-2$."
+    ],
+    "note": ""
+  },
+  "f2019-final-6": {
+    "answer": "C",
+    "skills": [
+      "partials"
+    ],
+    "steps": [
+      "Use the product and chain rules: $f_x=e^{x+3y-3}[\\sin(\\pi xy)+\\pi y\\cos(\\pi xy)]$.",
+      "Evaluate: $f_x(1,1)=e[0+\\pi(-1)]=-e\\pi$."
+    ],
+    "note": ""
+  },
+  "f2019-final-7": {
+    "answer": "E",
+    "skills": [
+      "chain-rule"
+    ],
+    "steps": [
+      "Along the path, $T(\\mathbf r(t))=t^3t^2=t^5$.",
+      "Therefore $\\frac{dT}{dt}=5t^4$, giving $\\frac{dT}{dt}\\big|_{t=2}=80$."
+    ],
+    "note": ""
+  },
+  "f2019-final-8": {
+    "answer": "A",
+    "skills": [
+      "second-derivative-test",
+      "critical-points"
+    ],
+    "steps": [
+      "Solve $f_x=x^3+y=0$ and $f_y=x+y^3=0$. Substitution gives $x-x^9=0$.",
+      "The real critical points are $(0,0)$, $(1,-1)$, and $(-1,1)$.",
+      "The Hessian determinant is $D=9x^2y^2-1$. At $(0,0)$, $D=-1<0$, so this is a saddle.",
+      "At the other two points, $D=8>0$ and $f_{xx}=3>0$. Thus there is one saddle point and two local minima."
+    ],
+    "note": ""
+  },
+  "f2019-final-9": {
+    "answer": "D",
+    "skills": [
+      "order-reversal"
+    ],
+    "steps": [
+      "The region is the first-quadrant quarter disk $x^2+y^2\\le1$.",
+      "Reverse the order: $I=\\int_0^1\\int_0^{\\sqrt{1-y^2}}\\sqrt{1-y^2}\\,dx\\,dy$.",
+      "Thus $I=\\int_0^1(1-y^2)\\,dy=2/3$."
+    ],
+    "note": ""
+  },
+  "f2019-final-10": {
+    "answer": "B",
+    "skills": [
+      "volume-between",
+      "cylindrical"
+    ],
+    "steps": [
+      "In cylindrical coordinates, the height is $h(r)=(6-r^2)-(2-\\sqrt{4-r^2})=4-r^2+\\sqrt{4-r^2}$.",
+      "The square root requires $0\\le r\\le2$; the height is nonnegative there and vanishes at $r=2$.",
+      "The volume is $V=2\\pi\\int_0^2(4-r^2+\\sqrt{4-r^2})r\\,dr$.",
+      "Evaluating gives $V=2\\pi(4+8/3)=40\\pi/3$."
+    ],
+    "note": ""
+  },
+  "f2019-final-11": {
+    "answer": "A",
+    "skills": [
+      "scalar-line"
+    ],
+    "steps": [
+      "Parametrize the segment by $\\mathbf r(t)=\\langle t,2t\\rangle$, $0\\le t\\le1$, so $ds=\\sqrt5\\,dt$.",
+      "The integrand becomes $4x^3+y^3=12t^3$.",
+      "Therefore $\\int_C(4x^3+y^3)\\,ds=\\sqrt5\\int_0^1 12t^3\\,dt=3\\sqrt5$."
+    ],
+    "note": ""
+  },
+  "f2019-final-12": {
+    "answer": "E",
+    "skills": [
+      "ftli",
+      "potentials"
+    ],
+    "steps": [
+      "The field is a gradient: $\\mathbf F=\\nabla\\phi$ with $\\phi(x,y,z)=xyz$.",
+      "The endpoints are $\\mathbf r(1)=(1,1,-2)$ and $\\mathbf r(2)=(4,2,2)$.",
+      "The fundamental theorem gives $\\int_C\\mathbf F\\cdot d\\mathbf r=16-(-2)=18$."
+    ],
+    "note": ""
+  },
+  "f2019-final-13": {
+    "answer": "C",
+    "skills": [
+      "greens-circulation"
+    ],
+    "steps": [
+      "For $P=y^2$ and $Q=xy$, compute $Q_x-P_y=y-2y=-y$.",
+      "Counterclockwise orientation gives $\\oint_C\\mathbf F\\cdot d\\mathbf r=\\int_0^2\\int_0^1(-y)\\,dy\\,dx=-1$."
+    ],
+    "note": ""
+  },
+  "f2019-final-14": {
+    "answer": "D",
+    "skills": [
+      "greens-circulation"
+    ],
+    "steps": [
+      "Here $Q_x-P_y=1-2y$. Clockwise orientation gives $\\oint_C y^2\\,dx+x\\,dy=-\\iint_R(1-2y)\\,dA$.",
+      "The half-disk is symmetric about the horizontal axis, so $\\iint_R y\\,dA=0$.",
+      "The result is minus its area: $-\\operatorname{area}(R)=-9\\pi/2$."
+    ],
+    "note": ""
+  },
+  "f2019-final-15": {
+    "answer": "B",
+    "skills": [
+      "curl",
+      "partials"
+    ],
+    "steps": [
+      "The scalar curl is $Q_x-P_y$.",
+      "Differentiate to get $Q_x=1+\\frac{x^2-y^2}{(x^2+y^2)^2}$ and $P_y=\\frac{x^2-y^2}{(x^2+y^2)^2}$.",
+      "Thus $Q_x-P_y=1$, in particular at $(2,1)$."
+    ],
+    "note": ""
+  },
+  "f2019-final-16": {
+    "answer": "B",
+    "skills": [
+      "surface-area",
+      "surface-param"
+    ],
+    "steps": [
+      "The tangent vectors are $\\mathbf r_u=\\langle2,3,0\\rangle$ and $\\mathbf r_v=\\langle3,1,0\\rangle$.",
+      "Their cross product is $\\langle0,0,-7\\rangle$, with magnitude $7$.",
+      "The area is $A=\\int_0^2\\int_0^1 7\\,dv\\,du=14$."
+    ],
+    "note": ""
+  },
+  "f2019-final-17": {
+    "answer": "D",
+    "skills": [
+      "surface-flux"
+    ],
+    "steps": [
+      "Write the plane as $z=10-y$. The upward vector area element is $\\mathbf n\\,dS=\\langle0,1,1\\rangle\\,dx\\,dy$.",
+      "The flux integrand simplifies to $\\mathbf F\\cdot\\langle0,1,1\\rangle=(1-y+e^z)+(y-e^z)=1$.",
+      "The projection is the unit disk, so the flux is $\\iint_{x^2+y^2\\le1}1\\,dA=\\pi$."
+    ],
+    "note": ""
+  },
+  "f2019-final-18": {
+    "answer": "C",
+    "skills": [
+      "divergence-open",
+      "potentials"
+    ],
+    "steps": [
+      "Let $\\rho=\\sqrt{x^2+y^2+z^2}$. Away from the origin, $\\mathbf F=\\nabla(-1/\\rho)$, so (i) is true.",
+      "On this domain, $\\nabla\\cdot\\mathbf F=3/\\rho^3-3(x^2+y^2+z^2)/\\rho^5=0$, so (iii) is true.",
+      "On an outward-oriented sphere of radius $a$, the flux is $(1/a^2)(4\\pi a^2)=4\\pi\\ne0$, disproving (ii).",
+      "Therefore only (i) and (iii) are true: choice C."
+    ],
+    "note": "The field and its divergence are defined only away from the origin; statements (i) and (iii) are interpreted on that domain."
+  },
+  "f2019-final-19": {
+    "answer": "A",
+    "skills": [
+      "stokes-surface-choice",
+      "stokes"
+    ],
+    "steps": [
+      "Since $e^x>0$, the boundary is $x^2+y^2=36$, $z=0$.",
+      "By Stokes' theorem, replace the graph by the radius-six disk with the same downward orientation.",
+      "The vertical curl component is $(\\nabla\\times\\mathbf F)_z=\\partial_x(-x+z\\sin y)-\\partial_y(y+z\\cos x)=-2$.",
+      "Dotting with the downward normal changes the sign, so the integral is $\\iint_D2\\,dA=2(36\\pi)=72\\pi$."
+    ],
+    "note": ""
+  },
+  "f2019-final-20": {
+    "answer": "E",
+    "skills": [
+      "divergence-theorem",
+      "triple-integrals"
+    ],
+    "steps": [
+      "The divergence is $\\nabla\\cdot\\mathbf F=1+1+1=3$.",
+      "The solid has bounds $-1\\le x\\le1$, $0\\le z\\le1-x^2$, and $0\\le y\\le2-z$.",
+      "The divergence theorem gives the flux $\\int_{-1}^1\\int_0^{1-x^2}\\int_0^{2-z}3\\,dy\\,dz\\,dx$.",
+      "After integrating, the flux is $3\\int_{-1}^1[2(1-x^2)-\\tfrac12(1-x^2)^2]\\,dx=32/5$."
+    ],
+    "note": ""
+  }
+}

@@ -1,0 +1,302 @@
+[
+ {
+  "id": "muse_partials.linear_approx_reverse_partial#0",
+  "family": "muse_partials.linear_approx_reverse_partial",
+  "question": "The linear approximation to a differentiable function $f$ at $(-3,0)$ satisfies $f(-3,0)=1$, $f_x(-3,0)=-5$, and it gives the estimate $L(-3.3,-0.2)=2.9$. Find $f_y(-3,0)$.",
+  "choices": {
+   "A": "$- \\frac{19}{2}$",
+   "B": "$-17$",
+   "C": "$-7$",
+   "D": "$- \\frac{4}{3}$",
+   "E": "$-2$"
+  }
+ },
+ {
+  "id": "surf_flux.find_error_setup#0",
+  "family": "surf_flux.find_error_setup",
+  "question": "A student sets up the flux $\\iint_S \\mathbf F \\cdot \\mathbf n\\,dS$ of $\\mathbf F = \\langle x, y, 2 z - 3\\rangle$ across the paraboloid $S$: $z = - 2 x^{2} - 2 y^{2} + 18$ above $z = 0$, oriented downward, as follows:\n- Step 1: Take $\\mathbf N = \\langle 4 x, 4 y, 1\\rangle$.\n- Step 2: Compute $\\mathbf F \\cdot \\mathbf N = 33$ on $S$.\n- Step 3: Set up the polar integral $\\int_0^{2\\pi} \\int_0^{3} \\left(33\\right)\\,r\\,dr\\,d\\theta$.\n\nWhich single error makes the student's setup incorrect?",
+  "choices": {
+   "A": "Step 2 sets $z = 0$ instead of substituting the surface equation $z = g(x, y)$ into $\\mathbf F$.",
+   "B": "Step 1 uses the opposite vertical orientation from the one requested.",
+   "C": "Step 1 keeps the correct vertical component but reverses both horizontal components.",
+   "D": "Step 3 omits the polar Jacobian factor $r$ when converting $dA$ to polar coordinates.",
+   "E": "Step 3 multiplies by an extra $\\sqrt{1 + z_x^2 + z_y^2}$ factor, which already cancelled in $\\mathbf n\\,dS$."
+  }
+ },
+ {
+  "id": "surf_stokes.largest_circulation#0",
+  "family": "surf_stokes.largest_circulation",
+  "question": "Let $\\mathbf F=\\langle - z, - 4 x, - 8 y\\rangle$. A circle $C$ of radius $3$ is centered at the origin. You may choose the plane through the origin that contains $C$, and the direction of travel. What is the largest possible value of $\\oint_C\\mathbf F\\cdot d\\mathbf r$?",
+  "choices": {
+   "A": "$117 \\pi$",
+   "B": "$54 \\pi$",
+   "C": "$72 \\pi$",
+   "D": "$729 \\pi$",
+   "E": "$81 \\pi$"
+  }
+ },
+ {
+  "id": "int_spherical.variable_density_mass#0",
+  "family": "int_spherical.variable_density_mass",
+  "question": "Find the total mass $M = \\iiint_E \\delta(x,y,z)\\,dV$ of the first-octant spherical shell ($x \\ge 0$, $y \\ge 0$, $z \\ge 0$) $9 \\le x^2+y^2+z^2 \\le 16$ with density $\\delta(x,y,z) = 4\\sqrt{x^2+y^2+z^2}$.",
+  "choices": {
+   "A": "$175 \\pi$",
+   "B": "$\\frac{\\pi}{2}$",
+   "C": "$\\frac{175 \\pi}{2}$",
+   "D": "$128 \\pi$",
+   "E": "$\\frac{74 \\pi}{3}$"
+  }
+ },
+ {
+  "id": "int_spherical.reverse_cone_angle#0",
+  "family": "int_spherical.reverse_cone_angle",
+  "question": "A solid $E$ lies inside the sphere $x^2+y^2+z^2 = 36$ and above the cone $z = m\\sqrt{x^2+y^2}$, where $m > 0$ is a constant. If the volume of $E$ is $\\frac{144 \\pi}{25}$, find the exact value of $m$.",
+  "choices": {
+   "A": "$\\frac{7}{24}$",
+   "B": "$\\frac{7}{25}$",
+   "C": "$\\frac{24}{25}$",
+   "D": "$\\frac{24}{7}$",
+   "E": "$\\frac{1}{25}$"
+  }
+ },
+ {
+  "id": "int_polar.cyl_center_of_mass#0",
+  "family": "int_polar.cyl_center_of_mass",
+  "question": "Find $\\bar{z}$, the $z$-coordinate of the centre of mass of the solid $D$ bounded below by the paraboloid $z = 2(x^2 + y^2)$ and above by the plane $z = 18$, with constant density.",
+  "choices": {
+   "A": "$6$",
+   "B": "$\\frac{54}{5}$",
+   "C": "$12$",
+   "D": "$9$",
+   "E": "$24$"
+  }
+ },
+ {
+  "id": "geom_vectors.work_broken_path#0",
+  "family": "geom_vectors.work_broken_path",
+  "question": "A constant force $\\mathbf F=\\langle 3, -3, -2\\rangle$ newtons acts as an object travels along the straight segments $P\\to Q\\to R$, where $P=\\left( 2, \\  1, \\  3\\right)$, $Q=\\left( -3, \\  2, \\  2\\right)$, and $R=\\left( -1, \\  1, \\  -1\\right)$ have coordinates in meters. What is the total work done by this force, in joules?",
+  "choices": {
+   "A": "$5 \\sqrt{22}$",
+   "B": "$1$",
+   "C": "$-1$",
+   "D": "$31$",
+   "E": "$-16$"
+  }
+ },
+ {
+  "id": "int_spherical.point_to_spherical#0",
+  "family": "int_spherical.point_to_spherical",
+  "question": "Find the spherical coordinates $(\\rho, \\varphi, \\theta)$ of the Cartesian point $P(-6, 2 \\sqrt{3}, -4)$, using $\\rho \\ge 0$, $0 \\le \\varphi \\le \\pi$ (measured from the positive $z$-axis), and $0 \\le \\theta < 2\\pi$.",
+  "choices": {
+   "A": "$\\left( 8, \\  \\frac{2 \\pi}{3}, \\  \\frac{11 \\pi}{6}\\right)$",
+   "B": "$\\left( 8, \\  \\frac{\\pi}{3}, \\  \\frac{5 \\pi}{6}\\right)$",
+   "C": "$\\left( 8, \\  \\frac{2 \\pi}{3}, \\  \\frac{5 \\pi}{6}\\right)$",
+   "D": "$\\left( 8, \\  \\frac{5 \\pi}{6}, \\  \\frac{2 \\pi}{3}\\right)$",
+   "E": "$\\left( 4 \\sqrt{3}, \\  \\frac{2 \\pi}{3}, \\  \\frac{5 \\pi}{6}\\right)$"
+  }
+ },
+ {
+  "id": "vec_line.grad_field_eval#0",
+  "family": "vec_line.grad_field_eval",
+  "question": "Let $\\mathbf F = \\nabla\\varphi$ be the gradient vector field of $\\varphi(x,y,z) = - x^{2} y + x z - 2 y^{2} z$. Evaluate $\\mathbf F(-2,-1,-1)$ as an ordered triple $(F_1, F_2, F_3)$.",
+  "choices": {
+   "A": "$\\left( -3, \\  -6, \\  0\\right)$",
+   "B": "$\\left( 5, \\  8, \\  4\\right)$",
+   "C": "$\\left( -5, \\  -8, \\  -4\\right)$",
+   "D": "$\\left( -8, \\  -5, \\  -4\\right)$",
+   "E": "$\\left( -3, \\  -6, \\  -4\\right)$"
+  }
+ },
+ {
+  "id": "surf_flux.cone_flux#0",
+  "family": "surf_flux.cone_flux",
+  "question": "Compute the flux $\\iint_S \\mathbf F \\cdot \\mathbf n\\,dS$ of $\\mathbf F = \\langle x, 3 y, z - 1\\rangle$ across the cone $S$: $z = 2\\sqrt{x^2 + y^2}$ for $0 \\le z \\le 4$, with no cap, oriented upward (inward toward the $z$-axis) away from the vertex.",
+  "choices": {
+   "A": "$\\frac{20 \\pi}{3}$",
+   "B": "$- \\frac{44 \\pi}{3}$",
+   "C": "$28 \\pi$",
+   "D": "$- 12 \\pi$",
+   "E": "$\\frac{44 \\pi}{3}$"
+  }
+ },
+ {
+  "id": "pd_gradient.recover_from_directional#0",
+  "family": "pd_gradient.recover_from_directional",
+  "question": "A differentiable function $f(x,y)$ at $P(-1,-3)$ has directional derivative $-5$ in the direction of $\\mathbf v_1=\\langle -4, -3\\rangle$ and directional derivative $-11$ in the direction of $\\mathbf v_2=\\langle -4, 3\\rangle$. Find $\\nabla f(P)$.",
+  "choices": {
+   "A": "$\\left( -5, \\  10\\right)$",
+   "B": "$\\left( 10, \\  5\\right)$",
+   "C": "$\\left( 10, \\  -5\\right)$",
+   "D": "$\\left( \\frac{64}{5}, \\  - \\frac{18}{5}\\right)$",
+   "E": "$\\left( 2, \\  -1\\right)$"
+  }
+ },
+ {
+  "id": "int_order.split_one_to_two#0",
+  "family": "int_order.split_one_to_two",
+  "question": "Let $f(x,y)$ be continuous on the plane. Rewrite $\\int_{0}^{16} \\int_{\\sqrt{y}}^{6 - \\frac{y}{8}} f(x,y)\\,dx\\,dy$ in the reverse order $dy\\,dx$ as a sum of two iterated integrals.",
+  "choices": {
+   "A": "$\\int_{0}^{4} \\int_{0}^{x^{2}} f(x,y)\\,dy\\,dx + \\int_{4}^{6} \\int_{0}^{48 - 8 x} f(x,y)\\,dy\\,dx$",
+   "B": "$\\int_{0}^{3} \\int_{0}^{x^{2}} f(x,y)\\,dy\\,dx + \\int_{3}^{6} \\int_{0}^{48 - 8 x} f(x,y)\\,dy\\,dx$",
+   "C": "$\\int_{0}^{4} \\int_{0}^{\\sqrt{x}} f(x,y)\\,dy\\,dx + \\int_{4}^{6} \\int_{0}^{48 - 8 x} f(x,y)\\,dy\\,dx$",
+   "D": "$\\int_{0}^{4} \\int_{0}^{x^{2}} f(x,y)\\,dy\\,dx + \\int_{4}^{6} \\int_{0}^{16} f(x,y)\\,dy\\,dx$",
+   "E": "$\\int_{0}^{4} \\int_{x^{2}}^{16} f(x,y)\\,dy\\,dx + \\int_{4}^{6} \\int_{48 - 8 x}^{16} f(x,y)\\,dy\\,dx$"
+  }
+ },
+ {
+  "id": "muse_curves.rate_of_speed_change#0",
+  "family": "muse_curves.rate_of_speed_change",
+  "question": "At one instant a particle has velocity $\\mathbf{v}=\\langle 4, 1\\rangle$ and acceleration $\\mathbf{a}=\\langle -1, 3\\rangle$. Find the signed rate of change of its speed at that instant (positive if it is speeding up, negative if it is slowing down).",
+  "choices": {
+   "A": "$\\sqrt{10}$",
+   "B": "$- \\frac{\\sqrt{17}}{17}$",
+   "C": "$\\frac{\\sqrt{17}}{17}$",
+   "D": "$-1$",
+   "E": "$- \\frac{\\sqrt{10}}{10}$"
+  }
+ },
+ {
+  "id": "muse_transfer.constrained_direction_on_sphere#0",
+  "family": "muse_transfer.constrained_direction_on_sphere",
+  "question": "Let $f(x,y,z)=-6x + y - 8z$ and $P=(0,4,0)$ on the sphere $x^2+y^2+z^2=16$. Among all unit vectors $\\mathbf u$ tangent to the sphere at $P$, which one gives the largest directional derivative $D_{\\mathbf u}f(P)$?",
+  "choices": {
+   "A": "$\\langle \\frac{3}{5}, 0, \\frac{4}{5}\\rangle$",
+   "B": "$\\langle - \\frac{4}{5}, 0, - \\frac{3}{5}\\rangle$",
+   "C": "$\\langle - \\frac{6 \\sqrt{101}}{101}, \\frac{\\sqrt{101}}{101}, - \\frac{8 \\sqrt{101}}{101}\\rangle$",
+   "D": "$\\langle -6, 0, -8\\rangle$",
+   "E": "$\\langle - \\frac{3}{5}, 0, - \\frac{4}{5}\\rangle$"
+  }
+ },
+ {
+  "id": "vec_green.loop_area#0",
+  "family": "vec_green.loop_area",
+  "question": "The curve $\\mathbf r(t)=\\langle 2 - 2 t^{2}, - t^{3} + t\\rangle$, $-1\\le t\\le 1$, is a simple closed loop traversed counterclockwise. Use a line integral to find the area that it encloses.",
+  "choices": {
+   "A": "$\\frac{16}{15}$",
+   "B": "$\\frac{8}{3}$",
+   "C": "$- \\frac{16}{15}$",
+   "D": "$\\frac{8}{15}$",
+   "E": "$\\frac{32}{15}$"
+  }
+ },
+ {
+  "id": "curves_motion.motion_counterexample#0",
+  "family": "curves_motion.motion_counterexample",
+  "question": "Let $\\mathbf q(t)$ be a position function with velocity $\\mathbf v = \\mathbf q'$ and acceleration $\\mathbf a = \\mathbf v'$. Consider the false claim: 'If a twice-differentiable curve $\\mathbf q(t)$ has constant speed for all $t \\in \\mathbb{R}$, then $\\mathbf a(t) = \\mathbf 0$ for all $t$.' Which position function $\\mathbf q(t)$ is a counterexample?",
+  "choices": {
+   "A": "$\\mathbf q(t) = \\langle 2 t + 2, 4 t, - 2 t\\rangle$",
+   "B": "$\\mathbf q(t) = \\langle 2 \\cos{\\left(2 t \\right)}, 3 \\sin{\\left(2 t \\right)}, 0\\rangle$",
+   "C": "$\\mathbf q(t) = \\langle 2 \\cos{\\left(2 t^{2} \\right)}, 2 \\sin{\\left(2 t^{2} \\right)}, 0\\rangle$",
+   "D": "$\\mathbf q(t) = \\langle 2 \\cos{\\left(2 t \\right)}, 2 \\sin{\\left(2 t \\right)}, 0\\rangle$",
+   "E": "$\\mathbf q(t) = \\langle 2 t^{2}, 2 t, 0\\rangle$"
+  }
+ },
+ {
+  "id": "geom_quadrics.radical_level_equation#0",
+  "family": "geom_quadrics.radical_level_equation",
+  "question": "Let $f(x,y,z)=\\sqrt{4 x^{2} + 2 y^{2} + 3 z^{2} + 2}$, using the nonnegative square root, on $\\mathbb{R}^3$. Which equation describes exactly the level surface $f(x,y,z)=7$?",
+  "choices": {
+   "A": "$4 x^{2} + 2 y^{2} + 3 z^{2}=49$",
+   "B": "$4 x^{2} + 2 y^{2} + 3 z^{2}=5$",
+   "C": "$4 x^{2} + 2 y^{2} + 3 z^{2}=51$",
+   "D": "$4 x^{2} + 2 y^{2} + 3 z^{2}=47$",
+   "E": "$4 x^{2} + 2 y^{2} + 3 z^{2}=3$"
+  }
+ },
+ {
+  "id": "muse_curves.velocity_from_speed_and_direction#0",
+  "family": "muse_curves.velocity_from_speed_and_direction",
+  "question": "At one instant a particle has speed $11$, and its velocity points in the same direction as the vector $\\mathbf{d}=\\langle -5, 12\\rangle$. Find the $y$-component of its velocity.",
+  "choices": {
+   "A": "$- \\frac{55}{13}$",
+   "B": "$\\frac{132}{169}$",
+   "C": "$132$",
+   "D": "$\\frac{132}{13}$",
+   "E": "$- \\frac{132}{13}$"
+  }
+ },
+ {
+  "id": "geom_lines_planes.angle_line_plane#0",
+  "family": "geom_lines_planes.angle_line_plane",
+  "question": "Find the acute angle $\\alpha \\in [0, \\pi/2]$ (in radians) between the line $L: \\mathbf{r}(t) = \\langle 1 - t, -4 - 2t, -3 + t \\rangle$ and the plane $\\Pi: 2x + y + z = -6$.",
+  "choices": {
+   "A": "$\\frac{\\pi}{3}$",
+   "B": "$\\frac{\\pi}{6}$",
+   "C": "$\\frac{\\pi}{4}$",
+   "D": "$\\frac{5 \\pi}{6}$",
+   "E": "$\\frac{2 \\pi}{3}$"
+  }
+ },
+ {
+  "id": "muse_geometry.parallelogram_from_diagonals#0",
+  "family": "muse_geometry.parallelogram_from_diagonals",
+  "question": "The diagonals of a parallelogram are represented by the vectors $\\langle 1, -2, -2\\rangle$ and $\\langle 1, 2, 3\\rangle$. Find the area of the parallelogram.",
+  "choices": {
+   "A": "$\\frac{3 \\sqrt{14}}{2}$",
+   "B": "$\\frac{3 \\sqrt{5}}{2}$",
+   "C": "$\\frac{9}{2}$",
+   "D": "$\\frac{3 \\sqrt{5}}{4}$",
+   "E": "$3 \\sqrt{5}$"
+  }
+ },
+ {
+  "id": "muse_transfer.gradient_field_must_hold#0",
+  "family": "muse_transfer.gradient_field_must_hold",
+  "question": "Let $f$ be smooth on all of $\\mathbb R^3$ and let $\\mathbf F=\\nabla f$. Which statement must be true?",
+  "choices": {
+   "A": "The line integral of $\\mathbf F$ along every open curve is $0$.",
+   "B": "The circulation of $\\mathbf F$ around every closed piecewise smooth curve is $0$.",
+   "C": "The flux of $\\mathbf F$ through every closed surface is $0$.",
+   "D": "The line integral of $\\mathbf F$ between two points depends on the path chosen.",
+   "E": "The divergence of $\\mathbf F$ is $0$ at every point."
+  }
+ },
+ {
+  "id": "repair.sub_limits#0",
+  "family": "repair.sub_limits",
+  "question": "The substitution $u=x^2+2$ is used in $\\displaystyle\\int_{2}^{4}x(x^2+2)^3\\,dx$. Which integral is the result?",
+  "choices": {
+   "A": "$\\displaystyle \\int_{6}^{18}u^3\\,du$",
+   "B": "$\\displaystyle \\frac12\\int_{4}^{16}u^3\\,du$",
+   "C": "$\\displaystyle \\frac12\\int_{6}^{18}u^3\\,du$",
+   "D": "$\\displaystyle \\frac12\\int_{2}^{4}u^3\\,du$",
+   "E": "$\\displaystyle 2\\int_{6}^{18}u^3\\,du$"
+  }
+ },
+ {
+  "id": "surf_stokes.sphere_pieces#0",
+  "family": "surf_stokes.sphere_pieces",
+  "question": "$\\mathbf F$ has continuous partial derivatives on all of space. Through the upper hemisphere $x^2+y^2+z^2=25$, $z\\ge 0$, with upward normal, the flux of $\\nabla\\times\\mathbf F$ is $8$. Let $A$ be the flux of $\\nabla\\times\\mathbf F$ through the disk $x^2+y^2\\le 25$, $z=0$, with normal $\\mathbf k$. Let $B$ be its flux through the lower hemisphere with normal pointing away from the origin. Let $E$ be its flux through the whole sphere with outward normal. Find $(A,B,E)$.",
+  "choices": {
+   "A": "$\\left( -8, \\  8, \\  0\\right)$",
+   "B": "$\\left( 0, \\  -8, \\  0\\right)$",
+   "C": "$\\left( 8, \\  -8, \\  0\\right)$",
+   "D": "$\\left( 8, \\  8, \\  16\\right)$",
+   "E": "$\\left( 4, \\  -8, \\  0\\right)$"
+  }
+ },
+ {
+  "id": "vec.zero_products#0",
+  "family": "vec.zero_products",
+  "question": "Vectors $\\mathbf{u}$ and $\\mathbf{v}$ in space satisfy both $\\mathbf{u}\\cdot\\mathbf{v}=0$ and $\\mathbf{u}\\times\\mathbf{v}=\\mathbf 0$. Which statement must be true?",
+  "choices": {
+   "A": "$\\mathbf{u}$ and $\\mathbf{v}$ are parallel and both nonzero.",
+   "B": "No such vectors exist.",
+   "C": "$\\mathbf{u}=\\mathbf{v}$, and they may be nonzero.",
+   "D": "At least one of $\\mathbf{u}$, $\\mathbf{v}$ is the zero vector.",
+   "E": "$\\mathbf{u}$ and $\\mathbf{v}$ are perpendicular and both nonzero."
+  }
+ },
+ {
+  "id": "opt_lagrange.geometric_tangency#0",
+  "family": "opt_lagrange.geometric_tangency",
+  "question": "Consider finding the constrained maximum of $f(x,y) = - 3 x - 2 y$ subject to $g(x,y) = x^{2} + y^{2} = 13$. The constrained maximum occurs at $P_0 = (-3, -2)$. Which geometric statement is true at $P_0$?",
+  "choices": {
+   "A": "The gradient $\\nabla f(P_0)$ is tangent to the constraint curve $g(x,y) = 13$ at $P_0$.",
+   "B": "The gradient $\\nabla f(P_0)$ must be the zero vector $\\mathbf{0}$.",
+   "C": "The level curve of $f$ through $P_0$ crosses the constraint curve $g(x,y) = 13$ orthogonally, so $\\nabla f(P_0) \\cdot \\nabla g(P_0) = 0$.",
+   "D": "The level curve of $f$ through $P_0$ is tangent to the constraint curve $g(x,y) = 13$, so $\\nabla f(P_0)$ and $\\nabla g(P_0)$ are parallel.",
+   "E": "The two gradients must be identical in both magnitude and direction: $\\nabla f(P_0) = \\nabla g(P_0)$."
+  }
+ }
+]

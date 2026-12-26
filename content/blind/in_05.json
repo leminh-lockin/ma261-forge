@@ -1,0 +1,302 @@
+[
+ {
+  "id": "muse_partials.contour_gradient_vector#0",
+  "family": "muse_partials.contour_gradient_vector",
+  "question": "Near the point $P(0,0)$, the level curves of a differentiable function $f$ are modelled as parallel straight lines in the direction $\\langle -5, 12\\rangle$. Consecutive labelled contours differ in value by $3$, the perpendicular distance between consecutive contours is $\\frac{1}{2}$, and the labels increase on the side of the contour through $P$ toward which the vector $\\langle 7, 17\\rangle$ points. Find $\\nabla f(P)$ in this local model.",
+  "choices": {
+   "A": "$\\langle \\frac{18}{13}, \\frac{15}{26}\\rangle$",
+   "B": "$\\langle - \\frac{72}{13}, - \\frac{30}{13}\\rangle$",
+   "C": "$\\langle - \\frac{30}{13}, \\frac{72}{13}\\rangle$",
+   "D": "$\\langle \\frac{30}{13}, \\frac{72}{13}\\rangle$",
+   "E": "$\\langle \\frac{72}{13}, \\frac{30}{13}\\rangle$"
+  }
+ },
+ {
+  "id": "muse_curves.curvature_from_constant_speed#0",
+  "family": "muse_curves.curvature_from_constant_speed",
+  "question": "A particle moves along a curve at the constant speed $6$. At one instant the magnitude of its acceleration is $8$. Find the curvature of the curve at that instant.",
+  "choices": {
+   "A": "$8$",
+   "B": "$\\frac{4}{3}$",
+   "C": "$\\frac{3}{4}$",
+   "D": "$\\frac{9}{2}$",
+   "E": "$\\frac{2}{9}$"
+  }
+ },
+ {
+  "id": "vec_green.constant_curl#0",
+  "family": "vec_green.constant_curl",
+  "question": "Let $\\mathbf F=\\langle - 3 x^{2} - 2 y, 3 x - 3 y^{3}\\rangle$ and let $C$ be the boundary of the rectangle $0\\le x\\le 3$, $0\\le y\\le 5$, oriented counterclockwise. Find $\\oint_C\\mathbf F\\cdot d\\mathbf r$.",
+  "choices": {
+   "A": "$0$",
+   "B": "$-75$",
+   "C": "$80$",
+   "D": "$15$",
+   "E": "$75$"
+  }
+ },
+ {
+  "id": "vec_conservative.find_param_3d#0",
+  "family": "vec_conservative.find_param_3d",
+  "question": "Find the ordered pair $(a, b)$ of constants for which $\\mathbf F(x,y,z) = \\langle 4 x y + 3 x z^{2}, a x^{2} + 9 y^{2} z, b y^{3} + 3 x^{2} z + z\\rangle$ is conservative on $\\mathbb R^3$.",
+  "choices": {
+   "A": "$\\left( 3, \\  2\\right)$",
+   "B": "$\\left( 4, \\  9\\right)$",
+   "C": "$\\left( 2, \\  3\\right)$",
+   "D": "$\\left( -2, \\  -3\\right)$",
+   "E": "$\\left( 2, \\  9\\right)$"
+  }
+ },
+ {
+  "id": "curves_length.inward_offset#0",
+  "family": "curves_length.inward_offset",
+  "question": "For $s\\in\\mathbb R$, the unit-speed plane circle $\\mathbf r(s)=\\langle 5 \\cos{\\left(\\frac{s}{5} \\right)}, 5 \\sin{\\left(\\frac{s}{5} \\right)}\\rangle$ has inward unit normal $\\mathbf N(s)=\\langle - \\cos{\\left(\\frac{s}{5} \\right)}, - \\sin{\\left(\\frac{s}{5} \\right)}\\rangle$. Define $\\mathbf q(s)=\\mathbf r(s)+3\\mathbf N(s)$. Traverse both curves with increasing $s$ (counterclockwise). Which pair gives the speed of $\\mathbf q$ with respect to this same $s$ and the unsigned curvature of $\\mathbf q$?",
+  "choices": {
+   "A": "$(\\lVert\\mathbf q'(s)\\rVert,\\,\\kappa_{\\mathbf q})=(\\frac{2}{5},\\,\\frac{1}{2})$",
+   "B": "$(\\lVert\\mathbf q'(s)\\rVert,\\,\\kappa_{\\mathbf q})=(1,\\,\\frac{1}{2})$",
+   "C": "$(\\lVert\\mathbf q'(s)\\rVert,\\,\\kappa_{\\mathbf q})=(\\frac{8}{5},\\,\\frac{1}{8})$",
+   "D": "$(\\lVert\\mathbf q'(s)\\rVert,\\,\\kappa_{\\mathbf q})=(1,\\,\\frac{1}{5})$",
+   "E": "$(\\lVert\\mathbf q'(s)\\rVert,\\,\\kappa_{\\mathbf q})=(\\frac{2}{5},\\,\\frac{1}{5})$"
+  }
+ },
+ {
+  "id": "int_spherical.shifted_sphere_volume#0",
+  "family": "int_spherical.shifted_sphere_volume",
+  "question": "Find the volume of the solid lying inside the sphere $x^2+y^2+z^2 = 4z$ and above the cone $z = \\sqrt{3}\\sqrt{x^2+y^2}$ with $y \\ge 0$.",
+  "choices": {
+   "A": "$3 \\pi$",
+   "B": "$\\frac{16 \\pi}{3}$",
+   "C": "$\\frac{7 \\pi}{3}$",
+   "D": "$\\frac{7 \\pi}{24}$",
+   "E": "$\\frac{28 \\pi}{3}$"
+  }
+ },
+ {
+  "id": "vec_curl_div.div_product_rule#0",
+  "family": "vec_curl_div.div_product_rule",
+  "question": "At a point $A$, a smooth scalar function $\\varphi$ and a smooth vector field $\\mathbf{F}$ satisfy $\\varphi(A)=-3$, $\\nabla \\varphi(A)=\\langle -2, -2, -1\\rangle$, $\\mathbf{F}(A)=\\langle 1, 2, 2\\rangle$, and $(\\nabla\\cdot\\mathbf{F})(A)=-4$. Find $\\nabla\\cdot(\\varphi\\mathbf{F})$ at $A$.",
+  "choices": {
+   "A": "$-12$",
+   "B": "$-20$",
+   "C": "$-8$",
+   "D": "$4$",
+   "E": "$12$"
+  }
+ },
+ {
+  "id": "surf_stokes.zero_circulation_counterexample#0",
+  "family": "surf_stokes.zero_circulation_counterexample",
+  "question": "Let $C$ be the circle $x^2+y^2=4$ in the plane $z=0$. A student claims: \"If $\\oint_C\\mathbf F\\cdot d\\mathbf r=0$ for this one curve $C$, then $\\nabla\\times\\mathbf F=\\mathbf 0$ everywhere.\" Which field shows that the claim is false?",
+  "choices": {
+   "A": "$\\mathbf F=\\langle - 3 y^{3}, 3 x^{3}, 0\\rangle$",
+   "B": "$\\mathbf F=\\langle z, 0, x\\rangle$",
+   "C": "$\\mathbf F=\\langle 2 y z, 2 x z, 2 x y\\rangle$",
+   "D": "$\\mathbf F=\\langle 2 y^{2}, 0, 0\\rangle$",
+   "E": "$\\mathbf F=\\langle - 3 y, 0, 0\\rangle$"
+  }
+ },
+ {
+  "id": "opt_lagrange.min_no_max#0",
+  "family": "opt_lagrange.min_no_max",
+  "question": "Consider $f(x,y) = 3 x + 4 y$ restricted to the curve $xy = 4$ in the first quadrant ($x > 0$, $y > 0$). Which statement is true?",
+  "choices": {
+   "A": "$f$ has an absolute maximum on the constraint, but no absolute minimum.",
+   "B": "$f$ has both an absolute maximum and an absolute minimum on the constraint.",
+   "C": "$f$ has neither an absolute maximum nor an absolute minimum on the constraint.",
+   "D": "$f$ is constant on the constraint, so every point achieves both the maximum and minimum.",
+   "E": "$f$ has an absolute minimum on the constraint, but no absolute maximum."
+  }
+ },
+ {
+  "id": "muse_line_integrals.annulus_boundary#0",
+  "family": "muse_line_integrals.annulus_boundary",
+  "question": "Let $F(x,y)=\\langle - x - y, x - y\\rangle$ and let $D$ be the annulus $1\\le\\sqrt{x^2+y^2}\\le3$. The boundary of $D$ is positively oriented: the outer circle counterclockwise and the inner circle clockwise. Compute the total $\\oint_{\\partial D} F\\cdot dr$.",
+  "choices": {
+   "A": "$16 \\pi$",
+   "B": "$- 16 \\pi$",
+   "C": "$8 \\pi$",
+   "D": "$18 \\pi$",
+   "E": "$20 \\pi$"
+  }
+ },
+ {
+  "id": "pd_gradient.differential_max_error#0",
+  "family": "pd_gradient.differential_max_error",
+  "question": "The height of a right circular cylinder with volume $V$ and radius $r$ is $h=\\frac{V}{\\pi r^2}$. Measurements of $V$ and $r$ have maximum errors of $2\\%$ and $0.5\\%$, respectively. Use differentials to estimate the maximum possible percentage error in $h$. Give only the number of percent.",
+  "choices": {
+   "A": "$\\frac{9}{2}$",
+   "B": "$1$",
+   "C": "$\\frac{5}{2}$",
+   "D": "$3$",
+   "E": "$\\frac{9}{4}$"
+  }
+ },
+ {
+  "id": "surf_divergence.find_error_flux#0",
+  "family": "surf_divergence.find_error_flux",
+  "question": "A student evaluates the upward flux of $\\mathbf{F}=\\langle - 3 x, 2 y, - 2 z\\rangle$ across the open paraboloid $S_1: z=4-x^2-y^2$ ($z\\ge 0$) as follows:\n- **Step 1:** The boundary of $S_1$ is the circle $C: x^2+y^2=4,\\ z=0$, oriented counterclockwise viewed from above.\n- **Step 2:** The flat disk $S_2: x^2+y^2\\le 4,\\ z=0$ oriented upward has the same oriented boundary $C$.\n- **Step 3:** By Stokes' Theorem, $\\iint_{S_1}\\mathbf{F}\\cdot\\mathbf{n}\\,dS = \\iint_{S_2}\\mathbf{F}\\cdot\\mathbf{n}\\,dS$.\n- **Step 4:** On $S_2$, $z=0$ gives $\\mathbf{F}\\cdot\\mathbf{k}=0$, so the flux is $0$.\n\nWhich option correctly identifies the first mathematical error?",
+  "choices": {
+   "A": "Every step is mathematically valid and yields the correct flux.",
+   "B": "Step 3: Stokes' Theorem permits surface swapping only for curl fields (which must satisfy $\\nabla\\cdot\\mathbf{F}=0$), whereas here $\\nabla\\cdot\\mathbf{F}\\neq 0$.",
+   "C": "Step 4: on the disk $z=0$, the component $\\mathbf{F}\\cdot\\mathbf{k}$ is nonzero.",
+   "D": "Step 1: an upward normal on $S_1$ induces a clockwise orientation on $C$ viewed from above.",
+   "E": "Step 2: the disk $x^2+y^2\\le 4,\\ z=0$ does not have $C$ as its boundary."
+  }
+ },
+ {
+  "id": "surf_stokes.dome_to_disk#0",
+  "family": "surf_stokes.dome_to_disk",
+  "question": "Let $S$ be the part of the paraboloid $z=16-x^2-y^2$ with $z\\ge 0$, with normal pointing upward. For $\\mathbf F=\\langle 5 y + z e^{x}, x + y z, x^{2} y^{2}\\rangle$, find $\\iint_S(\\nabla\\times\\mathbf F)\\cdot\\mathbf n\\,dS$.",
+  "choices": {
+   "A": "$96 \\pi$",
+   "B": "$- 64 \\pi$",
+   "C": "$64 \\pi$",
+   "D": "$- 32 \\pi$",
+   "E": "$0$"
+  }
+ },
+ {
+  "id": "surf_param.sphere_cap#0",
+  "family": "surf_param.sphere_cap",
+  "question": "Find the area of the part of the sphere $x^2+y^2+z^2=64$ with $z\\ge 1$. Do not include the flat disk below it.",
+  "choices": {
+   "A": "$14 \\pi$",
+   "B": "$63 \\pi$",
+   "C": "$112 \\pi$",
+   "D": "$128 \\pi$",
+   "E": "$16 \\pi$"
+  }
+ },
+ {
+  "id": "vec_green.close_the_curve#0",
+  "family": "vec_green.close_the_curve",
+  "question": "Let $\\mathbf F=\\langle - 3 x^{2} - y, x + e^{y^{2}}\\rangle$. Let $C$ be the upper half of the circle $x^2+y^2=4$ from $(2,0)$ to $(-2,0)$. The curve $C$ is not closed. Find $\\int_C\\mathbf F\\cdot d\\mathbf r$.",
+  "choices": {
+   "A": "$-16 + 4 \\pi$",
+   "B": "$16 + 8 \\pi$",
+   "C": "$16 - 4 \\pi$",
+   "D": "$4 \\pi + 16$",
+   "E": "$4 \\pi$"
+  }
+ },
+ {
+  "id": "mixed.extremum_from_velocity#0",
+  "family": "mixed.extremum_from_velocity",
+  "question": "The level curve $g(x,y)=c$, with $\\nabla g\\ne\\mathbf 0$ on it, is traced by a smooth path $\\mathbf r(t)$ for $0\\le t\\le 6$. The function $f(x,y)$ is differentiable. The table lists five times.\n\n| $t$ | $\\mathbf r'(t)$ | $\\nabla f(\\mathbf r(t))$ |\n|---|---|---|\n| $1$ | $\\langle 2, 2\\rangle$ | $\\langle 4, 4\\rangle$ |\n| $2$ | $\\langle 2, -1\\rangle$ | $\\langle -1, 2\\rangle$ |\n| $3$ | $\\langle 1, 3\\rangle$ | $\\langle 5, 6\\rangle$ |\n| $4$ | $\\langle 1, -2\\rangle$ | $\\langle -4, -2\\rangle$ |\n| $5$ | $\\langle 2, 1\\rangle$ | $\\langle 2, 1\\rangle$ |\n\nAt which of these times can $f$, restricted to the curve, have a local maximum or minimum?",
+  "choices": {
+   "A": "$t=2$",
+   "B": "$t=4$",
+   "C": "$t=3$",
+   "D": "$t=1$",
+   "E": "$t=5$"
+  }
+ },
+ {
+  "id": "muse_integrals.polar_annulus_reciprocal#0",
+  "family": "muse_integrals.polar_annulus_reciprocal",
+  "question": "Let $D$ be the sector $4\\le x^2+y^2\\le 16$ with polar angle $0\\le\\theta\\le \\frac{\\pi}{2}$. Evaluate $\\iint_D \\dfrac{2}{x^2+y^2}\\,dA$.",
+  "choices": {
+   "A": "$4 \\pi \\log{\\left(2 \\right)}$",
+   "B": "$\\frac{\\pi}{4}$",
+   "C": "$2 \\pi$",
+   "D": "$- \\pi \\log{\\left(2 \\right)}$",
+   "E": "$\\pi \\log{\\left(2 \\right)}$"
+  }
+ },
+ {
+  "id": "repair.exact_point#0",
+  "family": "repair.exact_point",
+  "question": "A point has polar coordinates $r=10$ and $\\theta=\\frac{5 \\pi}{3}$. Find its Cartesian coordinates $(x,y)$ in exact form.",
+  "choices": {
+   "A": "$\\left( 5 \\sqrt{3}, \\  -5\\right)$",
+   "B": "$\\left( -5, \\  5 \\sqrt{3}\\right)$",
+   "C": "$\\left( -5, \\  - 5 \\sqrt{3}\\right)$",
+   "D": "$\\left( 5, \\  5 \\sqrt{3}\\right)$",
+   "E": "$\\left( 5, \\  - 5 \\sqrt{3}\\right)$"
+  }
+ },
+ {
+  "id": "int_double.affine_centroid#0",
+  "family": "int_double.affine_centroid",
+  "question": "Let $R$ be the filled triangle with vertices $(0,0)$, $(5,0)$ and $(0,3)$, and let $f(x,y)=3 x + 3 y + 4$. Which evaluation gives the area average of $f$ on $R$?",
+  "choices": {
+   "A": "$f_{\\mathrm{avg}}=f\\left(\\frac{5}{4},\\frac{3}{4}\\right)$",
+   "B": "$f_{\\mathrm{avg}}=f\\left(\\frac{5}{3},1\\right)$",
+   "C": "$f_{\\mathrm{avg}}=f\\left(0,0\\right)$",
+   "D": "$f_{\\mathrm{avg}}=f\\left(\\frac{5}{2},\\frac{3}{2}\\right)$",
+   "E": "$f_{\\mathrm{avg}}=f\\left(5,0\\right)$"
+  }
+ },
+ {
+  "id": "int_double.odd_symmetry#0",
+  "family": "int_double.odd_symmetry",
+  "question": "Let $R=[-1,1]\\times[-3,3]$ and $I=\\iint_R\\left(x^{5} \\left(y + 2\\right)^{2} + y^{2}\\right)\\,dA$. Which value follows from symmetry and a one-variable integral?",
+  "choices": {
+   "A": "$I=108$",
+   "B": "$I=4$",
+   "C": "$I=36$",
+   "D": "$I=0$",
+   "E": "$I=9$"
+  }
+ },
+ {
+  "id": "vec_curl_div.curl_missing_info#0",
+  "family": "vec_curl_div.curl_missing_info",
+  "question": "Let $u, v, w$ be arbitrary unknown continuously differentiable functions on $\\mathbb{R}$. Each field below is defined on $\\mathbb{R}^3$ and adds unknown terms to the known field $\\mathbf{B}(x,y,z)=\\langle - 3 y + z, - 3 x - z, - 4 x + 3 y\\rangle$. For which vector field $\\mathbf{F}(x,y,z)$ is $\\nabla\\times\\mathbf{F}$ completely determined without knowing $u, v, w$?",
+  "choices": {
+   "A": "$\\langle u(z)- 3 y + z,\\; v(x)- 3 x - z,\\; w(y)- 4 x + 3 y\\rangle$",
+   "B": "$\\langle u(y)- 3 y + z,\\; v(x)- 3 x - z,\\; w(z)- 4 x + 3 y\\rangle$",
+   "C": "$\\langle u(x)- 3 y + z,\\; v(z)- 3 x - z,\\; w(y)- 4 x + 3 y\\rangle$",
+   "D": "$\\langle u(x)- 3 y + z,\\; v(y)- 3 x - z,\\; w(z)- 4 x + 3 y\\rangle$",
+   "E": "$\\langle u(y)- 3 y + z,\\; v(z)- 3 x - z,\\; w(x)- 4 x + 3 y\\rangle$"
+  }
+ },
+ {
+  "id": "vec_green.two_loops#0",
+  "family": "vec_green.two_loops",
+  "question": "A closed path $C$ is made of line segments: $(0,0)\\to(1,0)\\to(1,5)\\to(0,0)\\to(-3,0)\\to(-3,2)\\to(0,0)$. For $\\mathbf F=\\langle 2 x^{2} - 4 y, - 3 x + 2 y\\rangle$, find $\\oint_C\\mathbf F\\cdot d\\mathbf r$.",
+  "choices": {
+   "A": "$- \\frac{1}{2}$",
+   "B": "$\\frac{11}{2}$",
+   "C": "$\\frac{5}{2}$",
+   "D": "$\\frac{7}{2}$",
+   "E": "$\\frac{1}{2}$"
+  }
+ },
+ {
+  "id": "surf_divergence.cavity_symmetry_flux#0",
+  "family": "surf_divergence.cavity_symmetry_flux",
+  "question": "Let $W$ be the solid region inside the sphere $S_2: x^2+y^2+z^2=16$ and outside the smaller cavity sphere $S_1: y^{2} + z^{2} + \\left(x + 2\\right)^{2}=1$ (which lies strictly inside $S_2$). Let $S=S_2\\cup S_1$ be the complete boundary of $W$, oriented outward from $W$ (outward on $S_2$ and inward toward $(-2,0,0)$ on $S_1$). Find $\\iint_S \\mathbf{F}\\cdot\\mathbf{n}\\,dS$ for $\\mathbf{F}(x,y,z)=\\langle 3 x^{2} + 2 y z, - 2 x z + y, x y - 2 z\\rangle$.",
+  "choices": {
+   "A": "$- \\frac{308 \\pi}{3}$",
+   "B": "$- 100 \\pi$",
+   "C": "$- 84 \\pi$",
+   "D": "$- 76 \\pi$",
+   "E": "$- 68 \\pi$"
+  }
+ },
+ {
+  "id": "int_polar.cartesian_eval_polar#0",
+  "family": "int_polar.cartesian_eval_polar",
+  "question": "Evaluate the integral $\\int_{-2}^{2} \\int_{0}^{\\sqrt{4 - x^2}} 4e^{-(x^2 + y^2)}\\,dy\\,dx$ by converting to polar coordinates.",
+  "choices": {
+   "A": "$- \\frac{4 \\pi}{e^{4}} + 4 \\pi$",
+   "B": "$- \\frac{\\pi}{e^{4}} + \\pi$",
+   "C": "$\\frac{2 \\pi}{e^{4}} + 2 \\pi$",
+   "D": "$- \\frac{2 \\pi}{e^{2}} + 2 \\pi$",
+   "E": "$- \\frac{2 \\pi}{e^{4}} + 2 \\pi$"
+  }
+ },
+ {
+  "id": "muse_integrals.spherical_cone_setup#0",
+  "family": "muse_integrals.spherical_cone_setup",
+  "question": "Let $E$ be the part of the ball $x^2+y^2+z^2\\le 4$ lying above the cone $z=\\dfrac{1}{\\sqrt{3}}\\sqrt{x^2+y^2}$. Which spherical integral gives the volume of $E$?",
+  "choices": {
+   "A": "$\\int_{0}^{2 \\pi} \\int_{0}^{\\frac{2 \\pi}{3}} \\int_{0}^{2} \\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$",
+   "B": "$\\int_{0}^{\\pi} \\int_{0}^{\\frac{\\pi}{3}} \\int_{0}^{2} \\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$",
+   "C": "$\\int_{0}^{2 \\pi} \\int_{0}^{\\frac{\\pi}{3}} \\int_{0}^{2 \\sin{\\left(\\phi \\right)}} \\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$",
+   "D": "$\\int_{0}^{2 \\pi} \\int_{0}^{\\frac{\\pi}{3}} \\int_{0}^{2} \\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$",
+   "E": "$\\int_{0}^{2 \\pi} \\int_{0}^{\\frac{\\pi}{3}} \\int_{0}^{2} \\rho^2\\,d\\rho\\,d\\phi\\,d\\theta$"
+  }
+ }
+]

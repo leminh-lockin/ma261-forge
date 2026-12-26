@@ -1,0 +1,11 @@
+[
+ {"skill": "tangent-planes", "start": 172.01, "end": 426.25, "type": "example", "what": "Find the tangent plane to z=e^(2x) ln y at (1,1,0) by using the gradient of F = e^(2x) ln y - z as the normal vector."},
+ {"skill": "lagrange", "start": 440.37, "end": 913.74, "type": "example", "what": "Maximize f=8x-6y subject to (x-1)^2+y^2=1 with Lagrange multipliers by solving grad f = lambda grad g."},
+ {"skill": "critical-points", "start": 913.74, "end": 1253.12, "type": "example", "what": "Find and classify the critical points of f=x^3-y^3-3xy+6 by setting both partial derivatives to zero."},
+ {"skill": "second-derivative-test", "start": 1079.17, "end": 1253.12, "type": "example", "what": "Use the discriminant D=f_xx f_yy - f_xy^2 to classify (0,0) as a saddle and (-1,1) as a local maximum."},
+ {"skill": "order-reversal", "start": 1263.77, "end": 1559.96, "type": "example", "what": "Reverse the order of integration of e^(y^3) over the region between y=sqrt(x) and y=1, then evaluate with a substitution."},
+ {"skill": "cylindrical", "start": 1559.96, "end": 1839.06, "type": "example", "what": "Rewrite a Cartesian triple integral over a quarter disk between a cone and a sphere in cylindrical coordinates."},
+ {"skill": "cylindrical", "start": 1839.06, "end": 2152.11, "type": "example", "what": "Set up the volume of the solid inside the cylinder x^2+y^2=1 between z=0 and the plane y+z=2 in cylindrical coordinates."},
+ {"skill": "spherical", "start": 2169.78, "end": 2605.58, "type": "example", "what": "Set up the volume between the spheres of radius 1 and 2 inside the cone z=sqrt(x^2+y^2) in spherical coordinates, finding phi up to pi/4."},
+ {"skill": "spherical", "start": 2603.66, "end": 2878.13, "type": "explain", "what": "How to find the phi bound of a cone whose slope is not one, using trigonometry on the cone's outline in the yz-plane."}
+]

@@ -1,0 +1,114 @@
+{
+ "s2018-2-1": {
+  "answer": "E",
+  "skills": ["lagrange"],
+  "steps": [
+   "Set $\\nabla(2x+y)=\\lambda\\nabla(x^2+y^2)$: $2=2\\lambda x$ and $1=2\\lambda y$, so $x=2y$.",
+   "Substitute into the circle: $4y^2+y^2=10$, so $y=\\pm\\sqrt2$ and $x=\\pm2\\sqrt2$ (same signs).",
+   "The maximum is at $(2\\sqrt2,\\sqrt2)$: $2(2\\sqrt2)+\\sqrt2=5\\sqrt2$."
+  ],
+  "note": ""
+ },
+ "s2018-2-2": {
+  "answer": "A",
+  "skills": ["double-rect"],
+  "steps": [
+   "Integrate in $x$ first: $\\int_0^\\pi\\cos(x+y)\\,dx=\\sin(\\pi+y)-\\sin y=-2\\sin y$.",
+   "Then integrate in $y$: $\\int_0^\\pi-2\\sin y\\,dy=\\left[2\\cos y\\right]_0^\\pi=-2-2=-4$."
+  ],
+  "note": ""
+ },
+ "s2018-2-3": {
+  "answer": "D",
+  "skills": ["order-reversal", "double-general"],
+  "steps": [
+   "The region is $0\\le x\\le1$, $2x\\le y\\le2$, which is the same as $0\\le y\\le2$, $0\\le x\\le y/2$.",
+   "Reverse the order: $\\int_0^2\\int_0^{y/2}e^{y^2}\\,dx\\,dy=\\int_0^2\\frac{y}{2}e^{y^2}\\,dy$.",
+   "With $u=y^2$, this is $\\left[\\frac14e^{y^2}\\right]_0^2=\\frac{e^4}{4}-\\frac14$."
+  ],
+  "note": ""
+ },
+ "s2018-2-4": {
+  "answer": "D",
+  "skills": ["polar-integrals"],
+  "steps": [
+   "The line $y=\\sqrt3\\,x$ is $\\theta=\\pi/3$, so $R$ is $0\\le\\theta\\le\\pi/3$, $0\\le r\\le2$.",
+   "Since $xy=r^2\\cos\\theta\\sin\\theta$ and $dA=r\\,dr\\,d\\theta$, the integral is $\\int_0^{\\pi/3}\\sin\\theta\\cos\\theta\\,d\\theta\\int_0^2r^3\\,dr$.",
+   "The factors are $\\left[\\frac{\\sin^2\\theta}{2}\\right]_0^{\\pi/3}=\\frac38$ and $\\left[\\frac{r^4}{4}\\right]_0^2=4$.",
+   "The product is $\\frac38\\cdot4=\\frac32$."
+  ],
+  "note": ""
+ },
+ "s2018-2-5": {
+  "answer": "E",
+  "skills": ["triple-order", "triple-integrals"],
+  "steps": [
+   "The region is $x\\ge0$, $y\\ge0$, $z\\ge0$ with $x+y\\le1$ and $z\\le2-2y$.",
+   "For the inner variable $x$, solve $x+y\\le1$: $0\\le x\\le1-y$.",
+   "Project onto the $yz$-plane: $z\\le2-2y$ gives $0\\le y\\le1-z/2$, with $0\\le z\\le2$.",
+   "The integral is $\\int_0^2\\int_0^{1-z/2}\\int_0^{1-y}f(x,y,z)\\,dx\\,dy\\,dz$."
+  ],
+  "note": ""
+ },
+ "s2018-2-6": {
+  "answer": "C",
+  "skills": ["spherical", "triple-integrals"],
+  "steps": [
+   "In spherical coordinates the first octant of the ball is $0\\le\\rho\\le1$, $0\\le\\phi\\le\\pi/2$, $0\\le\\theta\\le\\pi/2$.",
+   "With $z=\\rho\\cos\\phi$ and $dV=\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$, the integral is $\\int_0^{\\pi/2}d\\theta\\int_0^{\\pi/2}\\cos\\phi\\sin\\phi\\,d\\phi\\int_0^1\\rho^3\\,d\\rho$.",
+   "This equals $\\frac{\\pi}{2}\\cdot\\frac12\\cdot\\frac14=\\frac{\\pi}{16}$."
+  ],
+  "note": ""
+ },
+ "s2018-2-7": {
+  "answer": "C",
+  "skills": ["surface-area", "polar-integrals"],
+  "steps": [
+   "The surface meets $z=2$ where $x^2+y^2=9$, so it lies over the disk $r\\le3$.",
+   "Since $z_x=-2x$ and $z_y=-2y$, $dS=\\sqrt{1+4x^2+4y^2}\\,dA=\\sqrt{1+4r^2}\\,r\\,dr\\,d\\theta$.",
+   "The area is $\\int_0^{2\\pi}\\int_0^3r\\sqrt{1+4r^2}\\,dr\\,d\\theta=2\\pi\\left[\\frac{1}{12}(1+4r^2)^{3/2}\\right]_0^3$.",
+   "This equals $\\frac{\\pi}{6}\\left(37\\sqrt{37}-1\\right)$."
+  ],
+  "note": ""
+ },
+ "s2018-2-8": {
+  "answer": "C",
+  "skills": ["spherical", "cylindrical"],
+  "steps": [
+   "Spherical and cylindrical coordinates are related by $r=\\rho\\sin\\phi$ and $z=\\rho\\cos\\phi$, so $\\tan\\phi=\\frac{r}{z}$.",
+   "For $\\phi=\\pi/4$, $\\frac{r}{z}=\\tan\\frac{\\pi}{4}=1$.",
+   "The surface is the cone $z=r$."
+  ],
+  "note": ""
+ },
+ "s2018-2-9": {
+  "answer": "A",
+  "skills": ["work-integrals"],
+  "steps": [
+   "Parametrize the semicircle by $\\vec r(t)=\\langle\\cos t,\\sin t\\rangle$, $0\\le t\\le\\pi$, so $\\vec r\\,'(t)=\\langle-\\sin t,\\cos t\\rangle$.",
+   "On the curve $\\vec F=\\langle-\\sin t,\\cos t\\rangle$, so $\\vec F\\cdot\\vec r\\,'=\\sin^2t+\\cos^2t=1$.",
+   "The work is $\\int_0^\\pi1\\,dt=\\pi$."
+  ],
+  "note": ""
+ },
+ "s2018-2-10": {
+  "answer": "B",
+  "skills": ["scalar-line"],
+  "steps": [
+   "Differentiate: $\\vec r\\,'(t)=\\langle-2\\sin2t,\\,1,\\,2\\cos2t\\rangle$.",
+   "The speed is $|\\vec r\\,'(t)|=\\sqrt{4\\sin^22t+1+4\\cos^22t}=\\sqrt5$.",
+   "On the curve $y=t$, so $\\int_Cy\\,ds=\\int_0^\\pi t\\sqrt5\\,dt=\\frac{\\sqrt5}{2}\\pi^2$."
+  ],
+  "note": ""
+ },
+ "s2018-2-11": {
+  "answer": "B",
+  "skills": ["ftli", "potentials"],
+  "steps": [
+   "Look for a potential: $f=x^2y^3+2xz^2+3yz^2$ gives $f_x=2xy^3+2z^2$, $f_y=3x^2y^2+3z^2$, $f_z=4xz+6yz$, so $\\nabla f=\\vec F$.",
+   "The endpoints are $\\vec r(0)=(0,0,0)$ and $\\vec r(1)=(\\cos\\pi,\\sin\\pi,1)=(-1,0,1)$.",
+   "By the fundamental theorem for line integrals, $\\int_C\\vec F\\cdot d\\vec r=f(-1,0,1)-f(0,0,0)=-2-0=-2$."
+  ],
+  "note": ""
+ }
+}

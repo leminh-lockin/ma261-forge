@@ -1,0 +1,129 @@
+{
+  "f2017-1-1": {
+    "answer": "A",
+    "skills": ["planes", "dot-product"],
+    "steps": [
+      "Since $(0, 0, 0)$ and $(1, 1, 1)$ lie in the plane $P$, the vector $\\mathbf{u} = \\langle 1, 1, 1 \\rangle$ lies in $P$.",
+      "The normal line through $(0, 0, 0)$ and $(1, 2, a)$ gives a normal vector $\\mathbf{n} = \\langle 1, 2, a \\rangle$ to $P$.",
+      "Because $\\mathbf{n} \\perp \\mathbf{u}$, their dot product is zero: $\\langle 1, 2, a \\rangle \\cdot \\langle 1, 1, 1 \\rangle = 1 + 2 + a = 0$.",
+      "Solving gives $a = -3$."
+    ],
+    "note": ""
+  },
+  "f2017-1-2": {
+    "answer": "B",
+    "skills": ["motion", "vector-derivatives"],
+    "steps": [
+      "Integrate $\\mathbf{a}(t) = -(1+t)^{-2}\\mathbf{i} + t^{1/2}\\mathbf{j} + 2\\mathbf{k}$ to get $\\mathbf{v}(t) = \\frac{1}{1+t}\\mathbf{i} + \\frac{2}{3}t^{3/2}\\mathbf{j} + 2t\\mathbf{k} + \\mathbf{C}_1$.",
+      "Apply $\\mathbf{v}(0) = \\mathbf{i} + \\mathbf{j} + \\mathbf{k}$ to find $\\mathbf{C}_1 = \\mathbf{j} + \\mathbf{k}$, so $\\mathbf{v}(t) = \\frac{1}{1+t}\\mathbf{i} + \\left(\\frac{2}{3}t^{3/2} + 1\\right)\\mathbf{j} + (2t + 1)\\mathbf{k}$.",
+      "Integrate $\\mathbf{v}(t)$ and apply $\\mathbf{r}(0) = \\mathbf{0}$ to obtain $\\mathbf{r}(t) = \\ln(1+t)\\mathbf{i} + \\left(\\frac{4}{15}t^{5/2} + t\\right)\\mathbf{j} + (t^2 + t)\\mathbf{k}$.",
+      "Evaluate at $t = 1$: $\\mathbf{r}(1) = (\\ln 2)\\mathbf{i} + \\frac{19}{15}\\mathbf{j} + 2\\mathbf{k}$."
+    ],
+    "note": ""
+  },
+  "f2017-1-3": {
+    "answer": "C",
+    "skills": ["curvature", "vector-derivatives"],
+    "steps": [
+      "Differentiate $\\mathbf{r}(t)$ to get $\\mathbf{r}'(t) = (\\cos t - \\sin t)\\mathbf{i} - (\\cos t + \\sin t)\\mathbf{j} + \\mathbf{k}$.",
+      "Compute the speed: $|\\mathbf{r}'(t)| = \\sqrt{(\\cos t - \\sin t)^2 + (\\cos t + \\sin t)^2 + 1} = \\sqrt{3}$, so $\\mathbf{T}(t) = \\frac{1}{\\sqrt{3}}(\\cos t - \\sin t)\\mathbf{i} - \\frac{1}{\\sqrt{3}}(\\cos t + \\sin t)\\mathbf{j} + \\frac{1}{\\sqrt{3}}\\mathbf{k}$.",
+      "Differentiate $\\mathbf{T}(t)$: $\\mathbf{T}'(t) = -\\frac{1}{\\sqrt{3}}(\\cos t + \\sin t)\\mathbf{i} + \\frac{1}{\\sqrt{3}}(\\sin t - \\cos t)\\mathbf{j}$, with $|\\mathbf{T}'(t)| = \\sqrt{\\frac{2}{3}}$.",
+      "Normalize to obtain $\\mathbf{N}(t) = \\frac{\\mathbf{T}'(t)}{|\\mathbf{T}'(t)|} = -\\frac{1}{\\sqrt{2}}(\\cos t + \\sin t)\\mathbf{i} + \\frac{1}{\\sqrt{2}}(\\sin t - \\cos t)\\mathbf{j}$."
+    ],
+    "note": ""
+  },
+  "f2017-1-4": {
+    "answer": "A",
+    "skills": ["limits-2d", "continuity-2d"],
+    "steps": [
+      "For I, along the path $y = 0$ ($x \\neq 0$), $\\frac{xy}{x^2 + xy + y^2} = 0 \\to 0$.",
+      "Along the path $y = x$ ($x \\neq 0$), $\\frac{xy}{x^2 + xy + y^2} = \\frac{x^2}{3x^2} = \\frac{1}{3} \\to \\frac{1}{3} \\neq 0$, so limit I does not exist.",
+      "For II, $\\frac{x+y}{e^x + e^y}$ is continuous at $(0, 0)$ because $e^0 + e^0 = 2 \\neq 0$, so direct substitution gives $\\frac{0+0}{1+1} = 0$."
+    ],
+    "note": ""
+  },
+  "f2017-1-5": {
+    "answer": "B",
+    "skills": ["domains-levels"],
+    "steps": [
+      "The level curves of $f(x, y) = \\cos x$ satisfy $\\cos x = k$ for constants $k \\in [-1, 1]$.",
+      "Because the equation does not depend on $y$, each solution is a collection of vertical lines $x = c$ (for example, $x = 0, \\pm\\frac{\\pi}{2}, \\pm\\pi, \\dots$ for $k = 1, 0, -1$).",
+      "Graph B is the only contour map consisting of vertical lines."
+    ],
+    "note": ""
+  },
+  "f2017-1-6": {
+    "answer": "E",
+    "skills": ["chain-rule"],
+    "steps": [
+      "At $(s, t) = (0, 0)$, compute $x = e^0 - 0 \\cdot e^0 = 1$ and $y = e^0 - 0 \\cdot e^0 = 1$.",
+      "Compute the partial derivatives with respect to $s$: $\\frac{\\partial x}{\\partial s} = e^s$ and $\\frac{\\partial y}{\\partial s} = -(1 + s)e^s$.",
+      "At $(s, t) = (0, 0)$, $\\frac{\\partial x}{\\partial s} = 1$ and $\\frac{\\partial y}{\\partial s} = -1$.",
+      "By the chain rule, $f_s(0, 0) = f_x(1, 1)\\frac{\\partial x}{\\partial s} + f_y(1, 1)\\frac{\\partial y}{\\partial s} = 3(1) + 7(-1) = -4$."
+    ],
+    "note": ""
+  },
+  "f2017-1-7": {
+    "answer": "B",
+    "skills": ["linear-approx"],
+    "steps": [
+      "The area of the rectangle is $A(L, W) = LW$, with differential $dA = W\\,dL + L\\,dW$.",
+      "Substitute $L = 10\\text{ cm}$, $W = 4\\text{ cm}$, and maximum errors $|dL| \\le 0.1\\text{ cm}$, $|dW| \\le 0.1\\text{ cm}$.",
+      "The estimated maximum error is $|dA| \\le 4(0.1) + 10(0.1) = 1.4\\text{ cm}^2$."
+    ],
+    "note": ""
+  },
+  "f2017-1-8": {
+    "answer": "D",
+    "skills": ["second-derivative-test", "critical-points"],
+    "steps": [
+      "Set the first partials to zero: $f_x = 2x + 4y - 2 = 0 \\implies x = 1 - 2y$, and $f_y = y^2 + 4x - 13 = 0$.",
+      "Substitute $x = 1 - 2y$ into $f_y = 0$: $y^2 + 4(1 - 2y) - 13 = y^2 - 8y - 9 = (y - 9)(y + 1) = 0$, giving critical points $(-17, 9)$ and $(3, -1)$.",
+      "Compute the second partials $f_{xx} = 2$, $f_{xy} = 4$, $f_{yy} = 2y$, and discriminant $D = f_{xx}f_{yy} - f_{xy}^2 = 4y - 16$.",
+      "At $(3, -1)$, $D = -20 < 0$ (saddle point); at $(-17, 9)$, $D = 20 > 0$ and $f_{xx} = 2 > 0$, so $f$ has a local minimum at $(-17, 9)$."
+    ],
+    "note": ""
+  },
+  "f2017-1-9": {
+    "answer": "C",
+    "skills": ["directional", "gradient"],
+    "steps": [
+      "Let $f(x, y) = 3x^2y + 5y^2$ and compute $\\nabla f(x, y) = \\langle 6xy, 3x^2 + 10y \\rangle$.",
+      "Evaluate at $(2, 1)$: $\\nabla f(2, 1) = \\langle 12, 22 \\rangle$.",
+      "Normalize the direction vector $3\\mathbf{i} + \\mathbf{j}$ to get the unit vector $\\mathbf{u} = \\frac{1}{\\sqrt{10}}\\langle 3, 1 \\rangle$.",
+      "Compute the directional derivative: $D_{\\mathbf{u}}f(2, 1) = \\langle 12, 22 \\rangle \\cdot \\frac{\\langle 3, 1 \\rangle}{\\sqrt{10}} = \\frac{36 + 22}{\\sqrt{10}} = \\frac{58}{\\sqrt{10}}\\text{ feet/mile}$."
+    ],
+    "note": ""
+  },
+  "f2017-1-10": {
+    "answer": "D",
+    "skills": ["implicit-diff"],
+    "steps": [
+      "Differentiate $\\tan(\\pi xyz) = x^2 - z^2$ implicitly with respect to $x$ (holding $y$ constant): $\\sec^2(\\pi xyz) \\cdot \\pi y\\left(z + x\\frac{\\partial z}{\\partial x}\\right) = 2x - 2z\\frac{\\partial z}{\\partial x}$.",
+      "At $(x, y, z) = (1, 2, 1)$, we have $\\pi xyz = 2\\pi$ and $\\sec^2(2\\pi) = 1$, which gives $2\\pi\\left(1 + \\frac{\\partial z}{\\partial x}\\right) = 2 - 2\\frac{\\partial z}{\\partial x}$.",
+      "Collect $\\frac{\\partial z}{\\partial x}$ terms: $(2\\pi + 2)\\frac{\\partial z}{\\partial x} = 2 - 2\\pi$, so $\\frac{\\partial z}{\\partial x} = \\frac{1 - \\pi}{1 + \\pi}$."
+    ],
+    "note": ""
+  },
+  "f2017-1-11": {
+    "answer": "E",
+    "skills": ["tangent-planes", "gradient"],
+    "steps": [
+      "Let $F(x, y, z) = xy^2z^3$; its gradient is $\\nabla F(x, y, z) = \\langle y^2z^3, 2xyz^3, 3xy^2z^2 \\rangle$.",
+      "Evaluate at $(3, 2, 1)$ to get a normal vector $\\nabla F(3, 2, 1) = \\langle 4, 12, 36 \\rangle$.",
+      "Write the tangent plane equation: $4(x - 3) + 12(y - 2) + 36(z - 1) = 0$.",
+      "Divide by $4$ and simplify to obtain $x + 3y + 9z = 18$."
+    ],
+    "note": ""
+  },
+  "f2017-1-12": {
+    "answer": "D",
+    "skills": ["vector-derivatives", "dot-product"],
+    "steps": [
+      "Evaluate $\\mathbf{v}(t) = \\langle t, t^2, t^3 \\rangle$ and its derivative $\\mathbf{v}'(t) = \\langle 1, 2t, 3t^2 \\rangle$ at $t = 1$ to get $\\mathbf{v}(1) = \\langle 1, 1, 1 \\rangle$ and $\\mathbf{v}'(1) = \\langle 1, 2, 3 \\rangle$.",
+      "Apply the dot-product rule: $f'(1) = \\mathbf{u}'(1) \\cdot \\mathbf{v}(1) + \\mathbf{u}(1) \\cdot \\mathbf{v}'(1)$.",
+      "Compute $f'(1) = \\langle 1, 2, 3 \\rangle \\cdot \\langle 1, 1, 1 \\rangle + \\langle 1, 1, 1 \\rangle \\cdot \\langle 1, 2, 3 \\rangle = 6 + 6 = 12$."
+    ],
+    "note": ""
+  }
+}

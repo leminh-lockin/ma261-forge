@@ -1,0 +1,17 @@
+.venv/
+node_modules/
+state/
+__pycache__/
+.pytest_cache/
+*.log
+.env*
+data/raw/
+frontend/dist/
+content/bank.db
+content/bank.tmp
+data/learner/
+data/papers/
+data/exams/
+data/transcripts/
+MA261-Forge.desktop
+data/briggs/

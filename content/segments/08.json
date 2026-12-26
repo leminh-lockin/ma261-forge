@@ -1,0 +1,11 @@
+[
+ {"skill": "arc-length", "start": 225.55, "end": 758.83, "type": "explain", "what": "Approximate a short piece of the curve by h times the length of r'(t), then add the pieces to get the arc length integral."},
+ {"skill": "arc-length", "start": 779.96, "end": 1054.84, "type": "example", "what": "Length of the helix (cos t, sin t, t) from t = pi/2 to t = 2 pi."},
+ {"skill": "arc-parameter", "start": 1054.84, "end": 1279.7, "type": "explain", "what": "The arc length function s(t): leave the upper limit as t and integrate the speed in a dummy variable u."},
+ {"skill": "arc-parameter", "start": 1439.68, "end": 1681.66, "type": "explain", "what": "Why a curve can be tracked by distance travelled s instead of time t, with the highway marker comparison."},
+ {"skill": "arc-parameter", "start": 1279.7, "end": 1415.75, "type": "example", "what": "Arc length function of the helix (cos t, sin t, t) starting at t = pi/2, checked at t = 2 pi."},
+ {"skill": "arc-parameter", "start": 1684.71, "end": 2007.12, "type": "example", "what": "Rewrite the helix (cos t, sin t, t) in terms of arc length s, including the new bounds for s."},
+ {"skill": "curvature", "start": 2096.21, "end": 2467.04, "type": "explain", "what": "Curvature as how fast the unit tangent vector turns per unit of arc length, compared on a straight line, a gentle curve and a sharp curve."},
+ {"skill": "curvature", "start": 2468.28, "end": 2878.56, "type": "explain", "what": "Use the chain rule and ds/dt = |r'(t)| to get the practical formula: curvature is |T'(t)| divided by |r'(t)|."},
+ {"skill": "curvature", "start": 2878.56, "end": 2961.1, "type": "explain", "what": "The alternative curvature formula using the cross product of acceleration and velocity."}
+]

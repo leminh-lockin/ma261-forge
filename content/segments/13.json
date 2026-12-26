@@ -1,0 +1,10 @@
+[
+  {"skill": "directional", "start": 294.95, "end": 628.45, "type": "explain", "what": "Level curves of a hill show what the partial derivatives mean when walking east or north, and why another direction needs a directional derivative."},
+  {"skill": "directional", "start": 628.45, "end": 975.6, "type": "explain", "what": "Definition of the directional derivative along a unit vector, first as a limit and then as the practical formula f_x a + f_y b."},
+  {"skill": "directional", "start": 975.6, "end": 1367.49, "type": "example", "what": "Rate of change of cos(2x+3y) at (2,1) in the direction toward the origin, including making the direction a unit vector."},
+  {"skill": "gradient", "start": 1403.62, "end": 1684.98, "type": "explain", "what": "Definition of the gradient, and the directional derivative as the dot product of the gradient with a unit vector."},
+  {"skill": "gradient", "start": 1684.98, "end": 2123.04, "type": "explain", "what": "The gradient points in the direction of steepest ascent, its length is the maximum rate of change, and the opposite direction is steepest descent."},
+  {"skill": "gradient", "start": 2123.04, "end": 2466.47, "type": "explain", "what": "The directional derivative is zero along a level curve, so the gradient is perpendicular to the level curve."},
+  {"skill": "gradient", "start": 2493.45, "end": 2887.92, "type": "explain", "what": "Using the gradient and a tangent vector to derive the slope of a level curve, dy/dx = -f_x/f_y."},
+  {"skill": "gradient", "start": 2906.1, "end": 3083.02, "type": "example", "what": "Slope of the level curve of x e^y at the point (1,2)."}
+]

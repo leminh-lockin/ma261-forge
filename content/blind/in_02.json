@@ -1,0 +1,302 @@
+[
+ {
+  "id": "curves_motion.tangent_line_curve#0",
+  "family": "curves_motion.tangent_line_curve",
+  "question": "Find the point $(x, y, z)$ where the tangent line to the curve $\\mathbf r(t) = \\langle - 2 t^{3} + 3 t - 3, - 2 t^{2} + t - 4, t^{2} + 2 t + 1\\rangle$ at $t = 1$ intersects the $xy$-plane ($z = 0$).",
+  "choices": {
+   "A": "$\\left( 22, \\  3, \\  0\\right)$",
+   "B": "$\\left( -1, \\  2, \\  0\\right)$",
+   "C": "$\\left( 3, \\  3, \\  0\\right)$",
+   "D": "$\\left( 1, \\  -2, \\  0\\right)$",
+   "E": "$\\left( -5, \\  -8, \\  0\\right)$"
+  }
+ },
+ {
+  "id": "pd_functions.level_curve_parameter#0",
+  "family": "pd_functions.level_curve_parameter",
+  "question": "Let $f(x,y) = 2 x^{2} + k x y + 2 y^{2}$, where $k$ is a real constant. Find $k$ so that the points $(-1, 3)$ and $(2, -3)$ lie on the same level curve of $f$.",
+  "choices": {
+   "A": "$2$",
+   "B": "$- \\frac{2}{3}$",
+   "C": "$-2$",
+   "D": "$30$",
+   "E": "$\\frac{20}{3}$"
+  }
+ },
+ {
+  "id": "muse_transfer.gradient_average_over_ball#0",
+  "family": "muse_transfer.gradient_average_over_ball",
+  "question": "Let $f(x,y,z)=\\frac{3}{2}(x^2+y^2+z^2)$. Find the average value of $\\lVert\\nabla f\\rVert^2$ over the solid ball $x^2+y^2+z^2\\le 9$.",
+  "choices": {
+   "A": "$\\frac{243}{5}$",
+   "B": "$81$",
+   "C": "$\\frac{81}{2}$",
+   "D": "$\\frac{8748 \\pi}{5}$",
+   "E": "$\\frac{81}{5}$"
+  }
+ },
+ {
+  "id": "vec_green.find_wrong_step#0",
+  "family": "vec_green.find_wrong_step",
+  "question": "A student computes the outward flux of $\\mathbf F=\\langle - 3 x^{2} + 2 y, - x - 2 y^{2}\\rangle$ across the boundary of the rectangle $R$: $0\\le x\\le 3$, $0\\le y\\le 4$.\n\nStep 1: Flux $=\\iint_R\\left(- 6 x - 4 y\\right)dA$\n\nStep 2: $=\\int_0^{3}\\int_0^{4}\\left(- 6 x - 4 y\\right)dy\\,dx$\n\nStep 3: $=\\int_0^{3}\\left(- 24 x - 32\\right)dx$\n\nStep 4: $=-312$\n\nWhich statement about this work is true?",
+  "choices": {
+   "A": "Step 2 is the first wrong step.",
+   "B": "Step 4 is the first wrong step.",
+   "C": "Step 1 is the first wrong step.",
+   "D": "Step 3 is the first wrong step.",
+   "E": "All four steps are correct."
+  }
+ },
+ {
+  "id": "int_spherical.plane_z_equation#0",
+  "family": "int_spherical.plane_z_equation",
+  "question": "Which spherical equation (with $\\rho \\ge 0$ and $0 \\le \\varphi \\le \\pi$ measured from the positive $z$-axis) describes the horizontal plane $z = -7$?",
+  "choices": {
+   "A": "$\\rho = -7\\sec\\varphi$ for $0 \\le \\varphi < \\frac{\\pi}{2}$",
+   "B": "$\\rho = -7\\csc\\varphi$ for $0 < \\varphi < \\pi$",
+   "C": "$\\rho = -7\\sec\\varphi$ for $\\frac{\\pi}{2} < \\varphi \\le \\pi$",
+   "D": "$\\rho = 7\\sec\\varphi$ for $\\frac{\\pi}{2} < \\varphi \\le \\pi$",
+   "E": "$\\rho = -7\\cos\\varphi$ for $\\frac{\\pi}{2} \\le \\varphi \\le \\pi$"
+  }
+ },
+ {
+  "id": "opt_lagrange.invalid_singular_constraint#0",
+  "family": "opt_lagrange.invalid_singular_constraint",
+  "question": "Consider finding the absolute maximum of $f(x,y) = - x - 3 y^{2}$ subject to the constraint $g(x,y) = - 4 x^{3} + y^{2} = 0$. Solving $\\nabla f = \\lambda \\nabla g$ with $g(x,y) = 0$ yields no real solutions. What is the correct conclusion?",
+  "choices": {
+   "A": "The constraint curve has no real points near $(0, 0)$, so the problem has no feasible points.",
+   "B": "$f$ attains its absolute maximum at $(0, 0)$, a point the Lagrange equations miss because $\\nabla g(0, 0) = \\mathbf{0}$ there.",
+   "C": "$f$ attains its absolute maximum at $(0, 0)$ with $\\lambda = 0$, because $\\nabla f(0, 0) = \\mathbf{0}$.",
+   "D": "Lagrange multipliers fail only because $f(x,y)$ is not differentiable at $(0, 0)$.",
+   "E": "$f$ has no absolute maximum on the constraint, because every constrained extremum must solve $\\nabla f = \\lambda \\nabla g$."
+  }
+ },
+ {
+  "id": "surf_divergence.cap_paraboloid#0",
+  "family": "surf_divergence.cap_paraboloid",
+  "question": "Find the flux $\\iint_S \\mathbf{F}\\cdot\\mathbf{n}\\,dS$ of $\\mathbf{F}(x,y,z)=\\langle 3 x + 2 y^{2} z, - x^{2} z + 3 y, x^{2} + y^{2} - z - 3\\rangle$ across the open paraboloid $S: z=9-x^2-y^2$ for $z\\ge 0$, oriented upward (outward from the enclosed solid).",
+  "choices": {
+   "A": "$216 \\pi$",
+   "B": "$\\frac{405 \\pi}{2}$",
+   "C": "$189 \\pi$",
+   "D": "$\\frac{837 \\pi}{2}$",
+   "E": "$- 216 \\pi$"
+  }
+ },
+ {
+  "id": "int_order.impossible_2d_eval#0",
+  "family": "int_order.impossible_2d_eval",
+  "question": "Evaluate the double integral $\\int_{0}^{\\frac{\\pi}{2}} \\int_{x}^{\\frac{\\pi}{2}} \\frac{4 \\sin{\\left(2 y \\right)}}{y}\\,dy\\,dx$.",
+  "choices": {
+   "A": "$8$",
+   "B": "$-4$",
+   "C": "$2$",
+   "D": "$1$",
+   "E": "$4$"
+  }
+ },
+ {
+  "id": "muse_integrals.semicircle_reverse_singular#0",
+  "family": "muse_integrals.semicircle_reverse_singular",
+  "question": "Let $D$ be the semicircular disk $x^2+y^2\\le 9$, $y\\ge 0$. Evaluate the improper integral $\\iint_D \\dfrac{2y}{\\sqrt{9-y^2}}\\,dA$.",
+  "choices": {
+   "A": "$\\frac{9}{2}$",
+   "B": "$18$",
+   "C": "$36$",
+   "D": "$9$",
+   "E": "$\\frac{9 \\pi}{2}$"
+  }
+ },
+ {
+  "id": "surf_divergence.select_and_evaluate#0",
+  "family": "surf_divergence.select_and_evaluate",
+  "question": "Evaluate $\\int_C \\mathbf{F}\\cdot d\\mathbf{r}$ using an appropriate vector calculus theorem, where $\\mathbf{F}(x,y,z)=\\langle - 4 x y - 2 z, 1 - 2 x^{2}, - 2 x + 2 z\\rangle$ and $C$ is parametrized by $\\mathbf{r}(t)=\\langle 2t^2,\\ 2\\sin(\\frac{\\pi}{2}t),\\ 2t^3\\rangle$ for $0\\le t\\le 1$.",
+  "choices": {
+   "A": "$-38$",
+   "B": "$18$",
+   "C": "$-27$",
+   "D": "$-10$",
+   "E": "$-18$"
+  }
+ },
+ {
+  "id": "muse_optimization.lagrange_linear_circle#0",
+  "family": "muse_optimization.lagrange_linear_circle",
+  "question": "Find the absolute maximum value of $f(x,y)=6x+8y$ subject to $x^2+y^2=9$.",
+  "choices": {
+   "A": "$30$",
+   "B": "$10$",
+   "C": "$90$",
+   "D": "$24$",
+   "E": "$42$"
+  }
+ },
+ {
+  "id": "geom_vectors.nested_cross_identity#0",
+  "family": "geom_vectors.nested_cross_identity",
+  "question": "Let $\\mathbf u,\\mathbf v$ be arbitrary vectors in $\\mathbb R^3$ with the standard right-handed cross product; either vector may be zero. Which identity holds for every such pair? Use the displayed grouping in $(3\\mathbf u)\\times(\\mathbf v\\times\\mathbf u)$.",
+  "choices": {
+   "A": "$(3\\mathbf u)\\times(\\mathbf v\\times\\mathbf u)=(3)\\bigl(\\|\\mathbf u\\|^2\\mathbf v-(\\mathbf u\\cdot\\mathbf v)\\mathbf u\\bigr)$",
+   "B": "$(3\\mathbf u)\\times(\\mathbf v\\times\\mathbf u)=(3)\\bigl(\\|\\mathbf u\\|^2\\mathbf v+(\\mathbf u\\cdot\\mathbf v)\\mathbf u\\bigr)$",
+   "C": "$(3\\mathbf u)\\times(\\mathbf v\\times\\mathbf u)=(3)\\bigl(\\|\\mathbf v\\|^2\\mathbf u-(\\mathbf u\\cdot\\mathbf v)\\mathbf v\\bigr)$",
+   "D": "$(3\\mathbf u)\\times(\\mathbf v\\times\\mathbf u)=(3)\\bigl((\\mathbf u\\cdot\\mathbf v)\\mathbf u-\\|\\mathbf u\\|^2\\mathbf v\\bigr)$",
+   "E": "$(3\\mathbf u)\\times(\\mathbf v\\times\\mathbf u)=\\mathbf 0$"
+  }
+ },
+ {
+  "id": "surf_param.revolution#0",
+  "family": "surf_param.revolution",
+  "question": "The curve $x=\\sqrt{z}$, $2\\le z\\le 4$, in the $xz$-plane is revolved about the $z$-axis. Which $\\mathbf r(u,v)$, with $2\\le u\\le 4$ and $0\\le v\\le 2\\pi$, parametrizes the resulting surface?",
+  "choices": {
+   "A": "$\\langle \\sqrt{u}\\cos v,\\ u\\sin v,\\ u\\rangle$",
+   "B": "$\\langle u,\\ \\sqrt{u}\\cos v,\\ \\sqrt{u}\\sin v\\rangle$",
+   "C": "$\\langle \\sqrt{u}\\cos v,\\ \\sqrt{u}\\sin v,\\ u\\rangle$",
+   "D": "$\\langle u\\cos v,\\ u\\sin v,\\ \\sqrt{u}\\rangle$",
+   "E": "$\\langle \\cos v,\\ \\sin v,\\ u\\rangle$"
+  }
+ },
+ {
+  "id": "int_polar.offset_circle#0",
+  "family": "int_polar.offset_circle",
+  "question": "Evaluate $\\iint_R 3(x^2 + y^2)\\,dA$, where $R$ is the disk $(x - 2)^2 + y^2 \\le 4$.",
+  "choices": {
+   "A": "$\\frac{9 \\pi}{2}$",
+   "B": "$72 \\pi$",
+   "C": "$144 \\pi$",
+   "D": "$24 \\pi$",
+   "E": "$96 \\pi$"
+  }
+ },
+ {
+  "id": "curves_motion.parametric_tangent_slope#0",
+  "family": "curves_motion.parametric_tangent_slope",
+  "question": "A plane curve is given by $x(t) = - 3 t^{2} - t + 2$ and $y(t) = - 2 t^{3}$ for $t \\in \\mathbb{R}$. Find the slope $\\frac{dy}{dx}$ of the tangent line at $t = 1$.",
+  "choices": {
+   "A": "$- \\frac{6}{7}$",
+   "B": "$\\frac{7}{6}$",
+   "C": "$\\frac{6}{7}$",
+   "D": "$-6$",
+   "E": "$1$"
+  }
+ },
+ {
+  "id": "muse_surfaces.counterexample_curl_zero#0",
+  "family": "muse_surfaces.counterexample_curl_zero",
+  "question": "Consider the claim: if $\\nabla\\times\\mathbf F=\\mathbf 0$ at every point where $\\mathbf F$ is defined, then the circulation of $\\mathbf F$ around the circle $x^2+y^2=4$ in the plane $z=0$, counterclockwise viewed from above, is $0$. Which field is a counterexample to this claim?",
+  "choices": {
+   "A": "$\\mathbf F=\\langle x, y, 0\\rangle$",
+   "B": "$\\mathbf F=\\langle x,y,0\\rangle/(x^2+y^2)$, defined where $(x,y)\\ne(0,0)$",
+   "C": "$\\mathbf F=3\\langle -y,x,0\\rangle/(x^2+y^2)$, defined where $(x,y)\\ne(0,0)$",
+   "D": "$\\mathbf F=\\langle - 3 y, 3 x, 0\\rangle$",
+   "E": "$\\mathbf F=\\langle 3, 0, 0\\rangle$"
+  }
+ },
+ {
+  "id": "surf_param.roof_missing_info#0",
+  "family": "surf_param.roof_missing_info",
+  "question": "A roof is the surface $z=f(x,y)$ over the rectangle $R$: $0\\le x\\le 3$, $0\\le y\\le 5$. The function $f$ has continuous first partial derivatives on $R$. Which fact, on its own, is enough to find the area of the roof?",
+  "choices": {
+   "A": "$f(x,y)=4$ at every boundary point of $R$.",
+   "B": "At the centre of $R$, $f_x=4$ and $f_y=0$.",
+   "C": "$\\lVert\\nabla f(x,y)\\rVert=4$ at every point of $R$.",
+   "D": "The average value of $\\lVert\\nabla f\\rVert$ on $R$ is $4$.",
+   "E": "The average value of $f$ on $R$ is $4$."
+  }
+ },
+ {
+  "id": "muse_partials.implicit_surface_partial#0",
+  "family": "muse_partials.implicit_surface_partial",
+  "question": "The equation $G(x,y,z)=0$ defines $z$ implicitly as a differentiable function of $x$ and $y$ near $(0,2,3)$, where $G(0,2,3)=0$ and the partial derivatives of $G$ there are:\n\n| $G_x$ | $G_y$ | $G_z$ |\n|---|---|---|\n| $-2$ | $6$ | $3$ |\n\nFind $\\dfrac{\\partial z}{\\partial x}$ at $(x,y)=(0,2)$.",
+  "choices": {
+   "A": "$\\frac{2}{3}$",
+   "B": "$-2$",
+   "C": "$- \\frac{2}{3}$",
+   "D": "$\\frac{1}{3}$",
+   "E": "$\\frac{3}{2}$"
+  }
+ },
+ {
+  "id": "muse_integrals.tetrahedron_equivalent_order#0",
+  "family": "muse_integrals.tetrahedron_equivalent_order",
+  "question": "For a continuous function $f$, which integral equals $\\int_{0}^{2} \\int_{0}^{4 - 2 x} \\int_{0}^{- 2 x - y + 4} f(x,y,z)\\,dz\\,dy\\,dx$?",
+  "choices": {
+   "A": "$\\int_{0}^{4} \\int_{0}^{4 - z} \\int_{0}^{- y - z + 4} f(x,y,z)\\,dx\\,dy\\,dz$",
+   "B": "$\\int_{0}^{4} \\int_{0}^{4} \\int_{0}^{- \\frac{y}{2} - \\frac{z}{2} + 2} f(x,y,z)\\,dx\\,dy\\,dz$",
+   "C": "$\\int_{0}^{4} \\int_{0}^{4 - z} \\int_{0}^{2 - \\frac{y}{2}} f(x,y,z)\\,dx\\,dy\\,dz$",
+   "D": "$\\int_{0}^{4} \\int_{0}^{4 - z} \\int_{0}^{2 - \\frac{z}{2}} f(x,y,z)\\,dx\\,dy\\,dz$",
+   "E": "$\\int_{0}^{4} \\int_{0}^{4 - z} \\int_{0}^{- \\frac{y}{2} - \\frac{z}{2} + 2} f(x,y,z)\\,dx\\,dy\\,dz$"
+  }
+ },
+ {
+  "id": "muse_partials.chain_missing_info#0",
+  "family": "muse_partials.chain_missing_info",
+  "question": "Let $z(t)=f(x(t),y(t))$ with $f$, $x$ and $y$ differentiable. At $t=-1$ it is known that $x(-1)=0$, $y(-1)=-1$, $f_x(0,-1)=4$ and $x'(-1)=-2$. No information about $f_y(0,-1)$ or $y'(-1)$ is given. Which statement must be true?",
+  "choices": {
+   "A": "$z'(-1)$ must equal $8$.",
+   "B": "$z'(-1)$ must equal $-8$.",
+   "C": "The value of $z'(-1)$ cannot be determined from the given data alone.",
+   "D": "$z'(-1)$ must equal $2$.",
+   "E": "$z'(-1)$ must equal $0$."
+  }
+ },
+ {
+  "id": "int_order.wedge_six_orders#0",
+  "family": "int_order.wedge_six_orders",
+  "question": "Let $f(x,y,z)$ be continuous on space. Which triple integral in the order $dy\\,dx\\,dz$ is equivalent to $\\int_{0}^{3} \\int_{0}^{2 y} \\int_{0}^{3 z} f(x,y,z)\\,dx\\,dz\\,dy$?",
+  "choices": {
+   "A": "$\\int_{0}^{6} \\int_{0}^{3 z} \\int_{0}^{\\frac{z}{2}} f(x,y,z)\\,dy\\,dx\\,dz$",
+   "B": "$\\int_{0}^{6} \\int_{0}^{3 z} \\int_{\\frac{z}{2}}^{3} f(x,y,z)\\,dy\\,dx\\,dz$",
+   "C": "$\\int_{0}^{6} \\int_{0}^{3 z} \\int_{0}^{3} f(x,y,z)\\,dy\\,dx\\,dz$",
+   "D": "$\\int_{0}^{6} \\int_{0}^{3 z} \\int_{2 z}^{3} f(x,y,z)\\,dy\\,dx\\,dz$",
+   "E": "$\\int_{0}^{6} \\int_{0}^{6 y} \\int_{\\frac{z}{2}}^{3} f(x,y,z)\\,dy\\,dx\\,dz$"
+  }
+ },
+ {
+  "id": "muse_transfer.open_hemisphere_flux_method#0",
+  "family": "muse_transfer.open_hemisphere_flux_method",
+  "question": "Let $S$ be the upper hemisphere $x^2+y^2+z^2=16$, $z\\ge 0$, with outward normal, and let $\\mathbf F$ be smooth on a neighbourhood of the enclosed half-ball. Which method correctly gives the flux of $\\mathbf F$ through $S$ for every such $\\mathbf F$?",
+  "choices": {
+   "A": "Replace the flux through $S$ by the circulation of $\\mathbf F$ around its boundary circle, by Stokes' theorem.",
+   "B": "Apply the divergence theorem to $S$ alone, with no extra surface, because $S$ together with the origin encloses a region.",
+   "C": "Conclude the flux is $0$ whenever $\\nabla\\cdot\\mathbf F=0$ throughout the half-ball, even though $S$ is open.",
+   "D": "Replace the flux through $S$ by the flux through the flat disk with its upward normal, for every smooth $\\mathbf F$.",
+   "E": "Close $S$ with the disk $x^2+y^2\\le 16$ in the plane $z=0$, apply the divergence theorem to the enclosed half-ball, and subtract the flux through that disk taken with its downward normal."
+  }
+ },
+ {
+  "id": "surf_flux.counterexample_flux#0",
+  "family": "surf_flux.counterexample_flux",
+  "question": "Consider the false claim: *If a smooth vector field $\\mathbf F$ has zero flux $\\iint_S \\mathbf F \\cdot \\mathbf n\\,dS = 0$ through the outward-oriented sphere $S$: $x^2 + y^2 + z^2 = 25$, then $\\mathbf F \\cdot \\mathbf n = 0$ at every point of $S$.* Which vector field is a counterexample to this claim?",
+  "choices": {
+   "A": "$\\mathbf F = \\langle - 2 y, 2 x, 0\\rangle$",
+   "B": "$\\mathbf F = \\langle 2 z, 0, 0\\rangle$",
+   "C": "$\\mathbf F = \\langle 2 x, 0, 0\\rangle$",
+   "D": "$\\mathbf F = \\langle 2 x, 2 y, 2 z\\rangle$",
+   "E": "$\\mathbf F = \\langle 0, - 2 z, 2 y\\rangle$"
+  }
+ },
+ {
+  "id": "vec_curl_div.div_at_point#0",
+  "family": "vec_curl_div.div_at_point",
+  "question": "Compute the divergence $\\nabla\\cdot\\mathbf{F}$ of $\\mathbf{F}(x,y,z)=\\langle 3 x^{2} - 2 y z, x z - \\sin{\\left(2 y \\right)}, - 3 x y - z^{2}\\rangle$ at the point $P(2, 0, -1)$.",
+  "choices": {
+   "A": "$12$",
+   "B": "$10$",
+   "C": "$9$",
+   "D": "$16$",
+   "E": "$4$"
+  }
+ },
+ {
+  "id": "mixed.symmetric_integrand#0",
+  "family": "mixed.symmetric_integrand",
+  "question": "The function $f$ is continuous on the square $[0,6]\\times[0,6]$ and satisfies $f(y,x)=f(x,y)$ for all points of the square. Which expression equals\n\n$$\\int_0^{6}\\!\\int_0^y f(x,y)\\,dx\\,dy$$\n\nfor every such $f$?",
+  "choices": {
+   "A": "$\\displaystyle \\int_0^{6}\\!\\int_{0}^{x} f(x,y)\\,dy\\,dx$",
+   "B": "$\\displaystyle \\int_0^{6}\\!\\int_{0}^{6} f(x,y)\\,dy\\,dx$",
+   "C": "$\\displaystyle \\int_0^{6}\\!\\int_{0}^{6 - x} f(x,y)\\,dy\\,dx$",
+   "D": "$\\displaystyle \\int_0^{3}\\!\\int_{0}^{6} f(x,y)\\,dy\\,dx$",
+   "E": "$\\displaystyle -\\int_0^{6}\\!\\int_{0}^{x} f(x,y)\\,dy\\,dx$"
+  }
+ }
+]

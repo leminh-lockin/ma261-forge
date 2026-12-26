@@ -1,0 +1,110 @@
+{
+  "f2017-2-1": {
+    "answer": "C",
+    "skills": ["lagrange"],
+    "steps": [
+      "Let $g = x^2 + y + z^2$. The Lagrange condition $\\nabla f = \\lambda \\nabla g$ gives $\\langle 2, 1, 4\\rangle = \\lambda\\langle 2x, 1, 2z\\rangle$.",
+      "The $y$-component gives $\\lambda = 1$, so $2x = 2$ and $2z = 4$, which means $x = 1$ and $z = 2$.",
+      "The constraint gives $y = 6 - 1 - 4 = 1$, so the only critical point is $(1, 1, 2)$.",
+      "Since a maximum exists, it is $f(1,1,2) = 2 + 1 + 8 = 11$."
+    ],
+    "note": ""
+  },
+  "f2017-2-2": {
+    "answer": "A",
+    "skills": ["order-reversal", "double-general"],
+    "steps": [
+      "The region is $0 \\le x \\le 4$, $\\sqrt{x} \\le y \\le 2$. Described the other way, it is $0 \\le y \\le 2$, $0 \\le x \\le y^2$.",
+      "Reversing the order gives $\\int_0^2 \\int_0^{y^2} y\\cos(y^4)\\,dx\\,dy = \\int_0^2 y^3 \\cos(y^4)\\,dy$.",
+      "Substitute $u = y^4$, $du = 4y^3\\,dy$: $\\frac{1}{4}\\int_0^{16} \\cos u\\,du = \\frac{\\sin 16}{4}$."
+    ],
+    "note": ""
+  },
+  "f2017-2-3": {
+    "answer": "A",
+    "skills": ["polar-integrals"],
+    "steps": [
+      "In polar coordinates $x^2 + y^2 = r^2$, so the region is $1 \\le r \\le \\sqrt{2}$, $0 \\le \\theta \\le 2\\pi$.",
+      "The integral becomes $\\int_0^{2\\pi}\\int_1^{\\sqrt{2}} e^{r^2}\\, r\\,dr\\,d\\theta$.",
+      "The inner integral is $\\left[\\frac{1}{2}e^{r^2}\\right]_1^{\\sqrt{2}} = \\frac{1}{2}(e^2 - e)$.",
+      "Multiplying by $2\\pi$ gives $\\pi e^2 - \\pi e$."
+    ],
+    "note": ""
+  },
+  "f2017-2-4": {
+    "answer": "D",
+    "skills": ["spherical"],
+    "steps": [
+      "In spherical coordinates the solid is $0 \\le \\rho \\le 1$, $\\frac{\\pi}{6} \\le \\phi \\le \\frac{\\pi}{3}$, $0 \\le \\theta \\le 2\\pi$.",
+      "The volume is $V = \\int_0^{2\\pi}\\int_{\\pi/6}^{\\pi/3}\\int_0^1 \\rho^2 \\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$.",
+      "The three factors are $2\\pi$, $\\cos\\frac{\\pi}{6} - \\cos\\frac{\\pi}{3} = \\frac{\\sqrt{3} - 1}{2}$, and $\\frac{1}{3}$.",
+      "Their product is $V = \\frac{\\pi(\\sqrt{3} - 1)}{3}$."
+    ],
+    "note": ""
+  },
+  "f2017-2-5": {
+    "answer": "B",
+    "skills": ["triple-order", "triple-integrals"],
+    "steps": [
+      "In choice B the order is $dy\\,dx\\,dz$, so the middle limits must describe the projection of $E$ onto the $xz$-plane.",
+      "Setting $y = 0$ in $x^2 + z + y = 9$ gives the boundary $x^2 + z = 9$, so $0 \\le x \\le \\sqrt{9 - z}$.",
+      "Choice B uses $0 \\le x \\le 9 - z$ instead, with the square root missing, so it is wrong.",
+      "In A, C, D and E the outer limits match the projections: $y \\le 9 - x^2$, $z \\le 9 - x^2$, $y \\le 9 - z$ and $x \\le \\sqrt{9 - y}$. The incorrect setup is B."
+    ],
+    "note": ""
+  },
+  "f2017-2-6": {
+    "answer": "A",
+    "skills": ["cylindrical"],
+    "steps": [
+      "The outer limits $0 \\le y \\le 2$, $0 \\le x \\le \\sqrt{4 - y^2}$ describe the quarter disk of radius $2$ in the first quadrant, so $0 \\le r \\le 2$ and $0 \\le \\theta \\le \\frac{\\pi}{2}$.",
+      "With $x^2 + y^2 = r^2$, the $z$ limits become $r \\le z \\le \\sqrt{8 - r^2}$.",
+      "The integrand is $\\sqrt{x^2 + y^2} = r$ and $dV = r\\,dz\\,dr\\,d\\theta$, which together give $r^2\\,dz\\,dr\\,d\\theta$.",
+      "The result is $\\int_0^{\\pi/2}\\int_0^2\\int_r^{\\sqrt{8 - r^2}} r^2\\,dz\\,dr\\,d\\theta$."
+    ],
+    "note": ""
+  },
+  "f2017-2-7": {
+    "answer": "C",
+    "skills": ["surface-area", "polar-integrals"],
+    "steps": [
+      "The surface is above the $xy$-plane when $2 - x^2 - y^2 \\ge 0$, so it lies over the disk $r \\le \\sqrt{2}$.",
+      "The area element is $\\sqrt{1 + z_x^2 + z_y^2}\\,dA = \\sqrt{1 + 4x^2 + 4y^2}\\,dA = \\sqrt{1 + 4r^2}\\; r\\,dr\\,d\\theta$.",
+      "The area is $\\int_0^{2\\pi}\\int_0^{\\sqrt{2}} r\\sqrt{1 + 4r^2}\\,dr\\,d\\theta = 2\\pi\\left[\\frac{1}{12}(1 + 4r^2)^{3/2}\\right]_0^{\\sqrt{2}}$.",
+      "This equals $\\frac{\\pi}{6}(27 - 1) = \\frac{13\\pi}{3}$."
+    ],
+    "note": ""
+  },
+  "f2017-2-8": {
+    "answer": "B",
+    "skills": ["vector-fields"],
+    "steps": [
+      "The field $\\mathbf{F} = \\langle 1, x\\rangle$ does not depend on $y$, so all arrows in the same vertical column must be identical.",
+      "The $x$-component is always $1$, so every arrow points to the right.",
+      "The $y$-component is $x$, so arrows tilt down where $x < 0$ and up where $x > 0$, more steeply as $|x|$ grows.",
+      "Only plot B has identical columns that go from down-right on the left side to up-right on the right side."
+    ],
+    "note": ""
+  },
+  "f2017-2-9": {
+    "answer": "E",
+    "skills": ["scalar-line"],
+    "steps": [
+      "Parametrize the segment: $\\mathbf{r}(t) = \\langle 1 + 2t,\\ 1 + t,\\ 1 + 2t\\rangle$ for $0 \\le t \\le 1$.",
+      "Then $\\mathbf{r}'(t) = \\langle 2, 1, 2\\rangle$, so $ds = \\sqrt{4 + 1 + 4}\\,dt = 3\\,dt$.",
+      "On the segment, $x + 2y + z = (1 + 2t) + (2 + 2t) + (1 + 2t) = 4 + 6t$.",
+      "The integral is $\\int_0^1 (4 + 6t)\\,3\\,dt = 3(4 + 3) = 21$."
+    ],
+    "note": ""
+  },
+  "f2017-2-10": {
+    "answer": "E",
+    "skills": ["work-integrals"],
+    "steps": [
+      "On the curve $x = t$ and $y = t^2$, so $\\mathbf{F} = \\langle t \\cdot t^2,\\ -t^2\\rangle = \\langle t^3, -t^2\\rangle$.",
+      "The derivative is $\\mathbf{r}'(t) = \\langle 1, 2t\\rangle$, so $\\mathbf{F}\\cdot\\mathbf{r}'(t) = t^3 - 2t^3 = -t^3$.",
+      "The integral is $\\int_0^1 -t^3\\,dt = -\\frac{1}{4}$."
+    ],
+    "note": ""
+  }
+}

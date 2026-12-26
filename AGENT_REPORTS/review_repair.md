@@ -1,0 +1,17 @@
+- `repair.sphere_center_radius`: ok
+- `repair.square_equivalent`: ok
+- `repair.square_find_error`: ok
+- `repair.root_of_square`: ok
+- `repair.circle_condition`: ok
+- `repair.exact_point`: ok
+- `repair.trig_solve`: ok
+- `repair.power_identity`: ok
+- `repair.root_sign`: ok
+- `repair.power_reduction_integral`: wrong distractor value for `cos` — `opts[4]` computed `A * f(k*b)**3 / 3`, silently dropping the lower limit `t = 0` where `cos(0) = 1` even though its reason only cites applying the power rule; changed to `A * (f(k * b) ** 3 - f(0) ** 3) / 3`.
+- `repair.sub_limits`: ok
+- `repair.sub_radial`: ok
+- `repair.parts_exponential`: formatting glitch when `p == 1` — `solution[0]` printed `$du=\,dx$` with a stray thin space after `=`; changed to print `$du=dx$` when `p == 1` and `$du={p}\,dx$` otherwise.
+- `repair.symmetry_zero`: ok
+- `repair.ready_substitution`: ok
+- `repair.ftc_singularity`: ok
+- `repair.parts_missing_info`: ok

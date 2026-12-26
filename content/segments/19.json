@@ -1,0 +1,11 @@
+[
+ {"skill": "double-general", "start": 468.89, "end": 592.95, "type": "explain", "what": "Basic rule for general regions: integrate the variable with constant bounds last (outside), and put the curve bounds inside"},
+ {"skill": "double-general", "start": 718.88, "end": 866.67, "type": "explain", "what": "What goes wrong if you just swap the limits: a variable is left over in the answer instead of a number"},
+ {"skill": "double-general", "start": 318.78, "end": 692.84, "type": "example", "what": "Integrate xy^2 over the region between y = x^2 and y = 2 for x from 0 to root 2, from sketch to final answer"},
+ {"skill": "order-reversal", "start": 888.02, "end": 1276.57, "type": "explain", "what": "Type 1 (vertical rectangles) and type 2 (horizontal rectangles) regions, and how to redescribe the same region to switch the order"},
+ {"skill": "order-reversal", "start": 1276.57, "end": 1467.1, "type": "example", "what": "Integrate xy^2 again with the order switched, using x from 0 to root y, and get the same answer as before"},
+ {"skill": "order-reversal", "start": 1481.94, "end": 1832.55, "type": "example", "what": "Integral of e^(x^2) dx dy: read the region from the limits and see why the given order cannot be done by hand"},
+ {"skill": "order-reversal", "start": 1832.55, "end": 2306.58, "type": "example", "what": "Integral of e^(x^2), continued: switch to vertical rectangles with y from 0 to x, then finish with a substitution"},
+ {"skill": "order-reversal", "start": 2306.58, "end": 2983.35, "type": "example", "what": "Combine two double integrals with logarithm limits into one by switching the order, with y between e^(-x) and e^x"},
+ {"skill": "volume-between", "start": 353.96, "end": 468.89, "type": "explain", "what": "Sketch the region R and read the double integral as the volume under the surface and above R"}
+]

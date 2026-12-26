@@ -1,0 +1,9 @@
+[
+ {"skill": "cylindrical", "start": 201.92, "end": 460.4, "type": "explain", "what": "What cylindrical coordinates are: polar r and theta on the floor plus the usual z, with the conversion formulas"},
+ {"skill": "cylindrical", "start": 1432.94, "end": 1503.28, "type": "explain", "what": "Recap of the method: spot a circular floor, change it to polar, adjust the z bounds, then integrate"},
+ {"skill": "cylindrical", "start": 460.4, "end": 713.7, "type": "example", "what": "Sketch the solid with r from 1 to 2, theta from 0 to pi/2 and z from 3 to 4, a piece of a cylinder"},
+ {"skill": "cylindrical", "start": 744.04, "end": 1432.94, "type": "example", "what": "Convert a Cartesian triple integral under the paraboloid z = 9 - x^2 - y^2 over a half disk to cylindrical and evaluate it"},
+ {"skill": "cylindrical", "start": 1503.28, "end": 2284.24, "type": "example", "what": "Convert the triple integral of e^(-x^2 - y^2) to cylindrical over a wedge between the line y = x and the unit circle"},
+ {"skill": "cylindrical", "start": 2418.31, "end": 3036.55, "type": "example", "what": "Mass of the solid above a cone and below the sphere of radius 2 with density z, set up in cylindrical coordinates"},
+ {"skill": "mass-center", "start": 2418.31, "end": 3036.55, "type": "example", "what": "Find the mass of an ice cream cone solid with density z by integrating the density over the volume"}
+]

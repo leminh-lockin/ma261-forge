@@ -1,0 +1,9 @@
+[
+ {"skill": "spherical", "start": 143.06, "end": 508.3, "type": "explain", "what": "What rho, phi and theta mean in spherical coordinates, and why phi only runs from 0 to pi"},
+ {"skill": "spherical", "start": 508.3, "end": 960.84, "type": "explain", "what": "Where the conversion formulas for x, y and z come from, using two right triangles"},
+ {"skill": "spherical", "start": 1413.26, "end": 1818.52, "type": "explain", "what": "Why dV becomes rho^2 sin(phi) d(rho) d(phi) d(theta): the volume of a small spherical piece"},
+ {"skill": "spherical", "start": 2594.76, "end": 2682.06, "type": "explain", "what": "How to choose between Cartesian, cylindrical and spherical coordinates from the shape of the solid"},
+ {"skill": "spherical", "start": 960.84, "end": 1413.26, "type": "example", "what": "Convert the point (1, -1, root 2) from Cartesian to spherical, checking which quadrant theta is in"},
+ {"skill": "spherical", "start": 1818.52, "end": 2594.76, "type": "example", "what": "Convert a Cartesian triple integral above a cone and below a sphere of radius root 72, in the first octant, to spherical"},
+ {"skill": "spherical", "start": 2700.95, "end": 3201.94, "type": "example", "what": "Set up the volume outside the sphere rho = 1 and inside the sphere rho = 2 cos(phi)"}
+]

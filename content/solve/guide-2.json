@@ -1,0 +1,277 @@
+{
+  "guide-27": {
+    "answer": "C",
+    "skills": ["double-general"],
+    "steps": [
+      "The upper half disk spans the full width $-1 \\le x \\le 1$.",
+      "For each fixed $x$, $y$ goes from the $x$-axis $y = 0$ up to the circle $y = \\sqrt{1-x^2}$.",
+      "So $\\iint_R f\\,dA = \\int_{-1}^{1}\\int_0^{\\sqrt{1-x^2}} f(x,y)\\,dy\\,dx$."
+    ],
+    "note": ""
+  },
+  "guide-28": {
+    "answer": "B",
+    "skills": ["order-reversal", "double-general"],
+    "steps": [
+      "The region is $0 \\le x \\le 2$, $x^2 \\le y \\le 2x$. The curves meet at $(0,0)$ and $(2,4)$, so $0 \\le y \\le 4$.",
+      "Solve each boundary for $x$: $y = 2x$ gives $x = \\frac{y}{2}$, and $y = x^2$ gives $x = \\sqrt{y}$.",
+      "For $0 \\le y \\le 4$ we have $\\frac{y}{2} \\le \\sqrt{y}$, so the line is on the left and the parabola on the right.",
+      "Hence $a = \\frac{y}{2}$ and $b = \\sqrt{y}$."
+    ],
+    "note": ""
+  },
+  "guide-29": {
+    "answer": "E",
+    "skills": ["double-general"],
+    "steps": [
+      "The slanted side joins $(0,0)$ and $(2,1)$, so it is $y = \\frac{x}{2}$. The region is $0 \\le x \\le 2$, $0 \\le y \\le \\frac{x}{2}$.",
+      "Inner integral: $\\int_0^{x/2} y\\,dy = \\frac{x^2}{8}$.",
+      "Outer integral: $\\int_0^2 \\frac{x^2}{8}\\,dx = \\frac{8}{24} = \\frac{1}{3}$."
+    ],
+    "note": ""
+  },
+  "guide-30": {
+    "answer": "A",
+    "skills": ["volume-between", "double-general"],
+    "steps": [
+      "The height of the solid above the $xy$-plane is $z = 1 - x^2$, which is the integrand.",
+      "The top meets $z = 0$ at $x = 1$ in the first octant, so $0 \\le x \\le 1$.",
+      "The side planes give $0 \\le y \\le x$.",
+      "So $V = \\int_0^1\\int_0^x (1-x^2)\\,dy\\,dx$."
+    ],
+    "note": ""
+  },
+  "guide-31": {
+    "answer": "B",
+    "skills": ["polar-integrals", "pre-trig"],
+    "steps": [
+      "One leaf is traced between consecutive zeros of $\\sin 3\\theta$: $0 \\le \\theta \\le \\frac{\\pi}{3}$.",
+      "Area $= \\int_0^{\\pi/3}\\int_0^{5\\sin 3\\theta} r\\,dr\\,d\\theta = \\frac{25}{2}\\int_0^{\\pi/3} \\sin^2 3\\theta\\,d\\theta$.",
+      "Use $\\sin^2 3\\theta = \\frac{1-\\cos 6\\theta}{2}$, so $\\int_0^{\\pi/3}\\sin^2 3\\theta\\,d\\theta = \\frac{\\pi}{6}$.",
+      "Area $= \\frac{25}{2}\\cdot\\frac{\\pi}{6} = \\frac{25\\pi}{12}$."
+    ],
+    "note": ""
+  },
+  "guide-32": {
+    "answer": "D",
+    "skills": ["surface-area", "planes"],
+    "steps": [
+      "Write the plane as $z = 3 - \\frac{x}{2} - \\frac{3y}{2}$, so $z_x = -\\frac12$ and $z_y = -\\frac32$.",
+      "The area factor is $\\sqrt{1 + \\frac14 + \\frac94} = \\frac{\\sqrt{14}}{2}$.",
+      "The shadow in the $xy$-plane is the triangle with intercepts $x = 6$ and $y = 2$, with area $\\frac12\\cdot 6\\cdot 2 = 6$.",
+      "Surface area $= 6\\cdot\\frac{\\sqrt{14}}{2} = 3\\sqrt{14}$."
+    ],
+    "note": ""
+  },
+  "guide-33": {
+    "answer": "B",
+    "skills": ["volume-between", "double-general"],
+    "steps": [
+      "The solid lies under $z = y^2$ and over the triangle $0 \\le x \\le 4$, $0 \\le y \\le x$.",
+      "$V = \\int_0^4\\int_0^x y^2\\,dy\\,dx = \\int_0^4 \\frac{x^3}{3}\\,dx$.",
+      "$V = \\frac{4^4}{12} = \\frac{64}{3}$."
+    ],
+    "note": ""
+  },
+  "guide-34": {
+    "answer": "B",
+    "skills": ["mass-center", "triple-integrals"],
+    "steps": [
+      "The object lies above the $xy$-plane, so the distance to that plane, and hence the density, is $z$.",
+      "For fixed $(x,y)$, $z$ runs from the cone $\\sqrt{x^2+y^2}$ to the sphere $\\sqrt{32-x^2-y^2}$.",
+      "The surfaces meet where $2(x^2+y^2) = 32$, so the shadow is the full disk $x^2+y^2 \\le 16$.",
+      "$m = \\int_{-4}^{4}\\int_{-\\sqrt{16-x^2}}^{\\sqrt{16-x^2}}\\int_{\\sqrt{x^2+y^2}}^{\\sqrt{32-x^2-y^2}} z\\,dz\\,dy\\,dx$."
+    ],
+    "note": ""
+  },
+  "guide-35": {
+    "answer": "A",
+    "skills": ["spherical", "mass-center"],
+    "steps": [
+      "The sphere is $\\rho = \\sqrt{32}$, and the cone $z = \\sqrt{x^2+y^2}$ is $\\varphi = \\frac{\\pi}{4}$.",
+      "The region above the cone is $0 \\le \\theta \\le 2\\pi$, $0 \\le \\varphi \\le \\frac{\\pi}{4}$, $0 \\le \\rho \\le \\sqrt{32}$.",
+      "The density is $z = \\rho\\cos\\varphi$ and $dV = \\rho^2\\sin\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta$.",
+      "$m = \\int_0^{2\\pi}\\int_0^{\\pi/4}\\int_0^{\\sqrt{32}} \\rho^3\\cos\\varphi\\sin\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta$."
+    ],
+    "note": ""
+  },
+  "guide-36": {
+    "answer": "E",
+    "skills": ["polar-integrals"],
+    "steps": [
+      "The region $0 \\le x \\le 1$, $0 \\le y \\le \\sqrt{1-x^2}$ is the quarter disk $0 \\le r \\le 1$, $0 \\le \\theta \\le \\frac{\\pi}{2}$.",
+      "The integrand becomes $y^2(x^2+y^2)^3 = r^2\\sin^2\\theta\\cdot r^6 = r^8\\sin^2\\theta$.",
+      "Multiply by the $r$ in $dA = r\\,dr\\,d\\theta$ to get $\\int_0^{\\pi/2}\\int_0^1 r^9\\sin^2\\theta\\,dr\\,d\\theta$."
+    ],
+    "note": ""
+  },
+  "guide-37": {
+    "answer": "B",
+    "skills": ["cylindrical"],
+    "steps": [
+      "The $x$ and $y$ limits describe the full disk $x^2+y^2 \\le 4$, so $0 \\le \\theta \\le 2\\pi$ and $0 \\le r \\le 2$.",
+      "The lower limit $z = \\sqrt{x^2+y^2}$ becomes $z = r$, and the upper limit stays $z = 2$.",
+      "With $dV = r\\,dz\\,dr\\,d\\theta$ the integral is $\\int_0^{2\\pi}\\int_0^2\\int_r^2 r\\,dz\\,dr\\,d\\theta$."
+    ],
+    "note": "Choices A and D are printed identically in the original; this does not affect the answer."
+  },
+  "guide-38": {
+    "answer": "C",
+    "skills": ["spherical", "triple-integrals"],
+    "steps": [
+      "$D$ is the upper half of a spherical shell: $1 \\le \\rho \\le 2$, $0 \\le \\varphi \\le \\frac{\\pi}{2}$, $0 \\le \\theta \\le 2\\pi$.",
+      "The integrand is $\\rho$, so the integral is $\\int_0^{2\\pi}\\int_0^{\\pi/2}\\int_1^2 \\rho^3\\sin\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta$.",
+      "The factors are $2\\pi$, $\\int_0^{\\pi/2}\\sin\\varphi\\,d\\varphi = 1$ and $\\int_1^2\\rho^3\\,d\\rho = \\frac{15}{4}$.",
+      "The product is $\\frac{15\\pi}{2}$."
+    ],
+    "note": ""
+  },
+  "guide-39": {
+    "answer": "B",
+    "skills": ["conservative-test", "potentials"],
+    "steps": [
+      "Field 1: $P_y = 2xy$ and $Q_x = 2xy$ agree on the whole plane, so it is conservative.",
+      "Field 2: $P_y = -\\frac{x}{y^2}$ but $Q_x = -\\frac{y}{x^2}$. These differ, so it is not conservative.",
+      "Field 3: $f = xye^z + e^y + e^z$ has $f_x = ye^z$, $f_y = xe^z + e^y$, $f_z = (xy+1)e^z$, so it is conservative.",
+      "Only 1 and 3 are conservative."
+    ],
+    "note": ""
+  },
+  "guide-40": {
+    "answer": "C",
+    "skills": ["curl-div-identities", "divergence"],
+    "steps": [
+      "$\\text{curl}(\\text{grad} f) = \\vec 0$ and $\\text{div}(\\text{curl}\\,\\vec F) = 0$ always hold, because mixed second partials are equal.",
+      "$\\text{curl}\\,\\vec F = \\nabla\\times\\vec F$ and $\\text{div}\\,\\vec F = \\nabla\\cdot\\vec F$ are the definitions.",
+      "$\\text{grad}(\\text{div}\\,\\vec F)$ need not vanish: for $\\vec F = x^2\\vec i$, $\\text{div}\\,\\vec F = 2x$ and its gradient is $2\\vec i \\ne \\vec 0$.",
+      "The incorrect statement is $\\text{grad}(\\text{div}\\,\\vec F) = 0$."
+    ],
+    "note": ""
+  },
+  "guide-41": {
+    "answer": "A",
+    "skills": ["scalar-line", "mass-center"],
+    "steps": [
+      "On $y = x^2$, $ds = \\sqrt{1+(2x)^2}\\,dx = \\sqrt{1+4x^2}\\,dx$.",
+      "The mass is $m = \\int_0^2 x\\sqrt{1+4x^2}\\,dx$.",
+      "Let $u = 1+4x^2$, $du = 8x\\,dx$: $m = \\frac18\\int_1^{17}\\sqrt{u}\\,du = \\frac{1}{12}\\left[u^{3/2}\\right]_1^{17}$.",
+      "$m = \\frac{17\\sqrt{17}-1}{12}$."
+    ],
+    "note": ""
+  },
+  "guide-42": {
+    "answer": "D",
+    "skills": ["work-integrals"],
+    "steps": [
+      "The integral is $\\int_C y\\,dx + x^2\\,dy$. Split it over the two segments.",
+      "From $(0,0)$ to $(1,0)$: $y = 0$ and $dy = 0$, so the contribution is $0$.",
+      "From $(1,0)$ to $(1,2)$: $x = 1$ and $dx = 0$, so the contribution is $\\int_0^2 1\\,dy = 2$.",
+      "The total is $2$."
+    ],
+    "note": ""
+  },
+  "guide-43": {
+    "answer": "D",
+    "skills": ["work-integrals"],
+    "steps": [
+      "With $x = \\cos t$, $y = \\sin t$, $z = \\cos t$: $dx = -\\sin t\\,dt$, $dy = \\cos t\\,dt$, $dz = -\\sin t\\,dt$.",
+      "$x\\,dx + y\\,dy = (-\\cos t\\sin t + \\sin t\\cos t)\\,dt = 0$.",
+      "$xy\\,dz = -\\sin^2 t\\cos t\\,dt$.",
+      "$\\int_{-\\pi/2}^{0} -\\sin^2 t\\cos t\\,dt = \\left[-\\frac{\\sin^3 t}{3}\\right]_{-\\pi/2}^{0} = 0 - \\frac13 = -\\frac13$."
+    ],
+    "note": ""
+  },
+  "guide-44": {
+    "answer": "E",
+    "skills": ["conservative-test", "potentials"],
+    "steps": [
+      "With $P = x^3+2xy$ and $Q = x^2-y^2$, $P_y = 2x = Q_x$ on the whole plane, which is simply connected.",
+      "So a potential exists: $f = \\frac{x^4}{4} + x^2y - \\frac{y^3}{3}$. Statement 3 is true.",
+      "A gradient field has path-independent line integrals and zero integral around every closed curve, so statements 1 and 2 are true.",
+      "All three are true."
+    ],
+    "note": ""
+  },
+  "guide-45": {
+    "answer": "D",
+    "skills": ["greens-circulation", "double-general"],
+    "steps": [
+      "By Green's theorem with $P = y^2$, $Q = 6xy$: $Q_x - P_y = 6y - 2y = 4y$.",
+      "The region is $0 \\le x \\le 4$, $0 \\le y \\le \\sqrt{x}$.",
+      "$\\int_0^4\\int_0^{\\sqrt{x}} 4y\\,dy\\,dx = \\int_0^4 2x\\,dx = 16$."
+    ],
+    "note": ""
+  },
+  "guide-46": {
+    "answer": "B",
+    "skills": ["greens-circulation"],
+    "steps": [
+      "$C$ is the boundary of the quarter disk $0 \\le x \\le 1$, $0 \\le y \\le \\sqrt{1-x^2}$, traced counterclockwise.",
+      "Here $P = 0$ and $Q = xy$, so $Q_x - P_y = y$.",
+      "Green's theorem gives $\\int_C xy\\,dy = \\int_0^1\\int_0^{\\sqrt{1-x^2}} y\\,dy\\,dx$."
+    ],
+    "note": ""
+  },
+  "guide-47": {
+    "answer": "D",
+    "skills": ["greens-circulation"],
+    "steps": [
+      "With $P = xy^2-1$ and $Q = x^2y-x$: $Q_x - P_y = (2xy-1) - 2xy = -1$.",
+      "By Green's theorem the integral is $\\iint_R (-1)\\,dA = -\\text{Area}(R)$.",
+      "The disk has radius $1$ and area $\\pi$, so the integral is $-\\pi$."
+    ],
+    "note": ""
+  },
+  "guide-48": {
+    "answer": "A",
+    "skills": ["greens-flux", "greens-circulation"],
+    "steps": [
+      "Green's theorem: $\\int_C P\\,dx + Q\\,dy = \\iint_R (Q_x - P_y)\\,dA$. We need $Q_x - P_y = 1$.",
+      "Take $P = -y$, $Q = 0$: then $Q_x - P_y = 1$, so $-\\int_C y\\,dx = \\text{Area}(R)$.",
+      "The others fail: $\\int_C y\\,dx$, $\\frac12\\int_C y\\,dx - x\\,dy$ and $-\\int_C x\\,dy$ all give $-\\text{Area}(R)$, and $\\int_C x\\,dx = 0$."
+    ],
+    "note": ""
+  },
+  "guide-49": {
+    "answer": "B",
+    "skills": ["surface-scalar"],
+    "steps": [
+      "Write $z = 4-2x-y$, so $dS = \\sqrt{1+(-2)^2+(-1)^2}\\,dA = \\sqrt6\\,dA$.",
+      "The shadow in the $xy$-plane is $0 \\le x \\le 2$, $0 \\le y \\le 4-2x$.",
+      "$\\iint_\\Sigma x\\,dS = \\sqrt6\\int_0^2 x(4-2x)\\,dx = \\sqrt6\\left(8 - \\frac{16}{3}\\right)$.",
+      "The result is $\\frac{8}{3}\\sqrt6$."
+    ],
+    "note": ""
+  },
+  "guide-50": {
+    "answer": "E",
+    "skills": ["surface-flux", "polar-integrals"],
+    "steps": [
+      "For the graph $z = x^2+y^2$ with upward normal, $\\vec n\\,dS = (-2x\\,\\vec i - 2y\\,\\vec j + \\vec k)\\,dA$.",
+      "$\\vec F\\cdot(-2x,-2y,1) = -2x^2-2y^2+z = -(x^2+y^2) = -r^2$ on the surface.",
+      "The shadow is the disk $r \\le 2$, so the flux is $\\int_0^{2\\pi}\\int_0^2 -r^3\\,dr\\,d\\theta = 2\\pi(-4)$.",
+      "The flux is $-8\\pi$."
+    ],
+    "note": ""
+  },
+  "guide-51": {
+    "answer": "A",
+    "skills": ["divergence-theorem", "divergence"],
+    "steps": [
+      "$\\Sigma$ is a closed surface with outward normal, so the divergence theorem applies.",
+      "$\\text{div}\\,\\vec F = \\frac{\\partial}{\\partial x}\\cos z + \\frac{\\partial}{\\partial y}\\sin z + \\frac{\\partial}{\\partial z}(xy) = 0$.",
+      "So $\\iint_\\Sigma \\vec F\\cdot\\vec n\\,dS = \\iiint_D 0\\,dV = 0$."
+    ],
+    "note": ""
+  },
+  "guide-52": {
+    "answer": "E",
+    "skills": ["divergence-theorem", "surface-flux"],
+    "steps": [
+      "$\\text{div}\\,\\vec F = 1+1+1 = 3$.",
+      "By the divergence theorem the flux is $3\\cdot\\text{Volume of the unit ball} = 3\\cdot\\frac{4\\pi}{3}$.",
+      "The flux is $4\\pi$."
+    ],
+    "note": ""
+  }
+}

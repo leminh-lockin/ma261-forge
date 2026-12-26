@@ -1,0 +1,161 @@
+{
+  "s2018-1-1": {
+    "answer": "A",
+    "skills": [
+      "quadrics",
+      "pre-algebra"
+    ],
+    "steps": [
+      "Group the $x$-terms and complete the square: $(x^2 - 4x + 4) - y^2 + z^2 = 4 + 4$, which gives $(x - 2)^2 - y^2 + z^2 = 8$.",
+      "Divide by $8$ to put the equation in standard form: $\\frac{(x - 2)^2}{8} - \\frac{y^2}{8} + \\frac{z^2}{8} = 1$.",
+      "With two positive squared terms, one negative squared term, and $+1$ on the right-hand side, the surface is a hyperboloid of one sheet (A)."
+    ],
+    "note": ""
+  },
+  "s2018-1-2": {
+    "answer": "D",
+    "skills": [
+      "vector-derivatives",
+      "lines-space"
+    ],
+    "steps": [
+      "Match $\\vec{r}(t) = \\langle 2t - 1, t^2, t^2 - 2 \\rangle = \\langle 3, 4, 2 \\rangle$ to find $t = 2$.",
+      "Differentiate to get the tangent direction: $\\vec{r}'(t) = \\langle 2, 2t, 2t \\rangle$, so $\\vec{r}'(2) = \\langle 2, 4, 4 \\rangle$.",
+      "Parametrize the tangent line $L$ as $(x, y, z) = (3 + 2s, 4 + 4s, 2 + 4s)$ and set $z = 0$ to obtain $2 + 4s = 0$, so $s = -\\frac{1}{2}$.",
+      "Substitute $s = -\\frac{1}{2}$ into $x$ and $y$: $(3 - 1, 4 - 2, 0) = (2, 2, 0)$ (D)."
+    ],
+    "note": ""
+  },
+  "s2018-1-3": {
+    "answer": "E",
+    "skills": [
+      "vector-derivatives",
+      "vector-ops"
+    ],
+    "steps": [
+      "Integrate each component from $t = 0$ to $t = 1$: $\\int_0^1 \\frac{1}{2}\\,dt = \\frac{1}{2}$, $\\int_0^1 2t^3\\,dt = \\left[\\frac{t^4}{2}\\right]_0^1 = \\frac{1}{2}$, and $\\int_0^1 (t - 3t^2)\\,dt = \\left[\\frac{t^2}{2} - t^3\\right]_0^1 = -\\frac{1}{2}$.",
+      "Thus $\\vec{v} = \\left\\langle \\frac{1}{2}, \\frac{1}{2}, -\\frac{1}{2} \\right\\rangle$.",
+      "Compute the magnitude: $|\\vec{v}| = \\sqrt{\\frac{1}{4} + \\frac{1}{4} + \\frac{1}{4}} = \\sqrt{\\frac{3}{4}} = \\frac{\\sqrt{3}}{2}$ (E)."
+    ],
+    "note": ""
+  },
+  "s2018-1-4": {
+    "answer": "B",
+    "skills": [
+      "cross-product"
+    ],
+    "steps": [
+      "Form two side vectors from $P$: $\\overrightarrow{PQ} = \\langle -1, -3, 1 \\rangle$ and $\\overrightarrow{PR} = \\langle -2, -1, -2 \\rangle$.",
+      "Compute their cross product: $\\overrightarrow{PQ} \\times \\overrightarrow{PR} = \\langle (-3)(-2) - (1)(-1), -( (-1)(-2) - (1)(-2) ), (-1)(-1) - (-3)(-2) \\rangle = \\langle 7, -4, -5 \\rangle$.",
+      "Take half the magnitude for the triangle area: $\\frac{1}{2}|\\overrightarrow{PQ} \\times \\overrightarrow{PR}| = \\frac{1}{2}\\sqrt{7^2 + (-4)^2 + (-5)^2} = \\frac{\\sqrt{90}}{2} = \\frac{3\\sqrt{10}}{2}$ (B)."
+    ],
+    "note": ""
+  },
+  "s2018-1-5": {
+    "answer": "C",
+    "skills": [
+      "domains-levels",
+      "pre-algebra"
+    ],
+    "steps": [
+      "Set $f(x, y) = c$, noting that $\\sqrt{x^2 + 4y^2 + 4} > |x| \\ge x$ implies $c > 0$.",
+      "Rewrite as $\\sqrt{x^2 + 4y^2 + 4} = x + c$ and square both sides: $x^2 + 4y^2 + 4 = x^2 + 2cx + c^2$.",
+      "Cancel $x^2$ and solve for $x$: $x = \\frac{2}{c}y^2 + \\frac{4 - c^2}{2c}$ (for which $x + c = \\frac{4y^2 + 4 + c^2}{2c} > 0$ holds everywhere).",
+      "For every $c > 0$, this equation defines a parabola, so the level curves are parabolas (C)."
+    ],
+    "note": ""
+  },
+  "s2018-1-6": {
+    "answer": "C",
+    "skills": [
+      "arc-length",
+      "vector-derivatives"
+    ],
+    "steps": [
+      "Differentiate $\\vec{r}(t) = \\langle 4\\sin t, 3t, -4\\cos t \\rangle$ to get $\\vec{r}'(t) = \\langle 4\\cos t, 3, 4\\sin t \\rangle$.",
+      "Find the speed: $|\\vec{r}'(t)| = \\sqrt{16\\cos^2 t + 9 + 16\\sin^2 t} = \\sqrt{16 + 9} = 5$.",
+      "Integrate over $0 \\le t \\le \\frac{1}{2}$: $L = \\int_0^{1/2} 5\\,dt = \\frac{5}{2} = 2.5$ (C)."
+    ],
+    "note": ""
+  },
+  "s2018-1-7": {
+    "answer": "C",
+    "skills": [
+      "motion",
+      "projectiles"
+    ],
+    "steps": [
+      "Integrate $\\vec{a}(t) = \\langle 6, 6t, 0 \\rangle$ and apply $\\vec{v}(0) = \\langle 0, 0, 1 \\rangle$ to get $\\vec{v}(t) = \\langle 6t, 3t^2, 1 \\rangle$.",
+      "Integrate $\\vec{v}(t)$ to get $\\vec{r}(t) = \\langle 3t^2, t^3, t \\rangle + \\vec{C}$; using $\\vec{r}(1) = \\langle 2, 1, 2 \\rangle$ gives $\\vec{C} = \\langle -1, 0, 1 \\rangle$.",
+      "Thus $\\vec{r}(t) = \\langle 3t^2 - 1, t^3, t + 1 \\rangle$, so $\\vec{r}(2) = \\langle 11, 8, 3 \\rangle$.",
+      "Compute the magnitude: $|\\vec{r}(2)| = \\sqrt{11^2 + 8^2 + 3^2} = \\sqrt{121 + 64 + 9} = \\sqrt{194}$ (C)."
+    ],
+    "note": ""
+  },
+  "s2018-1-8": {
+    "answer": "B",
+    "skills": [
+      "higher-partials",
+      "partials"
+    ],
+    "steps": [
+      "Differentiate $f(x, y) = x\\sin(xy^2)$ with respect to $x$ using the product rule: $f_x(x, y) = \\sin(xy^2) + xy^2\\cos(xy^2)$.",
+      "Differentiate $f_x$ with respect to $y$: $f_{xy}(x, y) = 2xy\\cos(xy^2) + 2xy\\cos(xy^2) - 2x^2y^3\\sin(xy^2) = 4xy\\cos(xy^2) - 2x^2y^3\\sin(xy^2)$.",
+      "Evaluate at $(\\pi, 1)$: $f_{xy}(\\pi, 1) = 4\\pi\\cos(\\pi) - 2\\pi^2\\sin(\\pi) = -4\\pi$ (B)."
+    ],
+    "note": ""
+  },
+  "s2018-1-9": {
+    "answer": "A",
+    "skills": [
+      "chain-rule",
+      "gradient"
+    ],
+    "steps": [
+      "By the chain rule, $\\left.\\frac{d}{dt}f(\\vec{\\gamma}(t))\\right|_{t=0} = \\nabla f(\\vec{\\gamma}(0)) \\cdot \\vec{\\gamma}'(0)$.",
+      "Substitute $\\nabla f(1, 1, 1) = \\langle -6, 2, -1 \\rangle$ and $\\vec{\\gamma}'(0) = \\langle 3, -3, 1 \\rangle$.",
+      "Compute the dot product: $(-6)(3) + (2)(-3) + (-1)(1) = -18 - 6 - 1 = -25$ (A)."
+    ],
+    "note": ""
+  },
+  "s2018-1-10": {
+    "answer": "C",
+    "skills": [
+      "tangent-planes",
+      "partials"
+    ],
+    "steps": [
+      "Find the partial derivatives of $z = \\tan^{-1}(x^2 + y^2)$: $z_x = \\frac{2x}{1 + (x^2 + y^2)^2}$ and $z_y = \\frac{2y}{1 + (x^2 + y^2)^2}$.",
+      "At $\\left(\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right)$, we have $x^2 + y^2 = 1$, so $z_x = \\frac{2/\\sqrt{2}}{1 + 1} = \\frac{1}{\\sqrt{2}}$ and $z_y = \\frac{1}{\\sqrt{2}}$.",
+      "Write the tangent plane equation: $z - \\frac{\\pi}{4} = \\frac{1}{\\sqrt{2}}\\left(x - \\frac{1}{\\sqrt{2}}\\right) + \\frac{1}{\\sqrt{2}}\\left(y - \\frac{1}{\\sqrt{2}}\\right)$.",
+      "Multiply by $\\sqrt{2}$ and rearrange: $x + y - \\sqrt{2}z = \\sqrt{2} - \\frac{\\pi}{4}\\sqrt{2} = \\left(1 - \\frac{\\pi}{4}\\right)\\sqrt{2}$ (C)."
+    ],
+    "note": ""
+  },
+  "s2018-1-11": {
+    "answer": "E",
+    "skills": [
+      "absolute-extrema",
+      "lagrange"
+    ],
+    "steps": [
+      "Interior critical points satisfy $f_x = 2xy^2 = 0$ and $f_y = 2x^2y = 0$, giving $x = 0$ or $y = 0$ where $f(x, y) = 2$ (the minimum).",
+      "On the boundary $\\frac{x^2}{2} + y^2 = 1$, substitute $x^2 = 2(1 - y^2)$ with $0 \\le y^2 \\le 1$ to get $f = 2 + 2y^2(1 - y^2)$.",
+      "Let $u = y^2 \\in [0, 1]$; then $g(u) = 2 + 2u - 2u^2$ has $g'(u) = 2 - 4u = 0$ at $u = \\frac{1}{2}$.",
+      "Evaluating at $y^2 = \\frac{1}{2}$ (and $x^2 = 1$) gives the absolute maximum $f = 2 + 1 \\cdot \\frac{1}{2} = 2.5$ (E)."
+    ],
+    "note": ""
+  },
+  "s2018-1-12": {
+    "answer": "B",
+    "skills": [
+      "implicit-diff"
+    ],
+    "steps": [
+      "Differentiate $x + y + z + \\sin(xyz) = 3 + \\frac{\\pi}{2}$ implicitly with respect to $x$: $1 + z_x + \\cos(xyz)(yz + xyz_x) = 0$.",
+      "Evaluate at $(x, y, z) = \\left(1, 1, \\frac{\\pi}{2}\\right)$, where $\\cos(xyz) = \\cos\\left(\\frac{\\pi}{2}\\right) = 0$.",
+      "The equation simplifies to $1 + z_x(1, 1) = 0$, giving $z_x(1, 1) = -1$ (B)."
+    ],
+    "note": ""
+  }
+}

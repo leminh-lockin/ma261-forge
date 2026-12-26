@@ -1,0 +1,14 @@
+- `int_polar.annulus_radial`: Fixed missing parentheses around the expanded two-term integrand in solution step 2 for `linear_sq`.
+- `int_polar.cartesian_to_polar_setup`: ok.
+- `int_polar.missing_r_error`: Added missing parentheses around expanded `plus_k` integrands in Step 2 and the solution, changed "first-quadrant disk" to "first-quadrant quarter-disk", and replaced hint-style distractor reasons with direct factual explanations.
+- `int_polar.cartesian_eval_polar`: Fixed undefined `$a^2$` in `exp_neg` `d4`, noted the missing minus sign in `inv_sq` `d2`, replaced `trig_r2` `d3 = ans/2` (which collided with `d2` on half-disks and had an inaccurate reason for `sin_half`/`cos_half`) with `d3 = 0` and exact per-case reasons, and expanded solution steps 2–3 to show the explicit $u$-substitution and evaluated $r$-integral.
+- `int_polar.offset_circle`: Fixed `\cos\theta^3`/`\cos\theta^4` LaTeX in solution step 3 (now `\cos^3\theta`/`\cos^4\theta`), fixed `sqrt` `d_double` reason (since $\int_0^{2\pi}\cos^3\theta\,d\theta = 0$, not double), fixed `sqrt` `d_trig` reason for `axis == "y"`, used `_coef_tex` in `d_half_rad` to avoid `1\cos\theta`, and made `d_origin` and `d_double` reasons exact for `half_only` vs full disk.
+- `int_polar.reverse_radius`: Fixed inverted factor-of-2 distractor reasons in `angle` mode (fixing `cone` `d_half` reason to $[-\alpha, \alpha]$ and changing `parab` `d_double` to `d_half = alpha/2` to match confusing $\tfrac{1}{4}$ with $\tfrac{1}{2}$), replaced undefined `$c$`/`$R$` in `d_area` reasons with concrete values, and changed "first-quadrant disk" to "first-quadrant quarter-disk" in `const` mode.
+- `int_polar.jacobian_compare_concept`: Replaced undefined `$a, b$` and generic `gt`/`lt` distractor reasons with case- and sign-specific reasons using the actual bounds, and softened the `avg` reason from "only works when $f$ is constant" to "works for constant functions $f$, but fails for general continuous functions $f$".
+- `int_polar.cyl_solid_basic`: ok.
+- `int_polar.cyl_cartesian_setup`: Replaced undefined `$a^2 = ...$` in `parab` `bad_r_msg` with the concrete value `${a**2}$`.
+- `int_polar.cyl_paraboloid_cone`: Added `\left(...\right)` around the expanded multi-term polynomial before `\,dr` in solution step 3.
+- `int_polar.cyl_icecream_sphere`: Replaced undefined `$R$` and `$a$` in distractor reasons for `napkin_vol`, `hemi_cyl_vol`, and `hemi_out_z` with their concrete numeric values.
+- `int_polar.cyl_center_of_mass`: Clarified in solution step 2 for `const` density that setting $\delta = 1$ (since any constant density cancels in $\bar{z}$) yields the stated $M$ and $M_{xy}$.
+- `int_polar.cyl_order_change`: Replaced undefined symbolic `$k, R, m, H$` in distractor reasons for `under_cone`, `in_cone`, and `out_up_parab_rev` with the concrete parameter values.
+- `int_polar.cyl_symmetry_vanish`: ok.

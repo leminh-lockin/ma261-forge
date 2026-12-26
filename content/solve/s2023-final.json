@@ -1,0 +1,248 @@
+{
+ "s2023-final-1": {
+  "answer": "C",
+  "skills": [
+   "planes",
+   "vector-ops"
+  ],
+  "steps": [
+   "The point-normal equation is $a(x-a)+b(y-b)+c(z-c)=0$.",
+   "The normal is a unit vector, so $a^2+b^2+c^2=1$. Thus the plane is $ax+by+cz=1$, choice C."
+  ],
+  "note": ""
+ },
+ "s2023-final-2": {
+  "answer": "A",
+  "skills": [
+   "quadrics",
+   "pre-algebra"
+  ],
+  "steps": [
+   "Complete the square: $16(x-2)^2+4y^2-z^2+16=0$.",
+   "Rearrange to $z^2/16-(x-2)^2-y^2/4=1$. One positive square and two negative squares give a hyperboloid of two sheets, choice A."
+  ],
+  "note": ""
+ },
+ "s2023-final-3": {
+  "answer": "E",
+  "skills": [
+   "motion",
+   "vector-derivatives"
+  ],
+  "steps": [
+   "Integrate acceleration and apply the initial velocity: $\\mathbf v(t)=\\langle 1+2t^2,-1+3t^2,1+t\\rangle$.",
+   "At $t=1$, the velocity is $\\langle3,2,2\\rangle$, so the speed is $\\sqrt{9+4+4}=\\sqrt{17}$, choice E."
+  ],
+  "note": ""
+ },
+ "s2023-final-4": {
+  "answer": "B",
+  "skills": [
+   "line-plane-relations",
+   "lines-space"
+  ],
+  "steps": [
+   "Parametrize the trajectory by $(x,y,z)=(1+t,-2+2t,-1+t)$ with $t\\geq0$.",
+   "The blue plane gives $-3+5t=6$, hence $t_B=9/5$.",
+   "The yellow plane gives $-1+5t=3$, hence $t_Y=4/5<t_B$: yellow first, then blue, choice B."
+  ],
+  "note": ""
+ },
+ "s2023-final-5": {
+  "answer": "D",
+  "skills": [
+   "tangent-planes",
+   "partials"
+  ],
+  "steps": [
+   "For $f(x,y)=1-(x^2+4y^2)/10$, the derivatives at the point are $f_x(1,1)=-1/5$ and $f_y(1,1)=-4/5$.",
+   "The tangent plane is $z-1/2=-(x-1)/5-4(y-1)/5$.",
+   "Simplify to $x/5+4y/5+z=3/2$, choice D."
+  ],
+  "note": ""
+ },
+ "s2023-final-6": {
+  "answer": "A",
+  "skills": [
+   "continuity-2d"
+  ],
+  "steps": [
+   "Off the diagonal, $(x^2-y^2)/(x-y)=x+y$.",
+   "At a diagonal point $(a,a)$, the limiting value is $2a$, while the defined value is $ca$.",
+   "Equality for every $a$ requires $c=2$; the resulting function is $x+y$ everywhere, choice A."
+  ],
+  "note": ""
+ },
+ "s2023-final-7": {
+  "answer": "D",
+  "skills": [
+   "gradient",
+   "directional"
+  ],
+  "steps": [
+   "Differentiate: $\\nabla f=\\langle(2x+x^2)e^{x+y},x^2e^{x+y}\\rangle$.",
+   "At $(1,1)$, $\\nabla f=e^2\\langle3,1\\rangle$.",
+   "Normalize the negative gradient: $-\\nabla f/|\\nabla f|=\\langle-3,-1\\rangle/\\sqrt{10}$, choice D."
+  ],
+  "note": ""
+ },
+ "s2023-final-8": {
+  "answer": "E",
+  "skills": [
+   "lagrange"
+  ],
+  "steps": [
+   "Lagrange multipliers give $1=2\\lambda x$ and $1=4\\lambda y$, so $x=2y$.",
+   "The constraint becomes $6y^2=6$, giving $(x,y)=(2,1)$ or $(-2,-1)$.",
+   "The ellipse is compact and these are all constrained critical points. The smaller value is $f(-2,-1)=-3$, choice E."
+  ],
+  "note": ""
+ },
+ "s2023-final-9": {
+  "answer": "B",
+  "skills": [
+   "spherical",
+   "triple-order"
+  ],
+  "steps": [
+   "The radial bound gives $\\rho\\sin\\phi\\leq1$, or $x^2+y^2\\leq1$; the azimuth gives $x,y\\geq0$.",
+   "The polar-angle bounds $\\pi/4\\leq\\phi\\leq\\pi/2$ give $0\\leq z\\leq\\sqrt{x^2+y^2}$.",
+   "The factor $\\rho^2\\sin\\phi$ is the volume Jacobian, so the integral is $\\int_0^1\\int_0^{\\sqrt{1-x^2}}\\int_0^{\\sqrt{x^2+y^2}} dz\\,dy\\,dx$, choice B."
+  ],
+  "note": ""
+ },
+ "s2023-final-10": {
+  "answer": "A",
+  "skills": [
+   "polar-integrals"
+  ],
+  "steps": [
+   "The region is the upper half of the unit disk: $0\\le r\\le1$, $0\\le\\theta\\le\\pi$.",
+   "The integrand is $y^2(x^2+y^2)^3=r^2\\sin^2\\theta\\cdot r^6$.",
+   "With $dA=r\\,dr\\,d\\theta$ the integral is $\\int_0^\\pi\\int_0^1 r^9\\sin^2\\theta\\,dr\\,d\\theta$."
+  ],
+  "note": ""
+ },
+ "s2023-final-11": {
+  "answer": "E",
+  "skills": [
+   "ftli",
+   "potentials"
+  ],
+  "steps": [
+   "A potential is $\\Phi(x,y,z)=x^3yz-3xy+z^2$, whose gradient equals the given field.",
+   "The work is $\\Phi(0,3,0)-\\Phi(0,0,2)=0-4=-4$, choice E."
+  ],
+  "note": ""
+ },
+ "s2023-final-12": {
+  "answer": "B",
+  "skills": [
+   "greens-circulation",
+   "double-general"
+  ],
+  "steps": [
+   "Green's theorem gives $\\oint_C P\\,dx+Q\\,dy=\\iint_D(Q_x-P_y)\\,dA=\\iint_D-x^2\\,dA$.",
+   "The curves intersect at $(0,0)$ and $(1,1)$, and the region is $0\\leq x\\leq1$, $x^2\\leq y\\leq\\sqrt{x}$.",
+   "Integrate: $-\\int_0^1x^2(\\sqrt{x}-x^2)\\,dx=-(2/7-1/5)=-3/35$, choice B."
+  ],
+  "note": ""
+ },
+ "s2023-final-13": {
+  "answer": "D",
+  "skills": [
+   "scalar-line"
+  ],
+  "steps": [
+   "Parametrize the segment by $\\mathbf r(t)=\\langle6t,8t\\rangle$, $0\\leq t\\leq1$, so $ds=10\\,dt$.",
+   "Then $\\int_C(2x+y)\\,ds=\\int_0^1(12t+8t)10\\,dt=100$, choice D."
+  ],
+  "note": ""
+ },
+ "s2023-final-14": {
+  "answer": "C",
+  "skills": [
+   "gradient",
+   "vector-ops"
+  ],
+  "steps": [
+   "The gradient field is $\\mathbf F=\\nabla\\phi=\\langle2xy-y^2,x^2-2xy\\rangle$.",
+   "At $(1,2)$, $\\mathbf F=\\langle0,-3\\rangle$, so $|\\mathbf F(1,2)|=3$, choice C."
+  ],
+  "note": ""
+ },
+ "s2023-final-15": {
+  "answer": "C",
+  "skills": [
+   "surface-param",
+   "spheres-space"
+  ],
+  "steps": [
+   "The first two components satisfy $x^2+y^2=25\\sin^2v(\\cos^2u+\\sin^2u)=25\\sin^2v$.",
+   "Adding $z^2=25\\cos^2v$ gives $x^2+y^2+z^2=25$, a sphere of radius $5$, choice C."
+  ],
+  "note": ""
+ },
+ "s2023-final-16": {
+  "answer": "A",
+  "skills": [
+   "surface-param",
+   "cross-product"
+  ],
+  "steps": [
+   "The tangent vectors are $\\mathbf r_u=\\langle\\cos u,-\\sin u\\sin v,0\\rangle$ and $\\mathbf r_v=\\langle0,\\cos u\\cos v,\\cos v\\rangle$.",
+   "At the specified parameters, these are $\\langle1/2,-3/4,0\\rangle$ and $\\langle0,1/4,1/2\\rangle$.",
+   "Their cross product is $\\langle-3/8,-1/4,1/8\\rangle$. Multiplying by $8$ gives the normal $\\langle-3,-2,1\\rangle$, choice A."
+  ],
+  "note": ""
+ },
+ "s2023-final-17": {
+  "answer": "D",
+  "skills": [
+   "curl"
+  ],
+  "steps": [
+   "Apply the curl formula: $\\nabla\\times\\mathbf F=\\langle2xy-y^2,-y^2,-x^2\\rangle$.",
+   "At $(3,2,1)$ this is $\\langle12-4,-4,-9\\rangle=\\langle8,-4,-9\\rangle$, choice D."
+  ],
+  "note": ""
+ },
+ "s2023-final-18": {
+  "answer": "A",
+  "skills": [
+   "stokes",
+   "stokes-surface-choice"
+  ],
+  "steps": [
+   "Use the unit disk in the plane $z=0$; counterclockwise boundary orientation gives upward normal $\\mathbf k$.",
+   "Stokes' theorem gives $\\oint_C\\mathbf F\\cdot d\\mathbf r=\\iint_D(\\nabla\\times\\mathbf F)\\cdot\\mathbf k\\,dA=\\iint_D(1/4)\\,dA$.",
+   "The disk has area $\\pi$, so the circulation is $\\pi/4$, choice A."
+  ],
+  "note": ""
+ },
+ "s2023-final-19": {
+  "answer": "C",
+  "skills": [
+   "divergence-theorem",
+   "divergence"
+  ],
+  "steps": [
+   "The unit cube has volume $1$. Choices A, B, and D are smooth with $\\nabla\\cdot\\mathbf F=1$, so each has outward flux $1$.",
+   "For E, $\\nabla\\cdot\\mathbf F=x^2+y^2+z^2$, whose cube integral is $1/3+1/3+1/3=1$.",
+   "Choice C contains $x\\ln y$, undefined on the face $y=0$. Its classical surface flux is not defined as stated, making C the exceptional choice."
+  ],
+  "note": "This is a domain defect, not a computed flux different from 1. If the flux for C is defined by improper integration or a suitable extension of its normal component, it also equals $1$. Thus C is the answer under the classical requirement that the field be defined on the entire boundary; an improper-integral interpretation leaves no unequal flux."
+ },
+ "s2023-final-20": {
+  "answer": "C",
+  "skills": [
+   "divergence-theorem"
+  ],
+  "steps": [
+   "The divergence is $\\nabla\\cdot\\mathbf F=0+0+3=3$.",
+   "The shell volume is $\\frac{4\\pi}{3}(2^3-1^3)=\\frac{28\\pi}{3}$.",
+   "The divergence theorem gives total outward flux $3\\cdot\\frac{28\\pi}{3}=28\\pi$, choice C."
+  ],
+  "note": ""
+ }
+}

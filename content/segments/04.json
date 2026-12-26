@@ -1,0 +1,9 @@
+[
+ {"skill": "quadrics", "start": 2900.8, "end": 3229.3, "type": "explain", "what": "Summary of the quadric surfaces and their standard equations: ellipsoid, paraboloid, both hyperboloids, cone and saddle"},
+ {"skill": "quadrics", "start": 1534.58, "end": 1869.51, "type": "explain", "what": "Why vertical slices of a one-sheet hyperboloid switch direction, depending on whether the cut passes through the neck"},
+ {"skill": "quadrics", "start": 2788.41, "end": 2887.9, "type": "explain", "what": "How a two-sheet hyperboloid differs from a one-sheet one, and how its missing intercepts and traces show the gap"},
+ {"skill": "quadrics", "start": 182.58, "end": 498.98, "type": "example", "what": "x^2 + y^2 - z^2 = 1, part 1: intercepts and horizontal slices, which are circles that grow away from the xy-plane"},
+ {"skill": "quadrics", "start": 511.04, "end": 896.47, "type": "example", "what": "x^2 + y^2 - z^2 = 1, part 2: the xz trace and slices at fixed y, which are hyperbolas that switch direction"},
+ {"skill": "quadrics", "start": 1149.93, "end": 1534.58, "type": "example", "what": "x^2 + y^2 - z^2 = 1, part 3: putting the three traces together into a vase shape, the hyperboloid of one sheet"},
+ {"skill": "quadrics", "start": 1878.81, "end": 2542.78, "type": "example", "what": "Intercepts, traces and slices of -x^2 - y^2 + z^2 = 1, the hyperboloid of two sheets"}
+]

@@ -1,0 +1,13 @@
+[
+ {"skill": "triple-integrals", "start": 274.09, "end": 407.76, "type": "explain", "what": "What a triple integral means: adding up a function over a solid made of small boxes, which gives volume when the function is 1"},
+ {"skill": "triple-integrals", "start": 783.36, "end": 1058.68, "type": "explain", "what": "How to set up the bounds: choose a floor, describe the shadow there, then go up as high as the surface allows"},
+ {"skill": "triple-integrals", "start": 1115.51, "end": 1262.6, "type": "explain", "what": "Which variable goes where: constant bounds last on the outside, the bounds with the most variables first on the inside"},
+ {"skill": "triple-integrals", "start": 2023.01, "end": 2083.59, "type": "explain", "what": "Why you integrate 1 to get volume and a density to get mass"},
+ {"skill": "triple-integrals", "start": 544.26, "end": 1391.72, "type": "example", "what": "Volume of the first-octant solid under the plane x + 2y + 3z = 6, using the xy-plane as the floor"},
+ {"skill": "triple-integrals", "start": 2083.59, "end": 2871.78, "type": "example", "what": "Volume between an upward and a downward opening cone: sketch, circular shadow and Cartesian bounds"},
+ {"skill": "triple-integrals", "start": 2842.69, "end": 3096.92, "type": "example", "what": "Volume between two cones, continued: change the floor to polar and finish the integral"},
+ {"skill": "triple-order", "start": 407.76, "end": 528.8, "type": "explain", "what": "The six possible orders of dx, dy and dz, and why one order may be much easier than another"},
+ {"skill": "triple-order", "start": 1391.72, "end": 1494.4, "type": "explain", "what": "Where the six orders come from: three choices of floor, then type 1 or type 2 on that floor"},
+ {"skill": "triple-order", "start": 1494.4, "end": 1969.09, "type": "example", "what": "Redo the volume under x + 2y + 3z = 6 in the order dx dy dz, using the yz-plane as the floor"},
+ {"skill": "cylindrical", "start": 2842.69, "end": 3096.92, "type": "example", "what": "Turn a hard Cartesian triple integral for the volume between two cones into one with r, theta and z"}
+]

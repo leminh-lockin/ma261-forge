@@ -1,0 +1,34 @@
+import { lazy, Suspense, useState } from 'react'
+import { M, Wait } from './ui'
+const Viz3 = lazy(() => import('./viz3d'))
+const MAP: Record<string, string> = { gradient: 'levels', directional: 'levels', 'domains-levels': 'levels', 'order-reversal': 'order', 'double-general': 'order', curl: 'field', divergence: 'field', 'greens-circulation': 'field', 'greens-flux': 'field', 'circulation-flux': 'field', 'vector-fields': 'field', projection: 'proj', 'dot-product': 'proj', quadrics: 'quadric', 'cylinders-traces': 'quadric', 'level-surfaces': 'quadric', 'tangent-planes': 'tangent', 'linear-approx': 'tangent', spherical: 'sph', stokes: 'stokes', 'stokes-surface-choice': 'stokes', 'surface-flux': 'stokes' }
+export const vizFor = (s: string) => MAP[s]
+const W = 420, H = 300, S = 48, X = (x: number) => W / 2 + S * x, Y = (y: number) => H / 2 - S * y
+const Arrow = ({ x, y, u, v, c = 'var(--acc)', w = 2 }: { x: number; y: number; u: number; v: number; c?: string; w?: number }) => { const a = Math.atan2(-v, u), ex = X(x + u), ey = Y(y + v), l = Math.min(8, Math.hypot(u, v) * S * .5); return Math.hypot(u, v) < .01 ? <circle cx={X(x)} cy={Y(y)} r="2" fill={c} /> : <g stroke={c} strokeWidth={w} fill="none" strokeLinecap="round"><path d={`M${X(x)} ${Y(y)}L${ex} ${ey}M${ex - l * Math.cos(a - .45)} ${ey - l * Math.sin(a - .45)}L${ex} ${ey}L${ex - l * Math.cos(a + .45)} ${ey - l * Math.sin(a + .45)}`} /></g> }
+const Axes = () => <g stroke="var(--line)"><path d={`M0 ${H / 2}H${W}M${W / 2} 0V${H}`} /><text x={W - 14} y={H / 2 - 6} fill="var(--soft)" stroke="none" fontSize="13">x</text><text x={W / 2 + 6} y={14} fill="var(--soft)" stroke="none" fontSize="13">y</text></g>
+const Slide = ({ l, v, set, a, b, s = .05 }: { l: string; v: number; set: (n: number) => void; a: number; b: number; s?: number }) => <label className="small"><M>{l}</M> <span className="num">{v.toFixed(2)}</span><input type="range" min={a} max={b} step={s} value={v} onChange={e => set(+e.target.value)} /></label>
+function Levels() {
+  const [x, sx] = useState(1.2), [y, sy] = useState(.7), [t, st] = useState(.5); const gx = x / 2, gy = 2 * y, D = gx * Math.cos(t) + gy * Math.sin(t)
+  return <><svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Level curves, gradient and direction"><Axes />{[.25, 1, 2.25, 4, 6.25].map(c => <ellipse key={c} cx={W / 2} cy={H / 2} rx={2 * Math.sqrt(c) * S} ry={Math.sqrt(c) * S} fill="none" stroke="var(--soft)" opacity=".5" />)}<Arrow x={x} y={y} u={gx * .7} v={gy * .7} w={3} /><Arrow x={x} y={y} u={Math.cos(t)} v={Math.sin(t)} c="var(--bad)" /><circle cx={X(x)} cy={Y(y)} r="4" fill="var(--ink)" /></svg>
+    <p className="small"><M>{`Level curves of $f=\\tfrac{x^2}{4}+y^2$. The green arrow is $\\nabla f=\\langle ${gx.toFixed(2)},${gy.toFixed(2)}\\rangle$ (drawn at 70% length), always perpendicular to the level curve. In the red direction, $D_{\\mathbf u}f=${D.toFixed(2)}$. The largest possible value is $${Math.hypot(gx, gy).toFixed(2)}$.`}</M></p><Slide l="$x$" v={x} set={sx} a={-3} b={3} /><Slide l="$y$" v={y} set={sy} a={-2} b={2} /><Slide l="Direction angle" v={t} set={st} a={0} b={6.28} /></>
+}
+function Order() {
+  const [k, sk] = useState(1), [dx, sd] = useState(false), P = (u: number) => 40 + u * 170, Q = (v: number) => H - 30 - v * 120, pts = Array.from({ length: 41 }, (_, i) => i / 20)
+  const c = dx ? k * k / 2 : k
+  return <><svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Region between y = x squared over 2 and y = x"><path d={`M${P(0)} ${Q(0)}` + pts.map(u => `L${P(u)} ${Q(u * u / 2)}`).join('') + `L${P(0)} ${Q(0)}Z`} fill="var(--tint)" stroke="var(--acc)" strokeWidth="2" /><path d={`M${P(0)} ${H - 6}V8M20 ${Q(0)}H${W - 6}`} stroke="var(--soft)" />{dx ? <path d={`M${P(c)} ${Q(c)}H${P(Math.sqrt(2 * c))}`} stroke="var(--bad)" strokeWidth="4" /> : <path d={`M${P(c)} ${Q(c * c / 2)}V${Q(c)}`} stroke="var(--bad)" strokeWidth="4" />}</svg>
+    <p className="small"><M>{dx ? `Horizontal slice at $y=${c.toFixed(2)}$: $x$ runs from the line $x=y$ to the curve $x=\\sqrt{2y}$. So $\\int_0^2\\!\\int_{y}^{\\sqrt{2y}} f\\,dx\\,dy$.` : `Vertical slice at $x=${c.toFixed(2)}$: $y$ runs from $x^2/2$ up to $x$. So $\\int_0^2\\!\\int_{x^2/2}^{x} f\\,dy\\,dx$.`}</M></p><Slide l="Move the slice" v={k} set={sk} a={0} b={2} /><button className="btn small" onClick={() => sd(!dx)}>Switch to {dx ? 'vertical' : 'horizontal'} slices</button></>
+}
+function Field() {
+  const [a, sa] = useState(.5), [b, sb] = useState(1), g = [-3, -2, -1, 0, 1, 2, 3], r = 1.5, A = Math.PI * r * r
+  return <><svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Vector field with adjustable divergence and curl"><Axes />{g.flatMap(x => [-2.4, -1.2, 0, 1.2, 2.4].map(y => <Arrow key={x + ',' + y} x={x} y={y} u={(a * x - b * y) * .22} v={(b * x + a * y) * .22} />))}<circle cx={W / 2} cy={H / 2} r={r * S} fill="none" stroke="var(--bad)" strokeWidth="2" /></svg>
+    <p className="small"><M>{`$\\mathbf F=\\langle ax-by,\\;bx+ay\\rangle$. Divergence $2a=${(2 * a).toFixed(2)}$ and scalar curl $2b=${(2 * b).toFixed(2)}$. For the circle of radius 1.5, Green's theorem gives outward flux $2a\\cdot\\text{area}=${(2 * a * A).toFixed(2)}$ and counterclockwise circulation $2b\\cdot\\text{area}=${(2 * b * A).toFixed(2)}$.`}</M></p><Slide l="Expansion $a$" v={a} set={sa} a={-1} b={1} /><Slide l="Rotation $b$" v={b} set={sb} a={-1} b={1} /></>
+}
+function Proj() {
+  const [t, st] = useState(.9), u = [2.4, .6], v = [2 * Math.cos(t), 2 * Math.sin(t)], d = u[0] * v[0] + u[1] * v[1], k = d / (u[0] ** 2 + u[1] ** 2)
+  return <><svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Projection of v onto u"><Axes /><path d={`M${X(-3 * u[0])} ${Y(-3 * u[1])}L${X(3 * u[0])} ${Y(3 * u[1])}`} stroke="var(--line)" /><path d={`M${X(v[0])} ${Y(v[1])}L${X(k * u[0])} ${Y(k * u[1])}`} stroke="var(--soft)" strokeDasharray="5 4" /><Arrow x={0} y={0} u={u[0]} v={u[1]} c="var(--soft)" /><Arrow x={0} y={0} u={k * u[0]} v={k * u[1]} c="var(--bad)" w={5} /><Arrow x={0} y={0} u={v[0]} v={v[1]} w={3} /></svg>
+    <p className="small"><M>{`Green $\\mathbf v$, grey $\\mathbf u$, red $\\operatorname{proj}_{\\mathbf u}\\mathbf v$. Here $\\mathbf u\\cdot\\mathbf v=${d.toFixed(2)}$: ${Math.abs(d) < .06 ? 'nearly perpendicular, so the shadow almost vanishes' : d > 0 ? 'the angle is acute' : 'the angle is obtuse, so the shadow points backwards'}.`}</M></p><Slide l="Angle of $\mathbf v$" v={t} set={st} a={0} b={6.28} /></>
+}
+export function Viz({ kind }: { kind: string }) {
+  const [open, setOpen] = useState(false)
+  return <details className="viz" onToggle={e => setOpen(e.currentTarget.open)}><summary><b>See it move</b></summary>{open && (kind === 'levels' ? <Levels /> : kind === 'order' ? <Order /> : kind === 'field' ? <Field /> : kind === 'proj' ? <Proj /> : <Suspense fallback={<Wait />}><Viz3 kind={kind} /></Suspense>)}</details>
+}

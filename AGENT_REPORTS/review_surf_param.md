@@ -1,0 +1,19 @@
+- `surf_param.identify`: ok; seed 0 gives x²+z²=16(cos²u+sin²u)=16, while y=v is independent; the question correctly asks for an equation satisfied by the patch rather than claiming the patch is the entire cylinder.
+- `surf_param.normal_vector`: ok; seed 0 gives (1,2,−3)×(3,1,1)=(5,−10,−5); the ordered cross product, four erroneous vectors and independent graph-normal check agree with their descriptions.
+- `surf_param.cover_once`: added the missing cone-bound derivation cos φ≥sin φ ⇒ 0≤φ≤π/4; seed 0 has z≤0, hence π/2≤φ≤π and 0≤θ≤2π, with only boundary repetitions.
+- `surf_param.revolution`: ok; seed 0 revolves x=√z for 2≤z≤4, giving (√u cos v,√u sin v,u); x²+y²=u=z and the full angular interval sweeps each required circle.
+- `surf_param.plane_area`: ok; seed 0 has slopes 3 and −3 over a unit disk, so area=π√(1+9+9)=π√19; each distractor matches its stated missing or misapplied factor.
+- `surf_param.same_area`: ok; seed 0 replaces f=x²+y² by 7−f, whose gradient is (−2x,−2y), preserving 1+4x²+4y² pointwise over the same rectangle.
+- `surf_param.cylinder_slanted`: ok; seed 0 has radius 5 and height 11+10 cos θ>0, so area=5∫₀²π(11+10 cos θ)dθ=110π; the volume, omitted-radius, top-area and maximum-height distractors are correct examples of their stated mistakes.
+- `surf_param.quadratic_area`: ok; seed 0 has z=2xy+2 and r≤√6, giving area=2π∫₀√6 r√(1+4r²)dr=π(125−1)/6=62π/3; the up, down and saddle branches have the same squared-gradient formula.
+- `surf_param.sphere_cap`: ok; seed 0 has radius 8 and 1≤z≤8; equal-height spherical bands give area=∫₁⁸16π dz=112π, distinct from all four distractors.
+- `surf_param.cone_find_error`: excluded the vertex from the slope identity and explained why that zero-area point may be omitted, removing an unintended objection to line 1; seed 0 has slope 4 and radius 3, so line 3 omits r and the true area is 2π√17∫₀³r dr=9π√17.
+- `surf_param.radius_from_area`: evaluated the independent numerical root check before assigning Q.check, matching core.py's numeric-check contract; seed 0 gives (2π/3)[(1+a²)^(3/2)−1]=14π/3, hence a=√3, with a>0 selecting the unique root.
+- `surf_param.roof_missing_info`: corrected the distractor explanation to distinguish the mean of the gradient magnitude from the mean of √(1+|∇f|²), and replaced the unsupported volume claim with the integral of f; seed 0 gives area=15√17 when |∇f|=4, whereas f=4x²/3 on the same 3-by-5 rectangle has mean |∇f|=4 but strictly greater area by strict convexity.
+- `surf_param.plane_integral`: ok; seed 0 substitutes 4x+z=5x+2y+2 and uses dS=√6 dx dy; the rectangle has area 8 and mean integrand 14, yielding 112√6.
+- `surf_param.cylinder_integral`: ok; seed 0 has radius 3 and height 6, so the y² contribution is 3·9·6·π=162π and the z contribution is 3·2π·18=108π, totaling 270π; the solid-cylinder distractor is 567π/2 as stated.
+- `surf_param.shell_mass`: ok; seed 0 has radius 3 and density 2z, so M=∫₀³(2z)(6π)dz=54π mass units; both density branches and their shadow-disk and half-ball distractors have the stated values.
+- `surf_param.setup_integral`: ok; seed 0 has z=27−3r², 0≤r≤3, density r²(27−3r²) and dS=√(1+36r²)r dr dθ, giving exactly the selected setup; the independent alternate parametrization rejects all four alternatives.
+- `surf_param.symmetry_zero`: ok; seed 0 has the cone z=r, 0≤r≤3, and integrand xy²; reflection x↦−x preserves dS and reverses the integrand, giving zero, while the selected alternatives have strictly positive integrals.
+- `surf_param.cap_centroid`: ok; seed 0 has radius 3 and 2≤z≤3, so area=6π, first moment=6π∫₂³z dz=15π and z̄=5/2; the shadow average 38/15 and solid-cap centroid 75/32 also match their distractor reasons.
+- `surf_param.sphere_quadratic`: ok; seed 0 has radius 4 and integrand 4x²+y²+4z²−4xy; each squared coordinate integrates to (16/3)(64π)=1024π/3 and xy integrates to zero, giving 3072π; the symmetry-transfer level and skill are appropriate.

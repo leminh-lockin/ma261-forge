@@ -1,0 +1,127 @@
+{
+  "int_spherical.convert_to_spherical#0": {
+    "answer": "D",
+    "why": "The region is the first-octant ball of radius 3 (0 <= rho <= 3, 0 <= phi <= pi/2, 0 <= theta <= pi/2), and (x^2+y^2) dV = (rho^2 sin^2 phi)(rho^2 sin phi d rho d phi d theta) = rho^4 sin^3 phi d rho d phi d theta.",
+    "issue": ""
+  },
+  "geom_lines_planes.plane_missing_coord#0": {
+    "answer": "B",
+    "why": "Setting n dot PQ = <2,-3,1> dot <1,4,k+3> = 2 - 12 + k + 3 = 0 gives k = 7.",
+    "issue": ""
+  },
+  "surf_stokes.flat_circle#0": {
+    "answer": "C",
+    "why": "By Stokes' theorem on the disk x^2+y^2 <= 25 at z=2 with upward normal k, (curl F) dot k = 4 - (-1) = 5, so the circulation is 5 * pi * 5^2 = 125*pi.",
+    "issue": ""
+  },
+  "muse_integrals.tetrahedron_z_moment#0": {
+    "answer": "A",
+    "why": "The tetrahedron x+y+z <= 2 in the first octant has volume 4/3 and centroid z-coordinate 2/4 = 1/2, so the integral of z is (1/2)*(4/3) = 2/3.",
+    "issue": ""
+  },
+  "surf_divergence.hollow_shell_concept#0": {
+    "answer": "D",
+    "why": "The outward normal to the shell 2 <= r <= 3 points outward on S_2 and inward on S_1, so the divergence theorem gives Phi_2 + Phi_1 = 0, hence Phi_2 = -Phi_1.",
+    "issue": ""
+  },
+  "int_double.parabolic_strip#0": {
+    "answer": "A",
+    "why": "Integrating y from y = x^2 to 9 and x from 0 to 3 gives (1/2) * integral_0^3 (81 - x^4) dx = (1/2)*(243 - 243/5) = 486/5.",
+    "issue": ""
+  },
+  "muse_optimization.lagrange_product_allocation#0": {
+    "answer": "D",
+    "why": "Substituting x = 6 - y gives g(y) = 6y^2 - y^3 on [0,6], whose derivative 3y(4-y) vanishes at y = 4, yielding the maximum g(4) = 2 * 4^2 = 32.",
+    "issue": ""
+  },
+  "curves_length.retracing#0": {
+    "answer": "B",
+    "why": "The speed is ||r'(t)|| = ||<6 cos t, 8 cos t, 0>|| = 10|cos t|, so the total distance traveled on [0, 2*pi] is 10 * integral_0^{2*pi} |cos t| dt = 10 * 4 = 40.",
+    "issue": ""
+  },
+  "int_spherical.hemisphere_centroid_z#0": {
+    "answer": "A",
+    "why": "In spherical coordinates on 0 <= rho <= 4, 0 <= phi <= pi/2 with delta = 3*rho, z_bar = (integral_0^{pi/2} sin phi cos phi d phi * integral_0^4 rho^4 d rho) / (integral_0^{pi/2} sin phi d phi * integral_0^4 rho^3 d rho) = ((1/2)*(1024/5)) / (1 * 64) = 8/5.",
+    "issue": ""
+  },
+  "curves_length.reverse_reparametrization#0": {
+    "answer": "E",
+    "why": "Differentiating q(u) = <6 cos(4u), -6 sin(4u), 0> gives speed v = ||q'(u)|| = 24, while the unsigned curvature of a circle of radius 6 is kappa = 1/6.",
+    "issue": ""
+  },
+  "vec_green.flux_triangle#0": {
+    "answer": "B",
+    "why": "By Green's flux theorem, div F = 4x - 1, and integrating over the triangle (area 4, centroid x_bar = 2/3) yields (4*(2/3) - 1)*4 = 20/3.",
+    "issue": ""
+  },
+  "vec_green.zero_on_one_curve#0": {
+    "answer": "A",
+    "why": "For F = <-3x^2, 0>, the divergence f_x + g_y = -6x is not identically zero inside the disk, yet its integral over the symmetric disk x^2+y^2 <= 4 (and hence the outward flux) is 0.",
+    "issue": ""
+  },
+  "opt_critical.triangle_product#0": {
+    "answer": "B",
+    "why": "The function f(x,y) = xy vanishes on x=0 and y=0 and on the hypotenuse y = 6 - 3x equals x(6 - 3x), which is maximized at x = 1, y = 3 with value 3.",
+    "issue": ""
+  },
+  "mixed.can_it_be_a_curl#0": {
+    "answer": "B",
+    "why": "The total outward flux out of the half ball of volume 18*pi is 3*pi - 12*pi = -9*pi, so the average divergence is -9*pi/(18*pi) = -1/2 != 0, which prevents G from being the curl of a C^2 field.",
+    "issue": ""
+  },
+  "surf_flux.plane_triangle#0": {
+    "answer": "B",
+    "why": "With downward normal element <-4/3, -2, -1> dA on z = 4 - (4/3)x - 2y over the triangle 2x+3y <= 6 (area 3, centroid (1, 2/3)), F dot n dS = (-4x/3 - 4y + 11) dA integrates to (-4/3 - 8/3 + 11)*3 = 21.",
+    "issue": ""
+  },
+  "mixed.divergence_from_flux_profile#0": {
+    "answer": "C",
+    "why": "Since Phi(r) = 4*pi * integral_0^r g(rho) rho^2 d rho, differentiating gives g(r) = Phi'(r)/(4*pi*r^2) = (40*pi*r^4 + 24*pi*r^2)/(4*pi*r^2) = 10r^2 + 6, so g(2) = 46.",
+    "issue": ""
+  },
+  "int_order.triple_recover_bounds#0": {
+    "answer": "D",
+    "why": "The inequalities 0 <= x <= sqrt(y/2) and 0 <= z <= 32 - 4y rewrite as 2x^2 <= y <= 8 - (1/4)z, 0 <= z <= 8(4 - x^2), and 0 <= x <= 2, giving (p, q, t) = (2, 8, 1/4).",
+    "issue": ""
+  },
+  "muse_partials.contour_spacing_directional#0": {
+    "answer": "A",
+    "why": "From the contour step Delta f = 2 across Delta x = 0.4 and Delta y = 0.5, grad f(2,0) = <5, 4>, so D_u f = <5, 4> dot <-3/5, 4/5> = (-15 + 16)/5 = 1/5.",
+    "issue": ""
+  },
+  "muse_integrals.polar_circle_reconstruct#0": {
+    "answer": "E",
+    "why": "Multiplying 0 <= r <= 4 sin(theta) for theta in [0, pi] by r gives r^2 <= 4r sin(theta), which is the full disk x^2 + (y - 2)^2 <= 4.",
+    "issue": ""
+  },
+  "muse_optimization.boundary_missed_disk#0": {
+    "answer": "A",
+    "why": "On x^2+y^2 <= 16, f(x,y) = (x^2+y^2) + 5y^2 <= 16 + 5(16) = 96, attained at (0, +/-4).",
+    "issue": ""
+  },
+  "muse_geometry.ellipsoid_tangent_plane_distance#0": {
+    "answer": "B",
+    "why": "The tangent plane at P(-2,-4,-1) is (-2x)/9 + (-4y)/36 + (-z)/9 = 1, or 2x + y + z + 9 = 0, whose distance from the origin is 9/sqrt(2^2+1^2+1^2) = 9/sqrt(6) = 3*sqrt(6)/2.",
+    "issue": ""
+  },
+  "curves_length.unit_speed_orthogonality#0": {
+    "answer": "B",
+    "why": "Differentiating the unit-speed condition r'(s) dot r'(s) = 1 with respect to s yields 2 r'(s) dot r''(s) = 0, so r'(s) dot r''(s) = 0 for all s.",
+    "issue": ""
+  },
+  "geom_vectors.dot_sign_from_lengths#0": {
+    "answer": "E",
+    "why": "Expanding ||u+v||^2 = ||u||^2 + 2(u dot v) + ||v||^2 gives 16 = 25 + 2(u dot v) + 4, so u dot v = -13/2 < 0 (consistent with the triangle inequality 3 <= 4 <= 7).",
+    "issue": ""
+  },
+  "muse_transfer.lagrange_sphere_linear_max#0": {
+    "answer": "A",
+    "why": "By Cauchy-Schwarz on x^2+y^2+z^2 = 16, <-1,-3,3> dot <x,y,z> has maximum value ||<-1,-3,3>|| * 4 = 4*sqrt(19).",
+    "issue": ""
+  },
+  "opt_critical.disk_extrema#0": {
+    "answer": "B",
+    "why": "By Cauchy-Schwarz on x^2+y^2 <= 1, 3x + 4y ranges over [-5, 5], so f(x,y) = 3x + 4y - 1 has absolute minimum -6 and absolute maximum 4.",
+    "issue": ""
+  }
+}

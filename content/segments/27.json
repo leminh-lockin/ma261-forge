@@ -1,0 +1,10 @@
+[
+  {"skill": "work-integrals", "start": 224.84, "end": 494.51, "type": "explain", "what": "A line integral in a vector field adds up the component of the field along the path, using F dot T, where T is the unit tangent."},
+  {"skill": "work-integrals", "start": 494.51, "end": 844.3, "type": "explain", "what": "Why F dot T ds equals F dot r'(t) dt and F dot dr, which form is easiest to compute, and how it gives work."},
+  {"skill": "work-integrals", "start": 813.14, "end": 1338.0, "type": "example", "what": "Line integral of F = <xy, y - x> along the segment from (0, 1) to (2, 4), interpreted as work, with answer 25/2."},
+  {"skill": "circulation-flux", "start": 1388.43, "end": 1489.57, "type": "explain", "what": "The line integral of F dot T around a closed loop is called the circulation of F on that loop."},
+  {"skill": "circulation-flux", "start": 1479.73, "end": 2316.32, "type": "example", "what": "Circulation of F = <x, y> around the triangle (0, 0) to (1, 0) to (0, 1) and back, using three parametrized segments; the total is 0."},
+  {"skill": "work-integrals", "start": 2316.32, "end": 2535.22, "type": "explain", "what": "Writing the vector line integral in the equivalent form f dx + g dy."},
+  {"skill": "circulation-flux", "start": 2541.18, "end": 2860.38, "type": "explain", "what": "The flux integral replaces the unit tangent T with the unit normal N, so it measures flow through the curve instead of along it."},
+  {"skill": "circulation-flux", "start": 2865.48, "end": 3046.96, "type": "explain", "what": "Which normal to choose for flux: outward for a closed curve, and to the right of the tangent for a curve that is not closed."}
+]

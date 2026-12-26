@@ -1,0 +1,15 @@
+[
+ {"skill": "planes", "start": 181.93, "end": 746.78, "type": "example", "what": "Find the equation of the plane containing the point (2,1,1) and the line x=1+3t, y=2+t, z=4+t by crossing two vectors in the plane to get the normal."},
+ {"skill": "lines-space", "start": 293.08, "end": 391.38, "type": "example", "what": "Read a point and a direction vector off the parametric equations of the line 1+3t, 2+t, 4+t."},
+ {"skill": "cross-product", "start": 475.4, "end": 578.08, "type": "example", "what": "Compute the cross product of (1,-1,-3) and (3,1,1) with a determinant to get the normal vector (2,-10,4)."},
+ {"skill": "arc-parameter", "start": 772.12, "end": 1070.3, "type": "example", "what": "Find the speed of an object on r(t)=(3t^2-1, 4t^2+5) at the moment it has traveled a distance of 5, using the arc length function s(t)."},
+ {"skill": "motion", "start": 889.13, "end": 947.01, "type": "example", "what": "Compute the speed of r(t)=(3t^2-1, 4t^2+5) as the magnitude of r'(t), giving 10t."},
+ {"skill": "limits-2d", "start": 1120.94, "end": 1274.54, "type": "explain", "what": "Strategy for two-variable limits: check vertical, horizontal and diagonal paths, and why equal path limits do not prove the limit exists."},
+ {"skill": "limits-2d", "start": 1098.54, "end": 1871.56, "type": "example", "what": "Show the limit of (x^4+y^4)/(x^2+y^2) at the origin is 0 by checking simple paths and then rewriting the numerator in a path-independent way."},
+ {"skill": "higher-partials", "start": 1886.81, "end": 2199.09, "type": "example", "what": "Compute the mixed partial f_xy of f=ln(xy^2+x) with the quotient rule and find it equals 0."},
+ {"skill": "gradient", "start": 2283.2, "end": 2427.86, "type": "explain", "what": "The gradient points in the direction of greatest increase, the opposite direction gives the minimum directional derivative, and perpendicular directions give zero."},
+ {"skill": "directional", "start": 2209.36, "end": 2619.25, "type": "example", "what": "Find the unit vector giving the minimum directional derivative of f=x^2+3y^2 at (2,1) by normalizing and reversing the gradient."},
+ {"skill": "chain-rule", "start": 2662.05, "end": 2736.24, "type": "explain", "what": "Use a tree diagram to follow every branch from f through x and y down to t and add the products of derivatives."},
+ {"skill": "chain-rule", "start": 2619.25, "end": 2963.96, "type": "example", "what": "Compute the partial of f=2x^2y+xy^3 with respect to t at (s,t)=(1,2) where x=g(s,t) and y=h(s,t) using the chain rule tree."},
+ {"skill": "curvature", "start": 3065.01, "end": 3129.37, "type": "explain", "what": "The two curvature formulas, |T'|/|v| and |r'' x r'|/|r'|^3, and when to use each."}
+]

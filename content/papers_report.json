@@ -1,0 +1,374 @@
+{
+ "f2025-1": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "f2025-2": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "f2025-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 20,
+  "total": 20,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2025-1": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2025-2": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2025-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 20,
+  "total": 20,
+  "key_match": "version",
+  "differences": []
+ },
+ "f2024-1": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "f2024-2": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "f2024-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 20,
+  "total": 20,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2024-1": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2024-2": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2024-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 20,
+  "total": 20,
+  "key_match": "version",
+  "differences": []
+ },
+ "f2023-1": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "f2023-2": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "f2023-final": {
+  "status": "published",
+  "answered": 18,
+  "agree": 18,
+  "total": 20,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2023-1": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2023-2": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2023-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 19,
+  "total": 20,
+  "key_match": "unstated",
+  "differences": [
+   "s2023-final-19: solver C, key E"
+  ]
+ },
+ "f2022-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 20,
+  "total": 20,
+  "key_match": "unstated",
+  "differences": []
+ },
+ "s2020-1": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "f2019-1": {
+  "status": "published",
+  "answered": 11,
+  "agree": 11,
+  "total": 11,
+  "key_match": "unstated",
+  "differences": []
+ },
+ "f2019-2": {
+  "status": "published",
+  "answered": 11,
+  "agree": 11,
+  "total": 11,
+  "key_match": "unstated",
+  "differences": []
+ },
+ "f2019-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 20,
+  "total": 20,
+  "key_match": "unstated",
+  "differences": []
+ },
+ "s2019-1": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2019-2": {
+  "status": "published",
+  "answered": 10,
+  "agree": 10,
+  "total": 10,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2019-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 20,
+  "total": 20,
+  "key_match": "version",
+  "differences": []
+ },
+ "f2018-1": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "f2018-2": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "f2018-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 20,
+  "total": 20,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2018-1": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "unstated",
+  "differences": []
+ },
+ "s2018-2": {
+  "status": "published",
+  "answered": 11,
+  "agree": 11,
+  "total": 11,
+  "key_match": "unstated",
+  "differences": []
+ },
+ "s2018-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 20,
+  "total": 20,
+  "key_match": "unstated",
+  "differences": []
+ },
+ "f2017-1": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "unstated",
+  "differences": []
+ },
+ "f2017-2": {
+  "status": "published",
+  "answered": 10,
+  "agree": 10,
+  "total": 10,
+  "key_match": "unstated",
+  "differences": []
+ },
+ "f2017-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 20,
+  "total": 20,
+  "key_match": "unstated",
+  "differences": []
+ },
+ "s2017-1": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2017-2": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2017-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 20,
+  "total": 20,
+  "key_match": "version",
+  "differences": []
+ },
+ "f2016-1": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "unstated",
+  "differences": []
+ },
+ "f2016-2": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "unstated",
+  "differences": []
+ },
+ "s2016-1": {
+  "status": "published",
+  "answered": 12,
+  "agree": 12,
+  "total": 12,
+  "key_match": "version",
+  "differences": []
+ },
+ "s2016-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 20,
+  "total": 20,
+  "key_match": "version",
+  "differences": []
+ },
+ "f2014-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 20,
+  "total": 20,
+  "key_match": "version",
+  "differences": []
+ },
+ "guide-1": {
+  "status": "published",
+  "answered": 26,
+  "agree": 26,
+  "total": 26,
+  "key_match": "same document",
+  "differences": []
+ },
+ "guide-2": {
+  "status": "published",
+  "answered": 26,
+  "agree": 26,
+  "total": 26,
+  "key_match": "same document",
+  "differences": []
+ },
+ "f2001-final": {
+  "status": "published",
+  "answered": 20,
+  "agree": 19,
+  "total": 20,
+  "key_match": "unstated",
+  "differences": [
+   "f2001-final-10: solver C, key A"
+  ]
+ }
+}

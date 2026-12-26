@@ -1,0 +1,302 @@
+[
+ {
+  "id": "geom_quadrics.completed_square_center#0",
+  "family": "geom_quadrics.completed_square_center",
+  "question": "Find the center $(x_0,y_0,z_0)$ of the real ellipsoid $4 x^{2} - 24 x + y^{2} + 6 y + 2 z^{2} + 4 z + 37=0$ in the usual Cartesian coordinates.",
+  "choices": {
+   "A": "$\\left( \\frac{3}{2}, \\  - \\frac{3}{2}, \\  - \\frac{1}{2}\\right)$",
+   "B": "$\\left( -3, \\  3, \\  1\\right)$",
+   "C": "$\\left( 6, \\  -6, \\  -2\\right)$",
+   "D": "$\\left( 3, \\  -3, \\  -1\\right)$",
+   "E": "$\\left( 12, \\  -3, \\  -2\\right)$"
+  }
+ },
+ {
+  "id": "int_order.solid_projection_match#0",
+  "family": "int_order.solid_projection_match",
+  "question": "A solid $D$ is the region of integration of $\\int_{0}^{3} \\int_{0}^{2 x^{2}} \\int_{0}^{y} f(x,y,z)\\,dz\\,dy\\,dx$. To rewrite this integral with $dy$ as the innermost differential, you first project $D$ onto the $xz$-plane. Which inequalities describe that projection?",
+  "choices": {
+   "A": "$0\\le x\\le 3,\\ 2 x^{2}\\le z\\le 18$",
+   "B": "$0\\le x\\le 3,\\ 0\\le z\\le 18 - 2 x^{2}$",
+   "C": "$0\\le x\\le 3,\\ 0\\le z\\le 6 x$",
+   "D": "$0\\le x\\le 3,\\ 0\\le z\\le 18$",
+   "E": "$0\\le x\\le 3,\\ 0\\le z\\le 2 x^{2}$"
+  }
+ },
+ {
+  "id": "pd_gradient.level_curve_normal_concept#0",
+  "family": "pd_gradient.level_curve_normal_concept",
+  "question": "Consider the function $f(x,y)=x^{2} + x y - 2 y^{2}$ and its level curve $f(x,y)=0$ passing through $P(1,1)$. Which statement about $\\nabla f(P)$ is true?",
+  "choices": {
+   "A": "$\\nabla f(P)$ is perpendicular to the level curve $f(x,y)=0$ at $P$ and points toward level curves with values less than $0$.",
+   "B": "$\\nabla f(P)$ is a three-dimensional vector perpendicular to the graph $z=x^{2} + x y - 2 y^{2}$ at $(1,1,0)$.",
+   "C": "$\\nabla f(P)=\\langle 0,0\\rangle$ because $f(x,y)$ stays constant along the level curve through $P$.",
+   "D": "$\\nabla f(P)$ is perpendicular to the level curve $f(x,y)=0$ at $P$ and points toward level curves with values greater than $0$.",
+   "E": "$\\nabla f(P)$ is tangent to the level curve $f(x,y)=0$ at $P$ and points in the direction of increasing $x$."
+  }
+ },
+ {
+  "id": "pd_functions.continuity_set#0",
+  "family": "pd_functions.continuity_set",
+  "question": "What is the largest subset of $\\mathbb{R}^2$ on which $f(x,y) = \\ln(- 3 x^{2} + y + 3)$ is continuous?",
+  "choices": {
+   "A": "$\\{(x,y) : y > 3 x^{2} - 3\\}$",
+   "B": "$\\{(x,y) : y < 3 x^{2} - 3\\}$",
+   "C": "$\\{(x,y) : y \\ne 3 x^{2} - 3\\}$",
+   "D": "$\\{(x,y) : y > 3 x^{2} + 3\\}$",
+   "E": "$\\{(x,y) : y \\ge 3 x^{2} - 3\\}$"
+  }
+ },
+ {
+  "id": "int_order.impossible_3d_eval#0",
+  "family": "int_order.impossible_3d_eval",
+  "question": "Evaluate the triple integral $\\int_{0}^{3} \\int_{0}^{3 x} \\int_{x}^{3} \\sqrt{z^{3} + 9}\\,dz\\,dy\\,dx$.",
+  "choices": {
+   "A": "$126$",
+   "B": "$-63$",
+   "C": "$189$",
+   "D": "$72$",
+   "E": "$63$"
+  }
+ },
+ {
+  "id": "vec_curl_div.vector_identities#0",
+  "family": "vec_curl_div.vector_identities",
+  "question": "Let $\\varphi, \\psi$ be smooth scalar functions and $\\mathbf{F}, \\mathbf{G}$ be smooth vector fields on $\\mathbb{R}^3$. Which identity holds for $\\nabla\\times(\\varphi\\mathbf{F})$ for all such functions and fields?",
+  "choices": {
+   "A": "$\\nabla\\times(\\varphi\\mathbf{F})=\\mathbf{F}\\times\\nabla \\varphi+\\varphi(\\nabla\\times \\mathbf{F})$",
+   "B": "$\\nabla\\times(\\varphi\\mathbf{F})=\\varphi(\\nabla\\times \\mathbf{F})$",
+   "C": "$\\nabla\\times(\\varphi\\mathbf{F})=\\nabla \\varphi\\times \\mathbf{F}+\\varphi(\\nabla\\times \\mathbf{F})$",
+   "D": "$\\nabla\\times(\\varphi\\mathbf{F})=\\nabla \\varphi\\times \\mathbf{F}-\\varphi(\\nabla\\times \\mathbf{F})$",
+   "E": "$\\nabla\\times(\\varphi\\mathbf{F})=\\nabla \\varphi\\times(\\nabla\\times \\mathbf{F})$"
+  }
+ },
+ {
+  "id": "vec_conservative.vortex_hole#0",
+  "family": "vec_conservative.vortex_hole",
+  "question": "Consider the vector field $\\mathbf F(x,y) = \\langle \\frac{- 2 y - 2}{\\left(x - 1\\right)^{2} + \\left(y + 1\\right)^{2}}, \\frac{2 x - 2}{\\left(x - 1\\right)^{2} + \\left(y + 1\\right)^{2}}\\rangle$ on its natural domain $D = \\mathbb R^2 \\setminus \\{(1, -1)\\}$, and let $C$ be the circle $\\left(x - 1\\right)^{2} + \\left(y + 1\\right)^{2} = 9$ oriented counterclockwise. A student verifies $f_y = g_x$ on $D$ and claims $\\oint_C \\mathbf F \\cdot d\\mathbf r = 0$. Which statement is correct?",
+  "choices": {
+   "A": "$f_y = g_x$ holds on $D$ and $\\mathbf F$ is not conservative on $D$, and the circulation depends on the radius to give $\\oint_C \\mathbf F \\cdot d\\mathbf r = 12 \\pi$.",
+   "B": "The student is right: because $f_y = g_x$ everywhere on $D$, $\\mathbf F$ is conservative on $D$ and $\\oint_C \\mathbf F \\cdot d\\mathbf r = 0$.",
+   "C": "$f_y = g_x$ holds on $D$ and $\\mathbf F$ is not conservative on $D$, but $\\oint_C \\mathbf F \\cdot d\\mathbf r = - 4 \\pi$.",
+   "D": "The student differentiated incorrectly: $f_y \\ne g_x$ on $D$, which is why $\\oint_C \\mathbf F \\cdot d\\mathbf r \\ne 0$.",
+   "E": "$f_y = g_x$ holds on $D$, but $D$ has a hole at $(1, -1)$, so $\\mathbf F$ is not conservative on $D$ and $\\oint_C \\mathbf F \\cdot d\\mathbf r = 4 \\pi$."
+  }
+ },
+ {
+  "id": "pd_gradient.tangent_plane_implicit_eq#0",
+  "family": "pd_gradient.tangent_plane_implicit_eq",
+  "question": "Find an equation of the tangent plane to the level surface $- 2 x y + x z - 2 y z=-3$ at the point $P(1,1,1)$.",
+  "choices": {
+   "A": "$x + 4 y + z = 3$",
+   "B": "$x + y + z = 3$",
+   "C": "$x + 4 y - z = 4$",
+   "D": "$x + 4 y + z = -6$",
+   "E": "$x + 4 y + z = 6$"
+  }
+ },
+ {
+  "id": "muse_surfaces.theorem_valid_application#0",
+  "family": "muse_surfaces.theorem_valid_application",
+  "question": "The following claims all use the coefficient $3$ and a sphere or hemisphere of radius $3$. Exactly one of the claims is correct. Which one?",
+  "choices": {
+   "A": "$\\mathbf F=\\langle 0, 0, 3\\rangle$, $S$ the upper hemisphere of radius $3$ oriented outward: the flux through $S$ equals the triple integral of $\\nabla\\cdot\\mathbf F$ over the solid hemisphere.",
+   "B": "$\\mathbf F=\\langle 3 x, 0, 0\\rangle$, $S$ the sphere of radius $3$ oriented inward: the flux through $S$ equals the triple integral of $\\nabla\\cdot\\mathbf F$ over the ball.",
+   "C": "$\\mathbf F=\\langle 3 x, 0, 0\\rangle$, $S$ the sphere of radius $3$ oriented outward: the flux through $S$ equals the triple integral of $\\nabla\\cdot\\mathbf F$ over the ball.",
+   "D": "$\\mathbf F=\\langle - 3 y, 3 x, 0\\rangle$, $S$ the sphere of radius $3$ oriented outward: the flux through $S$ equals the circulation of $\\mathbf F$ around the equator, traversed counterclockwise viewed from above.",
+   "E": "$\\mathbf F=3\\langle x,y,z\\rangle/(x^2+y^2+z^2)^{3/2}$, $S$ the sphere of radius $3$ oriented outward: the flux through $S$ equals the triple integral of $\\nabla\\cdot\\mathbf F$ over the ball."
+  }
+ },
+ {
+  "id": "muse_geometry.skew_lines_distance#0",
+  "family": "muse_geometry.skew_lines_distance",
+  "question": "One line is $\\mathbf{r} = \\langle -2, 0, -1\\rangle + t\\langle 1, 1, -1\\rangle$. Another line is given by $\\dfrac{x}{-1} = \\dfrac{y + 1}{1} = \\dfrac{z - 1}{2}$. The lines are skew. Find the shortest distance between them.",
+  "choices": {
+   "A": "$\\frac{\\sqrt{78}}{3}$",
+   "B": "$3$",
+   "C": "$\\frac{11 \\sqrt{2}}{6}$",
+   "D": "$\\frac{11 \\sqrt{14}}{14}$",
+   "E": "$\\frac{\\sqrt{318}}{6}$"
+  }
+ },
+ {
+  "id": "surf_divergence.cone_flux#0",
+  "family": "surf_divergence.cone_flux",
+  "question": "Find the outward flux of $\\mathbf{F}(x,y,z)=\\langle 2 x - y z, - 2 x z - 3 y, - x y - 3 z^{2}\\rangle$ across the closed surface $S$ bounding the solid cone $D$ lying above the cone $z=\\sqrt{x^2+y^2}$ and below the plane $z=3$, oriented outward.",
+  "choices": {
+   "A": "$\\frac{261 \\pi}{2}$",
+   "B": "$- \\frac{279 \\pi}{2}$",
+   "C": "$- \\frac{261 \\pi}{2}$",
+   "D": "$- \\frac{279 \\pi}{4}$",
+   "E": "$- 117 \\pi$"
+  }
+ },
+ {
+  "id": "opt_lagrange.reverse_parameter#0",
+  "family": "opt_lagrange.reverse_parameter",
+  "question": "The function $f(x,y) = kx + 4 y$ attains its constrained maximum on the ellipse $2 x^{2} + y^{2} = 19$ at the point $(3, 1)$. Find the constant $k$.",
+  "choices": {
+   "A": "$\\frac{2}{3}$",
+   "B": "$12$",
+   "C": "$-24$",
+   "D": "$24$",
+   "E": "$- \\frac{2}{3}$"
+  }
+ },
+ {
+  "id": "curves_length.circle_curvature#0",
+  "family": "curves_length.circle_curvature",
+  "question": "Find the curvature of $\\mathbf r(t)=\\langle 3 \\cos{\\left(4 t \\right)}, 3 \\sin{\\left(4 t \\right)}, -1\\rangle$, $t\\in\\mathbb R$, traversed with increasing $t$.",
+  "choices": {
+   "A": "$\\frac{1}{9}$",
+   "B": "$3$",
+   "C": "$\\frac{4}{3}$",
+   "D": "$\\frac{16}{3}$",
+   "E": "$\\frac{1}{3}$"
+  }
+ },
+ {
+  "id": "muse_integrals.reverse_exp_square#0",
+  "family": "muse_integrals.reverse_exp_square",
+  "question": "Compute the exact value of $\\int_{0}^{2} \\int_{x}^{2} 2 e^{2 y^{2}}\\,dy\\,dx$.",
+  "choices": {
+   "A": "$\\frac{e^{8}}{2}$",
+   "B": "$-2 + 2 e^{8}$",
+   "C": "$- \\frac{1}{2} + \\frac{e^{4}}{2}$",
+   "D": "$- \\frac{1}{2} + \\frac{e^{8}}{2}$",
+   "E": "$-1 + e^{8}$"
+  }
+ },
+ {
+  "id": "surf_param.plane_area#0",
+  "family": "surf_param.plane_area",
+  "question": "Find the area of the part of the plane $z=3 x - 3 y + 8$ that lies directly above or below the disk $x^2+y^2\\le 1$ in the $xy$-plane.",
+  "choices": {
+   "A": "$3 \\sqrt{2} \\pi$",
+   "B": "$\\sqrt{19} \\pi$",
+   "C": "$\\pi$",
+   "D": "$7 \\pi$",
+   "E": "$19 \\pi$"
+  }
+ },
+ {
+  "id": "muse_integrals.spherical_shell_reciprocal#0",
+  "family": "muse_integrals.spherical_shell_reciprocal",
+  "question": "Let $E$ be the region $1\\le x^2+y^2+z^2\\le 4$ whose spherical angle from the positive $z$-axis satisfies $0\\le\\phi\\le \\frac{\\pi}{2}$. Evaluate $\\iiint_E \\dfrac{1}{x^2+y^2+z^2}\\,dV$.",
+  "choices": {
+   "A": "$4 \\pi$",
+   "B": "$\\pi^{2}$",
+   "C": "$\\pi$",
+   "D": "$2 \\pi$",
+   "E": "$3 \\pi$"
+  }
+ },
+ {
+  "id": "muse_transfer.stokes_sphere_latitude_circulation#0",
+  "family": "muse_transfer.stokes_sphere_latitude_circulation",
+  "question": "Let $C$ be the circle where the sphere $x^2+y^2+z^2=100$ meets the plane $z=6$, traversed counterclockwise as viewed from above. For $\\mathbf F=\\langle -3y,\\ 3x,\\ -3z\\rangle$, find $\\oint_C\\mathbf F\\cdot d\\mathbf r$.",
+  "choices": {
+   "A": "$- 384 \\pi$",
+   "B": "$192 \\pi$",
+   "C": "$48 \\pi$",
+   "D": "$600 \\pi$",
+   "E": "$384 \\pi$"
+  }
+ },
+ {
+  "id": "muse_partials.chain_reverse_partial#0",
+  "family": "muse_partials.chain_reverse_partial",
+  "question": "Let $z(t)=f(x(t),y(t))$ with $f$, $x$ and $y$ differentiable. At $t=-1$, $x(-1)=2$, $y(-1)=-3$, $x'(-1)=-3$, $y'(-1)=-1$, $f_x(2,-3)=-5$ and $z'(-1)=12$. Find $f_y(2,-3)$.",
+  "choices": {
+   "A": "$-17$",
+   "B": "$3$",
+   "C": "$1$",
+   "D": "$-12$",
+   "E": "$-27$"
+  }
+ },
+ {
+  "id": "surf_param.setup_integral#0",
+  "family": "surf_param.setup_integral",
+  "question": "Let $S$ be the part of the paraboloid $z=27-3(x^2+y^2)$ with $z\\ge 0$. Which iterated integral equals $\\iint_S (x^2+y^2)z\\,dS$?",
+  "choices": {
+   "A": "$\\int_0^{2\\pi}\\int_0^{3}r^2(27-3r^2)\\,\\sqrt{1+36r^2}\\;r\\,dr\\,d\\theta$",
+   "B": "$\\int_0^{2\\pi}\\int_0^{3}r^2(27-3r^2)\\;r\\,dr\\,d\\theta$",
+   "C": "$\\int_0^{2\\pi}\\int_0^{3}r^2(27-3r^2)\\,\\sqrt{1+36r^2}\\,dr\\,d\\theta$",
+   "D": "$\\int_0^{2\\pi}\\int_0^{3}r^2\\cdot 3r^2\\,\\sqrt{1+36r^2}\\;r\\,dr\\,d\\theta$",
+   "E": "$\\int_0^{2\\pi}\\int_0^{3}r^2(27-3r^2)\\,(1+36r^2)\\;r\\,dr\\,d\\theta$"
+  }
+ },
+ {
+  "id": "vec_curl_div.can_be_curl#0",
+  "family": "vec_curl_div.can_be_curl",
+  "question": "Which of the following smooth vector fields on $\\mathbb{R}^3$ CANNOT be written as $\\mathbf{F}=\\nabla\\times\\mathbf{G}$ for any $C^2$ vector field $\\mathbf{G}$ on $\\mathbb{R}^3$?\n\n$\\mathbf{F}_1(x,y,z)=\\langle - 2 x - 2 y, - 2 x - 3 y, - 3 z\\rangle$;\n$\\mathbf{F}_2(x,y,z)=\\langle 4 y, z, - 3 x\\rangle$;\n$\\mathbf{F}_3(x,y,z)=\\langle 2 x \\left(x - 3 y\\right), y \\left(3 y - 2 z\\right), z \\left(- 4 x + z\\right)\\rangle$;\n$\\mathbf{F}_4(x,y,z)=\\langle 2 x, - e^{x}, - 2 z + \\cos{\\left(y \\right)}\\rangle$;\n$\\mathbf{F}_5(x,y,z)=\\langle 2 z + 1, 3 - 2 x, - 2 y\\rangle$.",
+  "choices": {
+   "A": "$\\mathbf{F}_1$",
+   "B": "$\\mathbf{F}_5$",
+   "C": "$\\mathbf{F}_2$",
+   "D": "$\\mathbf{F}_3$",
+   "E": "$\\mathbf{F}_4$"
+  }
+ },
+ {
+  "id": "vec_conservative.path_algebra#0",
+  "family": "vec_conservative.path_algebra",
+  "question": "Suppose $\\mathbf F$ is a conservative vector field on $\\mathbb R^2$ and smooth oriented curves satisfy $\\int_{C_1} \\mathbf F \\cdot d\\mathbf r = 5$ from $B$ to $A$, $\\int_{C_2} \\mathbf F \\cdot d\\mathbf r = 9$ from $C$ to $B$, and $\\int_{C_3} \\mathbf F \\cdot d\\mathbf r = -8$ from $C$ to $D$. Find $\\int_\\Gamma \\mathbf F \\cdot d\\mathbf r$ along any smooth curve $\\Gamma$ from $A$ to $D$.",
+  "choices": {
+   "A": "$-12$",
+   "B": "$6$",
+   "C": "$22$",
+   "D": "$-6$",
+   "E": "$-22$"
+  }
+ },
+ {
+  "id": "vec_line.work_segment_3d#0",
+  "family": "vec_line.work_segment_3d",
+  "question": "Find the work $W = \\int_C \\mathbf F\\cdot d\\mathbf r$ done by the force field $\\mathbf F(x,y,z) = \\langle - 3 y, - 2 x, - x y\\rangle$ on a particle moving along the straight line segment $C$ from $A(0,-1,-1)$ to $B(2,0,1)$.",
+  "choices": {
+   "A": "$- \\frac{5}{3}$",
+   "B": "$- \\frac{1}{6}$",
+   "C": "$-4$",
+   "D": "$\\frac{5}{3}$",
+   "E": "$6$"
+  }
+ },
+ {
+  "id": "muse_line_integrals.circulation_flux_pairing#0",
+  "family": "muse_line_integrals.circulation_flux_pairing",
+  "question": "Let $H=\\langle P,Q\\rangle$ be smooth on a neighborhood of the region $D$, which is a rectangle, and let $C$ be its boundary traversed counterclockwise with outward unit normal $n$. Which pairing is correct?",
+  "choices": {
+   "A": "$\\oint_C H\\cdot dr=\\iint_D (Q_x-P_y)\\,dA$ and $\\oint_C H\\cdot n\\,ds=\\iint_D (-P_x-Q_y)\\,dA$",
+   "B": "$\\oint_C H\\cdot dr=\\iint_D (Q_x+P_y)\\,dA$ and $\\oint_C H\\cdot n\\,ds=\\iint_D (P_x-Q_y)\\,dA$",
+   "C": "$\\oint_C H\\cdot dr=\\iint_D (P_y-Q_x)\\,dA$ and $\\oint_C H\\cdot n\\,ds=\\iint_D (P_x+Q_y)\\,dA$",
+   "D": "$\\oint_C H\\cdot dr=\\iint_D (P_x+Q_y)\\,dA$ and $\\oint_C H\\cdot n\\,ds=\\iint_D (Q_x-P_y)\\,dA$",
+   "E": "$\\oint_C H\\cdot dr=\\iint_D (Q_x-P_y)\\,dA$ and $\\oint_C H\\cdot n\\,ds=\\iint_D (P_x+Q_y)\\,dA$"
+  }
+ },
+ {
+  "id": "muse_transfer.spherical_radial_directional_derivative#0",
+  "family": "muse_transfer.spherical_radial_directional_derivative",
+  "question": "Use spherical coordinates with $\\phi$ measured from the positive $z$-axis. At the point with $\\rho=13$, $\\phi=\\arccos\\left(- \\frac{5}{13}\\right)$ and $\\theta=\\frac{\\pi}{6}$, find the directional derivative of $f(x,y,z)=(x^2+y^2+z^2) + 3z$ in the outward radial direction.",
+  "choices": {
+   "A": "$29$",
+   "B": "$\\frac{323}{13}$",
+   "C": "$\\frac{374}{13}$",
+   "D": "$\\frac{154}{13}$",
+   "E": "$\\frac{353}{13}$"
+  }
+ },
+ {
+  "id": "curves_motion.vector_deriv_find_error#0",
+  "family": "curves_motion.vector_deriv_find_error",
+  "question": "For a differentiable vector function $\\mathbf w(t)$ with $\\mathbf w(t) \\ne \\mathbf 0$, a student computes $\\frac{d}{dt}\\lVert \\mathbf w(t)\\rVert$ as follows: Step 1: Rewrite $\\lVert \\mathbf w(t)\\rVert = (\\mathbf w(t) \\cdot \\mathbf w(t))^{1/2}$. Step 2: Differentiate to get $\\frac{1}{2}(\\mathbf w(t) \\cdot \\mathbf w(t))^{-1/2}(\\mathbf w'(t) \\cdot \\mathbf w'(t))$. Step 3: Simplify to $\\frac{\\lVert \\mathbf w'(t)\\rVert^2}{2\\lVert \\mathbf w(t)\\rVert}$. Which statement about the student's work is correct?",
+  "choices": {
+   "A": "The chain rule is not needed because $\\frac{d}{dt}\\lVert \\mathbf w(t)\\rVert = \\lVert \\mathbf w'(t)\\rVert$ for every smooth curve.",
+   "B": "Every step is valid, so $\\frac{d}{dt}\\lVert \\mathbf w(t)\\rVert = \\frac{\\lVert \\mathbf w'(t)\\rVert^2}{2\\lVert \\mathbf w(t)\\rVert}$ always holds.",
+   "C": "Step 1 is wrong because $\\lVert \\mathbf w(t)\\rVert$ equals $\\mathbf w(t)\\cdot \\mathbf w(t)$ without a square root.",
+   "D": "Step 2 misapplies the product rule to $\\mathbf w(t)\\cdot \\mathbf w(t)$; its derivative is $2\\mathbf w(t)\\cdot \\mathbf w'(t)$, giving $\\frac{\\mathbf w(t)\\cdot \\mathbf w'(t)}{\\lVert \\mathbf w(t)\\rVert}$.",
+   "E": "Step 2 uses the wrong exponent; the outer power rule should keep exponent $+1/2$ instead of $-1/2$."
+  }
+ }
+]

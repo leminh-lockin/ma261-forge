@@ -1,0 +1,127 @@
+{
+  "int_order.fubini_counterexample#0": {
+    "answer": "B",
+    "why": "In polar coordinates |f(r cos t, r sin t)| r = |cos(2t)|/r, so f is unbounded near (0,0) and the double integral of |f| over R diverges, failing Fubini's hypotheses.",
+    "issue": ""
+  },
+  "surf_divergence.box_flux#0": {
+    "answer": "B",
+    "why": "Since div F = -6x - 3, integrating over [0,2] x [0,1] x [0,1] gives [-3x^2 - 3x]_0^2 = -18.",
+    "issue": ""
+  },
+  "muse_partials.chain_table_path#0": {
+    "answer": "B",
+    "why": "By the chain rule, z'(2) = f_x(1,3) x'(2) + f_y(1,3) y'(2) = 2(1) + (-5)(-2) = 12.",
+    "issue": ""
+  },
+  "muse_optimization.parameter_hessian_saddle#0": {
+    "answer": "B",
+    "why": "The Hessian determinant is D = 4 - 4a^2, which is negative (giving a saddle) for |a| > 1, whereas |a| < 1 gives a strict minimum and a = +-1 gives f(x,y) = (x +- y)^2 >= 0 (a minimum).",
+    "issue": ""
+  },
+  "int_spherical.triple_find_error#0": {
+    "answer": "B",
+    "why": "The xy-shadow is bounded by 0 <= x <= 4 and 0 <= y <= 16 - x^2, so using constant y-limits [0, 16] integrates over a rectangle instead of the true parabolic shadow.",
+    "issue": ""
+  },
+  "muse_transfer.spherical_flux_divergence#0": {
+    "answer": "A",
+    "why": "Since div F = -1 + 3 - 1 = 1, the Divergence Theorem gives the outward flux as the volume of the ball of radius 2, namely (4/3)pi(2^3) = 32pi/3.",
+    "issue": ""
+  },
+  "curves_motion.curve_on_surface#0": {
+    "answer": "A",
+    "why": "With x = 4t cos(2t), y = 2t sin(2t), and z = t, we get x^2/16 + y^2/4 = t^2(cos^2(2t) + sin^2(2t)) = t^2 = z^2 for all t.",
+    "issue": ""
+  },
+  "pd_gradient.linear_approx_estimate#0": {
+    "answer": "D",
+    "why": "Using f(3,0) = 3, f_x(3,0) = 1, and f_y(3,0) = 3, the linear approximation gives L(2.98, 0.02) = 3 + 1(-0.02) + 3(0.02) = 3.04 = 76/25.",
+    "issue": ""
+  },
+  "muse_optimization.lagrange_lambda_reciprocal#0": {
+    "answer": "A",
+    "why": "Solving grad f = <2x, 2y> = lambda <1, 1> with x + y = 3 gives x = y = 3/2 and lambda = 2x = 3.",
+    "issue": ""
+  },
+  "opt_critical.open_box#0": {
+    "answer": "C",
+    "why": "By AM-GM (or Lagrange multipliers) on xy + 2xh + 2yh = 108, volume xyh is maximized when xy = 2xh = 2yh = 36, yielding x = 6, y = 6, and h = 3.",
+    "issue": ""
+  },
+  "opt_critical.distance_objective#0": {
+    "answer": "B",
+    "why": "Only g(d) = 4d^2 is strictly increasing on all of [0, infinity) (since g'(d) = 8d > 0 for d > 0), while all other choices decrease on part or all of [0, infinity).",
+    "issue": ""
+  },
+  "pd_gradient.linear_approx_concavity#0": {
+    "answer": "A",
+    "why": "The exact difference is f(x,y) - L(x,y) = -2(x + 1)^2 + y^2, which is negative along y = 0 (L overestimates f) and positive along x = -1 (L underestimates f).",
+    "issue": ""
+  },
+  "mixed.unknown_factor_work#0": {
+    "answer": "D",
+    "why": "Conservativeness requires h(x) = P_y = Q_x = 4x + 4, yielding potential phi(x,y) = (2x^2 + 4x)y and line integral phi(-1,1) - phi(1,-2) = -2 - (-12) = 10.",
+    "issue": ""
+  },
+  "muse_curves.speed_alone_does_not_fix_position#0": {
+    "answer": "A",
+    "why": "Constant speed 6 over time 3 gives arc length 18, so the net displacement from P is at most 18 and the exact endpoint depends on the unspecified path.",
+    "issue": ""
+  },
+  "int_order.triple_split_orders#0": {
+    "answer": "E",
+    "why": "With x in [0,3] outermost, the bounds y in [x/3 - 1, 1 - x/3] and z in [x - 3, 3 - x] are smooth linear expressions, whereas every other listed order requires absolute values or min.",
+    "issue": ""
+  },
+  "surf_divergence.choose_theorem#0": {
+    "answer": "E",
+    "why": "Since F is smooth on the solid ball bounded by the closed outward-oriented sphere S, the Divergence Theorem directly converts the flux integral into a triple integral.",
+    "issue": ""
+  },
+  "opt_critical.parameter_threshold#0": {
+    "answer": "C",
+    "why": "Completing the square yields f(x,y) = ((x + 1) + 4(y - 2))^2 + (k - 16)(y - 2)^2, so (-1,2) is a strict local minimum if and only if k > 16.",
+    "issue": ""
+  },
+  "vec_curl_div.curl_at_point#0": {
+    "answer": "A",
+    "why": "Computing curl F = <-2z + 2e^x, -2 - 2e^x, -2ze^x + e^x> and evaluating at (0, 1, -1) gives (4, -4, 3).",
+    "issue": ""
+  },
+  "opt_critical.missing_boundary#0": {
+    "answer": "D",
+    "why": "On [0,4] x [-2,4], f(x,y) = 5 - (x - 2)^2 - 3(y - 1)^2 attains its absolute minimum of -26 exactly where |x - 2| = 2 and |y - 1| = 3, which are the four corners.",
+    "issue": ""
+  },
+  "surf_flux.paraboloid_polar#0": {
+    "answer": "A",
+    "why": "With downward normal dS = <-2x, -2y, -1> dA on z = 1 - r^2 over r <= 1, F . dS = (-r^2 - 5) r dr dtheta, integrating to 2pi(-1/4 - 5/2) = -11pi/2.",
+    "issue": ""
+  },
+  "vec_green.annulus#0": {
+    "answer": "B",
+    "why": "By Green's Theorem on the positively oriented annulus 1 <= r <= 4, Q_x - P_y = -3(x^2 + y^2) = -3r^2, so the integral is int_0^{2pi} int_1^4 (-3r^3) dr dtheta = -(3pi/2)(256 - 1) = -765pi/2.",
+    "issue": ""
+  },
+  "muse_geometry.sphere_linear_max#0": {
+    "answer": "B",
+    "why": "Completing the square gives (x - 1)^2 + (y + 2)^2 + (z - 1)^2 = 9 (center c = (1,-2,1), radius 3), so the maximum of v . r for v = <-2,-2,1> is v . c + 3||v|| = 3 + 3(3) = 12.",
+    "issue": ""
+  },
+  "surf_param.radius_from_area#0": {
+    "answer": "E",
+    "why": "The surface area is int_0^{2pi} int_0^a r sqrt(1 + r^2) dr dtheta = (2pi/3)((1 + a^2)^(3/2) - 1) = 14pi/3, which solves to (1 + a^2)^(3/2) = 8 and hence a = sqrt(3).",
+    "issue": ""
+  },
+  "geom_vectors.reverse_projection_axis#0": {
+    "answer": "E",
+    "why": "Replacing u with a = -3u negates the unit direction vector (giving comp_a v = -c) while preserving the projection vector (proj_a v = p), and u . v = 11 != 0.",
+    "issue": ""
+  },
+  "muse_curves.helix_height_from_arc_length#0": {
+    "answer": "B",
+    "why": "The speed is ||r'(t)|| = sqrt(5^2 + 12^2) = 13, so travelling arc length 39 from t = 0 takes t = 39/13 = 3 and yields z(3) = 12(3) = 36.",
+    "issue": ""
+  }
+}

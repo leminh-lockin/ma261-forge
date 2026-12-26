@@ -1,0 +1,127 @@
+{
+  "int_order.find_error_3d#0": {
+    "answer": "D",
+    "why": "Rewriting 0 <= x <= 2, 0 <= y <= 3x in dx dy order requires y/3 <= x <= 2 for 0 <= y <= 6, so replacing the lower x-limit with the bounding-box constant 0 integrates over a strictly larger solid.",
+    "issue": ""
+  },
+  "repair.root_of_square#0": {
+    "answer": "C",
+    "why": "Since sqrt(x^2 - 10x + 25) = |x - 5|, at x = 4 the left side is |4 - 5| = 1 while the right side is 4 - 5 = -1.",
+    "issue": ""
+  },
+  "surf_flux.hemisphere_cap_open#0": {
+    "answer": "C",
+    "why": "Using the divergence theorem with div F = 6 + 4z, the triple integral over the solid upper hemisphere of radius 3 is 6(18pi) + 81pi = 189pi and the downward flux through the base disk is -9pi, giving outward flux 198pi and therefore inward flux -198pi.",
+    "issue": ""
+  },
+  "pd_gradient.directional_angle_range#0": {
+    "answer": "A",
+    "why": "Because ||grad f(P)|| = sqrt(6^2 + 8^2) = 10, every directional derivative D_u f(P) = 10 cos(theta) lies in [-10, 10], making D_u f(P) = -11 impossible.",
+    "issue": ""
+  },
+  "pd_gradient.normal_line_intersect#0": {
+    "answer": "E",
+    "why": "For F(x,y,z) = -x^2 + xy - 2y^2 - z, grad F(-2,2,-16) = <6, -10, -1>, so the normal line (-2+6t, 2-10t, -16-t) meets x = 0 at t = 1/3, giving (0, -4/3, -49/3).",
+    "issue": ""
+  },
+  "pd_partials.implicit_function_test#0": {
+    "answer": "D",
+    "why": "Only P = (3, 2, 6) both lies on F = 0 (0 + 0 + 16 - 16 = 0) and satisfies F_z(P) = 2(6 - 2) = 8 != 0.",
+    "issue": ""
+  },
+  "muse_curves.time_from_distance_traveled#0": {
+    "answer": "B",
+    "why": "Solving int_0^T (4t + 5) dt = 2T^2 + 5T = 18 gives (2T + 9)(T - 2) = 0, so the nonnegative time is T = 2.",
+    "issue": ""
+  },
+  "curves_motion.parametric_second_deriv#0": {
+    "answer": "C",
+    "why": "At t = 1 we have x'(1) = -2, x''(1) = 2, y'(1) = -7, and y''(1) = -10, so d^2y/dx^2 = (y''x' - y'x'') / (x')^3 = (20 + 14) / (-8) = -17/4.",
+    "issue": ""
+  },
+  "muse_transfer.gradient_potential_line_integral#0": {
+    "answer": "B",
+    "why": "F = grad phi for phi(x,y,z) = -2x^2y + 3z^3, so the line integral equals phi(-1, 2, -2) - phi(0, -1, 1) = (-4 - 24) - 3 = -31.",
+    "issue": ""
+  },
+  "vec_line.work_find_error#0": {
+    "answer": "A",
+    "why": "The parametrization r(t) = <t, 2t^2> for 0 <= t <= 1 runs from (0,0) to (1,2) instead of from (1,2) to (0,0), reversing the sign of the line integral.",
+    "issue": ""
+  },
+  "opt_critical.closest_plane_distance#0": {
+    "answer": "D",
+    "why": "The point-to-plane distance is |(-2) + 2(-1) + 2(-2) - 4| / sqrt(1^2 + 2^2 + 2^2) = |-12| / 3 = 4.",
+    "issue": ""
+  },
+  "muse_line_integrals.flux_not_circulation#0": {
+    "answer": "E",
+    "why": "By the 2D divergence theorem, div F = -1 + (-1) = -2, so the outward flux across the circle of radius 3 is -2 * pi(3^2) = -18pi.",
+    "issue": ""
+  },
+  "surf_param.same_area#0": {
+    "answer": "B",
+    "why": "For g(x,y) = 7 - f(x,y), g_x^2 + g_y^2 = (-f_x)^2 + (-f_y)^2 = f_x^2 + f_y^2 everywhere, so the surface area integral is identical.",
+    "issue": ""
+  },
+  "opt_lagrange.divide_by_variable_error#0": {
+    "answer": "C",
+    "why": "Dividing 2y = 2*lambda*y by 2y assumes y != 0 and discards the y = 0 constraint points (4,0) and (-4,0), missing the absolute minimum f(-4,0) = -16.",
+    "issue": ""
+  },
+  "int_double.triangle_setup#0": {
+    "answer": "D",
+    "why": "The hypotenuse through (5,0) and (0,2) is y = 2 - 2x/5, so in dy dx order the triangle is 0 <= x <= 5 and 0 <= y <= 2 - 2x/5.",
+    "issue": ""
+  },
+  "geom_quadrics.ruled_level_line#0": {
+    "answer": "C",
+    "why": "Substituting (x,y,z) = (-3, 2t + 1, 2t - 1) gives (-2)^2/4 + (2t)^2/4 - (2t)^2/4 = 1 + t^2 - t^2 = 1 for all real t.",
+    "issue": ""
+  },
+  "opt_critical.rectangle_outside_center#0": {
+    "answer": "B",
+    "why": "On [0,5] x [0,4], (x - 8)^2 ranges from 9 (at x = 5) to 64 (at x = 0) and 2(y - 1)^2 ranges from 0 (at y = 1) to 18 (at y = 4), so f has minimum 9 + 0 + 2 = 11 and maximum 64 + 18 + 2 = 84.",
+    "issue": ""
+  },
+  "repair.trig_solve#0": {
+    "answer": "B",
+    "why": "Solving sin(theta) = sqrt(3)/2 on [0, 2pi) yields the Quadrant I and II angles pi/3 and 2pi/3.",
+    "issue": ""
+  },
+  "vec_conservative.potential_3d#0": {
+    "answer": "E",
+    "why": "Integrating the components of F yields phi(x,y,z) = x^2 + xyz - yz^2 - 4z + C, and phi(0,0,0) = 1 sets C = 1.",
+    "issue": ""
+  },
+  "geom_lines_planes.skew_intersect_parallel#0": {
+    "answer": "C",
+    "why": "Setting r_1(t) = r_2(s) gives a unique solution t = -1, s = 3 at (-2, 0, -1), and the direction vectors <1, -1, -1> and <-1, -3, -1> have dot product 3 != 0, so the lines are not perpendicular.",
+    "issue": ""
+  },
+  "muse_line_integrals.hole_enclosed#0": {
+    "answer": "A",
+    "why": "Parametrizing the clockwise circle of radius 3 as r(t) = <3 cos t, -3 sin t> gives F(r(t)) . r'(t) = (-sin t)(-3 sin t) + (-cos t)(-3 cos t) = 3, whose integral over [0, 2pi] is 6pi.",
+    "issue": ""
+  },
+  "surf_divergence.constant_div_concept#0": {
+    "answer": "D",
+    "why": "Since div F = -3 - 4 - 1 = -8 identically, the divergence theorem gives outward flux equal to iiint_E (-8) dV = -8V for every closed surface bounding volume V.",
+    "issue": ""
+  },
+  "surf_flux.dome_constant_flux#0": {
+    "answer": "A",
+    "why": "Because F = <1, 2, -1> has zero divergence and S meets the xy-plane along the entire boundary of D = [0,3] x [0,4], the upward flux across S equals the upward flux across D, namely (-1)(3 * 4) = -12.",
+    "issue": ""
+  },
+  "pd_functions.continuity_repairable_or_not#0": {
+    "answer": "D",
+    "why": "Approaching (0,0) along y = 0 gives limit -1 while approaching along x = 0 gives limit 4, so the limit does not exist and no value of c makes f continuous.",
+    "issue": ""
+  },
+  "muse_line_integrals.curl_zero_not_conservative#0": {
+    "answer": "C",
+    "why": "Direct differentiation gives P_y = Q_x = (2x^2 - 2y^2)/(x^2 + y^2)^2 on D, yet parametrizing C counterclockwise as <2 cos t, 2 sin t> yields int_0^{2pi} (-2) dt = -4pi != 0, showing F is not conservative on D.",
+    "issue": ""
+  }
+}

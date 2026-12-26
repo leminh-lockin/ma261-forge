@@ -1,0 +1,207 @@
+{
+  "f2001-final-1": {
+    "answer": "B",
+    "skills": ["line-plane-relations", "lines-space"],
+    "steps": [
+      "Substitute $x = 1 + 2t$, $y = -2 + 3t$, and $z = 3 - t$ into the plane equation $5x - 2y - 3z = 0$.",
+      "Simplify: $5(1 + 2t) - 2(-2 + 3t) - 3(3 - t) = (5 + 4 - 9) + (10 - 6 + 3)t = 7t = 0$.",
+      "Solve to get $t = 0$, and evaluate $\\vec{r}(0) = \\langle 1, -2, 3 \\rangle$ to find the intersection point $(1, -2, 3)$."
+    ],
+    "note": ""
+  },
+  "f2001-final-2": {
+    "answer": "A",
+    "skills": ["dot-product", "vector-derivatives"],
+    "steps": [
+      "Match $\\vec{r}(t) = \\langle e^t, e^t, t \\rangle = (1, 1, 0)$ to find $t = 0$.",
+      "Differentiate to get the tangent vector $\\vec{r}'(t) = \\langle e^t, e^t, 1 \\rangle$, so $\\vec{r}'(0) = \\langle 1, 1, 1 \\rangle$.",
+      "Compute the dot product and magnitudes: $\\vec{v} \\cdot \\vec{r}'(0) = 1(1) + (-2)(1) + 2(1) = 1$, $|\\vec{v}| = \\sqrt{1 + 4 + 4} = 3$, and $|\\vec{r}'(0)| = \\sqrt{1 + 1 + 1} = \\sqrt{3}$.",
+      "Find $\\cos\\theta = \\frac{\\vec{v} \\cdot \\vec{r}'(0)}{|\\vec{v}|\\,|\\vec{r}'(0)|} = \\frac{1}{3\\sqrt{3}}$."
+    ],
+    "note": ""
+  },
+  "f2001-final-3": {
+    "answer": "D",
+    "skills": ["spherical", "cylinders-traces"],
+    "steps": [
+      "Use the identity $1 - \\cos^2\\phi = \\sin^2\\phi$ to rewrite the equation as $\\rho^2\\sin^2\\phi = 16$.",
+      "Convert to Cartesian coordinates using $x^2 + y^2 = \\rho^2\\sin^2\\phi$, which gives $x^2 + y^2 = 16$.",
+      "Since $z$ is unrestricted, $x^2 + y^2 = 16$ is a circular cylinder of radius $4$ along the $z$-axis."
+    ],
+    "note": ""
+  },
+  "f2001-final-4": {
+    "answer": "E",
+    "skills": ["arc-length", "vector-derivatives"],
+    "steps": [
+      "Differentiate $\\vec{r}(t) = (1 - 2t^2)\\vec{i} + 4t\\vec{j} + (3 + 2t^2)\\vec{k}$ to get $\\vec{r}'(t) = \\langle -4t, 4, 4t \\rangle$.",
+      "Compute the speed $|\\vec{r}'(t)| = \\sqrt{(-4t)^2 + 4^2 + (4t)^2} = \\sqrt{32t^2 + 16} = 4\\sqrt{2t^2 + 1}$.",
+      "Set up the arc length integral over $0 \\le t \\le 2$: $L = \\int_0^2 4\\sqrt{2t^2 + 1}\\,dt$."
+    ],
+    "note": ""
+  },
+  "f2001-final-5": {
+    "answer": "B",
+    "skills": ["projectiles", "motion"],
+    "steps": [
+      "Integrate $\\vec{a}(t) = -10\\vec{k}$ and use $\\vec{v}(0) = \\vec{i} + \\vec{j}$ to obtain $\\vec{v}(t) = \\vec{i} + \\vec{j} - 10t\\vec{k}$.",
+      "Integrate $\\vec{v}(t)$ and use $\\vec{r}(0) = \\vec{i} + 2\\vec{j}$ to obtain $\\vec{r}(t) = (t + 1)\\vec{i} + (t + 2)\\vec{j} - 5t^2\\vec{k}$.",
+      "Evaluate at $t = 1$: $\\vec{r}(1) = 2\\vec{i} + 3\\vec{j} - 5\\vec{k}$."
+    ],
+    "note": ""
+  },
+  "f2001-final-6": {
+    "answer": "D",
+    "skills": ["lagrange", "absolute-extrema"],
+    "steps": [
+      "Set $\\nabla f = \\lambda \\nabla g$ for $f(x, y) = 3x^2 + 2y^2 - 4y$ and $g(x, y) = x^2 + y^2 = 16$, giving $6x = 2\\lambda x$ and $4y - 4 = 2\\lambda y$.",
+      "If $x = 0$, then $y = \\pm 4$, yielding $f(0, 4) = 16$ and $f(0, -4) = 48$.",
+      "If $x \\ne 0$, then $\\lambda = 3$, so $4y - 4 = 6y$ gives $y = -2$ and $x^2 = 16 - 4 = 12$.",
+      "Evaluate $f(\\pm\\sqrt{12}, -2) = 3(12) + 2(4) - 4(-2) = 52$, so the maximum value is $52$."
+    ],
+    "note": ""
+  },
+  "f2001-final-7": {
+    "answer": "C",
+    "skills": ["critical-points", "second-derivative-test"],
+    "steps": [
+      "Set the first partial derivatives of $f(x, y) = x^2 + y^2 + 8x^{-2}y^{-2}$ to zero: $f_x = 2x - 16x^{-3}y^{-2} = 0$ and $f_y = 2y - 16x^{-2}y^{-3} = 0$.",
+      "Rewrite these as $x^4y^2 = 8$ and $x^2y^4 = 8$, which implies $x^2 = y^2$ and therefore $x^6 = 8$, giving $x^2 = y^2 = 2$.",
+      "By AM-GM, $x^2 + y^2 + \\frac{8}{x^2y^2} \\ge 3\\left(x^2 \\cdot y^2 \\cdot \\frac{8}{x^2y^2}\\right)^{1/3} = 6$, attained at $x^2 = y^2 = 2$.",
+      "Thus the smallest value is $2 + 2 + \\frac{8}{4} = 6$."
+    ],
+    "note": ""
+  },
+  "f2001-final-8": {
+    "answer": "A",
+    "skills": ["directional", "gradient"],
+    "steps": [
+      "Compute the partial derivatives of $f(x, y) = \\frac{8y}{x}$: $f_x = -\\frac{8y}{x^2}$ and $f_y = \\frac{8}{x}$.",
+      "Evaluate the gradient at $(2, 1)$: $\\nabla f(2, 1) = \\langle -2, 4 \\rangle$.",
+      "The directional derivative along $\\langle a, 3 \\rangle$ is zero when $\\nabla f(2, 1) \\cdot \\langle a, 3 \\rangle = 0$.",
+      "Solve $-2a + 4(3) = 0$ to obtain $a = 6$."
+    ],
+    "note": ""
+  },
+  "f2001-final-9": {
+    "answer": "D",
+    "skills": ["chain-rule"],
+    "steps": [
+      "Verify that $(t, u, v) = (2, 1, 1)$ gives $x = 2^2(1)(1) = 4$ and $y = 1 + 2(1)^2 = 3$.",
+      "Compute $\\frac{\\partial x}{\\partial t} = 2tuv = 4$ and $\\frac{\\partial y}{\\partial t} = v^2 = 1$ at $(2, 1, 1)$.",
+      "Apply the chain rule: $\\frac{\\partial z}{\\partial t} = \\frac{\\partial z}{\\partial x}\\frac{\\partial x}{\\partial t} + \\frac{\\partial z}{\\partial y}\\frac{\\partial y}{\\partial t} = (4)(4) + (-1)(1) = 15$."
+    ],
+    "note": ""
+  },
+  "f2001-final-10": {
+    "answer": "C",
+    "skills": ["double-general", "double-rect"],
+    "steps": [
+      "For $x = u^2 + v$ and $y = 2v$, the map is one-to-one on $[0, 1] \\times [0, 1]$ since $v = \\frac{y}{2}$ and $u = \\sqrt{x - \\frac{y}{2}}$.",
+      "Compute the Jacobian determinant: $J = \\frac{\\partial x}{\\partial u}\\frac{\\partial y}{\\partial v} - \\frac{\\partial x}{\\partial v}\\frac{\\partial y}{\\partial u} = (2u)(2) - (1)(0) = 4u$.",
+      "Integrate $|J|$ over the unit square: $\\text{Area} = \\int_0^1 \\int_0^1 4u\\,du\\,dv = \\int_0^1 [2u^2]_0^1\\,dv = 2$."
+    ],
+    "note": ""
+  },
+  "f2001-final-11": {
+    "answer": "E",
+    "skills": ["order-reversal", "double-general"],
+    "steps": [
+      "Identify the region of integration from the original limits: $0 \\le x \\le 1$ and $x^2 \\le y \\le 1$.",
+      "For a fixed $y \\in [0, 1]$, the horizontal slice runs from the $y$-axis $x = 0$ to the parabola $x = \\sqrt{y}$.",
+      "Thus the reversed limits are $a = 0$ and $b = \\sqrt{y}$."
+    ],
+    "note": ""
+  },
+  "f2001-final-12": {
+    "answer": "B",
+    "skills": ["polar-integrals", "pre-integration"],
+    "steps": [
+      "The region $0 \\le x \\le 1$, $0 \\le y \\le \\sqrt{1 - x^2}$ is the first-quadrant quarter disk $0 \\le r \\le 1$, $0 \\le \\theta \\le \\frac{\\pi}{2}$.",
+      "Convert to polar coordinates: $\\int_0^{\\pi/2} \\int_0^1 \\sin\\left(\\frac{\\pi}{2}r^2\\right) r\\,dr\\,d\\theta$.",
+      "Substitute $u = \\frac{\\pi}{2}r^2$, $r\\,dr = \\frac{1}{\\pi}\\,du$ to get $\\frac{\\pi}{2} \\cdot \\frac{1}{\\pi} \\int_0^{\\pi/2} \\sin u\\,du = \\frac{1}{2}[-\\cos u]_0^{\\pi/2} = \\frac{1}{2}$."
+    ],
+    "note": ""
+  },
+  "f2001-final-13": {
+    "answer": "E",
+    "skills": ["spherical", "triple-integrals"],
+    "steps": [
+      "In spherical coordinates, the sphere $x^2 + y^2 + z^2 = 4$ is $\\rho = 2$, and the cone $z = \\frac{1}{\\sqrt{3}}\\sqrt{x^2 + y^2}$ gives $\\tan\\phi = \\sqrt{3}$, so $\\phi = \\frac{\\pi}{3}$.",
+      "Set up the volume integral over $0 \\le \\theta \\le 2\\pi$, $0 \\le \\phi \\le \\frac{\\pi}{3}$, and $0 \\le \\rho \\le 2$: $V = \\int_0^{2\\pi} \\int_0^{\\pi/3} \\int_0^2 \\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$.",
+      "Evaluate the product of integrals: $V = (2\\pi)[-\\cos\\phi]_0^{\\pi/3}\\left[\\frac{\\rho^3}{3}\\right]_0^2 = 2\\pi\\left(1 - \\frac{1}{2}\\right)\\frac{8}{3} = \\frac{8\\pi}{3}$."
+    ],
+    "note": ""
+  },
+  "f2001-final-14": {
+    "answer": "A",
+    "skills": ["cylindrical", "triple-integrals"],
+    "steps": [
+      "Express the bounding surfaces in cylindrical coordinates: lower paraboloid $z = r^2$ and upper hemisphere $z = \\sqrt{2 - r^2}$.",
+      "Find their intersection by solving $r^2 + (r^2)^2 = 2$, or $(r^2 + 2)(r^2 - 1) = 0$, which gives $r = 1$.",
+      "Combine the bounds $0 \\le \\theta \\le 2\\pi$, $0 \\le r \\le 1$, $r^2 \\le z \\le \\sqrt{2 - r^2}$ with $dV = r\\,dz\\,dr\\,d\\theta$ to get $\\int_0^{2\\pi} \\int_0^1 \\int_{r^2}^{\\sqrt{2 - r^2}} r\\,dz\\,dr\\,d\\theta$."
+    ],
+    "note": ""
+  },
+  "f2001-final-15": {
+    "answer": "B",
+    "skills": ["greens-circulation", "polar-integrals"],
+    "steps": [
+      "Apply Green's theorem with $P = -x^2y$ and $Q = y^2x$ over the disk $D$: $x^2 + y^2 \\le 2$.",
+      "Compute $\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} = y^2 - (-x^2) = x^2 + y^2$.",
+      "Evaluate in polar coordinates: $\\iint_D (x^2 + y^2)\\,dA = \\int_0^{2\\pi} \\int_0^{\\sqrt{2}} r^2 \\cdot r\\,dr\\,d\\theta = 2\\pi\\left[\\frac{r^4}{4}\\right]_0^{\\sqrt{2}} = 2\\pi$."
+    ],
+    "note": ""
+  },
+  "f2001-final-16": {
+    "answer": "C",
+    "skills": ["potentials", "ftli"],
+    "steps": [
+      "Integrate $f_x = 2x + y^2 - 3x^2y$ with respect to $x$ to get $f(x, y) = x^2 + xy^2 - x^3y + g(y)$.",
+      "Differentiate with respect to $y$ and match $f_y = 2xy - x^3 + g'(y) = 2xy - x^3 + 3y^2$, so $g'(y) = 3y^2$ and $g(y) = y^3 + C$.",
+      "Use $f(0, 0) = 1$ to find $C = 1$, giving $f(x, y) = x^2 + xy^2 - x^3y + y^3 + 1$.",
+      "Evaluate $f(1, 1) = 1 + 1 - 1 + 1 + 1 = 3$."
+    ],
+    "note": ""
+  },
+  "f2001-final-17": {
+    "answer": "D",
+    "skills": ["surface-flux", "polar-integrals"],
+    "steps": [
+      "For $z = g(x, y) = 1 - x^2 - y^2$ over the unit disk $D: x^2 + y^2 \\le 1$, the upward normal element is $\\vec{n}\\,dS = \\langle -g_x, -g_y, 1 \\rangle\\,dA = \\langle 2x, 2y, 1 \\rangle\\,dA$.",
+      "Compute $\\vec{F} \\cdot \\vec{n}\\,dS = \\left(2x^2 + 2y^2 + (1 - x^2 - y^2)\\right)\\,dA = (1 + x^2 + y^2)\\,dA$.",
+      "Integrate in polar coordinates: $\\int_0^{2\\pi} \\int_0^1 (1 + r^2)r\\,dr\\,d\\theta = 2\\pi\\left[\\frac{r^2}{2} + \\frac{r^4}{4}\\right]_0^1 = \\frac{3\\pi}{2}$."
+    ],
+    "note": ""
+  },
+  "f2001-final-18": {
+    "answer": "D",
+    "skills": ["work-integrals"],
+    "steps": [
+      "Substitute $x = t$, $y = t^2$, $z = t^4$ (with $dx = dt$, $dy = 2t\\,dt$, $dz = 4t^3\\,dt$) into the integrand.",
+      "Observe that $x^2 - y = t^2 - t^2 = 0$ and $y^2 - z = t^4 - t^4 = 0$, leaving only $(z^2 - x)\\,dz = (t^8 - t)(4t^3)\\,dt = (4t^{11} - 4t^4)\\,dt$.",
+      "Integrate over $0 \\le t \\le 1$: $\\int_0^1 (4t^{11} - 4t^4)\\,dt = \\left[\\frac{t^{12}}{3} - \\frac{4t^5}{5}\\right]_0^1 = \\frac{1}{3} - \\frac{4}{5} = -\\frac{7}{15}$."
+    ],
+    "note": ""
+  },
+  "f2001-final-19": {
+    "answer": "B",
+    "skills": ["surface-scalar", "polar-integrals"],
+    "steps": [
+      "For the cone $z = g(x, y) = 2\\sqrt{x^2 + y^2}$ with $0 \\le z \\le 2$, the projection onto the $xy$-plane is the unit disk $x^2 + y^2 \\le 1$.",
+      "Compute $dS = \\sqrt{1 + g_x^2 + g_y^2}\\,dA = \\sqrt{1 + \\frac{4x^2 + 4y^2}{x^2 + y^2}}\\,dA = \\sqrt{5}\\,dA$.",
+      "Evaluate in polar coordinates with $z = 2r$: $\\iint_S z\\,dS = \\int_0^{2\\pi} \\int_0^1 (2r)\\sqrt{5}\\,r\\,dr\\,d\\theta = 2\\pi \\cdot 2\\sqrt{5}\\left[\\frac{r^3}{3}\\right]_0^1 = \\frac{4\\sqrt{5}}{3}\\pi$."
+    ],
+    "note": ""
+  },
+  "f2001-final-20": {
+    "answer": "E",
+    "skills": ["divergence-theorem", "divergence"],
+    "steps": [
+      "Compute the divergence of $\\vec{F} = \\langle x + yz, y + zx, z + xy \\rangle$: $\\nabla \\cdot \\vec{F} = 1 + 1 + 1 = 3$.",
+      "Apply the Divergence Theorem on the unit ball $B$ enclosed by $S$: $\\iint_S \\vec{F} \\cdot \\vec{n}\\,dS = \\iiint_B 3\\,dV$.",
+      "Since the unit ball has volume $\\frac{4}{3}\\pi$, the flux is $3 \\cdot \\frac{4}{3}\\pi = 4\\pi$."
+    ],
+    "note": ""
+  }
+}

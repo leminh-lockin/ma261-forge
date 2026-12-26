@@ -1,0 +1,14 @@
+- `int_double.rectangle_product`: ok
+- `int_double.odd_symmetry`: solution rendered `1y^2` when `k=1`; formatted the integrand with `tex(k * y**2)`.
+- `int_double.missing_cross_term`: trivialized into pure algebra with unused rectangle bounds `a, b`, misleading title ("false separation"), and inflated level 3 under `double-rect`; reworked into finding the missing double-integral contribution over `R`, added `pre-algebra` as a secondary skill, lowered level to 2, updated the title, and checked via independent 2D quadrature of `f` minus `g`.
+- `int_double.rectangle_average`: solution skipped computing the double integral and only stated the result; added the explicit iterated integral step.
+- `int_double.patch_average`: awkward wording ("their area averages of an integrable function") and `multi-topic` kind with a single skill; clarified the stem wording, made step 1 of the solution explicit, and changed kind to `compute`.
+- `int_double.affine_centroid`: ok
+- `int_double.triangle_moment`: ok
+- `int_double.parabolic_strip`: stem rendered `1y` when `k=1`; formatted the integrand with `tex(k * y)`.
+- `int_double.reverse_parabola`: missing `order-reversal` as main skill, inflated level 4 for a single-curve reversal, and rendered `1x^2` when `k=1`; set skills to `["order-reversal", "double-general"]`, lowered level to 3, and formatted `k * x**2` with `tex(...)`.
+- `int_double.triangle_setup`: ok
+- `int_double.plane_tetrahedron`: hint referred ambiguously to "the coordinate plane" in 3D and solution omitted the double-integral setup for `volume-between`/`double-general`; specified the `$xy$-plane` in the hint and added the iterated integral setup to the solution.
+- `int_double.paraboloid_lens`: solution requires polar coordinates (`dA = r dr d\theta`) but `polar-integrals` was missing from `skills`; changed `skills` to `["volume-between", "polar-integrals"]`.
+- `int_double.crossing_surfaces`: `check` factored `b` out of both sides (never checking the `y`-integration) and integrated surrogate `Abs`/`Max` expressions instead of the displayed options; changed `check` to integrate in 2D over `R` and evaluate each displayed option's exact integral.
+- `int_double.scaled_volume`: stem used coordinates `(X,Y)` without naming them on `D'` and omitted the symbol `$V_{\mathrm{new}}$` used in all options; defined `(X,Y)` on `D'` and `$V_{\mathrm{new}}$` in the stem.

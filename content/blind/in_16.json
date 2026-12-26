@@ -1,0 +1,302 @@
+[
+ {
+  "id": "int_order.fubini_counterexample#0",
+  "family": "int_order.fubini_counterexample",
+  "question": "Let $R=[0,3]\\times[0,3]$ and define $f(x,y)=\\frac{x^{2} - y^{2}}{\\left(x^{2} + y^{2}\\right)^{2}}$ for $(x,y)\\ne(0,0)$, with $f(0,0)=0$. Both iterated integrals $\\int_0^{3}\\int_0^{3} f(x,y)\\,dy\\,dx$ and $\\int_0^{3}\\int_0^{3} f(x,y)\\,dx\\,dy$ converge, yet they give opposite nonzero values ($\\frac{\\pi}{4}$ and $- \\frac{\\pi}{4}$). Why does this not contradict Fubini's Theorem?",
+  "choices": {
+   "A": "For every $x\\in(0,3]$, the inner integral $\\int_0^{3} f(x,y)\\,dy$ diverges.",
+   "B": "$f$ is unbounded near $(0,0)$ and $\\iint_R |f(x,y)|\\,dA$ diverges, so $f$ fails the continuity and absolute-integrability hypotheses of Fubini's Theorem.",
+   "C": "The region $R$ is not a rectangle, so Fubini's Theorem does not apply.",
+   "D": "Both iterated integrals actually equal $0$, so the two orders do agree.",
+   "E": "$f(y,x)=f(x,y)$ on $R$, which forces the two iterated integrals to have opposite signs."
+  }
+ },
+ {
+  "id": "surf_divergence.box_flux#0",
+  "family": "surf_divergence.box_flux",
+  "question": "Use the Divergence Theorem to find the outward flux of $\\mathbf{F}(x,y,z)=\\langle - 3 x^{2} + \\sin{\\left(y z \\right)}, - 2 y + \\cos{\\left(x z \\right)}, x y - z\\rangle$ across the closed boundary $S$ of the box $D=[0,2]\\times[0,1]\\times[0,1]$, oriented outward.",
+  "choices": {
+   "A": "$18$",
+   "B": "$-18$",
+   "C": "$-30$",
+   "D": "$-12$",
+   "E": "$-6$"
+  }
+ },
+ {
+  "id": "muse_partials.chain_table_path#0",
+  "family": "muse_partials.chain_table_path",
+  "question": "A differentiable function $f(x,y)$ and differentiable functions $x(t)$, $y(t)$ satisfy the following data at $t=2$.\n\n| quantity | value |\n|---|---|\n| $x(2),\\ y(2)$ | $1,\\ 3$ |\n| $x'(2),\\ y'(2)$ | $1,\\ -2$ |\n| $f(1,3)$ | $8$ |\n| $f_x(1,3),\\ f_y(1,3)$ | $2,\\ -5$ |\n\nFor $z(t)=f(x(t),y(t))$, find $z'(2)$.",
+  "choices": {
+   "A": "$-3$",
+   "B": "$12$",
+   "C": "$2$",
+   "D": "$-9$",
+   "E": "$10$"
+  }
+ },
+ {
+  "id": "muse_optimization.parameter_hessian_saddle#0",
+  "family": "muse_optimization.parameter_hessian_saddle",
+  "question": "For a real parameter $a$, let $f(x,y)=2 a x y + x^{2} + y^{2}$ on the whole plane. The origin is a critical point for every $a$. It is a saddle point exactly when:",
+  "choices": {
+   "A": "$-1<a<1$",
+   "B": "$a>1$ or $a<-1$",
+   "C": "$a\\ne 1$ and $a\\ne -1$",
+   "D": "$a>1$",
+   "E": "$a\\ge 1$ or $a\\le -1$"
+  }
+ },
+ {
+  "id": "int_spherical.triple_find_error#0",
+  "family": "int_spherical.triple_find_error",
+  "question": "A student writes $\\int_{0}^{4}\\!\\int_{0}^{16}\\!\\int_{0}^{3 x} f(x,y,z)\\,dz\\,dy\\,dx$ to represent $\\iiint_E f(x,y,z)\\,dV$, where $E$ is the first-octant solid bounded by the parabolic cylinder $y = 16 - x^2$, the planes $z = 3 x$, $z = 0$, $x = 0$, and $y = 0$. Which statement correctly diagnoses the student's setup?",
+  "choices": {
+   "A": "The setup is completely valid and equals $\\iiint_E f(x,y,z)\\,dV$ for every continuous function $f$.",
+   "B": "The outer and middle limits integrate over a rectangle instead of the true $xy$-shadow of the solid.",
+   "C": "The outer $x$-limits depend on another variable, whereas outer limits of an iterated integral must be constants.",
+   "D": "The inner $z$-limits are reversed, placing the upper bounding surface on the bottom and $0$ on top.",
+   "E": "The middle $y$-limits still contain the innermost variable $z$, which has already been integrated out."
+  }
+ },
+ {
+  "id": "muse_transfer.spherical_flux_divergence#0",
+  "family": "muse_transfer.spherical_flux_divergence",
+  "question": "Let $\\mathbf F=\\langle -x - y,\\ 3y + x,\\ -z\\rangle$. Find the outward flux of $\\mathbf F$ through the sphere $x^2+y^2+z^2=4$.",
+  "choices": {
+   "A": "$\\frac{32 \\pi}{3}$",
+   "B": "$\\frac{64 \\pi}{3}$",
+   "C": "$32 \\pi$",
+   "D": "$16 \\pi$",
+   "E": "$- \\frac{32 \\pi}{3}$"
+  }
+ },
+ {
+  "id": "curves_motion.curve_on_surface#0",
+  "family": "curves_motion.curve_on_surface",
+  "question": "The space curve $\\mathbf r(t) = \\langle 4 t \\cos{\\left(2 t \\right)}, 2 t \\sin{\\left(2 t \\right)}, t\\rangle$ ($t \\in \\mathbb{R}$) lies completely on which quadric surface?",
+  "choices": {
+   "A": "$\\frac{x^2}{16} + \\frac{y^2}{4} = z^2$",
+   "B": "$\\frac{x^2}{16} + \\frac{y^2}{4} - z^2 = 1$",
+   "C": "$16 x^2 + 4 y^2 = z^2$",
+   "D": "$\\frac{x^2}{16} + \\frac{y^2}{4} = z$",
+   "E": "$\\frac{x^2}{16} - \\frac{y^2}{4} = z^2$"
+  }
+ },
+ {
+  "id": "pd_gradient.linear_approx_estimate#0",
+  "family": "pd_gradient.linear_approx_estimate",
+  "question": "Use the linear approximation of $f(x,y)=x e^{y}$ at $(3,0)$ to estimate $f(2.98,0.02)$.",
+  "choices": {
+   "A": "$\\frac{151}{25}$",
+   "B": "$\\frac{74}{25}$",
+   "C": "$\\frac{73}{25}$",
+   "D": "$\\frac{76}{25}$",
+   "E": "$\\frac{1}{25}$"
+  }
+ },
+ {
+  "id": "muse_optimization.lagrange_lambda_reciprocal#0",
+  "family": "muse_optimization.lagrange_lambda_reciprocal",
+  "question": "Minimise $f(x,y)=(x^2+y^2)$ subject to $g(x,y)=x+y=3$, using the convention $\\nabla f=\\lambda\\nabla g$. A student instead solves $\\nabla g=\\lambda\\nabla f$ and reports $\\lambda=\\frac{1}{3}$. What is the correct value of $\\lambda$ at the minimiser?",
+  "choices": {
+   "A": "$3$",
+   "B": "$\\frac{9}{2}$",
+   "C": "$\\frac{3}{2}$",
+   "D": "$-3$",
+   "E": "$\\frac{1}{3}$"
+  }
+ },
+ {
+  "id": "opt_critical.open_box#0",
+  "family": "opt_critical.open_box",
+  "question": "An open-top rectangular box has positive base lengths $x,y$ and height $h$, all in meters. Its base and four sides use exactly $108\\ \\mathrm{m}^2$ of material, with no overlap or waste: $xy+2xh+2yh=108$. Which ordered triple $(x,y,h)$ maximizes its volume?",
+  "choices": {
+   "A": "$\\left( 3 \\sqrt{2}, \\  3 \\sqrt{2}, \\  3 \\sqrt{2}\\right)$",
+   "B": "$\\left( 6, \\  6, \\  \\frac{3}{2}\\right)$",
+   "C": "$\\left( 6, \\  6, \\  3\\right)$",
+   "D": "$\\left( 6, \\  6, \\  6\\right)$",
+   "E": "$\\left( 2 \\sqrt{3}, \\  2 \\sqrt{3}, \\  4 \\sqrt{3}\\right)$"
+  }
+ },
+ {
+  "id": "opt_critical.distance_objective#0",
+  "family": "opt_critical.distance_objective",
+  "question": "A robot moves in $\\mathbb R^2$ toward the target $(4,4)$. Let $d\\ge0$ be its Euclidean distance to that target. Which objective is strictly increasing on the entire interval $[0,\\infty)$, so minimizing it always preserves exactly the closest points?",
+  "choices": {
+   "A": "$g(d)=4 \\left(d^{2} - 16\\right)^{2}$",
+   "B": "$g(d)=4 d^{2}$",
+   "C": "$g(d)=- 4 d^{2}$",
+   "D": "$g(d)=\\frac{4}{d^{2} + 1}$",
+   "E": "$g(d)=4 \\left(d - 4\\right)^{2}$"
+  }
+ },
+ {
+  "id": "pd_gradient.linear_approx_concavity#0",
+  "family": "pd_gradient.linear_approx_concavity",
+  "question": "Let $L(x,y)$ be the linear approximation of $f(x,y)=- 2 x^{2} + x + y^{2} - 2 y$ at $(-1,0)$. For points $(x,y)\\neq(-1,0)$, how does $L(x,y)$ compare with $f(x,y)$?",
+  "choices": {
+   "A": "$L(x,y)$ underestimates $f(x,y)$ in some directions from $(-1,0)$ and overestimates it in others.",
+   "B": "$L(x,y)>f(x,y)$ for all $(x,y)\\neq(-1,0)$ (always an overestimate).",
+   "C": "$L(x,y)<f(x,y)$ whenever $x>-1,y>0$ and $L(x,y)>f(x,y)$ whenever $x<-1,y<0$.",
+   "D": "$L(x,y)<f(x,y)$ for all $(x,y)\\neq(-1,0)$ (always an underestimate).",
+   "E": "$L(x,y)=f(x,y)$ for all $(x,y)$ because $f$ is a polynomial."
+  }
+ },
+ {
+  "id": "mixed.unknown_factor_work#0",
+  "family": "mixed.unknown_factor_work",
+  "question": "For some continuously differentiable function $h$ on $\\mathbb R$, the field $\\mathbf F=\\langle y\\,h(x),\\;2 x^{2} + 4 x\\rangle$ is conservative on the whole plane. Find $\\int_C\\mathbf F\\cdot d\\mathbf r$, where $C$ is a smooth curve from $(1,-2)$ to $(-1,1)$.",
+  "choices": {
+   "A": "$16$",
+   "B": "$-6$",
+   "C": "$20$",
+   "D": "$10$",
+   "E": "$-14$"
+  }
+ },
+ {
+  "id": "muse_curves.speed_alone_does_not_fix_position#0",
+  "family": "muse_curves.speed_alone_does_not_fix_position",
+  "question": "A particle starts at $P(2,-1)$ and moves with constant speed $6$, but nothing is given about its direction or path. After a time of $3$, which statement must be true?",
+  "choices": {
+   "A": "Its distance from $P$ is at most $18$, and its exact position is not determined by the given information.",
+   "B": "Its acceleration must be zero.",
+   "C": "It must still be at $P$.",
+   "D": "It is exactly a distance $18$ from $P$.",
+   "E": "Its curvature must be zero."
+  }
+ },
+ {
+  "id": "int_order.triple_split_orders#0",
+  "family": "int_order.triple_split_orders",
+  "question": "Let $D$ be the rectangular pyramid with base $[-1,1]\\times[-3,3]$ in the plane $x=0$ and apex at $x=3$ (so $0\\le x\\le 3$, $|y|\\le 1 - \\frac{x}{3}$, and $|z|\\le 3 - x$). Suppose we write $\\iiint_D f(x,y,z)\\,dV$ using only smooth algebraic expressions for the limits (no $\\min$, $\\max$, or absolute values). Which integration order can be written as a single triple integral without splitting $D$?",
+  "choices": {
+   "A": "$dz\\,dx\\,dy$",
+   "B": "$dy\\,dx\\,dz$",
+   "C": "$dx\\,dz\\,dy$",
+   "D": "$dx\\,dy\\,dz$",
+   "E": "$dz\\,dy\\,dx$"
+  }
+ },
+ {
+  "id": "surf_divergence.choose_theorem#0",
+  "family": "surf_divergence.choose_theorem",
+  "question": "Consider the flux integral $\\iint_S \\mathbf{F}\\cdot\\mathbf{n}\\,dS$, where $\\mathbf{F}(x,y,z)=\\langle 2 x + \\sin{\\left(y z \\right)}, y + \\cos{\\left(x z \\right)}, x^{2} y + z\\rangle$ and $S$ is the closed sphere $x^2+y^2+z^2=4$, oriented outward. Which theorem applies directly to convert this into a triple integral?",
+  "choices": {
+   "A": "Fundamental Theorem for Line Integrals",
+   "B": "Direct evaluation (all four integral theorems fail to apply directly as stated)",
+   "C": "Stokes' Theorem",
+   "D": "Green's Theorem",
+   "E": "Divergence Theorem"
+  }
+ },
+ {
+  "id": "opt_critical.parameter_threshold#0",
+  "family": "opt_critical.parameter_threshold",
+  "question": "Let $k\\in\\mathbb R$ and $f(x,y)=k \\left(y - 2\\right)^{2} + \\left(x + 1\\right)^{2} + \\left(8 x + 8\\right) \\left(y - 2\\right)$ on $\\mathbb R^2$. The point $(-1,2)$ is a strict local minimum exactly when $k>K$. Find $K$.",
+  "choices": {
+   "A": "$-16$",
+   "B": "$4$",
+   "C": "$16$",
+   "D": "$32$",
+   "E": "$0$"
+  }
+ },
+ {
+  "id": "vec_curl_div.curl_at_point#0",
+  "family": "vec_curl_div.curl_at_point",
+  "question": "Compute $(\\nabla\\times\\mathbf{F})(P)$ for $\\mathbf{F}(x,y,z)=\\langle - y e^{x} - 2 z, - 3 y - 2 z e^{x}, - 2 y z + 2 e^{x}\\rangle$ at the point $P(0, 1, -1)$.",
+  "choices": {
+   "A": "$\\left( 4, \\  -4, \\  3\\right)$",
+   "B": "$\\left( -1, \\  -3, \\  -2\\right)$",
+   "C": "$\\left( 4, \\  4, \\  3\\right)$",
+   "D": "$\\left( -4, \\  4, \\  -3\\right)$",
+   "E": "$\\left( 0, \\  0, \\  1\\right)$"
+  }
+ },
+ {
+  "id": "opt_critical.missing_boundary#0",
+  "family": "opt_critical.missing_boundary",
+  "question": "On the closed rectangle $0\\le x\\le 4$, $-2\\le y\\le 4$, let $f(x,y)=- \\left(x - 2\\right)^{2} - 3 \\left(y - 1\\right)^{2} + 5$. A student finds the only interior critical point $(2,1)$ and claims it gives both absolute extrema. Which statement correctly identifies the absolute minimum?",
+  "choices": {
+   "A": "The absolute minimum occurs exactly at every boundary point.",
+   "B": "The absolute minimum is not attained anywhere in the region.",
+   "C": "The absolute minimum occurs exactly at the four edge midpoints.",
+   "D": "The absolute minimum occurs exactly at the four corners.",
+   "E": "The absolute minimum occurs exactly at the center."
+  }
+ },
+ {
+  "id": "surf_flux.paraboloid_polar#0",
+  "family": "surf_flux.paraboloid_polar",
+  "question": "Compute the flux $\\iint_S \\mathbf F \\cdot \\mathbf n\\,dS$ of $\\mathbf F = \\langle 2 x, 2 y, 3 z + 2\\rangle$ across the paraboloid $S$: $z = - x^{2} - y^{2} + 1$ above the plane $z = 0$, oriented downward.",
+  "choices": {
+   "A": "$- \\frac{11 \\pi}{2}$",
+   "B": "$- \\frac{3 \\pi}{2}$",
+   "C": "$- \\frac{32 \\pi}{3}$",
+   "D": "$\\frac{11 \\pi}{2}$",
+   "E": "$- \\frac{7 \\pi}{2}$"
+  }
+ },
+ {
+  "id": "vec_green.annulus#0",
+  "family": "vec_green.annulus",
+  "question": "Let $R$ be the region $1\\le x^2+y^2\\le 16$. Let $C$ be its whole boundary: the outer circle counterclockwise and the inner circle clockwise. For $\\mathbf F=\\langle 2 x + y^{3}, - x^{3} + 2 y\\rangle$, find $\\oint_C\\mathbf F\\cdot d\\mathbf r$ (the sum over both circles).",
+  "choices": {
+   "A": "$- 384 \\pi$",
+   "B": "$- \\frac{765 \\pi}{2}$",
+   "C": "$- 720 \\pi$",
+   "D": "$- 126 \\pi$",
+   "E": "$- \\frac{771 \\pi}{2}$"
+  }
+ },
+ {
+  "id": "muse_geometry.sphere_linear_max#0",
+  "family": "muse_geometry.sphere_linear_max",
+  "question": "Points $(x,y,z)$ satisfy $x^{2} - 2 x + y^{2} + 4 y + z^{2} - 2 z = 3$. What is the maximum possible value of $- 2 x - 2 y + z$?",
+  "choices": {
+   "A": "$9$",
+   "B": "$12$",
+   "C": "$3$",
+   "D": "$6$",
+   "E": "$-6$"
+  }
+ },
+ {
+  "id": "surf_param.radius_from_area#0",
+  "family": "surf_param.radius_from_area",
+  "question": "The part of the paraboloid $z=\\frac{1}{2}(x^2+y^2)$ inside the cylinder $x^2+y^2=a^2$, with $a>0$, has area $\\frac{14 \\pi}{3}$. Find $a$.",
+  "choices": {
+   "A": "$\\frac{\\sqrt{42}}{3}$",
+   "B": "$\\sqrt{5}$",
+   "C": "$3$",
+   "D": "$2$",
+   "E": "$\\sqrt{3}$"
+  }
+ },
+ {
+  "id": "geom_vectors.reverse_projection_axis#0",
+  "family": "geom_vectors.reverse_projection_axis",
+  "question": "In $\\mathbb R^3$, let $\\mathbf u=\\langle -2, 1, -1\\rangle$, $\\mathbf v=\\langle -3, 3, -2\\rangle$, $\\mathbf p=\\operatorname{proj}_{\\mathbf u}\\mathbf v$, and $c=\\operatorname{comp}_{\\mathbf u}\\mathbf v$, where $\\operatorname{comp}$ is the signed scalar component. For the new target $\\mathbf a=-3\\mathbf u$, which pair of equations is correct?",
+  "choices": {
+   "A": "$\\operatorname{proj}_{\\mathbf a}\\mathbf v=-\\mathbf p,\\quad\\operatorname{comp}_{\\mathbf a}\\mathbf v=-c$",
+   "B": "$\\operatorname{proj}_{\\mathbf a}\\mathbf v=\\mathbf p,\\quad\\operatorname{comp}_{\\mathbf a}\\mathbf v=c$",
+   "C": "$\\operatorname{proj}_{\\mathbf a}\\mathbf v=\\frac{1}{3}\\mathbf p,\\quad\\operatorname{comp}_{\\mathbf a}\\mathbf v=- \\frac{1}{3}c$",
+   "D": "$\\operatorname{proj}_{\\mathbf a}\\mathbf v=-3\\mathbf p,\\quad\\operatorname{comp}_{\\mathbf a}\\mathbf v=-3c$",
+   "E": "$\\operatorname{proj}_{\\mathbf a}\\mathbf v=\\mathbf p,\\quad\\operatorname{comp}_{\\mathbf a}\\mathbf v=-c$"
+  }
+ },
+ {
+  "id": "muse_curves.helix_height_from_arc_length#0",
+  "family": "muse_curves.helix_height_from_arc_length",
+  "question": "A particle moves along the helix $\\mathbf{r}(t)=\\langle 5\\cos t, 5\\sin t, 12t\\rangle$ in the direction of increasing $t$, starting at $t=0$. After it has travelled an arc length of $39$ along the helix, what is its $z$-coordinate?",
+  "choices": {
+   "A": "$3$",
+   "B": "$36$",
+   "C": "$15$",
+   "D": "$\\frac{468}{5}$",
+   "E": "$39$"
+  }
+ }
+]

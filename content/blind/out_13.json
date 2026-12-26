@@ -1,0 +1,127 @@
+{
+  "geom_quadrics.completed_square_center#0": {
+    "answer": "D",
+    "why": "Completing the square gives 4(x - 3)^2 + (y + 3)^2 + 2(z + 1)^2 = 10, so the ellipsoid's center is (3, -3, -1).",
+    "issue": ""
+  },
+  "int_order.solid_projection_match#0": {
+    "answer": "E",
+    "why": "From 0 <= x <= 3, 0 <= y <= 2x^2, and 0 <= z <= y, a valid y exists iff 0 <= z <= 2x^2, giving the xz-projection 0 <= x <= 3, 0 <= z <= 2x^2.",
+    "issue": ""
+  },
+  "pd_gradient.level_curve_normal_concept#0": {
+    "answer": "D",
+    "why": "The gradient grad f(1,1) = <3, -3> is a nonzero 2D vector perpendicular to the level curve f(x,y) = 0 at P and points in the direction of increasing f, toward level curves with values greater than 0.",
+    "issue": ""
+  },
+  "pd_functions.continuity_set#0": {
+    "answer": "A",
+    "why": "The logarithm ln(-3x^2 + y + 3) is defined and continuous precisely where its argument is strictly positive, i.e., -3x^2 + y + 3 > 0 or y > 3x^2 - 3.",
+    "issue": ""
+  },
+  "int_order.impossible_3d_eval#0": {
+    "answer": "E",
+    "why": "Integrating y first gives int_0^3 3x (int_x^3 sqrt(z^3+9) dz) dx, and reversing the x and z limits yields int_0^3 (3/2) z^2 sqrt(z^3+9) dz = [(z^3+9)^(3/2)/3]_0^3 = (216 - 27)/3 = 63.",
+    "issue": ""
+  },
+  "vec_curl_div.vector_identities#0": {
+    "answer": "C",
+    "why": "Applying the product rule componentwise to curl(phi F) gives (phi_y F_3 - phi_z F_2) + phi(partial_y F_3 - partial_z F_2) in the first component, hence curl(phi F) = (grad phi) x F + phi (curl F).",
+    "issue": ""
+  },
+  "vec_conservative.vortex_hole#0": {
+    "answer": "E",
+    "why": "Both f_y and g_x equal (-2(x-1)^2 + 2(y+1)^2)/((x-1)^2+(y+1)^2)^2 on D, but D has a hole at (1,-1) and parametrizing C by (1+3cos t, -1+3sin t) gives circulation int_0^(2pi) 2 dt = 4pi != 0, so F is not conservative on D.",
+    "issue": ""
+  },
+  "pd_gradient.tangent_plane_implicit_eq#0": {
+    "answer": "E",
+    "why": "For F(x,y,z) = -2xy + xz - 2yz, grad F(1,1,1) = <-1, -4, -1>, so the tangent plane is -(x-1) - 4(y-1) - (z-1) = 0, i.e., x + 4y + z = 6.",
+    "issue": ""
+  },
+  "muse_surfaces.theorem_valid_application#0": {
+    "answer": "C",
+    "why": "F = <3x, 0, 0> is smooth on the ball and S is its closed boundary sphere oriented outward, so the Divergence Theorem applies directly, whereas A has an open surface, B has inward orientation, D confuses flux with circulation, and E has a singularity at the origin.",
+    "issue": ""
+  },
+  "muse_geometry.skew_lines_distance#0": {
+    "answer": "D",
+    "why": "With points P1(-2,0,-1), P2(0,-1,1) and directions v1 = <1,1,-1>, v2 = <-1,1,2>, we get n = v1 x v2 = <3,-1,2> and distance |(P2 - P1) . n| / ||n|| = |6 + 1 + 4| / sqrt(14) = 11*sqrt(14)/14.",
+    "issue": ""
+  },
+  "surf_divergence.cone_flux#0": {
+    "answer": "C",
+    "why": "By the Divergence Theorem, div F = 2 - 3 - 6z = -1 - 6z, and integrating over slices of radius z gives pi * int_0^3 (-1 - 6z) z^2 dz = pi * [-z^3/3 - 3z^4/2]_0^3 = pi(-9 - 243/2) = -261pi/2.",
+    "issue": ""
+  },
+  "opt_lagrange.reverse_parameter#0": {
+    "answer": "D",
+    "why": "Lagrange multipliers grad f = lambda grad g at (3,1) give <k, 4> = lambda <12, 2>, so lambda = 2 and k = 24, where f(3,1) = 76 is indeed the constrained maximum.",
+    "issue": ""
+  },
+  "curves_length.circle_curvature#0": {
+    "answer": "E",
+    "why": "The curve traces a circle of radius R = 3 in the plane z = -1, so its curvature is kappa = ||r' x r''|| / ||r'||^3 = 576 / 12^3 = 1/3.",
+    "issue": ""
+  },
+  "muse_integrals.reverse_exp_square#0": {
+    "answer": "D",
+    "why": "Reversing the order of integration on 0 <= x <= y <= 2 gives int_0^2 int_0^y 2 e^(2y^2) dx dy = int_0^2 2y e^(2y^2) dy = [(1/2) e^(2y^2)]_0^2 = -1/2 + e^8/2.",
+    "issue": ""
+  },
+  "surf_param.plane_area#0": {
+    "answer": "B",
+    "why": "For z = 3x - 3y + 8, the area factor is sqrt(1 + 3^2 + (-3)^2) = sqrt(19), so over the unit disk of area pi the surface area is sqrt(19)*pi.",
+    "issue": ""
+  },
+  "muse_integrals.spherical_shell_reciprocal#0": {
+    "answer": "D",
+    "why": "In spherical coordinates 1 <= rho <= 2, 0 <= phi <= pi/2, 0 <= theta <= 2pi, the integral is int_0^(2pi) dtheta * int_0^(pi/2) sin(phi) dphi * int_1^2 (1/rho^2) rho^2 drho = 2pi * 1 * 1 = 2pi.",
+    "issue": ""
+  },
+  "muse_transfer.stokes_sphere_latitude_circulation#0": {
+    "answer": "E",
+    "why": "The intersection at z = 6 is a circle of radius sqrt(100 - 36) = 8, and curl F = <0, 0, 6>, so by Stokes' Theorem the circulation is 6 * pi * 8^2 = 384pi.",
+    "issue": ""
+  },
+  "muse_partials.chain_reverse_partial#0": {
+    "answer": "B",
+    "why": "By the chain rule, z'(-1) = f_x(2,-3) x'(-1) + f_y(2,-3) y'(-1) gives 12 = (-5)(-3) + f_y(2,-3)(-1), so f_y(2,-3) = 15 - 12 = 3.",
+    "issue": ""
+  },
+  "surf_param.setup_integral#0": {
+    "answer": "A",
+    "why": "On z = 27 - 3r^2 >= 0 we have 0 <= r <= 3 and dS = sqrt(1 + (-6x)^2 + (-6y)^2) dA = sqrt(1 + 36r^2) r dr dtheta, giving int_0^(2pi) int_0^3 r^2(27 - 3r^2) sqrt(1 + 36r^2) r dr dtheta.",
+    "issue": ""
+  },
+  "vec_curl_div.can_be_curl#0": {
+    "answer": "A",
+    "why": "Any curl of a C^2 field must have zero divergence, and div F_1 = -2 - 3 - 3 = -8 != 0 whereas F_2 through F_5 all have divergence 0.",
+    "issue": ""
+  },
+  "vec_conservative.path_algebra#0": {
+    "answer": "E",
+    "why": "Using a potential phi, phi(D) - phi(A) = -(phi(A) - phi(B)) - (phi(B) - phi(C)) + (phi(D) - phi(C)) = -5 - 9 + (-8) = -22.",
+    "issue": ""
+  },
+  "vec_line.work_segment_3d#0": {
+    "answer": "D",
+    "why": "Parametrizing C by r(t) = <2t, t - 1, 2t - 1> for 0 <= t <= 1 gives int_0^1 (6 - 6t - 4t^2) dt = 6 - 3 - 4/3 = 5/3.",
+    "issue": ""
+  },
+  "muse_line_integrals.circulation_flux_pairing#0": {
+    "answer": "E",
+    "why": "Green's Theorem gives counterclockwise circulation int_C H . dr = iint_D (Q_x - P_y) dA and outward flux int_C H . n ds = iint_D (P_x + Q_y) dA.",
+    "issue": ""
+  },
+  "muse_transfer.spherical_radial_directional_derivative#0": {
+    "answer": "B",
+    "why": "Writing f = rho^2 + 3 rho cos(phi), the outward radial directional derivative is df/drho = 2 rho + 3 cos(phi) = 2(13) + 3(-5/13) = 323/13.",
+    "issue": ""
+  },
+  "curves_motion.vector_deriv_find_error#0": {
+    "answer": "D",
+    "why": "Step 2 differentiates w(t) . w(t) incorrectly as w'(t) . w'(t) instead of 2 w(t) . w'(t) via the dot-product rule, which correctly yields (w(t) . w'(t)) / ||w(t)||.",
+    "issue": ""
+  }
+}

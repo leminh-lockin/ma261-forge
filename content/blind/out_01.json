@@ -1,0 +1,127 @@
+{
+  "surf_param.cylinder_slanted#0": {
+    "answer": "E",
+    "why": "On r = 5 we have z = 10 cos(theta) + 11 >= 1 > 0 everywhere, so the curved surface area is int_0^(2pi) 5(10 cos(theta) + 11) dtheta = 110pi.",
+    "issue": ""
+  },
+  "muse_surfaces.vortex_circulation_singularity#0": {
+    "answer": "D",
+    "why": "Parametrizing C as r(t) = <3 cos t, 3 sin t, 0> for 0 <= t <= 2pi gives F(r(t)) . r'(t) = (3/9)(9 sin^2 t + 9 cos^2 t) = 3, whose integral over [0, 2pi] is 6pi.",
+    "issue": ""
+  },
+  "pd_partials.axes_are_not_enough#0": {
+    "answer": "A",
+    "why": "Along the axes f(x,0) = -3x and f(0,y) = -y so f_x(0,0) = -3 and f_y(0,0) = -1 exist, while along y = x we get f(x,x) = 1 - 4x -> 1 != 0 = f(0,0), so f is discontinuous at the origin.",
+    "issue": ""
+  },
+  "int_order.recover_reversed_params#0": {
+    "answer": "B",
+    "why": "The region 4x <= y <= min(5x, 15) ends where 4x = 15 so b = 15/4, and reversing the inequalities gives y/5 <= x <= y/4 for 0 <= y <= 15, so (b, p, q) = (15/4, 1/5, 1/4).",
+    "issue": ""
+  },
+  "geom_quadrics.circular_trace#0": {
+    "answer": "B",
+    "why": "Setting z = 10 gives x^2 + y^2 = 676 - 9(10 - 2)^2 = 676 - 576 = 100, so the circular trace has radius sqrt(100) = 10.",
+    "issue": ""
+  },
+  "muse_surfaces.swap_cap_divergence_free#0": {
+    "answer": "B",
+    "why": "Since div F = 0, the Divergence Theorem lets us replace S by the upward-oriented bottom disk z = 0, x^2 + y^2 <= 9, giving flux int_D (-x + 3y - 2) dA = -2(9pi) = -18pi.",
+    "issue": ""
+  },
+  "opt_critical.critical_locus#0": {
+    "answer": "D",
+    "why": "Setting f_x = 2(x - 2)(y - 3)^2 = 0 and f_y = 2(x - 2)^2(y - 3) = 0 simultaneously holds if and only if x = 2 or y = 3, i.e., (x - 2)(y - 3) = 0.",
+    "issue": ""
+  },
+  "muse_optimization.sum_local_minima_values#0": {
+    "answer": "B",
+    "why": "Completing the square gives f(x,y) = (x^2 - 1)^2 + (y^2 - 3)^2 - 12, which has 4 local minima at (+-1, +-sqrt(3)), each with value -12, for a total sum of 4(-12) = -48.",
+    "issue": ""
+  },
+  "geom_vectors.sphere_radius#0": {
+    "answer": "B",
+    "why": "Completing the square gives (x - 2)^2 + (y - 2)^2 + (z + 2)^2 = 4 + 4 + 4 + 4 = 16, so the radius is sqrt(16) = 4.",
+    "issue": ""
+  },
+  "geom_vectors.sheared_area#0": {
+    "answer": "E",
+    "why": "Using a x b = (u - 3v) x (3u - v) = 8(u x v), the area is 8 ||u x v|| = 8(2) = 16.",
+    "issue": ""
+  },
+  "repair.ready_substitution#0": {
+    "answer": "B",
+    "why": "With u = x^2 and du = 2x dx, int x/(x^4 + 1) dx becomes (1/2) int 1/(1 + u^2) du.",
+    "issue": ""
+  },
+  "vec_conservative.ftli_path_equiv#0": {
+    "answer": "A",
+    "why": "By path independence for conservative fields, C must share the exact start A(1,2) and end B(-3,-2), which only choice A satisfies with r(0) = (1,2) and r(1) = (-3,-2).",
+    "issue": ""
+  },
+  "mixed.reversal_unknown_function#0": {
+    "answer": "C",
+    "why": "Reversing the order of integration gives int_0^3 (3 - y)g(y) dy + int_0^3 2x dx = 3(8) - 4 + 9 = 29.",
+    "issue": ""
+  },
+  "opt_critical.count_grid#0": {
+    "answer": "D",
+    "why": "f_x = (x - 1)((x - 1)^2 - 1) = 0 has 3 solutions and f_y = (y - 2)((y - 2)^2 - 1) = 0 has 3 solutions, yielding 3 * 3 = 9 critical points.",
+    "issue": ""
+  },
+  "pd_partials.coordinate_slice#0": {
+    "answer": "D",
+    "why": "Holding y = -2 fixed and varying x = -2 + t gives g(t) = f(t - 2, -2) with g'(0) = f_x(-2, -2) = -10, whereas the other choices yield -8, -20, 10, and -18.",
+    "issue": ""
+  },
+  "vec_conservative.radial_work_3d#0": {
+    "answer": "D",
+    "why": "F = grad(5 / (2(x^2 + y^2 + z^2))), so the work from A(-4,2,4) (r^2 = 36) to B(0,0,3) (r^2 = 9) is 5/18 - 5/72 = 15/72 = 5/24.",
+    "issue": ""
+  },
+  "geom_quadrics.cylinder_direction#0": {
+    "answer": "E",
+    "why": "The equation 2(x - 2)^2 + 3(y + 1)^2 = 4 is independent of z, so its rulings are vertical lines parallel to <0, 0, 1>.",
+    "issue": ""
+  },
+  "muse_optimization.rectangle_edge_minimum#0": {
+    "answer": "E",
+    "why": "On [0, 3] x [0, 6], (x - 6)^2 is minimized at x = 3 (value 9) and (y - 5)^2 is minimized at y = 5 (value 0), giving absolute minimum 9.",
+    "issue": ""
+  },
+  "geom_lines_planes.closest_point_on_plane#0": {
+    "answer": "B",
+    "why": "Substituting (-7 + 3t, 13 - 6t, 5 - 2t) into 3x - 6y - 2z = -11 gives -109 + 49t = -11, so t = 2 and the closest point is (-1, 1, 1).",
+    "issue": ""
+  },
+  "vec_curl_div.source_sink#0": {
+    "answer": "C",
+    "why": "The divergence is div F = 4x - 2y - 2z, which is positive only at (1, -2, -1) where div F = 4 + 4 + 2 = 10 > 0.",
+    "issue": ""
+  },
+  "int_double.crossing_surfaces#0": {
+    "answer": "E",
+    "why": "The volume is int_0^3 int_0^15 |x - 5| dx dy = 3 int_0^5 (5 - x) dx + 3 int_5^15 (x - 5) dx.",
+    "issue": ""
+  },
+  "muse_line_integrals.hole_not_enclosed#0": {
+    "answer": "C",
+    "why": "Since Q_x - P_y = 0 on R^2 \\ {(0,0)} and the disk bounded by C (center (5,0), radius 2) does not contain the origin, Green's Theorem gives circulation 0.",
+    "issue": ""
+  },
+  "geom_vectors.unit_displacement#0": {
+    "answer": "D",
+    "why": "The displacement Q - P = <-3, -2, 6> has norm sqrt(9 + 4 + 36) = 7, giving unit vector (-3/7, -2/7, 6/7).",
+    "issue": ""
+  },
+  "int_double.plane_tetrahedron#0": {
+    "answer": "A",
+    "why": "The tetrahedron has axis intercepts 6, 5, and 3, so its volume is (1/6)(6)(5)(3) = 15.",
+    "issue": ""
+  },
+  "mixed.cylinder_in_spherical#0": {
+    "answer": "B",
+    "why": "The top z = 5 gives rho <= 5 sec(phi) and the side r = 5 sqrt(3) gives rho <= 5 sqrt(3) csc(phi), meeting at tan(phi) = 5 sqrt(3) / 5 = sqrt(3), i.e., phi = pi/3.",
+    "issue": ""
+  }
+}

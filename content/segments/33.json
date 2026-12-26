@@ -1,0 +1,8 @@
+[
+ {"skill": "surface-flux", "start": 345.03, "end": 622.39, "type": "explain", "what": "A surface has two normal directions, r_u x r_v and r_v x r_u, and by convention the upward or outward one is positive unless stated otherwise."},
+ {"skill": "surface-flux", "start": 659.06, "end": 1016.04, "type": "explain", "what": "What a flux integral means: it accumulates the component of the vector field that passes perpendicularly through the surface."},
+ {"skill": "surface-flux", "start": 1007.06, "end": 1369.79, "type": "explain", "what": "Derives the working formula, the double integral of F dot (r_u x r_v) dA, and states the version for a surface z = g(x, y)."},
+ {"skill": "surface-flux", "start": 1401.5, "end": 1961.1, "type": "example", "what": "Flux of the field (x, y, z) upward through the plane 3x + 2y + z = 6 in the first octant, including the check of the normal's direction."},
+ {"skill": "surface-flux", "start": 2040.39, "end": 2686.52, "type": "example", "what": "Flux of (-y, x, 1) through the parabolic cylinder y = z^2 with the normal toward positive y, where the first cross product points the wrong way and is reversed."},
+ {"skill": "surface-flux", "start": 2730.36, "end": 3145.98, "type": "example", "what": "Sets up the outward flux of -(x, y, z)/(x^2 + y^2 + z^2)^(3/2) through a sphere of radius a in spherical parameters and states the result -4 pi without the integration steps."}
+]

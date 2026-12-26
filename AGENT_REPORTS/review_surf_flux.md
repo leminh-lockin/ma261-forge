@@ -1,0 +1,15 @@
+- `surf_flux.up_down_normal`: Fixed distractor 4's reason ("drops the sign change on the $y$-partial derivative" did not match the downward case) to state that it uses the wrong sign on the $y$-component of the normal vector.
+- `surf_flux.const_field_plane`: Fixed distractor 2's reason, which always referred to the upward normal even when $S$ is oriented downward, so it now matches the requested orientation.
+- `surf_flux.plane_triangle`: Fixed distractor 2's reason, which always referred to the upward normal even when $S$ is oriented downward, so it now matches the requested orientation.
+- `surf_flux.paraboloid_polar`: ok
+- `surf_flux.radial_sphere`: Restricted the stem's `$x^2 + y^2 + z^2 > 0$` domain note to `$p > 0$` since the `$p = 0$` linear radial field is defined everywhere.
+- `surf_flux.zero_by_symmetry`: Fixed sphere tangency solution printing `$\pm\frac{0}{R} = 0$` (from premature SymPy simplification), refined the sphere cross-term symmetry justification (each term is odd in a coordinate rather than the sum being odd under antipodal negation), changed hemisphere "odd in $x$ and $y$" to "odd in $(x, y)$", and replaced the vague hemisphere radial distractor reason with the exact integral dependence on `$a + b + c$`.
+- `surf_flux.cylinder_lateral`: ok
+- `surf_flux.cone_flux`: Rewrote the awkward stem wording ("oriented ... away from the $z$-axis) away from the vertex") to "(with no top cap), oriented ... everywhere except the vertex" and removed the robotic "Multiply by $1$" phrasing in the upward solution step.
+- `surf_flux.find_error_setup`: ok
+- `surf_flux.reverse_param`: Fixed paraboloid distractor 2's reason for downward orientation, and fixed distractor 3's reason to specify treating `$z = 0$` instead of substituting the concrete paraboloid equation rather than referencing the undefined symbol `$R$`.
+- `surf_flux.equivalent_setup`: Fixed distractor 2's reason ("uses positive signs ... instead of negative signs" was backwards when oriented in the negative axis direction) to state that it uses the wrong signs on the partial-derivative components.
+- `surf_flux.hemisphere_cap_open`: ok
+- `surf_flux.missing_orientation`: Formatted solution expressions with `tex(...)` to eliminate cramped `(-3)8` and `$R^1$` notation, and sharpened the missing-orientation distractor reason to cover scenarios where the orientation is already given.
+- `surf_flux.dome_constant_flux`: Cleaned up solution formatting using SymPy expansion and `$s h_0$` to eliminate awkward sign printing such as `$1(-(2)z_x - (-3)z_y + (-4))$` and `$-1(-4)$`.
+- `surf_flux.counterexample_flux`: Formatted `$\|\mathbf F\|$` in distractor 3 of the constant-magnitude claim via `tex(c * sp.Abs(x))` so `$c = 1$` prints `$|x|$` instead of `$1|x|$`.

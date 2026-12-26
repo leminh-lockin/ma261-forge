@@ -1,0 +1,302 @@
+[
+ {
+  "id": "muse_partials.implicit_tangent_approx#0",
+  "family": "muse_partials.implicit_tangent_approx",
+  "question": "A curve is defined implicitly by $F(x,y)=0$ near $(-2,-3)$, where $F(-2,-3)=0$ and\n\n| $F_x(-2,-3)$ | $F_y(-2,-3)$ |\n|---|---|\n| $-1$ | $6$ |\n\nUse the tangent line to the curve at $(-2,-3)$ to estimate the $y$-coordinate on the curve when $x=-2.2$.",
+  "choices": {
+   "A": "$- \\frac{89}{30}$",
+   "B": "$- \\frac{1}{30}$",
+   "C": "$- \\frac{16}{5}$",
+   "D": "$- \\frac{91}{30}$",
+   "E": "$- \\frac{21}{5}$"
+  }
+ },
+ {
+  "id": "int_polar.cyl_order_change#0",
+  "family": "int_polar.cyl_order_change",
+  "question": "Rewrite the cylindrical triple integral $\\int_{0}^{\\pi} \\int_{0}^{3} \\int_{3 r}^{9} f(r,\\theta,z)\\,r\\,dz\\,dr\\,d\\theta$ (for an arbitrary continuous function $f$) in the order $dr\\,dz\\,d\\theta$.",
+  "choices": {
+   "A": "$\\int_{0}^{\\pi} \\int_{0}^{9} \\int_{\\frac{z}{3}}^{3} f(r,\\theta,z)\\,r\\,dr\\,dz\\,d\\theta$",
+   "B": "$\\int_{0}^{\\pi} \\int_{0}^{9} \\int_{0}^{\\frac{z}{3}} f(r,\\theta,z)\\,r\\,dr\\,dz\\,d\\theta$",
+   "C": "$\\int_{0}^{\\pi} \\int_{0}^{9} \\int_{0}^{\\frac{z}{3}} f(r,\\theta,z)\\,dr\\,dz\\,d\\theta$",
+   "D": "$\\int_{0}^{\\pi} \\int_{0}^{9} \\int_{0}^{3 z} f(r,\\theta,z)\\,r\\,dr\\,dz\\,d\\theta$",
+   "E": "$\\int_{0}^{\\pi} \\int_{0}^{3} \\int_{0}^{\\frac{z}{3}} f(r,\\theta,z)\\,r\\,dr\\,dz\\,d\\theta$"
+  }
+ },
+ {
+  "id": "pd_functions.level_curves_punctured#0",
+  "family": "pd_functions.level_curves_punctured",
+  "question": "Let $f(x,y) = \\dfrac{- x + 4 y}{x - y}$ on its natural domain $D$. For $c_1 = -1$ and $c_2 = -4$, the level curves $f(x,y) = c_1$ and $f(x,y) = c_2$ contain punctured lines pointing toward $(0,0)$. Which statement is true?",
+  "choices": {
+   "A": "The two level curves do not intersect in $D$, because $f$ takes only one value at each point of $D$, and $\\lim_{(x,y)\\to(0,0)} f(x,y)$ does not exist.",
+   "B": "The two level curves do not intersect in $D$, and $\\lim_{(x,y)\\to(0,0)} f(x,y) = - \\frac{5}{2}$.",
+   "C": "The two level curves coincide everywhere in $D$, because both equations yield lines through the origin.",
+   "D": "The two level curves intersect at $(0,0)$, showing that distinct level curves of a function can meet in its domain.",
+   "E": "At least one of the level curves $f(x,y) = -1$ or $f(x,y) = -4$ is empty in $D$."
+  }
+ },
+ {
+  "id": "opt_lagrange.closed_disk_multitopic#0",
+  "family": "opt_lagrange.closed_disk_multitopic",
+  "question": "Find the sum $M + m$ of the absolute maximum $M$ and the absolute minimum $m$ of $f(x,y) = x^{2} + 16 x + y^{2} - 12 y + 3$ on the closed disk $x^2 + y^2 \\le 144$.",
+  "choices": {
+   "A": "$-190$",
+   "B": "$294$",
+   "C": "$290$",
+   "D": "$390$",
+   "E": "$386$"
+  }
+ },
+ {
+  "id": "geom_vectors.triangle_equality#0",
+  "family": "geom_vectors.triangle_equality",
+  "question": "Let $\\mathbf u=\\langle -2, -1, -1\\rangle$, $\\mathbf v=\\langle 8, 4, 4\\rangle$, and $t\\in\\mathbb R$. Which condition describes exactly all $t$ for which $\\|\\mathbf u+t\\mathbf v\\|=\\|\\mathbf u\\|+\\|t\\mathbf v\\|$?",
+  "choices": {
+   "A": "$t=0$",
+   "B": "$t\\leq 0$",
+   "C": "$t<0$",
+   "D": "$t\\in\\mathbb R$",
+   "E": "$t\\geq 0$"
+  }
+ },
+ {
+  "id": "opt_critical.zero_discriminant#0",
+  "family": "opt_critical.zero_discriminant",
+  "question": "Each proposed function has domain $\\mathbb R^2$. Which has a strict local minimum at $P=(-1,-2)$ and also has $D(P)=f_{xx}(P)f_{yy}(P)-f_{xy}(P)^2=0$?",
+  "choices": {
+   "A": "$f(x,y)=4 \\left(x + 1\\right)^{4}$",
+   "B": "$f(x,y)=4 \\left(x + 1\\right)^{4} + 4 \\left(y + 2\\right)^{4}$",
+   "C": "$f(x,y)=4 \\left(x + 1\\right)^{2} + 4 \\left(y + 2\\right)^{2}$",
+   "D": "$f(x,y)=- 4 \\left(x + 1\\right)^{4} - 4 \\left(y + 2\\right)^{4}$",
+   "E": "$f(x,y)=4 \\left(x + 1\\right)^{4} - 4 \\left(y + 2\\right)^{4}$"
+  }
+ },
+ {
+  "id": "muse_line_integrals.semicircle_flux#0",
+  "family": "muse_line_integrals.semicircle_flux",
+  "question": "Let $F(x,y)=\\langle 4 x, y\\rangle$. Let $C$ be the upper semicircle of radius $2$ centered at the origin, from $(2,0)$ to $(-2,0)$, and let $n$ be the unit normal pointing away from the origin. Compute $\\int_C F\\cdot n\\,ds$.",
+  "choices": {
+   "A": "$6 \\pi$",
+   "B": "$20 \\pi$",
+   "C": "$- 10 \\pi$",
+   "D": "$10 \\pi$",
+   "E": "$0$"
+  }
+ },
+ {
+  "id": "curves_length.helix_curvature#0",
+  "family": "curves_length.helix_curvature",
+  "question": "Find the curvature of the helix $\\mathbf r(t)=\\langle 8 \\cos{\\left(t \\right)}, 8 \\sin{\\left(t \\right)}, 6 t\\rangle$ for $t\\in\\mathbb R$, oriented by increasing $t$.",
+  "choices": {
+   "A": "$\\frac{1}{125}$",
+   "B": "$\\frac{4}{5}$",
+   "C": "$\\frac{1}{8}$",
+   "D": "$\\frac{2}{25}$",
+   "E": "$\\frac{3}{50}$"
+  }
+ },
+ {
+  "id": "vec_green.flux_integrand#0",
+  "family": "vec_green.flux_integrand",
+  "question": "Let $\\mathbf F=\\langle - x y + 4 y, 4 x^{2} y - 3 y\\rangle$. Let $C$ be a simple closed curve, oriented counterclockwise, that encloses the region $R$, and let $\\mathbf n$ be the outward unit normal. Which double integral equals $\\oint_C\\mathbf F\\cdot\\mathbf n\\,ds$ for every such $C$?",
+  "choices": {
+   "A": "$\\iint_R\\left(8 x y - x + 4\\right)dA$",
+   "B": "$\\iint_R\\left(8 x y + x - 4\\right)dA$",
+   "C": "$\\iint_R\\left(- 4 x^{2} - y + 3\\right)dA$",
+   "D": "$\\iint_R\\left(4 x^{2} - y - 3\\right)dA$",
+   "E": "$\\iint_R\\left(- 4 x^{2} + y + 3\\right)dA$"
+  }
+ },
+ {
+  "id": "vec_green.flux_circ_profile#0",
+  "family": "vec_green.flux_circ_profile",
+  "question": "Consider every simple closed curve $C$ in the plane, oriented counterclockwise, with outward normal $\\mathbf n$. For which field is the outward flux $\\oint_C\\mathbf F\\cdot\\mathbf n\\,ds$ negative and the circulation $\\oint_C\\mathbf F\\cdot d\\mathbf r$ zero for all such $C$?",
+  "choices": {
+   "A": "$\\mathbf F=\\langle - x^{2} + 3 x + y^{2} + 2 y, 2 x y + 2 x - 4 y\\rangle$",
+   "B": "$\\mathbf F=\\langle - x^{2} + x + y^{2} - y, 2 x y + 2 x - y\\rangle$",
+   "C": "$\\mathbf F=\\langle - x^{2} - x + y^{2} - y, 2 x y - x + y\\rangle$",
+   "D": "$\\mathbf F=\\langle - x^{2} - 3 x + y^{2} + y, 2 x y - x + 3 y\\rangle$",
+   "E": "$\\mathbf F=\\langle - x^{2} + x + y^{2} - 2 y, 2 x y - 2 x + y\\rangle$"
+  }
+ },
+ {
+  "id": "mixed.one_valid_claim#0",
+  "family": "mixed.one_valid_claim",
+  "question": "Let $C$ be the circle $x^2+y^2=1$ in the plane. Let $S$ be the full sphere $x^2+y^2+z^2=1$, and let $H$ be its upper half without the base. All plane circles are counterclockwise as seen from the positive $z$-axis. Sphere fluxes are outward; hemisphere fluxes are upward. Each displayed field has its natural domain: the whole plane or space, except where its denominator vanishes. Exactly one claim is correct. Which one?",
+  "choices": {
+   "A": "The circulation of $\\langle -3y,3x\\rangle$ around $C$ is $0$, because the starting point and the endpoint of $C$ are the same.",
+   "B": "The upward flux of $\\nabla\\times\\langle -3y,3x,0\\rangle$ through $H$ is $0$, because the divergence of a curl is $0$.",
+   "C": "The circulation of $\\left\\langle\\frac{-y}{x^2+y^2},\\frac{x}{x^2+y^2}\\right\\rangle$ around $C$ is $0$, because $f_y=g_x$ wherever the field is defined.",
+   "D": "The upward flux of $\\langle 0,0,3\\rangle$ through $H$ is $3\\pi$, because its divergence is $0$, so $H$ may be replaced by the flat disk with the same rim.",
+   "E": "The outward flux of $\\frac{3\\langle x,y,z\\rangle}{(x^2+y^2+z^2)^{3/2}}$ through $S$ is $0$, because its divergence is $0$ wherever the field is defined."
+  }
+ },
+ {
+  "id": "vec_conservative.domain_topology#0",
+  "family": "vec_conservative.domain_topology",
+  "question": "Each vector field below is defined on the punctured plane $D = \\mathbb R^2 \\setminus \\{(0, 1)\\}$ (which is not simply connected). Which vector field is conservative on $D$?",
+  "choices": {
+   "A": "$\\mathbf F = \\langle \\frac{x}{\\left(x^{2} + \\left(y - 1\\right)^{2}\\right)^{2}}, \\frac{y - 1}{\\left(x^{2} + \\left(y - 1\\right)^{2}\\right)^{2}}\\rangle$",
+   "B": "$\\mathbf F = \\langle 1 - y, x\\rangle$",
+   "C": "$\\mathbf F = \\langle \\frac{y - 1}{x^{2} + \\left(y - 1\\right)^{2}}, - \\frac{x}{x^{2} + \\left(y - 1\\right)^{2}}\\rangle$",
+   "D": "$\\mathbf F = \\langle \\frac{1 - y}{x^{2} + \\left(y - 1\\right)^{2}}, \\frac{x}{x^{2} + \\left(y - 1\\right)^{2}}\\rangle$",
+   "E": "$\\mathbf F = \\langle \\frac{x}{x^{2} + \\left(y - 1\\right)^{2}}, \\frac{1 - y}{x^{2} + \\left(y - 1\\right)^{2}}\\rangle$"
+  }
+ },
+ {
+  "id": "muse_integrals.spherical_cone_moment#0",
+  "family": "muse_integrals.spherical_cone_moment",
+  "question": "Let $E$ be the part of the ball $x^2+y^2+z^2\\le 4$ whose spherical angle from the positive $z$-axis satisfies $0\\le\\phi\\le \\frac{2 \\pi}{3}$. Evaluate $\\iiint_E 2 \\sqrt{x^{2} + y^{2} + z^{2}}\\,dV$.",
+  "choices": {
+   "A": "$24 \\pi$",
+   "B": "$12 \\pi$",
+   "C": "$32 \\pi$",
+   "D": "$\\frac{32 \\pi^{2}}{3}$",
+   "E": "$8 \\pi$"
+  }
+ },
+ {
+  "id": "pd_gradient.directional_3d_compute#0",
+  "family": "pd_gradient.directional_3d_compute",
+  "question": "Find the directional derivative of $f(x,y,z)=2 x^{2} y - x z + y z^{2}$ at the point $P(-1,1,-1)$ in the direction of $\\mathbf v=\\langle 4, -4, -2\\rangle$.",
+  "choices": {
+   "A": "$- \\frac{11}{5}$",
+   "B": "$- \\frac{11}{18}$",
+   "C": "$- \\frac{11}{3}$",
+   "D": "$-22$",
+   "E": "$\\frac{11}{3}$"
+  }
+ },
+ {
+  "id": "vec_conservative.ftli_ugly_path_3d#0",
+  "family": "vec_conservative.ftli_ugly_path_3d",
+  "question": "Find the work $\\int_C \\mathbf F \\cdot d\\mathbf r$ done by the force field $\\mathbf F(x,y,z) = \\langle 3 y \\cos{\\left(\\pi z \\right)} + z, 3 x \\cos{\\left(\\pi z \\right)} - 6 y, - 3 \\pi x y \\sin{\\left(\\pi z \\right)} + x + 2\\rangle$ along the space curve $C$ given by $\\mathbf r(t) = \\langle - 2 t + \\sin{\\left(\\pi t \\right)} + 1, 2 t^{2} - t \\left(1 - t\\right) - 1, t^{3} + 2 \\sin{\\left(2 \\pi t \\right)} - 1\\rangle$ for $0 \\le t \\le 1$.",
+  "choices": {
+   "A": "$3$",
+   "B": "$-6$",
+   "C": "$-3$",
+   "D": "$-14$",
+   "E": "$-5$"
+  }
+ },
+ {
+  "id": "opt_lagrange.box_in_ellipsoid#0",
+  "family": "opt_lagrange.box_in_ellipsoid",
+  "question": "Find the maximum volume of a rectangular box with faces parallel to the coordinate planes inscribed in the ellipsoid $\\frac{x^2}{9} + \\frac{y^2}{4} + \\frac{z^2}{9} = 1$.",
+  "choices": {
+   "A": "$48$",
+   "B": "$2 \\sqrt{3}$",
+   "C": "$\\frac{16}{3}$",
+   "D": "$16 \\sqrt{3}$",
+   "E": "$8 \\sqrt{3}$"
+  }
+ },
+ {
+  "id": "muse_optimization.parameter_two_minima#0",
+  "family": "muse_optimization.parameter_two_minima",
+  "question": "For a real parameter $a$, let $f(x,y)=x^4-2(a-3)x^2+3y^2$ on the whole plane. The function $f$ has exactly two local minima exactly when:",
+  "choices": {
+   "A": "$a\\le 3$",
+   "B": "$a<3$",
+   "C": "every real $a$",
+   "D": "$a\\ge 3$",
+   "E": "$a>3$"
+  }
+ },
+ {
+  "id": "vec_conservative.ftli_ugly_path_2d#0",
+  "family": "vec_conservative.ftli_ugly_path_2d",
+  "question": "Evaluate $\\int_C \\mathbf F \\cdot d\\mathbf r$, where $\\mathbf F(x,y) = \\langle 6 x y - 2 x + 2 y, 3 x^{2} + 2 x - 2 y\\rangle$ and $C$ is parametrized by $\\mathbf r(t) = \\langle - t^{3} + t^{2} + t + 1, - t + 2 \\sin{\\left(2 \\pi t \\right)} + 2\\rangle$ for $0 \\le t \\le 1$.",
+  "choices": {
+   "A": "$16$",
+   "B": "$11$",
+   "C": "$6$",
+   "D": "$12$",
+   "E": "$-6$"
+  }
+ },
+ {
+  "id": "surf_param.cylinder_integral#0",
+  "family": "surf_param.cylinder_integral",
+  "question": "Let $S$ be the curved side of the cylinder $x^2+y^2=9$, $0\\le z\\le 6$, without the top and bottom disks. Evaluate $\\iint_S (y^2+z)\\,dS$.",
+  "choices": {
+   "A": "$\\frac{567 \\pi}{2}$",
+   "B": "$270 \\pi$",
+   "C": "$432 \\pi$",
+   "D": "$90 \\pi$",
+   "E": "$378 \\pi$"
+  }
+ },
+ {
+  "id": "opt_lagrange.sensitivity_multiplier#0",
+  "family": "opt_lagrange.sensitivity_multiplier",
+  "question": "Let $M(c)$ be the absolute maximum value of $f(x,y) = 4 x - 3 y$ subject to the constraint $x^2 + y^2 = c$ (for $c > 0$). Find the exact rate of change $M'(4)$.",
+  "choices": {
+   "A": "$\\frac{5}{4}$",
+   "B": "$\\frac{5}{2}$",
+   "C": "$10$",
+   "D": "$\\frac{5}{8}$",
+   "E": "$\\frac{4}{5}$"
+  }
+ },
+ {
+  "id": "int_polar.cyl_cartesian_setup#0",
+  "family": "int_polar.cyl_cartesian_setup",
+  "question": "Which cylindrical iterated integral is equivalent to $\\int_{-3}^{3} \\int_{ -\\sqrt{9 - x^2} }^{ \\sqrt{9 - x^2} } \\int_{x^2 + y^2}^{9} z\\,dz\\,dy\\,dx$?",
+  "choices": {
+   "A": "$\\int_{0}^{\\pi} \\int_{0}^{3} \\int_{r^{2}}^{9} r z\\,dz\\,dr\\,d\\theta$",
+   "B": "$\\int_{0}^{2 \\pi} \\int_{0}^{3} \\int_{r^{2}}^{9} z\\,dz\\,dr\\,d\\theta$",
+   "C": "$\\int_{0}^{2 \\pi} \\int_{0}^{9} \\int_{r^{2}}^{9} r z\\,dz\\,dr\\,d\\theta$",
+   "D": "$\\int_{0}^{2 \\pi} \\int_{0}^{3} \\int_{r}^{9} r z\\,dz\\,dr\\,d\\theta$",
+   "E": "$\\int_{0}^{2 \\pi} \\int_{0}^{3} \\int_{r^{2}}^{9} r z\\,dz\\,dr\\,d\\theta$"
+  }
+ },
+ {
+  "id": "curves_length.line_parameter#0",
+  "family": "curves_length.line_parameter",
+  "question": "The ray $\\mathbf r(t)=\\langle 3 - 3 t, 4 t - 3, 2\\rangle$, $t\\ge0$, is traversed with increasing $t$. Choose its arc-length parametrization with $s=0$ at $t=0$ and the same orientation.",
+  "choices": {
+   "A": "$\\mathbf r(s)=\\langle \\frac{3 s}{5} + 3, - \\frac{4 s}{5} - 3, 2\\rangle,\\quad s\\ge0$",
+   "B": "$\\mathbf r(s)=\\langle 3 - \\frac{3 s}{25}, \\frac{4 s}{25} - 3, 2\\rangle,\\quad s\\ge0$",
+   "C": "$\\mathbf r(s)=\\langle 3 - \\frac{3 s}{5}, \\frac{4 s}{5} - 3, 2\\rangle,\\quad s\\ge0$",
+   "D": "$\\mathbf r(s)=\\langle 3 - 3 s, 4 s - 3, 2\\rangle,\\quad s\\ge0$",
+   "E": "$\\mathbf r(s)=\\langle \\frac{3}{5} - \\frac{3 s}{5}, \\frac{4 s}{5} - \\frac{3}{5}, \\frac{2}{5}\\rangle,\\quad s\\ge0$"
+  }
+ },
+ {
+  "id": "int_spherical.ice_cream_cone_integral#0",
+  "family": "int_spherical.ice_cream_cone_integral",
+  "question": "Evaluate $\\iiint_E 3z\\,dV$, where $E$ is the solid bounded below by the cone $z = \\frac{1}{\\sqrt{3}}\\sqrt{x^2+y^2}$ and above by the sphere $x^2+y^2+z^2 = 4$.",
+  "choices": {
+   "A": "$6 \\pi$",
+   "B": "$12 \\pi$",
+   "C": "$3 \\pi$",
+   "D": "$\\frac{9 \\pi}{2}$",
+   "E": "$9 \\pi$"
+  }
+ },
+ {
+  "id": "opt_critical.nondifferentiable_minimum#0",
+  "family": "opt_critical.nondifferentiable_minimum",
+  "question": "For $f(x,y)=2 \\left(y - 2\\right)^{2} + 4 \\left|{x + 2}\\right|$ on $\\mathbb R^2$, which statement is true at $P=(-2,2)$? Use the definition of critical point that includes points where a partial derivative fails to exist.",
+  "choices": {
+   "A": "It is a strict local minimum, and the gradient is zero.",
+   "B": "It is a strict local maximum, and the gradient does not exist.",
+   "C": "It is not a critical point, and the gradient does not exist.",
+   "D": "It is a saddle point, and the gradient does not exist.",
+   "E": "It is a strict local minimum, and the gradient does not exist."
+  }
+ },
+ {
+  "id": "int_order.find_error_2d#0",
+  "family": "int_order.find_error_2d",
+  "question": "Let $f(x,y)$ be a continuous function on the plane. To reverse the order of integration in $I = \\int_{-1}^{1} \\int_{x^{2}}^{1} f(x,y)\\,dy\\,dx$, a student writes $J = \\int_{0}^{1} \\int_{0}^{\\sqrt{y}} f(x,y)\\,dx\\,dy$. Which statement accurately describes the student's work?",
+  "choices": {
+   "A": "The inner limits describe the complementary region inside the bounding rectangle instead of $R$.",
+   "B": "The outer limits still contain a variable, so $J$ is not a valid iterated integral.",
+   "C": "The inner limits are reversed, so $J=-I$ for every continuous function $f$.",
+   "D": "$J$ is equivalent to $I$ for every continuous function $f$.",
+   "E": "The lower inner limit omits the left half ($x<0$) of the region, so $J$ integrates only over the right half of $R$."
+  }
+ }
+]

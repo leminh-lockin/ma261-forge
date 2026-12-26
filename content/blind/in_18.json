@@ -1,0 +1,302 @@
+[
+ {
+  "id": "int_polar.missing_r_error#0",
+  "family": "int_polar.missing_r_error",
+  "question": "To evaluate $\\iint_R 2\\sqrt{x^2 + y^2}\\,dA$ over the upper half-disk $x^2 + y^2 \\le 9$, $y \\ge 0$, a student writes: **Step 1:** $0 \\le r \\le 9$ and $0 \\le \\theta \\le \\pi$. **Step 2:** $\\int_{0}^{\\pi} \\int_{0}^{9} 2 r^{2}\\,dr\\,d\\theta$. **Step 3:** Evaluating the integral gives $486 \\pi$. Which statement accurately describes the student's work?",
+  "choices": {
+   "A": "Steps 1 and 2 are both correct, but Step 3 evaluates the iterated integral incorrectly.",
+   "B": "Step 1 uses the wrong $\\theta$-interval for the described region $R$.",
+   "C": "Step 1 uses $r \\le 9$ instead of taking the square root to get $r \\le 3$.",
+   "D": "There is no error; all three steps and the final value are correct.",
+   "E": "Step 2 omits the Jacobian factor $r$ from the polar area element $dA = r\\,dr\\,d\\theta$."
+  }
+ },
+ {
+  "id": "surf_divergence.open_box_missing_face#0",
+  "family": "surf_divergence.open_box_missing_face",
+  "question": "Let $S$ be the open surface consisting of the five faces of the box $D=[0,2]\\times[0,3]\\times[0,1]$ other than the face $y=3$, oriented outward from $D$. Find the flux $\\iint_S \\mathbf{F}\\cdot\\mathbf{n}\\,dS$ of $\\mathbf{F}(x,y,z)=\\langle - x + \\cos{\\left(y z \\right)}, - x z - 2 y + 3, 3 z + \\sin{\\left(x y \\right)}\\rangle$.",
+  "choices": {
+   "A": "$7$",
+   "B": "$8$",
+   "C": "$13$",
+   "D": "$0$",
+   "E": "$-7$"
+  }
+ },
+ {
+  "id": "muse_line_integrals.rectangle_green#0",
+  "family": "muse_line_integrals.rectangle_green",
+  "question": "Let $F(x,y)=\\langle y^{2}, 2 x^{2}\\rangle$ and let $C$ be the boundary of the rectangle $0\\le x\\le4$, $0\\le y\\le3$, traversed clockwise. Compute $\\oint_C F\\cdot dr$.",
+  "choices": {
+   "A": "$0$",
+   "B": "$60$",
+   "C": "$-60$",
+   "D": "$-30$",
+   "E": "$-24$"
+  }
+ },
+ {
+  "id": "curves_length.integral_choice#0",
+  "family": "curves_length.integral_choice",
+  "question": "For $\\mathbf r(t)=\\langle t, t^{3}, \\frac{5 t^{2}}{2}\\rangle$ on $0\\le t\\le 2$, traversed with increasing $t$, which integral uses the correct speed to give its arc length?",
+  "choices": {
+   "A": "$L=\\int_0^{2}\\sqrt{3 t^{2} + 5 t + 1}\\,dt$",
+   "B": "$L=\\int_0^{2}\\left(3 t^{2} + 5 t + 1\\right)\\,dt$",
+   "C": "$L=\\int_0^{2}\\sqrt{9 t^{4} + 25 t^{2} + 1}\\,dt$",
+   "D": "$L=\\int_0^{2}\\sqrt{t^{6} + \\frac{25 t^{4}}{4} + t^{2}}\\,dt$",
+   "E": "$L=\\int_0^{2}\\left(9 t^{4} + 25 t^{2} + 1\\right)\\,dt$"
+  }
+ },
+ {
+  "id": "opt_lagrange.two_constraints_3d#0",
+  "family": "opt_lagrange.two_constraints_3d",
+  "question": "Find the absolute maximum value of $f(x,y,z) = - 7 x - 11 y - z$ on the curve of intersection of the cylinder $x^2 + y^2 = 4$ and the plane $2 x - y + z = -2$.",
+  "choices": {
+   "A": "$26$",
+   "B": "$-24$",
+   "C": "$28$",
+   "D": "$54$",
+   "E": "$36$"
+  }
+ },
+ {
+  "id": "repair.root_sign#0",
+  "family": "repair.root_sign",
+  "question": "Simplify $\\sqrt{16-16\\sin^2 t}$ for $\\pi<t<\\frac{3 \\pi}{2}$.",
+  "choices": {
+   "A": "$4\\cos t$",
+   "B": "$4\\sin t$",
+   "C": "$-4\\cos t$",
+   "D": "$4-4\\sin t$",
+   "E": "$-4\\sin t$"
+  }
+ },
+ {
+  "id": "curves_motion.central_force_plane#0",
+  "family": "curves_motion.central_force_plane",
+  "question": "A particle moves in space under a central force, so its acceleration satisfies $\\mathbf a(t) = f(t)\\mathbf r(t)$ for all $t \\in \\mathbb{R}$ and some continuous scalar function $f(t)$. If $\\mathbf r(0) = \\langle -3, 2, -3\\rangle$ and $\\mathbf v(0) = \\langle -2, -1, -1\\rangle$, then for all $t \\in \\mathbb{R}$ the particle's trajectory must lie in which plane?",
+  "choices": {
+   "A": "$5 x - 3 y - 7 z = -7$",
+   "B": "$5 x - 3 y - 7 z = 0$",
+   "C": "$2 x + y + z = -7$",
+   "D": "$5 x + 3 y - 7 z = 12$",
+   "E": "$3 x - 2 y + 3 z = -22$"
+  }
+ },
+ {
+  "id": "curves_length.unit_speed_circle#0",
+  "family": "curves_length.unit_speed_circle",
+  "question": "Each option traces the circle of radius $5$ centered at $(-1,-2,0)$ counterclockwise as $s$ increases, with $s\\in\\mathbb R$. Which has $s$ as an arc-length parameter (unit speed)?",
+  "choices": {
+   "A": "$\\mathbf r(s)=\\langle 5 \\sin{\\left(s \\right)} - 1, - 5 \\cos{\\left(s \\right)} - 2, 0\\rangle$",
+   "B": "$\\mathbf r(s)=\\langle 5 \\sin{\\left(\\frac{s}{5} \\right)} - 1, - 5 \\cos{\\left(\\frac{s}{5} \\right)} - 2, 0\\rangle$",
+   "C": "$\\mathbf r(s)=\\langle 5 \\sin{\\left(\\frac{2 s}{5} \\right)} - 1, - 5 \\cos{\\left(\\frac{2 s}{5} \\right)} - 2, 0\\rangle$",
+   "D": "$\\mathbf r(s)=\\langle 5 \\sin{\\left(\\frac{s}{25} \\right)} - 1, - 5 \\cos{\\left(\\frac{s}{25} \\right)} - 2, 0\\rangle$",
+   "E": "$\\mathbf r(s)=\\langle 5 \\sin{\\left(5 s \\right)} - 1, - 5 \\cos{\\left(5 s \\right)} - 2, 0\\rangle$"
+  }
+ },
+ {
+  "id": "curves_motion.constant_speed_facts#0",
+  "family": "curves_motion.constant_speed_facts",
+  "question": "A particle moves on the sphere $\\lVert \\mathbf r(t)\\rVert = 3$ along a twice-differentiable curve with $\\mathbf v(t) \\ne \\mathbf 0$ for all $t \\in \\mathbb{R}$. Which expression equals $\\mathbf r(t)\\cdot\\mathbf a(t)$ for all $t$?",
+  "choices": {
+   "A": "$-\\lVert \\mathbf v(t)\\rVert^2$",
+   "B": "$-9$",
+   "C": "$\\lVert \\mathbf v(t)\\rVert^2$",
+   "D": "$-\\lVert \\mathbf v(t)\\rVert$",
+   "E": "$0$"
+  }
+ },
+ {
+  "id": "muse_geometry.line_plane_relation#0",
+  "family": "muse_geometry.line_plane_relation",
+  "question": "A line is $\\mathbf{r} = \\langle -1, 1, 1\\rangle + t\\langle -2, -2, 2\\rangle$ and a plane is $2 x - y - 2 z = 3$. Which statement describes how the line sits relative to the plane?",
+  "choices": {
+   "A": "The line is perpendicular to the plane.",
+   "B": "The line meets the plane at exactly two points.",
+   "C": "The line lies in the plane.",
+   "D": "The line is parallel to the plane and does not meet it.",
+   "E": "The line meets the plane at exactly one point and is not perpendicular to it."
+  }
+ },
+ {
+  "id": "geom_quadrics.parameter_cylinder#0",
+  "family": "geom_quadrics.parameter_cylinder",
+  "question": "For real $\\lambda$, consider $\\lambda y^{2} + x^{2} + 8 x y + z^{2}=1$ in real three-dimensional space. For which unique value of $\\lambda$ is this surface an elliptic cylinder with an infinite straight axis?",
+  "choices": {
+   "A": "$-16$",
+   "B": "$4$",
+   "C": "$8$",
+   "D": "$17$",
+   "E": "$16$"
+  }
+ },
+ {
+  "id": "pd_gradient.local_vs_finite_step#0",
+  "family": "pd_gradient.local_vs_finite_step",
+  "question": "A smooth function models the chemical concentration $f(x,y)$ on a membrane. Its domain contains every point within distance $3$ of $P(2,3)$, and $\\nabla f(P)=\\langle -4, -3\\rangle$. Let $\\mathbf u=\\nabla f(P)/\\lVert\\nabla f(P)\\rVert$ and let $Q=P+3\\mathbf u$. Which statement must be true?",
+  "choices": {
+   "A": "There is some $\\delta>0$ such that $f(P+t\\mathbf u)>f(P)$ for all $0<t<\\delta$, but the given information does not determine whether $f(Q)>f(P)$.",
+   "B": "$f(Q)\\ge f(P+3\\mathbf v)$ for every unit vector $\\mathbf v$.",
+   "C": "$\\nabla f(Q)$ is a positive scalar multiple of $\\nabla f(P)$ because $Q$ lies on the ray in direction $\\mathbf u$.",
+   "D": "$f(Q)>f(P)$ because $\\mathbf u$ is the direction of steepest increase at $P$.",
+   "E": "$f(Q)=f(P)+3\\lVert\\nabla f(P)\\rVert$ because $D_{\\mathbf u}f(P)=\\lVert\\nabla f(P)\\rVert$."
+  }
+ },
+ {
+  "id": "int_spherical.missing_info_com#0",
+  "family": "int_spherical.missing_info_com",
+  "question": "A solid $E$ is the solid box $[0, 2] \\times [0, 2] \\times [0, 4]$ with density $\\delta(x,y,z) = c + d\\,z$, where $c > 0$ and $d > 0$ are unknown constants. Which single piece of additional information is sufficient by itself to determine $\\bar{z}$ uniquely?",
+  "choices": {
+   "A": "Only the density at the origin, $\\delta(0,0,0) = c$.",
+   "B": "Only the sum $c + d$.",
+   "C": "No extra information is needed because both $c$ and $d$ cancel in $\\bar{z} = M_{xy}/M$.",
+   "D": "Only the ratio $d/c$.",
+   "E": "Only the total mass $M$ of the solid."
+  }
+ },
+ {
+  "id": "vec_line.work_circle_trig#0",
+  "family": "vec_line.work_circle_trig",
+  "question": "Evaluate the work integral $\\int_C \\mathbf F\\cdot d\\mathbf r$ for $\\mathbf F(x,y)=\\langle y, 4 x\\rangle$, where $C$ is the upper semicircle $y=\\sqrt{9-x^2}$ from $(3,0)$ to $(-3,0)$.",
+  "choices": {
+   "A": "$27 \\pi$",
+   "B": "$\\frac{27 \\pi}{2}$",
+   "C": "$\\frac{9 \\pi}{2}$",
+   "D": "$\\frac{45 \\pi}{2}$",
+   "E": "$- \\frac{27 \\pi}{2}$"
+  }
+ },
+ {
+  "id": "surf_flux.zero_by_symmetry#0",
+  "family": "surf_flux.zero_by_symmetry",
+  "question": "Let $S$ be the lateral cylinder $S$: $x^2 + y^2 = 9$, $-3 \\le z \\le 3$, oriented outward. For which vector field $\\mathbf F$ is the flux $\\iint_S \\mathbf F \\cdot \\mathbf n\\,dS$ equal to $0$?",
+  "choices": {
+   "A": "$\\langle 0, 4 y, 4\\rangle$",
+   "B": "$\\langle 4 x z^{2}, 0, 4\\rangle$",
+   "C": "$\\langle 4 x z, 4 y z, 4\\rangle$",
+   "D": "$\\langle 4 x, 0, 0\\rangle$",
+   "E": "$\\langle 4 x, 4 y, 4 z\\rangle$"
+  }
+ },
+ {
+  "id": "mixed.max_work_to_ellipse#0",
+  "family": "mixed.max_work_to_ellipse",
+  "question": "A particle moves in the force field $\\mathbf F=\\langle 3 y, 3 x\\rangle$ on the whole plane. It starts at $(-1,2)$ and may follow any smooth path to any point of the ellipse $\\frac{x^{2}}{4}+\\frac{y^{2}}{9}=2$. What is the largest possible work done by $\\mathbf F$?",
+  "choices": {
+   "A": "$12$",
+   "B": "$-12$",
+   "C": "$24$",
+   "D": "$6$",
+   "E": "$18$"
+  }
+ },
+ {
+  "id": "muse_surfaces.determined_by_closing#0",
+  "family": "muse_surfaces.determined_by_closing",
+  "question": "Suppose $\\mathbf F$ is smooth on all of space, $\\nabla\\cdot\\mathbf F=0$ everywhere, and the flux of $\\mathbf F$ through the disk $x^2+y^2\\le 1$ in the plane $z=0$, oriented upward, is $- \\pi$. Which statement must be true?",
+  "choices": {
+   "A": "The $z$-component of $\\mathbf F$ at the origin is $0$.",
+   "B": "The flux through the upper hemisphere of radius $1$, oriented outward, is $- \\pi$.",
+   "C": "The flux through the sphere of radius $1$, oriented outward, is $- \\pi$.",
+   "D": "The circulation around the circle $x^2+y^2=1$ in the plane $z=0$, counterclockwise viewed from above, is $- 2 \\pi$.",
+   "E": "The flux through the lower hemisphere of radius $1$, oriented outward, is $- \\pi$."
+  }
+ },
+ {
+  "id": "surf_flux.const_field_plane#0",
+  "family": "surf_flux.const_field_plane",
+  "question": "Compute the flux $\\iint_S \\mathbf F \\cdot \\mathbf n\\,dS$ of the constant vector field $\\mathbf F = \\langle 2, 2, -3\\rangle$ across the portion $S$ of the plane $z = - 3 x - 3 y - 3$ above the rectangle $R = [0, 3] \\times [0, 2]$, oriented downward.",
+  "choices": {
+   "A": "$-54$",
+   "B": "$54$",
+   "C": "$18$",
+   "D": "$-9$",
+   "E": "$90$"
+  }
+ },
+ {
+  "id": "curves_length.graph_curvature#0",
+  "family": "curves_length.graph_curvature",
+  "question": "The graph $y=x^{2} + 2 x$, $x\\in\\mathbb R$, is traversed with increasing $x$. Find its curvature at $x=0$.",
+  "choices": {
+   "A": "$\\frac{5 \\sqrt{5}}{2}$",
+   "B": "$\\frac{2 \\sqrt{5}}{25}$",
+   "C": "$\\frac{2 \\sqrt{5}}{5}$",
+   "D": "$\\frac{2}{5}$",
+   "E": "$2$"
+  }
+ },
+ {
+  "id": "surf_stokes.cylinder_two_rims#0",
+  "family": "surf_stokes.cylinder_two_rims",
+  "question": "Let $S$ be the side of the cylinder $x^2+y^2=9$, $0\\le z\\le 2$, without the top and bottom disks. The normal $\\mathbf n$ points away from the $z$-axis. For $\\mathbf F=\\langle - y \\left(2 z - 1\\right), x \\left(2 z - 1\\right), y z\\rangle$, find $\\iint_S(\\nabla\\times\\mathbf F)\\cdot\\mathbf n\\,dS$.",
+  "choices": {
+   "A": "$- 18 \\pi$",
+   "B": "$- 72 \\pi$",
+   "C": "$- 54 \\pi$",
+   "D": "$72 \\pi$",
+   "E": "$36 \\pi$"
+  }
+ },
+ {
+  "id": "surf_stokes.bowl_outward#0",
+  "family": "surf_stokes.bowl_outward",
+  "question": "Let $S$ be the lower hemisphere $x^2+y^2+z^2=4$, $z\\le 0$, with normal pointing away from the origin. For $\\mathbf F=\\langle - 2 y^{3} + z^{2}, 2 x^{3} + y z, x z^{2}\\rangle$, find $\\iint_S(\\nabla\\times\\mathbf F)\\cdot\\mathbf n\\,dS$.",
+  "choices": {
+   "A": "$- 32 \\pi$",
+   "B": "$- 48 \\pi$",
+   "C": "$- 96 \\pi$",
+   "D": "$48 \\pi$",
+   "E": "$- 16 \\pi$"
+  }
+ },
+ {
+  "id": "pd_partials.continuous_partials#0",
+  "family": "pd_partials.continuous_partials",
+  "question": "Let $f(x,y)=- x - 2 y + 2 \\left|{x}\\right|^{\\frac{3}{2}}$ on $\\mathbb R^2$. Which statement correctly describes its behavior at $(0,0)$? All derivatives mentioned must be finite real numbers.",
+  "choices": {
+   "A": "$f$ is differentiable at the origin, and $f_{xx}(0,0)$ exists.",
+   "B": "$f$ is differentiable at the origin, but $f_{xx}(0,0)$ does not exist.",
+   "C": "$f_x(0,0)$ does not exist.",
+   "D": "$f$ is not continuous at the origin.",
+   "E": "$f$ is continuous but not differentiable at the origin."
+  }
+ },
+ {
+  "id": "muse_partials.max_rate_from_perp_directional#0",
+  "family": "muse_partials.max_rate_from_perp_directional",
+  "question": "A differentiable function $f$ satisfies $D_{\\mathbf u}f(2,3)=-12$ for the unit vector $\\mathbf u=\\langle \\frac{4}{5}, - \\frac{3}{5}\\rangle$ and $D_{\\mathbf v}f(2,3)=9$ for the unit vector $\\mathbf v=\\langle \\frac{3}{5}, \\frac{4}{5}\\rangle$, which is perpendicular to $\\mathbf u$. What is the maximum rate of increase of $f$ at $(2,3)$?",
+  "choices": {
+   "A": "$225$",
+   "B": "$21$",
+   "C": "$12$",
+   "D": "$15$",
+   "E": "$3 \\sqrt{7}$"
+  }
+ },
+ {
+  "id": "muse_optimization.flawed_d_zero_minimum#0",
+  "family": "muse_optimization.flawed_d_zero_minimum",
+  "question": "A student studies $f(x,y)=\\left(x - 1\\right)^{4} + 3 \\left(y + 2\\right)^{4}$. The student finds the critical point $(1,-2)$, computes $D=f_{xx}f_{yy}-f_{xy}^2=0$ there, and concludes: 'so it is a saddle point.' Which diagnosis of this work is correct?",
+  "choices": {
+   "A": "The second derivative test applies because $f_{xx}(1,-2)>0$, and it gives a local minimum.",
+   "B": "$D=0$ always forces a local maximum, so $(1,-2)$ is a local maximum.",
+   "C": "$(1,-2)$ is not a critical point, so no classification is possible there.",
+   "D": "$D=0$ always forces a saddle point, so the student is right.",
+   "E": "$D=0$, so the test is inconclusive; since $f(x,y)\\ge 0=f(1,-2)$ everywhere, $(1,-2)$ is a local (in fact absolute) minimum, not a saddle point."
+  }
+ },
+ {
+  "id": "vec_curl_div.curl_rotation_sign#0",
+  "family": "vec_curl_div.curl_rotation_sign",
+  "question": "A fluid moves with velocity field $\\mathbf{F}(x,y,z)=\\langle 3 x, 3 y - z, y - 3 z\\rangle$. A tiny paddlewheel is placed at the origin with its axis pointing along a unit vector $\\mathbf{u}$. Along which unit vector $\\mathbf{u}$ does the paddlewheel spin fastest in the positive (right-hand rule) sense?",
+  "choices": {
+   "A": "$\\langle -1, 0, 0\\rangle$",
+   "B": "$\\langle 1, 0, 0\\rangle$",
+   "C": "$\\langle 0, 0, 1\\rangle$",
+   "D": "$\\langle 0, 0, -1\\rangle$",
+   "E": "$\\langle 0, 1, 0\\rangle$"
+  }
+ }
+]

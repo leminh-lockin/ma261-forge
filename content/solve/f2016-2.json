@@ -1,0 +1,59 @@
+{
+  "f2016-2-1": {"answer": "C", "skills": ["directional", "gradient"], "steps": [
+    "The rate of change is largest in the direction of the gradient $\\nabla f$.",
+    "Differentiate: $f_x=(y-2)e^x$ and $f_y=e^x+3$.",
+    "At $(0,0)$: $\\nabla f(0,0)=\\langle -2,\\,4\\rangle$, which is the required direction."], "note": ""},
+  "f2016-2-2": {"answer": "C", "skills": ["second-derivative-test", "critical-points"], "steps": [
+    "Set $f_x=2x(y^3-y)=0$ and $f_y=x^2(3y^2-1)+2y=0$. The first gives $x=0$ or $y=0,\\pm1$.",
+    "If $x=0$ or $y=0$, the second equation gives $(0,0)$. If $y=1$, then $2x^2+2=0$ has no solution. If $y=-1$, then $2x^2-2=0$ gives $(\\pm1,-1)$.",
+    "Second derivatives: $f_{xx}=2(y^3-y)$, $f_{yy}=6x^2y+2$, $f_{xy}=2x(3y^2-1)$, and $D=f_{xx}f_{yy}-f_{xy}^2$.",
+    "At $(\\pm1,-1)$: $D=0\\cdot(-4)-(\\pm4)^2=-16<0$, so both are saddle points.",
+    "At $(0,0)$: $D=0\\cdot 2-0^2=0$, so the test is inconclusive. The result is two saddle points and one undetermined point."], "note": ""},
+  "f2016-2-3": {"answer": "D", "skills": ["lagrange"], "steps": [
+    "Let $u=(x-2)^2\\ge 0$ and $v=(y-1)^2\\ge 0$. The constraint becomes $u+v=2$ and $f=2uv$.",
+    "Substitute $v=2-u$: $f=2u(2-u)=4u-2u^2$ for $0\\le u\\le 2$.",
+    "Setting $4-4u=0$ gives $u=1$, $v=1$, where $f=2$. At the endpoints $u=0,2$ we get $f=0$.",
+    "The maximum value is $2$."], "note": ""},
+  "f2016-2-4": {"answer": "E", "skills": ["absolute-extrema"], "steps": [
+    "At $x=\\frac{\\pi}{2}$, $f=\\frac1y\\to+\\infty$ as $y\\to0^+$. At $x=\\frac{3\\pi}{2}$, $f=-\\frac1y\\to-\\infty$ as $y\\to0^+$.",
+    "The domains in (1), (2) and (3) all contain these points with $y$ arbitrarily close to $0$, so $f$ has neither an absolute max nor an absolute min there.",
+    "The domains in (4) and (5) are closed and bounded and stay away from $y=0$. In (5), $1\\le y^2\\le2$ means $1\\le|y|\\le\\sqrt2$.",
+    "Since $f$ is continuous on them, the Extreme Value Theorem guarantees an absolute max and min. Only (4) and (5) are correct."], "note": ""},
+  "f2016-2-5": {"answer": "B", "skills": ["polar-integrals"], "steps": [
+    "In polar coordinates $x^2+y^2=2x$ becomes $r=2\\cos\\theta$, and the part above the $x$-axis is $0\\le\\theta\\le\\frac{\\pi}{2}$.",
+    "So $\\iint_D y\\,dA=\\int_0^{\\pi/2}\\int_0^{2\\cos\\theta} r^2\\sin\\theta\\,dr\\,d\\theta=\\int_0^{\\pi/2}\\frac{8}{3}\\cos^3\\theta\\sin\\theta\\,d\\theta$.",
+    "This equals $\\frac83\\left[-\\frac{\\cos^4\\theta}{4}\\right]_0^{\\pi/2}=\\frac83\\cdot\\frac14=\\frac23$."], "note": ""},
+  "f2016-2-6": {"answer": "B", "skills": ["double-general"], "steps": [
+    "The triangle covers $0\\le x\\le 1$, with its left side on the $y$-axis.",
+    "The top edge through $(0,4)$ and $(1,0)$ is $y=4-4x$.",
+    "The bottom edge through $(0,-2)$ and $(1,0)$ is $y=2x-2$.",
+    "Therefore $\\iint_D f\\,dA=\\int_0^1\\int_{2x-2}^{4-4x} f(x,y)\\,dy\\,dx$."], "note": ""},
+  "f2016-2-7": {"answer": "C", "skills": ["surface-area", "double-rect"], "steps": [
+    "Partial derivatives: $z_x=1$ and $z_y=y^{1/2}$.",
+    "The area is $\\iint_D\\sqrt{1+z_x^2+z_y^2}\\,dA=\\int_0^1\\int_0^1\\sqrt{2+y}\\,dy\\,dx$.",
+    "This equals $\\left[\\frac23(2+y)^{3/2}\\right]_0^1=\\frac23\\left(3^{3/2}-2^{3/2}\\right)$."], "note": ""},
+  "f2016-2-8": {"answer": "B", "skills": ["triple-integrals"], "steps": [
+    "In the first octant the bounded solid has $0\\le x\\le y$, $0\\le z\\le\\sqrt{4-y^2}$ and $0\\le y\\le2$.",
+    "Integrate in $x$ first: $\\iiint_E z\\,dV=\\int_0^2\\int_0^{\\sqrt{4-y^2}} yz\\,dz\\,dy$.",
+    "Then integrate in $z$: $\\int_0^2\\frac{y(4-y^2)}{2}\\,dy=\\left[y^2-\\frac{y^4}{8}\\right]_0^2=4-2=2$."], "note": ""},
+  "f2016-2-9": {"answer": "A", "skills": ["cylindrical"], "steps": [
+    "In cylindrical coordinates the cone is $z=r$ and the upper part of the sphere is $z=\\sqrt{2-r^2}$.",
+    "They meet where $r^2+r^2=2$, so $r=1$. The solid lies over $0\\le r\\le1$, $0\\le\\theta\\le2\\pi$.",
+    "Inside, $z$ runs from the cone up to the sphere: $r\\le z\\le\\sqrt{2-r^2}$.",
+    "With $dV=r\\,dz\\,dr\\,d\\theta$, the volume is $\\int_0^{2\\pi}\\int_0^1\\int_r^{\\sqrt{2-r^2}} r\\,dz\\,dr\\,d\\theta$."], "note": ""},
+  "f2016-2-10": {"answer": "A", "skills": ["spherical"], "steps": [
+    "In spherical coordinates the spheres are $\\rho=1$ and $\\rho=2$, and the cone $z=\\sqrt{x^2+y^2}$ is $\\phi=\\frac{\\pi}{4}$.",
+    "Taking the solid inside the cone: $0\\le\\theta\\le2\\pi$, $0\\le\\phi\\le\\frac{\\pi}{4}$, $1\\le\\rho\\le2$.",
+    "So $V=\\int_0^{2\\pi}d\\theta\\int_0^{\\pi/4}\\sin\\phi\\,d\\phi\\int_1^2\\rho^2\\,d\\rho=2\\pi\\left(1-\\frac{\\sqrt2}{2}\\right)\\cdot\\frac73$.",
+    "The volume is $\\frac{14\\pi}{3}\\left(1-\\frac{\\sqrt2}{2}\\right)$."], "note": "The wording does not say which side of the cone is meant. The usual reading (inside/above the cone) gives A; the region between the spheres outside the cone would give C."},
+  "f2016-2-11": {"answer": "B", "skills": ["vector-fields", "gradient"], "steps": [
+    "In the picture the arrows point away from the $y$-axis: right when $x>0$ and left when $x<0$. So $f_x$ has the same sign as $x$.",
+    "The arrows also point toward the $x$-axis: down when $y>0$ and up when $y<0$. So $f_y$ has the opposite sign to $y$.",
+    "For $f=x^2-y^2+10$, $\\nabla f=\\langle 2x,\\,-2y\\rangle$, which has exactly these signs and grows away from the origin.",
+    "The others fail: $x^2+y^2+10$ gives arrows pointing outward everywhere, $e^{y-x}$ and $e^{x-y}$ give arrows all in one direction, and $\\frac{y}{x}$ is undefined on $x=0$. So $f(x,y)=x^2-y^2+10$."], "note": ""},
+  "f2016-2-12": {"answer": "D", "skills": ["work-integrals"], "steps": [
+    "Parametrize the path by $x=t$, $y=t^2$, $1\\le t\\le2$, so $dx=dt$ and $dy=2t\\,dt$.",
+    "The work is $W=\\int_1^2\\left(2t\\sin(t^2)+2t^2\\cdot2t\\right)dt=\\int_1^2\\left(2t\\sin(t^2)+4t^3\\right)dt$.",
+    "This equals $\\left[-\\cos(t^2)+t^4\\right]_1^2=(-\\cos4+16)-(-\\cos1+1)$.",
+    "So $W=15+\\cos(1)-\\cos(4)$."], "note": ""}
+}

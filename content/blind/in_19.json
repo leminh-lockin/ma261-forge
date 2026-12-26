@@ -1,0 +1,230 @@
+[
+ {
+  "id": "curves_motion.collide_vs_cross#0",
+  "family": "curves_motion.collide_vs_cross",
+  "question": "Two particles move in space for $t \\ge 0$ along $\\mathbf r_1(t) = \\langle 2 - t, 7 - t, t - 8\\rangle$ and $\\mathbf r_2(t) = \\langle t - 6, 11 - 2 t, t^{2} - 20\\rangle$. Which statement is true?",
+  "choices": {
+   "A": "The paths do not intersect for $t \\ge 0$, so the particles do not collide.",
+   "B": "The paths intersect at $(-2, 3, -4)$, but the particles do not collide.",
+   "C": "The particles collide at $(-3, 2, -3)$.",
+   "D": "The paths intersect at $(-3, 2, -3)$, but the particles do not collide.",
+   "E": "The particles collide at $(-2, 3, -4)$."
+  }
+ },
+ {
+  "id": "opt_critical.classify_quadratic#0",
+  "family": "opt_critical.classify_quadratic",
+  "question": "Let $f(x,y)=- x^{2} + 2 x y - 4 x + 2 y^{2} - 2 y - 1$ on $\\mathbb R^2$. Classify $(-1,1)$.",
+  "choices": {
+   "A": "A local extremum that is not strict.",
+   "B": "A saddle point.",
+   "C": "A point that is not critical.",
+   "D": "A strict local minimum.",
+   "E": "A strict local maximum."
+  }
+ },
+ {
+  "id": "geom_quadrics.impossible_trace#0",
+  "family": "geom_quadrics.impossible_trace",
+  "question": "For the real surface $z=\\frac{x^{2}}{4} + y^{2} - 3$, which proposed trace in a plane parallel to a coordinate plane is impossible?",
+  "choices": {
+   "A": "The trace in $z=-1$ is an ellipse.",
+   "B": "The trace in $z=-3$ is one point.",
+   "C": "The trace in $z=-4$ is empty.",
+   "D": "The trace in $x=1$ is a parabola.",
+   "E": "The trace in $z=-2$ is a hyperbola."
+  }
+ },
+ {
+  "id": "int_polar.cyl_solid_basic#0",
+  "family": "int_polar.cyl_solid_basic",
+  "question": "Evaluate $\\iiint_D 2z(x^2 + y^2)\\,dV$, where $D$ is the solid region defined by $4 \\le x^2 + y^2 \\le 9$, $0 \\le z \\le 2$.",
+  "choices": {
+   "A": "$65 \\pi$",
+   "B": "$130 \\pi$",
+   "C": "$260 \\pi$",
+   "D": "$\\frac{152 \\pi}{3}$",
+   "E": "$12610 \\pi$"
+  }
+ },
+ {
+  "id": "surf_stokes.triangle#0",
+  "family": "surf_stokes.triangle",
+  "question": "The closed curve $C$ is the triangle that goes from $(3,0,0)$ to $(0,1,0)$ to $(0,0,3)$ and back to $(3,0,0)$ along straight segments. For $\\mathbf F=\\langle z^{2}, - 3 x^{2}, - 2 y^{2}\\rangle$, find $\\oint_C\\mathbf F\\cdot d\\mathbf r$.",
+  "choices": {
+   "A": "$-4$",
+   "B": "$-8$",
+   "C": "$2$",
+   "D": "$-2$",
+   "E": "$-9$"
+  }
+ },
+ {
+  "id": "muse_line_integrals.parabola_work#0",
+  "family": "muse_line_integrals.parabola_work",
+  "question": "Let $F(x,y)=\\langle y, - 4 x\\rangle$ and let $C$ be the parabola $y=x^2$ from $(0,0)$ to $(1,1)$. Compute the work $\\int_C F\\cdot dr$.",
+  "choices": {
+   "A": "$- \\frac{8}{3}$",
+   "B": "$\\frac{7}{3}$",
+   "C": "$- \\frac{3}{2}$",
+   "D": "$- \\frac{7}{3}$",
+   "E": "$\\frac{1}{3}$"
+  }
+ },
+ {
+  "id": "repair.sphere_center_radius#0",
+  "family": "repair.sphere_center_radius",
+  "question": "The equation $x^2+y^2+z^2+2x+2y-2z-22=0$ describes a sphere with centre $(a,b,c)$ and radius $R>0$. Find $(a,b,c,R)$.",
+  "choices": {
+   "A": "$\\left( -2, \\  -2, \\  2, \\  \\sqrt{34}\\right)$",
+   "B": "$\\left( 1, \\  1, \\  -1, \\  5\\right)$",
+   "C": "$\\left( -1, \\  -1, \\  1, \\  \\sqrt{22}\\right)$",
+   "D": "$\\left( -1, \\  -1, \\  1, \\  5\\right)$",
+   "E": "$\\left( -1, \\  -1, \\  1, \\  25\\right)$"
+  }
+ },
+ {
+  "id": "muse_transfer.lagrange_closest_point_plane#0",
+  "family": "muse_transfer.lagrange_closest_point_plane",
+  "question": "Find the minimum value of $f(x,y,z)=x^2+y^2+z^2$ subject to $-7x - 4y + 4z=-18$.",
+  "choices": {
+   "A": "$\\frac{324}{65}$",
+   "B": "$\\frac{4}{81}$",
+   "C": "$4$",
+   "D": "$2$",
+   "E": "$\\frac{108}{5}$"
+  }
+ },
+ {
+  "id": "muse_surfaces.inverse_square_enclosing#0",
+  "family": "muse_surfaces.inverse_square_enclosing",
+  "question": "Let $\\mathbf F(x,y,z)=-3\\langle x,y,z\\rangle/(x^2+y^2+z^2)^{3/2}$, defined for $(x,y,z)\\ne(0,0,0)$, and let $S$ be the sphere $(x-1)^2+y^2+z^2=9$ oriented outward. Find the flux of $\\mathbf F$ through $S$.",
+  "choices": {
+   "A": "$- 12 \\pi$",
+   "B": "$0$",
+   "C": "$- 108 \\pi$",
+   "D": "$12 \\pi$",
+   "E": "$- 3 \\pi$"
+  }
+ },
+ {
+  "id": "surf_stokes.boundary_direction#0",
+  "family": "surf_stokes.boundary_direction",
+  "question": "Let $S$ be the surface $z=4-\\sqrt{x^2+y^2}$ with $z\\ge 0$, with normal $\\mathbf n$ pointing upward. Which parametrization, for $0\\le t\\le 2\\pi$, gives the boundary of $S$ in the direction required by Stokes' theorem?",
+  "choices": {
+   "A": "$\\mathbf r(t)=\\langle -4\\cos t,\\ 4\\sin t,\\ 0\\rangle$",
+   "B": "$\\mathbf r(t)=\\langle 4\\cos t,\\ 4\\sin t,\\ 4\\rangle$",
+   "C": "$\\mathbf r(t)=\\langle 4\\sin t,\\ 4\\cos t,\\ 0\\rangle$",
+   "D": "$\\mathbf r(t)=\\langle -4\\cos t,\\ -4\\sin t,\\ 0\\rangle$",
+   "E": "$\\mathbf r(t)=\\langle 8\\sin t,\\ -8\\cos t,\\ 0\\rangle$"
+  }
+ },
+ {
+  "id": "opt_critical.curved_saddle_path#0",
+  "family": "opt_critical.curved_saddle_path",
+  "question": "Let $f(x,y)=- \\left(x + 2\\right)^{4} + \\left(y - 4 \\left(x + 2\\right)^{2} - 2\\right)^{2}$ on $\\mathbb R^2$. At $P=(-2,2)$, the gradient and $D$ are zero. The value increases from $f(P)=0$ along both coordinate lines through $P$. Which path through $P$ has $f<0$ for every $x\\ne -2$ sufficiently near $-2$, proving that $P$ is a saddle point?",
+  "choices": {
+   "A": "$y=12 \\left(x + 2\\right)^{2} + 2$",
+   "B": "$y=2 - 4 \\left(x + 2\\right)^{2}$",
+   "C": "$y=8 \\left(x + 2\\right)^{2} + 2$",
+   "D": "$y=2$",
+   "E": "$y=4 \\left(x + 2\\right)^{2} + 2$"
+  }
+ },
+ {
+  "id": "geom_vectors.orthogonal_parameter#0",
+  "family": "geom_vectors.orthogonal_parameter",
+  "question": "For which real value of $t$ are $\\mathbf u=\\langle 3, 1, 0\\rangle$ and $\\mathbf v=\\langle t, 3, 4\\rangle$ perpendicular in $\\mathbb R^3$?",
+  "choices": {
+   "A": "$-9$",
+   "B": "$1$",
+   "C": "$-1$",
+   "D": "$- \\frac{4}{3}$",
+   "E": "$-3$"
+  }
+ },
+ {
+  "id": "mixed.curl_from_three_circles#0",
+  "family": "mixed.curl_from_three_circles",
+  "question": "The field $\\mathbf F$ is defined on all of space, and each component is a linear function of $x,y,z$. The circulation of $\\mathbf F$ was measured around three circles. Each circle is counterclockwise when seen from the tip of its normal vector.\n\n| normal | radius | circulation |\n|---|---|---|\n| $\\mathbf i$ | $1$ | $- 3 \\pi$ |\n| $\\mathbf j$ | $2$ | $8 \\pi$ |\n| $\\mathbf k$ | $2$ | $4 \\pi$ |\n\nFind the circulation of $\\mathbf F$ around a circle of radius $2$ in a plane with normal vector $\\langle -2, 6, 3\\rangle$, counterclockwise when seen from the tip of this normal.",
+  "choices": {
+   "A": "$84 \\pi$",
+   "B": "$12 \\pi$",
+   "C": "$0$",
+   "D": "$3 \\pi$",
+   "E": "$\\frac{264 \\pi}{7}$"
+  }
+ },
+ {
+  "id": "geom_lines_planes.counterexample_space#0",
+  "family": "geom_lines_planes.counterexample_space",
+  "question": "Let $\\Pi$ be the plane $x = 5$ and let $\\mathbf{u} = \\langle 0, 1, -1\\rangle$ (which is parallel to $\\Pi$). Consider the false claim: 'If a line $L$ has direction vector perpendicular to $\\mathbf{u}$, then $L$ must be perpendicular to $\\Pi$.' Which line $L$ is a valid counterexample?",
+  "choices": {
+   "A": "$\\mathbf{r}(t) = \\langle -1, 2t, 2 \\rangle$",
+   "B": "$\\mathbf{r}(t) = \\langle -1, t, 2 + t \\rangle$",
+   "C": "$\\mathbf{r}(t) = \\langle -1, t, 2 - t \\rangle$",
+   "D": "$\\mathbf{r}(t) = \\langle -1 + t, 0, 2 \\rangle$",
+   "E": "$\\mathbf{r}(t) = \\langle -1 + t, t, 2 - t \\rangle$"
+  }
+ },
+ {
+  "id": "surf_stokes.closed_box_reason#0",
+  "family": "surf_stokes.closed_box_reason",
+  "question": "Let $S$ be the complete surface of the box $0\\le x\\le 4$, $0\\le y\\le 3$, $0\\le z\\le 3$ (all six faces), with outward normal. For $\\mathbf F=\\langle - 2 y z, 3 x^{2}, 2 x y\\rangle$, what is $\\iint_S(\\nabla\\times\\mathbf F)\\cdot\\mathbf n\\,dS$, and why?",
+  "choices": {
+   "A": "$216$, because only the top face has nonzero flux.",
+   "B": "$0$, because $(\\nabla\\times\\mathbf F)\\cdot\\mathbf n=0$ at every point of $S$.",
+   "C": "$36$, because the flux of a curl equals the enclosed volume.",
+   "D": "$0$, because $\\nabla\\times\\mathbf F=\\mathbf 0$ at every point.",
+   "E": "$0$, because $S$ is closed and has no boundary curve."
+  }
+ },
+ {
+  "id": "vec_conservative.find_param_2d#0",
+  "family": "vec_conservative.find_param_2d",
+  "question": "Find the constant $k$ for which the vector field $\\mathbf F(x,y) = \\langle 6 x y^{3} + 4 x + y, k x^{2} y^{2} + x - 3 y^{2}\\rangle$ is conservative on $\\mathbb R^2$.",
+  "choices": {
+   "A": "$4$",
+   "B": "$9$",
+   "C": "$6$",
+   "D": "$-9$",
+   "E": "$3$"
+  }
+ },
+ {
+  "id": "vec_curl_div.incompressible_param#0",
+  "family": "vec_curl_div.incompressible_param",
+  "question": "Find the constant $k$ for which the vector field $\\mathbf{F}(x,y,z)=\\langle - 4 x^{2} y - z, k x y^{2} + x, 2 x y z - 2 y\\rangle$ is incompressible ($\\nabla\\cdot\\mathbf{F}=0$ everywhere in $\\mathbb{R}^3$).",
+  "choices": {
+   "A": "$2$",
+   "B": "$6$",
+   "C": "$-3$",
+   "D": "$3$",
+   "E": "$-5$"
+  }
+ },
+ {
+  "id": "pd_functions.limit_parabolic_path#0",
+  "family": "pd_functions.limit_parabolic_path",
+  "question": "Let $f(x,y) = \\dfrac{4 x^{2} y}{3 x^{4} + 4 y^{2}}$. Find the limit of $f(x,y)$ as $(x,y) \\to (0,0)$ along the parabola $y = 3 x^{2}$ (with $x \\ne 0$).",
+  "choices": {
+   "A": "$\\frac{4}{39}$",
+   "B": "$\\frac{12}{7}$",
+   "C": "$\\frac{4}{5}$",
+   "D": "$\\frac{4}{13}$",
+   "E": "$0$"
+  }
+ },
+ {
+  "id": "geom_vectors.vector_projection#0",
+  "family": "geom_vectors.vector_projection",
+  "question": "Let $\\mathbf u=\\langle -3, 4, 0\\rangle$ and $\\mathbf v=\\langle 7, -1, 0\\rangle$ in $\\mathbb R^3$. Find the vector projection $\\operatorname{proj}_{\\mathbf u}\\mathbf v$.",
+  "choices": {
+   "A": "$\\left( 4, \\  3, \\  0\\right)$",
+   "B": "$\\left( -3, \\  4, \\  0\\right)$",
+   "C": "$\\left( - \\frac{7}{2}, \\  \\frac{1}{2}, \\  0\\right)$",
+   "D": "$\\left( 15, \\  -20, \\  0\\right)$",
+   "E": "$\\left( 3, \\  -4, \\  0\\right)$"
+  }
+ }
+]

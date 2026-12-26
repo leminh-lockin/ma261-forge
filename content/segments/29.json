@@ -1,0 +1,11 @@
+[
+  {"skill": "greens-circulation", "start": 152.02, "end": 551.35, "type": "explain", "what": "The two-dimensional curl g_x - f_y used in Green's theorem measures rotation, compared on <x, y> (no rotation) and a counterclockwise field."},
+  {"skill": "greens-circulation", "start": 551.35, "end": 687.36, "type": "explain", "what": "A conservative field has zero curl, so it is called irrotational."},
+  {"skill": "greens-circulation", "start": 687.36, "end": 936.98, "type": "explain", "what": "Statement of Green's theorem: a counterclockwise line integral around a simple closed curve equals the double integral of g_x - f_y inside."},
+  {"skill": "greens-circulation", "start": 921.17, "end": 1388.14, "type": "explain", "what": "Why Green's theorem is true: rotations in small boxes cancel along shared edges, leaving only the flow around the boundary."},
+  {"skill": "greens-circulation", "start": 1398.76, "end": 2047.81, "type": "example", "what": "F = <y + 2, x^2 + 1> around the region between y = x^2 and y = 2 - x^2, done as a line integral and then with Green's theorem; both give -8/3."},
+  {"skill": "greens-circulation", "start": 1832.03, "end": 2018.29, "type": "example", "what": "Only the Green's theorem part of that example: setting up and integrating 2x - 1 over the region between the two parabolas."},
+  {"skill": "greens-flux", "start": 2084.2, "end": 2326.48, "type": "explain", "what": "Using Green's theorem to write the area of a region as one half of the boundary integral of x dy - y dx."},
+  {"skill": "greens-flux", "start": 2377.01, "end": 2686.34, "type": "explain", "what": "The flux form of Green's theorem uses the unit normal: the integral of f dy - g dx equals the double integral of the divergence f_x + g_y."},
+  {"skill": "greens-flux", "start": 2686.34, "end": 2919.75, "type": "example", "what": "The divergence of F = <x, 0> is 1, and a small box carried by the field stretches, which shows what positive divergence means."}
+]

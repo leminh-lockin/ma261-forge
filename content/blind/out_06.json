@@ -1,0 +1,127 @@
+{
+  "muse_partials.linear_approx_from_table#0": {
+    "answer": "B",
+    "why": "Using L(2.9, 1.7) = f(3,2) + f_x(3,2)(-0.1) + f_y(3,2)(-0.3) gives -3 + 6(-0.1) + 1(-0.3) = -3.9 = -39/10.",
+    "issue": ""
+  },
+  "pd_gradient.tangent_plane_equivalent#0": {
+    "answer": "C",
+    "why": "At P(-2,1,11), z_x = -2y - 2 = -4 and z_y = -2x + 3 = 7, so a normal vector is <-4, 7, -1>, and scaling by -2 gives the same plane through P with normal <8, -14, 2>.",
+    "issue": ""
+  },
+  "mixed.split_field_two_theorems#0": {
+    "answer": "A",
+    "why": "By Stokes' theorem the curl flux is the counterclockwise line integral of <3y, -x, 0> around x^2+y^2=9 giving -4(9pi) = -36pi, and the radial flux is 4(9/3)(2pi*9) = 216pi, for a total of 180pi.",
+    "issue": ""
+  },
+  "muse_partials.table_central_diff_directional#0": {
+    "answer": "E",
+    "why": "Central differences give f_x(2,2) ~ (-3 - 1)/2 = -2 and f_y(2,2) ~ (-3 - 3)/2 = -3, so dotting <-2, -3> with the unit vector <-5, 12>/13 yields (10 - 36)/13 = -2.",
+    "issue": ""
+  },
+  "geom_lines_planes.line_coord_plane_pierce#0": {
+    "answer": "C",
+    "why": "The line r(t) = <5 - 5t, 6 - 15t, 8 - 10t> has y = 0 at t = 6/15 = 2/5, yielding the point (3, 0, 4).",
+    "issue": ""
+  },
+  "vec_curl_div.irrotational_param#0": {
+    "answer": "C",
+    "why": "Setting curl(F) = <0, (-4 - b)z, (2a - 6)xy> = 0 everywhere yields a = 3 and b = -4.",
+    "issue": ""
+  },
+  "repair.ftc_singularity#0": {
+    "answer": "A",
+    "why": "The integrand 1/(x+1)^2 has an infinite discontinuity at x = -1 inside [-2, 2], so the Fundamental Theorem of Calculus cannot be applied on that interval.",
+    "issue": ""
+  },
+  "int_polar.cyl_icecream_sphere#0": {
+    "answer": "E",
+    "why": "In cylindrical coordinates, the volume is int_0^{2pi} int_3^5 2r*sqrt(25 - r^2) dr dtheta = 2pi * (2/3)*(16)^(3/2) = 256pi/3.",
+    "issue": ""
+  },
+  "muse_curves.reparametrized_normal_acceleration#0": {
+    "answer": "A",
+    "why": "Curvature is unchanged along the same curve and the second particle has speed v = 2*4 = 8, so its normal acceleration is a_N = kappa*v^2 = (1/4)*8^2 = 16.",
+    "issue": ""
+  },
+  "muse_surfaces.graph_flux_slopes#0": {
+    "answer": "E",
+    "why": "With upward normal n dS = <1 - 2x, -2 - 2y, 1> dA, the flux is int_{x^2+y^2<=1} (3(1 - 2x) - (-2 - 2y) - 1) dA = int_D (4 - 6x + 2y) dA = 4pi.",
+    "issue": ""
+  },
+  "vec_conservative.potential_2d#0": {
+    "answer": "A",
+    "why": "Integrating F_1 with respect to x gives 3x^2 - y*sin(3x) + g(y), matching F_2 gives g(y) = -4y^3 + C, and phi(0,0) = 2 fixes C = 2.",
+    "issue": ""
+  },
+  "muse_curves.initial_velocity_from_endpoints#0": {
+    "answer": "C",
+    "why": "From x(3) = x(0) + 3*v_x(0) + (1/2)(-1)(3^2), we get -33/2 = -3 + 3*v_x(0) - 9/2, so 3*v_x(0) = -9 and v_x(0) = -3.",
+    "issue": ""
+  },
+  "int_spherical.triple_shadow_concept#0": {
+    "answer": "B",
+    "why": "The two paraboloids intersect where 2(y^2 + z^2) = 48 - (y^2 + z^2), giving the disk y^2 + z^2 <= 16 in the yz-plane.",
+    "issue": ""
+  },
+  "pd_functions.level_curve_radius#0": {
+    "answer": "A",
+    "why": "Completing the square in x^2 + 6x + y^2 + 2y + 5 = 20 gives (x + 3)^2 + (y + 1)^2 = 25, a circle of radius 5.",
+    "issue": ""
+  },
+  "surf_param.shell_mass#0": {
+    "answer": "A",
+    "why": "In spherical coordinates on R = 3, the mass is int_0^{2pi} int_0^{pi/2} 2(3*cos(phi))*(9*sin(phi)) dphi dtheta = 108pi * (1/2) = 54pi.",
+    "issue": ""
+  },
+  "curves_motion.vector_limit#0": {
+    "answer": "E",
+    "why": "Evaluating each component as t -> 2 gives (t - 4) -> -2, -sin(5(t - 2))/(t - 2) -> -5, and (e^{2(t - 2)} - 1)/(t - 2) -> 2, yielding (-2, -5, 2).",
+    "issue": ""
+  },
+  "surf_divergence.inverse_square_flux#0": {
+    "answer": "E",
+    "why": "Since the origin lies inside S (0^2 + (-1)^2 + (-1)^2 = 2 < 9), the inverse-square part contributes -4(4pi) = -16pi and the linear field with divergence 2 - 1 - 2 = -1 contributes -(4/3)pi(3^3) = -36pi, totaling -52pi.",
+    "issue": ""
+  },
+  "muse_geometry.quadric_trace#0": {
+    "answer": "D",
+    "why": "Setting z = 3 gives x^2 + y^2/9 = 1 + 9/4 = 13/4, which is the equation of an ellipse.",
+    "issue": ""
+  },
+  "repair.parts_missing_info#0": {
+    "answer": "B",
+    "why": "Integration by parts gives int_0^3 x*f'(x) dx = 3*f(3) - 0*f(0) - int_0^3 f(x) dx = -6 - int_0^3 f(x) dx, so only int_0^3 f(x) dx is needed.",
+    "issue": ""
+  },
+  "geom_vectors.torque_vector#0": {
+    "answer": "C",
+    "why": "The torque is r x F = <-3, 2, 3> x <-1, 2, -3> = <-6 - 6, -3 - 9, -6 + 2> = <-12, -12, -4>.",
+    "issue": ""
+  },
+  "muse_optimization.lagrange_divide_by_x#0": {
+    "answer": "A",
+    "why": "Dividing 3x = lambda*x by x drops the case x = 0, which gives (0, +-3) with minimum value f = 9, while (+-3, 0) still gives the maximum value 27.",
+    "issue": ""
+  },
+  "pd_partials.polar_chain#0": {
+    "answer": "E",
+    "why": "At (r, theta) = (3, pi/2), (x, y) = (0, 3), x_theta = -3, y_theta = 0, and f_x(0, 3) = 6, so z_theta = 6(-3) + 18(0) = -18.",
+    "issue": ""
+  },
+  "vec_line.flux_across_segment#0": {
+    "answer": "C",
+    "why": "Parametrizing r(t) = <2t, 2 - t> on [0, 1] with rightward normal n ds = <-1, -2> dt gives int_0^1 (2(2 - t)(-1) + 3(2t)^2(-2)) dt = int_0^1 (-4 + 2t - 24t^2) dt = -11.",
+    "issue": ""
+  },
+  "muse_geometry.plane_through_line_and_point#0": {
+    "answer": "A",
+    "why": "The normal <-1, -2, 1> x <-2, -1, 2> = <-3, 0, -3> is parallel to <1, 0, 1>, giving the plane x + z = 3 whose distance from the origin is 3/sqrt(2) = 3*sqrt(2)/2.",
+    "issue": ""
+  },
+  "pd_functions.limit_exists_classify#0": {
+    "answer": "B",
+    "why": "For B, 0 <= 4x^2y^2/(2x^2 + 4y^2) <= 2y^2 -> 0 by the Squeeze Theorem, whereas A, C, D, and E approach 0 along y = 0 but 2/3 along y = x, y = x^2, y = x^3, and y = x respectively.",
+    "issue": ""
+  }
+}

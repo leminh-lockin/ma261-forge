@@ -1,0 +1,302 @@
+[
+ {
+  "id": "surf_param.cover_once#0",
+  "family": "surf_param.cover_once",
+  "question": "The sphere $x^2+y^2+z^2=64$ is parametrized by $\\mathbf r(\\varphi,\\theta)=\\langle 8\\sin\\varphi\\cos\\theta,\\ 8\\sin\\varphi\\sin\\theta,\\ 8\\cos\\varphi\\rangle$. Which parameter ranges cover the half of the sphere with $z\\le 0$ exactly once, except possibly for repeated points along curves?",
+  "choices": {
+   "A": "$\\frac{\\pi}{2}\\le \\varphi\\le \\pi,\\quad 0\\le\\theta\\le \\pi$",
+   "B": "$0\\le \\varphi\\le \\pi,\\quad \\pi\\le\\theta\\le 2 \\pi$",
+   "C": "$\\frac{\\pi}{2}\\le \\varphi\\le \\frac{3 \\pi}{2},\\quad 0\\le\\theta\\le 2 \\pi$",
+   "D": "$\\frac{\\pi}{2}\\le \\varphi\\le \\pi,\\quad 0\\le\\theta\\le 2 \\pi$",
+   "E": "$0\\le \\varphi\\le \\frac{\\pi}{2},\\quad 0\\le\\theta\\le 2 \\pi$"
+  }
+ },
+ {
+  "id": "repair.circle_condition#0",
+  "family": "repair.circle_condition",
+  "question": "For which real numbers $d$ is $x^2+y^2-2x+4y+d=0$ the equation of a circle with positive radius?",
+  "choices": {
+   "A": "$d<20$",
+   "B": "$d\\le 5$",
+   "C": "$d<5$",
+   "D": "$d<-5$",
+   "E": "$d>5$"
+  }
+ },
+ {
+  "id": "opt_lagrange.missing_info_sign_lambda#0",
+  "family": "opt_lagrange.missing_info_sign_lambda",
+  "question": "A smooth function $f(x,y)$ is restricted to the circle $g(x,y) = x^2 + y^2 = 13$. At $P_0 = (-2, 3)$, you are given only that $f(P_0) = -3$ and $\\nabla f(P_0) = \\langle 12, -18 \\rangle$, which satisfies $\\nabla f(P_0) = -3\\,\\nabla g(P_0)$. What can be concluded about $P_0$ on this circle?",
+  "choices": {
+   "A": "$P_0$ must be a constrained local maximum, because $\\nabla f(P_0)$ points into the circle.",
+   "B": "Not enough information: $P_0$ could be a constrained local maximum, a constrained local minimum, or neither.",
+   "C": "$P_0$ must be a constrained local extremum (either a maximum or a minimum), because $\\lambda \\neq 0$ rules out a saddle.",
+   "D": "$P_0$ must be a constrained local minimum, because $\\lambda = -3$ is negative.",
+   "E": "$P_0$ cannot be a constrained local extremum, because $\\nabla f(P_0) \\neq \\mathbf{0}$."
+  }
+ },
+ {
+  "id": "muse_geometry.reflection_across_plane#0",
+  "family": "muse_geometry.reflection_across_plane",
+  "question": "The point $P(-2, 2, 1)$ is reflected across the plane $x - 2 y - 2 z = 1$. What is the sum of the coordinates of the reflected point?",
+  "choices": {
+   "A": "$7$",
+   "B": "$-2$",
+   "C": "$1$",
+   "D": "$- \\frac{13}{3}$",
+   "E": "$-5$"
+  }
+ },
+ {
+  "id": "int_double.triangle_moment#0",
+  "family": "int_double.triangle_moment",
+  "question": "Let $R=\\{(x,y):x\\geq0,\\ y\\geq0,\\ x/5+y/4\\leq1\\}$. Evaluate $\\iint_R 5 x y\\,dA$.",
+  "choices": {
+   "A": "$\\frac{250}{3}$",
+   "B": "$500$",
+   "C": "$250$",
+   "D": "$\\frac{500}{3}$",
+   "E": "$\\frac{50}{3}$"
+  }
+ },
+ {
+  "id": "muse_optimization.open_disk_no_maximum#0",
+  "family": "muse_optimization.open_disk_no_maximum",
+  "question": "A student considers $f(x,y)=2(x^2+y^2)$ on the open disk $x^2+y^2<4$ and argues: 'By the extreme value theorem the absolute maximum is attained on the boundary, so it is $8$.' Which statement is correct?",
+  "choices": {
+   "A": "Boundedness alone is enough for the extreme value theorem, so the maximum is attained at some interior point.",
+   "B": "There is no absolute maximum: $f(x,y)<8$ throughout the domain, but values arbitrarily close to $8$ occur. The absolute minimum is $0$, at the origin.",
+   "C": "The absolute maximum is $0$, attained at the origin.",
+   "D": "The student is right: the absolute maximum is $8$, attained at $(2,0)$.",
+   "E": "There is no absolute minimum either, because the domain is not closed."
+  }
+ },
+ {
+  "id": "muse_curves.chord_from_curvature_and_arc#0",
+  "family": "muse_curves.chord_from_curvature_and_arc",
+  "question": "A particle moves along a smooth plane curve whose curvature is the constant $\\kappa=\\frac{1}{8}$ at every point. It travels an arc length of $\\frac{16 \\pi}{3}$ along the curve. Find the straight-line distance between its starting and finishing points.",
+  "choices": {
+   "A": "$8 \\sqrt{3}$",
+   "B": "$\\frac{16 \\pi}{3}$",
+   "C": "$\\frac{2 \\pi}{3}$",
+   "D": "$4 \\sqrt{3}$",
+   "E": "$16$"
+  }
+ },
+ {
+  "id": "muse_integrals.cylindrical_paraboloid_setup#0",
+  "family": "muse_integrals.cylindrical_paraboloid_setup",
+  "question": "Let $E$ be the solid between the paraboloid $z=2 x^{2} + 2 y^{2}$ and the plane $z=8$. Which cylindrical integral equals $\\iiint_E f(x,y,z)\\,dV$ for every continuous $f$?",
+  "choices": {
+   "A": "$\\int_{0}^{2 \\pi} \\int_{0}^{2} \\int_{0}^{8} f(r\\cos\\theta,r\\sin\\theta,z)\\,r\\,dz\\,dr\\,d\\theta$",
+   "B": "$\\int_{0}^{2 \\pi} \\int_{0}^{2} \\int_{2 r^{2}}^{8} f(r\\cos\\theta,r\\sin\\theta,z)\\,dz\\,dr\\,d\\theta$",
+   "C": "$\\int_{0}^{2 \\pi} \\int_{0}^{8} \\int_{2 r^{2}}^{8} f(r\\cos\\theta,r\\sin\\theta,z)\\,r\\,dz\\,dr\\,d\\theta$",
+   "D": "$\\int_{0}^{2 \\pi} \\int_{0}^{2} \\int_{2 r^{2}}^{8} f(r\\cos\\theta,r\\sin\\theta,z)\\,r\\,dz\\,dr\\,d\\theta$",
+   "E": "$\\int_{0}^{2 \\pi} \\int_{0}^{2} \\int_{2 r}^{8} f(r\\cos\\theta,r\\sin\\theta,z)\\,r\\,dz\\,dr\\,d\\theta$"
+  }
+ },
+ {
+  "id": "int_polar.cartesian_to_polar_setup#0",
+  "family": "int_polar.cartesian_to_polar_setup",
+  "question": "Which polar iterated integral is equivalent to $\\int_{0}^{2 \\sqrt{2}} \\int_{x}^{\\sqrt{16 - x^2}} 2x\\,dy\\,dx$ (describing the same region and integrand)?",
+  "choices": {
+   "A": "$\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}} \\int_{0}^{4} 2 r \\cos{\\left(\\theta \\right)}\\,dr\\,d\\theta$",
+   "B": "$\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}} \\int_{0}^{2 \\sqrt{2}} 2 r^{2} \\cos{\\left(\\theta \\right)}\\,dr\\,d\\theta$",
+   "C": "$\\int_{0}^{\\frac{\\pi}{4}} \\int_{0}^{4} 2 r^{2} \\cos{\\left(\\theta \\right)}\\,dr\\,d\\theta$",
+   "D": "$\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}} \\int_{0}^{4} 2 r^{3} \\cos{\\left(\\theta \\right)}\\,dr\\,d\\theta$",
+   "E": "$\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}} \\int_{0}^{4} 2 r^{2} \\cos{\\left(\\theta \\right)}\\,dr\\,d\\theta$"
+  }
+ },
+ {
+  "id": "pd_functions.limit_polar_squeeze#0",
+  "family": "pd_functions.limit_polar_squeeze",
+  "question": "Evaluate $\\lim_{(x,y)\\to(0,0)} \\dfrac{-5(1 - \\cos(4\\sqrt{x^2 + y^2}))}{2(x^2 + y^2)}$ using polar coordinates.",
+  "choices": {
+   "A": "$- \\frac{5}{4}$",
+   "B": "$-5$",
+   "C": "$-40$",
+   "D": "$-20$",
+   "E": "$0$"
+  }
+ },
+ {
+  "id": "muse_geometry.projection_onto_plane#0",
+  "family": "muse_geometry.projection_onto_plane",
+  "question": "A plane has equation $2 x - y + z = 2$. A vector $\\mathbf{v} = \\langle 3, -1, -2\\rangle$ is projected onto the direction of the plane (that is, onto a plane parallel to it through the origin). Find the length of the projection.",
+  "choices": {
+   "A": "$\\frac{5 \\sqrt{6}}{6}$",
+   "B": "$- \\frac{5 \\sqrt{6}}{6} + \\sqrt{14}$",
+   "C": "$\\sqrt{14}$",
+   "D": "$\\frac{5 \\sqrt{14}}{14}$",
+   "E": "$\\frac{\\sqrt{354}}{6}$"
+  }
+ },
+ {
+  "id": "mixed.flux_ice_cream#0",
+  "family": "mixed.flux_ice_cream",
+  "question": "Let $D$ be the solid above the cone $z=\\frac{1}{\\sqrt3}\\sqrt{x^2+y^2}$ and inside the sphere $x^2+y^2+z^2=1$. Find the outward flux of $\\mathbf F=\\sqrt{x^2+y^2+z^2}\\,\\langle x,y,z\\rangle$ through the whole boundary of $D$.",
+  "choices": {
+   "A": "$\\frac{3 \\pi}{4}$",
+   "B": "$\\pi$",
+   "C": "$4 \\pi$",
+   "D": "$2 \\pi$",
+   "E": "$\\pi \\left(2 - \\sqrt{3}\\right)$"
+  }
+ },
+ {
+  "id": "geom_vectors.dot_cross_constraints#0",
+  "family": "geom_vectors.dot_cross_constraints",
+  "question": "In a right-handed Cartesian system, $\\mathbf u=\\langle -1, -1, 1\\rangle$. Find the unique vector $\\mathbf w\\in\\mathbb R^3$ satisfying $\\mathbf u\\times\\mathbf w=\\langle 3, -4, -1\\rangle$ and $\\mathbf u\\cdot\\mathbf w=4$.",
+  "choices": {
+   "A": "$\\left( - \\frac{5}{3}, \\  - \\frac{2}{3}, \\  - \\frac{7}{3}\\right)$",
+   "B": "$\\left( \\frac{1}{3}, \\  - \\frac{2}{3}, \\  \\frac{11}{3}\\right)$",
+   "C": "$\\left( -9, \\  -6, \\  -3\\right)$",
+   "D": "$\\left( -3, \\  -2, \\  -1\\right)$",
+   "E": "$\\left( - \\frac{4}{3}, \\  - \\frac{4}{3}, \\  \\frac{4}{3}\\right)$"
+  }
+ },
+ {
+  "id": "pd_partials.missing_chain_data#0",
+  "family": "pd_partials.missing_chain_data",
+  "question": "Let $w(t)=f(x(t),y(t))$. The function $f$ is continuously differentiable on an open neighborhood of $(-1,2)$, and $x,y$ are differentiable near $t=0$. You know $x(0)=-1$, $y(0)=2$, $x'(0)=-1$, $y'(0)=-3$, and $f_x(-1,2)=-1$. No other data about $f$ are given. Which statement must be true?",
+  "choices": {
+   "A": "The value of $w'(0)$ must be $1$.",
+   "B": "The value of $w'(0)$ is not determined by these data.",
+   "C": "The value of $w'(0)$ must be $4$.",
+   "D": "The value of $w'(0)$ must be $0$.",
+   "E": "The value of $w'(0)$ must be $-1$."
+  }
+ },
+ {
+  "id": "surf_stokes.valid_swap#0",
+  "family": "surf_stokes.valid_swap",
+  "question": "Let $S$ be the paraboloid piece $z=9-x^2-y^2$, $z\\ge 0$, and let $D$ be the disk $x^2+y^2\\le 9$, $z=0$. Both have upward normals. For which field is it correct to replace $\\iint_S\\mathbf G\\cdot\\mathbf n\\,dS$ by $\\iint_D\\mathbf G\\cdot\\mathbf n\\,dS$?",
+  "choices": {
+   "A": "$\\mathbf G=\\langle - 2 x, 4 y, 2 z\\rangle$",
+   "B": "$\\mathbf G=\\langle - 2 x z, 4 y z, z^{2}\\rangle$",
+   "C": "$\\mathbf G=\\langle - 2 x, 4 y, 0\\rangle$",
+   "D": "$\\mathbf G=\\langle - 2 y, 4 z, - 2 z\\rangle$",
+   "E": "$\\mathbf G=\\langle - 2 y, 4 z, - 2 x\\rangle$"
+  }
+ },
+ {
+  "id": "pd_partials.cylinder_rates#0",
+  "family": "pd_partials.cylinder_rates",
+  "question": "A right circular cylinder has volume $V=\\pi r^2h$, with $r,h>0$. Its radius and height are differentiable functions of time. At one instant, $r=2$ cm, $h=5$ cm, $dr/dt=1$ cm/s and $dh/dt=-3$ cm/s. Find the signed rate $dV/dt$ in $\\mathrm{cm}^3/\\mathrm{s}$.",
+  "choices": {
+   "A": "$8 \\pi$",
+   "B": "$20 \\pi$",
+   "C": "$- 8 \\pi$",
+   "D": "$32 \\pi$",
+   "E": "$- 12 \\pi$"
+  }
+ },
+ {
+  "id": "muse_optimization.monkey_saddle_d_zero#0",
+  "family": "muse_optimization.monkey_saddle_d_zero",
+  "question": "A student studies $f(x,y)=x^{3} - 3 x y^{2}$ near the origin. The student computes $D=0$ at the origin and concludes: 'the graph is flat there, so the origin is a local minimum.' Which diagnosis of this work is correct?",
+  "choices": {
+   "A": "$D=0$ proves the origin is a local maximum.",
+   "B": "The origin is not a critical point, so it cannot be classified.",
+   "C": "$D=0$ proves the origin is a local minimum, so the student is right.",
+   "D": "$D=0$ at the origin, so the test is inconclusive; but along the line $y=0$, $f(x,0)=x^{3}$ changes sign in every neighbourhood of the origin, so the origin is neither a local maximum nor a local minimum.",
+   "E": "$D<0$ at the origin, so the second derivative test proves it is a saddle point."
+  }
+ },
+ {
+  "id": "muse_geometry.line_plane_angle_sin#0",
+  "family": "muse_geometry.line_plane_angle_sin",
+  "question": "A line is $\\mathbf{r} = \\langle 0, -1, -1\\rangle + t\\langle -2, 2, 1\\rangle$ and a plane is $2 x + y + z = 2$. Let $\\theta$ be the acute angle between the line and the plane. Find $\\sin\\theta$.",
+  "choices": {
+   "A": "$\\frac{1}{54}$",
+   "B": "$\\frac{1}{6}$",
+   "C": "$- \\frac{\\sqrt{6}}{18}$",
+   "D": "$\\frac{\\sqrt{6}}{18}$",
+   "E": "$\\frac{\\sqrt{318}}{18}$"
+  }
+ },
+ {
+  "id": "pd_functions.limit_algebraic#0",
+  "family": "pd_functions.limit_algebraic",
+  "question": "Evaluate $\\lim_{(x,y)\\to(-12,-4)} \\dfrac{3 x^{2} - 27 y^{2}}{x - 3 y}$ (taking $(x,y)$ in the domain of the function).",
+  "choices": {
+   "A": "$0$",
+   "B": "$-144$",
+   "C": "$-24$",
+   "D": "$-72$",
+   "E": "$-36$"
+  }
+ },
+ {
+  "id": "vec.triangle_area#0",
+  "family": "vec.triangle_area",
+  "question": "Find the area of the triangle with vertices $P(0,-2,-1)$, $A(2,2,1)$ and $B(1,-2,1)$.",
+  "choices": {
+   "A": "$42$",
+   "B": "$2 \\sqrt{21}$",
+   "C": "$7$",
+   "D": "$3$",
+   "E": "$\\sqrt{21}$"
+  }
+ },
+ {
+  "id": "pd_functions.continuity_implications#0",
+  "family": "pd_functions.continuity_implications",
+  "question": "Suppose $f:\\mathbb{R}^2 \\to \\mathbb{R}$ is separately continuous: for every fixed $y$, $x \\mapsto f(x,y)$ is continuous on $\\mathbb{R}$, and for every fixed $x$, $y \\mapsto f(x,y)$ is continuous on $\\mathbb{R}$. Which statement about $f$ at $(-3, 0)$ must be true?",
+  "choices": {
+   "A": "The function $f$ must be continuous at $(-3, 0)$ as a function of two variables.",
+   "B": "Both $\\lim_{x\\to -3} f(x, 0)$ and $\\lim_{y\\to 0} f(-3, y)$ exist and equal $f(-3, 0)$, though $f$ need not be continuous at $(-3, 0)$.",
+   "C": "The two-variable limit $\\lim_{(x,y)\\to(-3, 0)} f(x,y)$ must exist, though it might differ from $f(-3, 0)$.",
+   "D": "The function $f$ must be bounded on every disk centered at $(-3, 0)$.",
+   "E": "The diagonal restriction $g(t) = f(t - 3, t)$ must be continuous at $t = 0$."
+  }
+ },
+ {
+  "id": "int_polar.jacobian_compare_concept#0",
+  "family": "int_polar.jacobian_compare_concept",
+  "question": "Let $R$ be the polar region $0 \\le r \\le \\frac{1}{2}$, $0 \\le \\theta \\le 2\\pi$, and let $f$ be a continuous function satisfying $f(x,y) > 0$ everywhere on $R$. Compare the true integral $I = \\iint_R f(x,y)\\,dA$ with the erroneous integral $J = \\int_{0}^{2 \\pi} \\int_{0}^{\\frac{1}{2}} f(r\\cos\\theta, r\\sin\\theta)\\,dr\\,d\\theta$ obtained by omitting the factor $r$. Which statement is true?",
+  "choices": {
+   "A": "$I = \\frac{1}{4}\\,J$ for every such function $f$.",
+   "B": "$I < J$ for every such function $f$.",
+   "C": "No single inequality holds for all such functions $f$: depending on $f$, $I$ can be greater than, less than, or equal to $J$.",
+   "D": "$I = J$ for every such function $f$.",
+   "E": "$I > J$ for every such function $f$."
+  }
+ },
+ {
+  "id": "muse_integrals.cylindrical_tilted_top#0",
+  "family": "muse_integrals.cylindrical_tilted_top",
+  "question": "Find the volume of the solid $x^2+y^2\\le 9$, $0\\le z\\le x + 6$.",
+  "choices": {
+   "A": "$36 \\pi$",
+   "B": "$81 \\pi$",
+   "C": "$27 \\pi$",
+   "D": "$216 \\pi$",
+   "E": "$54 \\pi$"
+  }
+ },
+ {
+  "id": "surf_param.normal_vector#0",
+  "family": "surf_param.normal_vector",
+  "question": "A surface is parametrized by $\\mathbf r(u,v)=\\langle u + 3 v, 2 u + v, - u v\\rangle$ for all real $u,v$. Find the normal vector $\\mathbf t_u\\times\\mathbf t_v$, in this order, at $(u,v)=(-1,3)$. Options list the components.",
+  "choices": {
+   "A": "$\\left( 5, \\  10, \\  -5\\right)$",
+   "B": "$\\left( -5, \\  10, \\  5\\right)$",
+   "C": "$\\left( 5, \\  -10, \\  -5\\right)$",
+   "D": "$\\left( -7, \\  6, \\  -5\\right)$",
+   "E": "$\\left( 3, \\  2, \\  -3\\right)$"
+  }
+ },
+ {
+  "id": "repair.sub_radial#0",
+  "family": "repair.sub_radial",
+  "question": "Evaluate $\\displaystyle\\int_0^{6} r\\sqrt{r^2+64}\\,dr$.",
+  "choices": {
+   "A": "$\\frac{1000}{3}$",
+   "B": "$488$",
+   "C": "$\\frac{976}{3}$",
+   "D": "$244$",
+   "E": "$\\frac{488}{3}$"
+  }
+ }
+]

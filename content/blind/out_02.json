@@ -1,0 +1,127 @@
+{
+ "curves_motion.tangent_line_curve#0": {
+  "answer": "D",
+  "why": "At t=1, r(1)=<-2,-5,4> and r'(1)=<-3,-3,4>, so z=4+4s=0 gives s=-1 and the intersection point (-2+3,-5+3,0)=(1,-2,0).",
+  "issue": ""
+ },
+ "pd_functions.level_curve_parameter#0": {
+  "answer": "A",
+  "why": "Setting f(-1,3)=20-3k equal to f(2,-3)=26-6k yields 3k=6, so k=2.",
+  "issue": ""
+ },
+ "muse_transfer.gradient_average_over_ball#0": {
+  "answer": "A",
+  "why": "Since ||grad f||^2 = 9(x^2+y^2+z^2) = 9 rho^2, its average over the ball of radius 3 is (4 pi * 9 * 3^5/5) / (4/3 pi * 3^3) = 243/5.",
+  "issue": ""
+ },
+ "vec_green.find_wrong_step#0": {
+  "answer": "B",
+  "why": "Steps 1 through 3 correctly set up and evaluate the inner y-integral of div F = -6x-4y, but Step 4 evaluates the outer integral as -312 instead of [-12x^2-32x]_0^3 = -108-96 = -204.",
+  "issue": ""
+ },
+ "int_spherical.plane_z_equation#0": {
+  "answer": "C",
+  "why": "Substituting z = rho cos(phi) = -7 with rho >= 0 forces cos(phi) < 0, giving rho = -7 sec(phi) for pi/2 < phi <= pi.",
+  "issue": ""
+ },
+ "opt_lagrange.invalid_singular_constraint#0": {
+  "answer": "B",
+  "why": "On y^2 = 4x^3 we have x >= 0 and f = -x - 12x^3 <= 0, attaining its absolute maximum 0 at (0,0), which Lagrange equations miss because grad g(0,0) = 0.",
+  "issue": ""
+ },
+ "surf_divergence.cap_paraboloid#0": {
+  "answer": "A",
+  "why": "Closing S with the bottom disk z=0 gives div F = 5 over the solid (integral 405 pi/2) minus the downward-normal disk flux (-27 pi/2), yielding 216 pi.",
+  "issue": ""
+ },
+ "int_order.impossible_2d_eval#0": {
+  "answer": "E",
+  "why": "Reversing the order of integration over 0 <= x <= y <= pi/2 gives int_0^(pi/2) int_0^y (4 sin(2y)/y) dx dy = int_0^(pi/2) 4 sin(2y) dy = [-2 cos(2y)]_0^(pi/2) = 4.",
+  "issue": ""
+ },
+ "muse_integrals.semicircle_reverse_singular#0": {
+  "answer": "B",
+  "why": "Integrating with respect to x first over [-sqrt(9-y^2), sqrt(9-y^2)] cancels the denominator and leaves int_0^3 4y dy = 18.",
+  "issue": ""
+ },
+ "surf_divergence.select_and_evaluate#0": {
+  "answer": "E",
+  "why": "F is conservative with potential f(x,y,z) = -2x^2 y - 2xz + y + z^2, so by the Fundamental Theorem of Line Integrals the integral is f(2,2,2) - f(0,0,0) = -16 - 8 + 2 + 4 = -18.",
+  "issue": ""
+ },
+ "muse_optimization.lagrange_linear_circle#0": {
+  "answer": "A",
+  "why": "By Cauchy-Schwarz, 6x+8y <= sqrt(6^2+8^2)*sqrt(x^2+y^2) = 10*3 = 30, attained at (9/5, 12/5).",
+  "issue": ""
+ },
+ "geom_vectors.nested_cross_identity#0": {
+  "answer": "A",
+  "why": "Applying the BAC-CAB identity a x (b x c) = (a.c)b - (a.b)c to (3u) x (v x u) gives 3(||u||^2 v - (u.v)u).",
+  "issue": ""
+ },
+ "surf_param.revolution#0": {
+  "answer": "C",
+  "why": "Revolving x = sqrt(z) for 2 <= z <= 4 around the z-axis puts radius sqrt(u) in the xy-plane at height z = u, giving <sqrt(u) cos v, sqrt(u) sin v, u>.",
+  "issue": ""
+ },
+ "int_polar.offset_circle#0": {
+  "answer": "B",
+  "why": "In polar coordinates 0 <= r <= 4 cos(theta), -pi/2 <= theta <= pi/2, the integral is int_(-pi/2)^(pi/2) (3/4)(4 cos(theta))^4 dtheta = 192*(3 pi/8) = 72 pi.",
+  "issue": ""
+ },
+ "curves_motion.parametric_tangent_slope#0": {
+  "answer": "C",
+  "why": "At t=1, x'(1) = -6(1)-1 = -7 and y'(1) = -6(1)^2 = -6, so dy/dx = (-6)/(-7) = 6/7.",
+  "issue": ""
+ },
+ "muse_surfaces.counterexample_curl_zero#0": {
+  "answer": "C",
+  "why": "The vortex field F = 3<-y,x,0>/(x^2+y^2) has curl F = 0 everywhere on its domain (x,y)!=(0,0) yet has counterclockwise circulation 6 pi != 0 around x^2+y^2=4.",
+  "issue": ""
+ },
+ "surf_param.roof_missing_info#0": {
+  "answer": "C",
+  "why": "Because surface area is iint_R sqrt(1 + ||grad f||^2) dA, knowing ||grad f(x,y)|| = 4 at every point of R uniquely determines the area as 15 sqrt(17).",
+  "issue": ""
+ },
+ "muse_partials.implicit_surface_partial#0": {
+  "answer": "A",
+  "why": "Implicit differentiation gives dz/dx = -G_x/G_z = -(-2)/3 = 2/3.",
+  "issue": ""
+ },
+ "muse_integrals.tetrahedron_equivalent_order#0": {
+  "answer": "E",
+  "why": "The region is the tetrahedron x,y,z >= 0 with 2x+y+z <= 4, which in the order dx dy dz has bounds 0 <= z <= 4, 0 <= y <= 4-z, and 0 <= x <= 2 - y/2 - z/2.",
+  "issue": ""
+ },
+ "muse_partials.chain_missing_info#0": {
+  "answer": "C",
+  "why": "By the chain rule, z'(-1) = f_x(0,-1)x'(-1) + f_y(0,-1)y'(-1) = -8 + f_y(0,-1)y'(-1), which cannot be determined without f_y(0,-1) and y'(-1).",
+  "issue": ""
+ },
+ "int_order.wedge_six_orders#0": {
+  "answer": "B",
+  "why": "The bounds 0 <= y <= 3, 0 <= z <= 2y, 0 <= x <= 3z rewrite in the order dy dx dz as 0 <= z <= 6, 0 <= x <= 3z, and z/2 <= y <= 3.",
+  "issue": ""
+ },
+ "muse_transfer.open_hemisphere_flux_method#0": {
+  "answer": "E",
+  "why": "The outward-oriented boundary of the half-ball is S union the z=0 disk with downward normal, so the divergence theorem gives flux through S as volume integral of div F minus the downward-normal disk flux.",
+  "issue": ""
+ },
+ "surf_flux.counterexample_flux#0": {
+  "answer": "B",
+  "why": "F = <2z,0,0> has div F = 0 so its net flux through the sphere is 0, yet F.n = 2xz/5 is nonzero at points of the sphere where xz != 0.",
+  "issue": ""
+ },
+ "vec_curl_div.div_at_point#0": {
+  "answer": "A",
+  "why": "div F = 6x - 2 cos(2y) - 2z, which at (2,0,-1) equals 12 - 2 + 2 = 12.",
+  "issue": ""
+ },
+ "mixed.symmetric_integrand#0": {
+  "answer": "A",
+  "why": "Swapping dummy variables x and y and using f(y,x)=f(x,y) transforms int_0^6 int_0^y f(x,y) dx dy into int_0^6 int_0^x f(x,y) dy dx.",
+  "issue": ""
+ }
+}

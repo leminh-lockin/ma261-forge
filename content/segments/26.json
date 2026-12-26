@@ -1,0 +1,8 @@
+[
+  {"skill": "scalar-line", "start": 174.15, "end": 453.03, "type": "explain", "what": "What the line integral of a function along a curve means, and why ds is the magnitude of r'(t) times dt, as in arc length."},
+  {"skill": "scalar-line", "start": 497.44, "end": 967.49, "type": "example", "what": "Integrating x e^y ds along the line segment from (0, 0) to (4, -1), with a recap of the steps and the wire mass interpretation."},
+  {"skill": "scalar-line", "start": 948.85, "end": 1327.35, "type": "explain", "what": "A curve can be parametrized in many ways, and the choice does not change the line integral; checked on the same line segment."},
+  {"skill": "scalar-line", "start": 1335.71, "end": 2347.6, "type": "example", "what": "Integrating x + sqrt(y) ds from (0, 0) to (1, 1) along y = x^2 and back along y = x, by parametrizing the two pieces separately."},
+  {"skill": "scalar-line", "start": 1948.82, "end": 2032.3, "type": "explain", "what": "How to tell whether a parametrization is valid: it must satisfy the equation of the curve and start and end at the right points."},
+  {"skill": "scalar-line", "start": 2347.6, "end": 3162.21, "type": "example", "what": "Integrating x + y + z ds around the circle where the paraboloid z = x^2 + y^2 meets the cylinder x^2 + y^2 = 1."}
+]

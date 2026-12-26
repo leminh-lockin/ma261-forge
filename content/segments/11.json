@@ -1,0 +1,13 @@
+[
+ {"skill": "partials", "start": 451.84, "end": 741.7, "type": "explain", "what": "Limit definition and notation of the partial derivatives of f(x,y), and the rule of treating the other variable as a constant."},
+ {"skill": "partials", "start": 215.84, "end": 446.74, "type": "explain", "what": "Why partial derivatives are needed: wind chill depends on both temperature and wind speed, and we want each effect separately."},
+ {"skill": "partials", "start": 757.59, "end": 979.7, "type": "example", "what": "Both partial derivatives of x^2 + y^2 + xy."},
+ {"skill": "partials", "start": 1025.28, "end": 1293.23, "type": "example", "what": "Both partial derivatives of x^3 + tan(xy), using the chain rule."},
+ {"skill": "partials", "start": 1293.41, "end": 1520.97, "type": "example", "what": "Interpret the partial derivatives of wind chill as rates of change along a row or a column of the wind chill chart."},
+ {"skill": "higher-partials", "start": 1664.05, "end": 1893.97, "type": "explain", "what": "Second-order partial derivatives and how to read the order of differentiation in each notation."},
+ {"skill": "higher-partials", "start": 1991.34, "end": 2164.6, "type": "explain", "what": "Mixed partial derivatives, and the fact that they are equal when the lower-order partials are continuous."},
+ {"skill": "higher-partials", "start": 1534.3, "end": 1998.32, "type": "example", "what": "All first and second partial derivatives of e^x sin y, including both mixed partials."},
+ {"skill": "higher-partials", "start": 2164.6, "end": 2573.74, "type": "example", "what": "First partials and f_xx of e^(x^2 y), using the product rule."},
+ {"skill": "higher-partials", "start": 2593.71, "end": 2765.63, "type": "example", "what": "Mixed partial f_xy of e^(x^2 y), and why f_yx needs no extra work."},
+ {"skill": "higher-partials", "start": 2774.98, "end": 3003.32, "type": "example", "what": "Third-order partials f_xyz, f_yxz and f_zzz of f = xyz."}
+]

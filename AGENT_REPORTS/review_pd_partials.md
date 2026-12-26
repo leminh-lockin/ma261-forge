@@ -1,0 +1,14 @@
+- `pd_partials.polynomial_partials`: ok
+- `pd_partials.coordinate_slice`: solution said "vary the first coordinate at unit speed", which omits the positive direction needed to distinguish $p+t$ from $p-t$; updated solution to specify increasing the first coordinate at unit rate from $p$.
+- `pd_partials.third_mixed`: level 3 was too high for routine polynomial differentiation and the solution skipped the intermediate differentiation step; lowered level to 2 and expanded the solution to apply Clairaut's theorem ($f_{xxy}=f_{yxx}$) and show $f_y$.
+- `pd_partials.mixed_at_origin`: solution skipped the key axis difference-quotient limit calculations; added the explicit difference quotients for $f_x(0,y)$ and $f_y(x,0)$ and stated the resulting values of $f_{xy}(0,0)$ and $f_{yx}(0,0)$.
+- `pd_partials.linear_approximation`: primary skill was `differentiability` instead of `linear-approx`, stem rendered ugly LaTeX `x+{a}y+({b})>0`, and solution omitted the partial derivative formulas; set skills to `["linear-approx", "differentiability", "partials"]`, formatted the domain with `tex(x+a*y+b)`, and included $f_x,f_y$ before evaluating at $(p,q)$.
+- `pd_partials.axes_are_not_enough`: solution omitted the limit variable ($t\to0$) and explicit comparison to $f(0,0)=0$; tightened the solution to state $f_x(0,0)$, $f_y(0,0)$, and the limit as $t\to0$ differing from $f(0,0)$.
+- `pd_partials.continuous_partials`: solution stated the right difference quotient is "unbounded" without specifying the limit $x\to0^+$ or the axis restriction $f_x(x,0)$; clarified that the difference quotient for $f_x(x,0)$ at $0$ is unbounded as $x\to0^+$.
+- `pd_partials.chain_table`: ok
+- `pd_partials.polar_chain`: solution skipped computing $f_x,f_y$ and used raw parenthesized coefficients `({c-a})` and `+({b})`; added $f_x,f_y$ and formatted the angular expression via `tex(...)`.
+- `pd_partials.missing_chain_data`: ok
+- `pd_partials.cylinder_rates`: ok
+- `pd_partials.implicit_gradient`: ok
+- `pd_partials.implicit_function_test`: `check()` repeated the solution's `F(P)=0` and `F_z(P)!=0` test; replaced `check()` with an independent check that solves `F=0` explicitly for `z(x,y)` and verifies whether a real branch passes through `P` with finite real partial derivatives.
+- `pd_partials.implicit_second`: ok

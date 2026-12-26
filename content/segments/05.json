@@ -1,0 +1,14 @@
+[
+ {"skill": "vector-functions", "start": 179.56, "end": 306.13, "type": "explain", "what": "What a vector-valued function is: a scalar goes in and a vector comes out"},
+ {"skill": "vector-functions", "start": 311.39, "end": 463.59, "type": "explain", "what": "The equation of a line as a vector function whose tip traces out the points of the line"},
+ {"skill": "vector-functions", "start": 581.24, "end": 696.02, "type": "explain", "what": "Positive orientation: the direction of travel along a curve as t increases"},
+ {"skill": "vector-functions", "start": 1071.81, "end": 1421.99, "type": "explain", "what": "Identifying a curve by relating x, y and z to find a surface that holds it, shown with <cos t, sin t, 0> on a cylinder"},
+ {"skill": "vector-functions", "start": 2911.77, "end": 3156.33, "type": "explain", "what": "Domain of a vector function as the overlap of its component domains, with an example that gives 0 to 1"},
+ {"skill": "vector-functions", "start": 463.59, "end": 581.24, "type": "example", "what": "Line starting at (1,2,3) with direction <3,3,3>, written as a vector function"},
+ {"skill": "vector-functions", "start": 729.6, "end": 1051.75, "type": "example", "what": "Graphing <cos t, sin t, 0> for t from 0 to pi/2 by plotting points, with its counterclockwise direction"},
+ {"skill": "parametric-2d", "start": 729.6, "end": 1051.75, "type": "example", "what": "Plotting x = cos t, y = sin t from a table of t values to get a quarter circle and its direction of travel"},
+ {"skill": "vector-functions", "start": 1428.01, "end": 1822.91, "type": "example", "what": "Sketching <0, cos t, 2 sin t> as a quarter ellipse on an elliptic cylinder"},
+ {"skill": "vector-functions", "start": 1822.91, "end": 2151.2, "type": "example", "what": "Sketching <cos t, sin t, t> as a spiral that climbs around a cylinder"},
+ {"skill": "vector-functions", "start": 2151.2, "end": 2609.04, "type": "example", "what": "Showing that <t cos t, t, t sin t> lies on the cone x^2 + z^2 = y^2 and sketching the curve"},
+ {"skill": "vector-functions", "start": 2613.86, "end": 2911.77, "type": "example", "what": "Finding where <t cos t, t, t sin t> meets the plane x - z = 0, for t from 0 to 2 pi"}
+]

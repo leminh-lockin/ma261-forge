@@ -1,0 +1,10 @@
+[
+ {"skill": "divergence-open", "start": 341.88, "end": 838.1, "type": "explain", "what": "For a solid with a hollow inside, such as a cube within a cube, the outward normal on the inner surface points into the hole, which flips a sign."},
+ {"skill": "divergence-open", "start": 838.1, "end": 1208.16, "type": "explain", "what": "Flux for a hollowed solid equals the divergence integral over the outer volume minus the one over the inner volume."},
+ {"skill": "divergence-open", "start": 1273.7, "end": 1735.04, "type": "example", "what": "Flux of (x, y, z) for the region between spheres of radius 1 and 2, integrating the divergence directly over the shell to get 28 pi."},
+ {"skill": "divergence-open", "start": 1747.38, "end": 1845.45, "type": "example", "what": "Gets the same 28 pi for the region between two spheres by subtracting the small sphere's volume from the big one's."},
+ {"skill": "divergence-open", "start": 1864.61, "end": 2503.61, "type": "example", "what": "Sets up the flux of (x^2, -y^2, z^2) for the first-octant region between the planes z = 6 - x - y and z = 3 - x - y as a difference of two triple integrals, stating the final value without the integration."},
+ {"skill": "divergence-open", "start": 2524.94, "end": 2836.95, "type": "explain", "what": "What to do when the field is undefined at a point inside: cut out a tiny sphere of radius epsilon, use the hollow version of the theorem, and let epsilon go to zero."},
+ {"skill": "divergence-open", "start": 2608.45, "end": 3029.26, "type": "example", "what": "Flux of (x, y, z)/sqrt(x^2 + y^2 + z^2) through the unit sphere, removing the singular origin with a sphere of radius epsilon to get 4 pi."},
+ {"skill": "theorem-selection", "start": 2524.94, "end": 2691.85, "type": "explain", "what": "A condition to check before choosing the divergence theorem: the field must be defined everywhere inside, shown with a field that fails at the origin."}
+]

@@ -1,0 +1,261 @@
+{
+  "f2023-final-1": {
+    "answer": "E",
+    "skills": [
+      "spherical",
+      "volume-between"
+    ],
+    "steps": [
+      "The spheres give $\\rho\\leq2$ and $\\rho^2-4\\rho\\cos\\phi\\leq0$, hence $\\rho\\leq4\\cos\\phi$.",
+      "The radial bounds meet at $2=4\\cos\\phi$, so $\\phi=\\pi/3$; the region has $0\\leq\\phi\\leq\\pi/2$.",
+      "Using $dV=\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$, the volume is $\\int_0^{2\\pi}\\int_0^{\\pi/3}\\int_0^2\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta+\\int_0^{2\\pi}\\int_{\\pi/3}^{\\pi/2}\\int_0^{4\\cos\\phi}\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$, choice E."
+    ],
+    "note": ""
+  },
+  "f2023-final-2": {
+    "answer": "A",
+    "skills": [
+      "curl",
+      "divergence"
+    ],
+    "steps": [
+      "Divergence $\\nabla\\cdot\\mathbf F$ is a scalar field.",
+      "Curl requires a vector field, so $\\nabla\\times(\\nabla\\cdot\\mathbf F)$ is meaningless, choice A."
+    ],
+    "note": ""
+  },
+  "f2023-final-3": {
+    "answer": "A",
+    "skills": [
+      "tangent-planes",
+      "gradient"
+    ],
+    "steps": [
+      "Write the surface as $G=x^2+y^2-z^2=0$.",
+      "A normal is $\\nabla G(3,-4,-5)=(6,-8,10)$.",
+      "The plane is $6(x-3)-8(y+4)+10(z+5)=0$, or $3x-4y+5z=0$, choice A."
+    ],
+    "note": ""
+  },
+  "f2023-final-4": {
+    "answer": "D",
+    "skills": [
+      "continuity-2d",
+      "limits-2d"
+    ],
+    "steps": [
+      "Set $u=xy$ and rewrite the quotient as $2+(1-\\cos u)/u$.",
+      "As $u\\to0$, L'Hopital's rule gives $\\lim(1-\\cos u)/u=\\lim\\sin u=0$.",
+      "The limit along either axis is $2$, so continuity requires $c=2$, choice D."
+    ],
+    "note": ""
+  },
+  "f2023-final-5": {
+    "answer": "A",
+    "skills": [
+      "arc-length",
+      "vector-derivatives"
+    ],
+    "steps": [
+      "Differentiate: $\\mathbf r\\prime(t)=\\langle t,3\\sqrt{2t},9\\rangle$.",
+      "The speed is $\\sqrt{t^2+18t+81}=t+9$ on the given interval.",
+      "The length is $\\int_1^2(t+9)\\,dt=21/2$, choice A."
+    ],
+    "note": ""
+  },
+  "f2023-final-6": {
+    "answer": "A",
+    "skills": [
+      "surface-flux"
+    ],
+    "steps": [
+      "For the upward graph normal, $\\mathbf n\\,dS=\\langle0,\\sin y,1\\rangle\\,dx\\,dy$.",
+      "On the surface, $\\mathbf F\\cdot\\mathbf n\\,dS=(-2\\cos y\\sin y+xy)\\,dx\\,dy$.",
+      "The flux is $\\int_0^\\pi\\int_0^4(-2\\cos y\\sin y+xy)\\,dx\\,dy=4\\pi^2$, choice A."
+    ],
+    "note": ""
+  },
+  "f2023-final-7": {
+    "answer": "A",
+    "skills": [
+      "absolute-extrema",
+      "pre-algebra"
+    ],
+    "steps": [
+      "Let $q=x^2+4y^2$; the constraint says $q+2xy=12$.",
+      "Since $(x+2y)^2=q+4xy\\geq0$, we have $12=q+2xy\\geq q/2$, hence $q\\leq24$.",
+      "Equality holds when $x=-2y$ and $y^2=3$, which satisfy the constraint.",
+      "The maximum is $3+24=27$, choice A."
+    ],
+    "note": ""
+  },
+  "f2023-final-8": {
+    "answer": "A",
+    "skills": [
+      "implicit-diff"
+    ],
+    "steps": [
+      "At $(3,1)$, the defining equation gives $2z+4=0$, so $z=-2$.",
+      "Differentiate with respect to $y$: $xz+xy z_y+1-z_y=0$.",
+      "Thus $z_y=-(xz+1)/(xy-1)=5/2$, choice A."
+    ],
+    "note": ""
+  },
+  "f2023-final-9": {
+    "answer": "D",
+    "skills": [
+      "second-derivative-test",
+      "critical-points"
+    ],
+    "steps": [
+      "Solve $f_x=3x^2-3y=0$ and $f_y=-3x+2y=0$ to get $(0,0)$ and $(3/2,9/4)$.",
+      "The Hessian determinant is $D=(6x)(2)-(-3)^2=12x-9$.",
+      "At $(0,0)$, $D=-9<0$, so it is a saddle point.",
+      "At $(3/2,9/4)$, $D=9>0$ and $f_{xx}=9>0$, so it is a local minimum, choice D."
+    ],
+    "note": ""
+  },
+  "f2023-final-10": {
+    "answer": "D",
+    "skills": [
+      "line-plane-relations",
+      "lines-space"
+    ],
+    "steps": [
+      "Set $z=t$; the second plane gives $x=1+3t$.",
+      "The first plane gives $y=2x+4z-8=-6+10t$.",
+      "The intersection is $\\langle x,y,z\\rangle=\\langle1+3t,-6+10t,t\\rangle$, choice D."
+    ],
+    "note": ""
+  },
+  "f2023-final-11": {
+    "answer": "E",
+    "skills": [
+      "divergence-theorem",
+      "cylindrical"
+    ],
+    "steps": [
+      "The divergence is $\\nabla\\cdot\\mathbf F=y-y+1=1$.",
+      "For outward orientation, the divergence theorem makes the flux equal to the enclosed volume.",
+      "The solid has $0\\leq r\\leq1$ and $0\\leq z\\leq4-3r^2$.",
+      "The flux is $2\\pi\\int_0^1(4-3r^2)r\\,dr=5\\pi/2$, choice E."
+    ],
+    "note": "The image does not explicitly specify orientation; the answer uses the standard outward orientation for a closed surface."
+  },
+  "f2023-final-12": {
+    "answer": "B",
+    "skills": [
+      "polar-integrals",
+      "volume-between"
+    ],
+    "steps": [
+      "The angular range $\\pi\\leq\\theta\\leq2\\pi$ selects $y\\leq0$.",
+      "The height $\\sqrt{16-r^2}$ describes $0\\leq z\\leq\\sqrt{16-x^2-y^2}$.",
+      "Thus the solid is $x^2+y^2+z^2\\leq16$ with $y\\leq0$ and $z\\geq0$, choice B."
+    ],
+    "note": ""
+  },
+  "f2023-final-13": {
+    "answer": "C",
+    "skills": [
+      "stokes"
+    ],
+    "steps": [
+      "By Stokes' theorem, the curl flux equals $\\oint_{\\partial S}\\mathbf F\\cdot d\\mathbf r$.",
+      "The boundary is $x^2/4+y^2/9=1$ in $z=0$, where $\\mathbf F=\\langle1,0,0\\rangle$.",
+      "Therefore the integral is $\\oint_{\\partial S}dx=0$, choice C."
+    ],
+    "note": ""
+  },
+  "f2023-final-14": {
+    "answer": "D",
+    "skills": [
+      "greens-circulation",
+      "polar-integrals"
+    ],
+    "steps": [
+      "With $P=y^3$ and $Q=x^3+3xy^2+1$, compute $Q_x-P_y=3x^2$.",
+      "Green's theorem gives work $\\iint_{x^2+y^2\\leq9}3x^2\\,dA$.",
+      "In polar coordinates this is $3\\int_0^{2\\pi}\\cos^2\\theta\\,d\\theta\\int_0^3r^3\\,dr=243\\pi/4$, choice D."
+    ],
+    "note": ""
+  },
+  "f2023-final-15": {
+    "answer": "C",
+    "skills": [
+      "volume-between",
+      "polar-integrals"
+    ],
+    "steps": [
+      "The surfaces intersect where $x^2+y^2=1$.",
+      "Inside that disk, the upper-minus-lower height is $g-f=2-2r^2$.",
+      "The volume is $2\\pi\\int_0^1(2-2r^2)r\\,dr=\\pi$, choice C."
+    ],
+    "note": ""
+  },
+  "f2023-final-16": {
+    "answer": null,
+    "skills": [
+      "work-integrals"
+    ],
+    "steps": [
+      "Parameterize the segment by $\\mathbf r(t)=\\langle t,1\\rangle$, $0\\leq t\\leq2$.",
+      "Then $\\mathbf F(\\mathbf r(t))=\\langle2,3t+1\\rangle$ and $\\mathbf r\\prime(t)=\\langle1,0\\rangle$.",
+      "The work is $\\int_0^2 2\\,dt=4$, which is absent from the choices."
+    ],
+    "note": "The original image clearly specifies the segment from $(0,1)$ to $(2,1)$. The derived value $4$ matches none of A–E; no answer letter is assigned."
+  },
+  "f2023-final-17": {
+    "answer": "A",
+    "skills": [
+      "work-integrals",
+      "vector-derivatives"
+    ],
+    "steps": [
+      "The endpoints correspond to $t=\\pi/2$ and $t=\\pi$ for the given increasing-parameter path.",
+      "The integrand is $\\langle1-4\\sin t,\\cos t\\rangle\\cdot\\langle-\\sin t,4\\cos t\\rangle=4-\\sin t$.",
+      "The work is $\\int_{\\pi/2}^{\\pi}(4-\\sin t)\\,dt=2\\pi-1$, choice A."
+    ],
+    "note": ""
+  },
+  "f2023-final-18": {
+    "answer": "B",
+    "skills": [
+      "surface-area",
+      "double-general"
+    ],
+    "steps": [
+      "The triangular domain is $0\\leq x\\leq y\\leq1$.",
+      "For $z=y^2/4$, the area factor is $\\sqrt{1+z_x^2+z_y^2}=\\sqrt{1+y^2/4}$.",
+      "The area is $\\int_0^1\\int_0^y\\sqrt{1+y^2/4}\\,dx\\,dy=\\int_0^1y\\sqrt{1+y^2/4}\\,dy$.",
+      "Integration gives $\\frac43[(1+y^2/4)^{3/2}]_0^1=(5^{3/2}-8)/6$, choice B."
+    ],
+    "note": ""
+  },
+  "f2023-final-19": {
+    "answer": "D",
+    "skills": [
+      "quadrics",
+      "pre-algebra"
+    ],
+    "steps": [
+      "Complete the square: $z^2-4z+4+y^2=5x^2$, so $(z-2)^2+y^2=5x^2$.",
+      "This is a cone with vertex $(0,0,2)$ and axis parallel to the $x$-axis, choice D."
+    ],
+    "note": ""
+  },
+  "f2023-final-20": {
+    "answer": null,
+    "skills": [
+      "directional",
+      "gradient"
+    ],
+    "steps": [
+      "The gradient is $\\nabla f=e^{x^2-4y^2}\\langle2x,-8y\\rangle$.",
+      "At $(-1,2)$ it becomes $e^{-15}\\langle-2,-16\\rangle$.",
+      "Zero change requires $\\nabla f\\cdot\\mathbf u=0$, so $u_x+8u_y=0$.",
+      "The unit directions are $\\mathbf u=\\pm\\langle8,-1\\rangle/\\sqrt{65}$; none of the listed vectors matches."
+    ],
+    "note": "The original image confirms $f(x,y)=e^{x^2-4y^2}$ and the point $(-1,2)$. None of A–E has zero directional derivative; no answer letter is assigned."
+  }
+}

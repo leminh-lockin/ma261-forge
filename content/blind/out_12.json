@@ -1,0 +1,127 @@
+{
+  "muse_geometry.parametric_plane_distance#0": {
+    "answer": "A",
+    "why": "The plane has normal <1,-1,-1> x <0,2,0> = <2,0,2> (parallel to <1,0,1>) through (0,2,1), giving x + z - 1 = 0, so the distance from Q(-3,1,3) is |-3 + 3 - 1|/sqrt(2) = sqrt(2)/2.",
+    "issue": ""
+  },
+  "muse_surfaces.stokes_clockwise#0": {
+    "answer": "E",
+    "why": "Since curl F = <0,0,6> and C is the unit circle in z = 1 oriented counterclockwise from above (upward normal <0,0,1>), Stokes' theorem gives integral = 6 * pi(1^2) = 6*pi.",
+    "issue": ""
+  },
+  "muse_curves.curvature_from_velocity_acceleration#0": {
+    "answer": "E",
+    "why": "We have ||v|| = sqrt(9+16) = 5 and v x a = <-8,6,7> with norm sqrt(64+36+49) = sqrt(149), so curvature kappa = ||v x a|| / ||v||^3 = sqrt(149)/125.",
+    "issue": ""
+  },
+  "mixed.ring_missing_fact#0": {
+    "answer": "C",
+    "why": "Because F is C^1 with f_y = g_x on the annulus D, F is conservative on D iff its circulation around one simple closed curve winding once around the hole (such as the circle of radius 4 in D) is 0.",
+    "issue": ""
+  },
+  "surf_divergence.invalid_use#0": {
+    "answer": "A",
+    "why": "The Divergence Theorem requires a closed boundary surface, whereas the upper hemisphere S is an open surface with boundary x^2 + y^2 = 9, z = 0 (missing the bottom disk cap).",
+    "issue": ""
+  },
+  "vec_conservative.test_field_choice#0": {
+    "answer": "D",
+    "why": "On R^2, F = <f,g> is conservative iff g_x = f_y = -6x + 6y, which holds uniquely for g(x,y) = -3x^2 + 6xy - 2y.",
+    "issue": ""
+  },
+  "pd_gradient.intersection_curve_tangent#0": {
+    "answer": "A",
+    "why": "At P(1,-1,-2), the surface normals are <-4,-4,-1> and <4,-4,-8> (parallel to <1,-1,-2>), whose cross product is <7,-9,8>, scaling to <7/8, -9/8, 1>.",
+    "issue": ""
+  },
+  "int_double.scaled_volume#0": {
+    "answer": "E",
+    "why": "The change of variables X = 4x, Y = 3y has Jacobian 12 and the +3 shift cancels in z_upper - z_lower = 3(u - l), so V_new = 3 * 12 * V = 36V.",
+    "issue": ""
+  },
+  "int_order.curvilinear_reverse#0": {
+    "answer": "B",
+    "why": "The region 1 <= x <= e^2, 0 <= y <= ln(x) has 0 <= y <= ln(e^2) = 2 and e^y <= x <= e^2, giving integral from y=0 to 2 of integral from x=e^y to e^2.",
+    "issue": ""
+  },
+  "geom_lines_planes.equivalent_line_forms#0": {
+    "answer": "D",
+    "why": "Setting the symmetric equations equal to u gives r(u) = <-2+3u, 5-2u, 4+4u>, and substituting u = -1 - 2t yields <-5-6t, 7+4t, -8t>.",
+    "issue": ""
+  },
+  "vec_conservative.closed_loop_split#0": {
+    "answer": "E",
+    "why": "Here P_y - Q_x = (-12xy + 4 + cos(x)sin(y)) - (-12xy + cos(x)sin(y)) = 4, so by Green's theorem for the clockwise disk of radius 3, the line integral is integral_D 4 dA = 4 * 9*pi = 36*pi.",
+    "issue": ""
+  },
+  "surf_flux.reverse_param#0": {
+    "answer": "E",
+    "why": "Using upward normal <2x, 2y, 1> dA on z = 9 - r^2 over r <= 3 gives flux = 2*pi * int_0^3 [(2c+4)r^2 - 38] r dr = (81c - 180)*pi = 63*pi, so c = 243/81 = 3.",
+    "issue": ""
+  },
+  "int_order.tetrahedron_six_orders#0": {
+    "answer": "A",
+    "why": "On x,y,z >= 0 with x + 2y + 3z <= 6, the bounds in order dx dy dz are 0 <= z <= 2, 0 <= y <= 3 - 3z/2, and 0 <= x <= 6 - 2y - 3z.",
+    "issue": ""
+  },
+  "geom_quadrics.shifted_classification#0": {
+    "answer": "C",
+    "why": "Completing the square gives x^2/4 - (y-1)^2/9 + (z+2)^2 + 1 = 0, i.e., (y-1)^2/9 - x^2/4 - (z+2)^2 = 1, which is a hyperboloid of two sheets with axis parallel to the y-axis.",
+    "issue": ""
+  },
+  "repair.square_find_error#0": {
+    "answer": "B",
+    "why": "Moving -4 outside 4(x^2+4x+4-4)+1 requires multiplying by 4 to get 4(x+2)^2 - 16 + 1, so the step from line 3 to line 4 is wrong.",
+    "issue": ""
+  },
+  "int_spherical.unfamiliar_radial_transform#0": {
+    "answer": "D",
+    "why": "In spherical coordinates, the integral is 4*pi * int_0^1 rho^2 / (1 + 2*rho^3) d(rho) = (4*pi/6) [ln(1 + 2*rho^3)]_0^1 = 2*pi*log(3)/3.",
+    "issue": ""
+  },
+  "mixed.table_chain_gradient#0": {
+    "answer": "E",
+    "why": "At (u,v) = (2,1) we have (x,y) = (2,2) where f_x = 1, f_y = -4, so g_u = 1(4) + (-4)(1) = 0 and g_v = 1(-2) + (-4)(2) = -10.",
+    "issue": ""
+  },
+  "curves_length.nonlinear_arc_map#0": {
+    "answer": "D",
+    "why": "For t >= 2, ||r'(t)|| = ||<10t, 24t, 0>|| = 26t, so s(t) = int_2^t 26*tau d(tau) = 13t^2 - 52.",
+    "issue": ""
+  },
+  "muse_surfaces.shell_boundary_orientation#0": {
+    "answer": "E",
+    "why": "By the Divergence Theorem, div F = -9 and Vol(E) = (4/3)*pi*(5^3 - 2^3) = 156*pi, giving outward flux = -9 * 156*pi = -1404*pi.",
+    "issue": ""
+  },
+  "curves_length.polynomial_speed#0": {
+    "answer": "D",
+    "why": "We have r'(t) = 4<1 - t^2, 2t, 0> with speed 4*sqrt((1-t^2)^2 + 4t^2) = 4(1 + t^2), so L = int_0^2 4(1 + t^2) dt = 4(2 + 8/3) = 56/3.",
+    "issue": ""
+  },
+  "geom_lines_planes.plane_through_line_point#0": {
+    "answer": "A",
+    "why": "Taking P(-3,-1,2) on L gives normal <1,2,-2> x <5,1,-1> = <0,-9,-9>, so the plane through Q(2,0,1) is y + z = 1.",
+    "issue": ""
+  },
+  "geom_lines_planes.find_error_two_lines#0": {
+    "answer": "E",
+    "why": "Although t = 2 and s = -2 satisfy the x- and y-equations, z_1(2) = -1 != 0 = z_2(-2), so the student wrongly declared an intersection without checking the third coordinate.",
+    "issue": ""
+  },
+  "curves_motion.cross_product_deriv#0": {
+    "answer": "A",
+    "why": "By the product rule, u'(0) x v(0) + u(0) x v'(0) = <-1,2,2> x <0,0,-3> + <-1,-2,-1> x <1,2,0> = <-6,-3,0> + <2,-1,0> = (-4,-4,0).",
+    "issue": ""
+  },
+  "vec_line.scalar_line_segment_reverse#0": {
+    "answer": "E",
+    "why": "The segment has length sqrt(6^2 + 8^2) = 10 and midpoint (2,6), so int_C (kx - 2y) ds = 10(2k - 12) = -180, yielding k = -3.",
+    "issue": ""
+  },
+  "pd_functions.continuity_two_params#0": {
+    "answer": "A",
+    "why": "Approaching along y = 0 gives -4 and along x = 0 gives a/3, forcing b = -4 and a = -12, for which f(x,y) = -4 - 4x^3/(x^2 + 3y^2) -> -4 since |4x^3/(x^2+3y^2)| <= 4|x| -> 0.",
+    "issue": ""
+  }
+}

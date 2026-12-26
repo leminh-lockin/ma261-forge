@@ -1,0 +1,14 @@
+[
+ {"skill": "planes", "start": 324.47, "end": 395.8, "type": "explain", "what": "Recognising a plane equation and reading off its normal vector <1,3,5> and the point (2,1,-4)"},
+ {"skill": "planes", "start": 515.02, "end": 693.18, "type": "explain", "what": "Why z = 5 and x = 5 are planes in space, each parallel to a coordinate plane"},
+ {"skill": "line-plane-relations", "start": 402.54, "end": 456.94, "type": "explain", "what": "Short answer to a student question: two infinite planes that are not parallel always intersect"},
+ {"skill": "cylinders-traces", "start": 428.28, "end": 699.28, "type": "explain", "what": "A variable missing from an equation in space is free to take every value, shown with z = 5 and x = 5"},
+ {"skill": "cylinders-traces", "start": 699.28, "end": 954.89, "type": "explain", "what": "Why x^2 + y^2 = 1 is a circle in the plane but a cylinder in space, by stacking circular slices"},
+ {"skill": "cylinders-traces", "start": 1119.22, "end": 1234.62, "type": "explain", "what": "What a trace is, and what the xy, xz and yz traces mean"},
+ {"skill": "cylinders-traces", "start": 954.89, "end": 1119.06, "type": "example", "what": "Sketching x^2 + z^2 = 1, a circular cylinder lying along the y-axis"},
+ {"skill": "cylinders-traces", "start": 1199.96, "end": 1541.47, "type": "example", "what": "Sketching z = 9 - x^2, a parabolic cylinder that runs along the y-axis"},
+ {"skill": "cylinders-traces", "start": 1585.89, "end": 2074.22, "type": "example", "what": "Rebuilding the sphere of radius 4 from its three traces and from slices at fixed z"},
+ {"skill": "quadrics", "start": 2084.76, "end": 2693.73, "type": "example", "what": "Sketching x^2 + y^2 = z^2 from intercepts, traces and slices to find a double cone"},
+ {"skill": "quadrics", "start": 2693.73, "end": 3025.64, "type": "example", "what": "Sketching z = x^2 + y^2 from its traces to find a paraboloid (includes a pause to try it yourself)"},
+ {"skill": "quadrics", "start": 3025.64, "end": 3237.62, "type": "example", "what": "Quick look at z = x^2 - y^2, the hyperbolic paraboloid, through its parabola and hyperbola slices"}
+]

@@ -1,0 +1,14 @@
+[
+ {"skill": "vector-derivatives", "start": 226.26, "end": 484.12, "type": "explain", "what": "Limit definition of the derivative, reviewed for scalar functions and then extended to vector functions"},
+ {"skill": "vector-derivatives", "start": 484.12, "end": 988.16, "type": "explain", "what": "Why the derivative of a vector function is a vector tangent to the curve"},
+ {"skill": "vector-derivatives", "start": 988.16, "end": 1174.89, "type": "explain", "what": "Why a vector function is differentiated one component at a time"},
+ {"skill": "vector-derivatives", "start": 2198.3, "end": 2448.15, "type": "explain", "what": "Product rules for the dot product and the cross product, and why order matters for the cross product"},
+ {"skill": "vector-derivatives", "start": 2448.15, "end": 2703.7, "type": "explain", "what": "Integrating vector functions: the vector constant, and the definite integral as displacement"},
+ {"skill": "vector-derivatives", "start": 1635.29, "end": 1770.94, "type": "example", "what": "Derivative of <t cos t, t sin t, t> and how to get the tangent vector at t = pi/2"},
+ {"skill": "vector-derivatives", "start": 1770.94, "end": 1941.67, "type": "example", "what": "Length of the tangent vector to the spiral <t cos t, t sin t, t>, and why it grows with t"},
+ {"skill": "vector-functions", "start": 1403.34, "end": 1615.66, "type": "example", "what": "Showing that <t cos t, t sin t, t> is a spiral on the cone x^2 + y^2 = z^2"},
+ {"skill": "curvature", "start": 1941.67, "end": 2092.18, "type": "explain", "what": "The unit tangent vector T, the tangent vector divided by its length, computed for a spiral (curvature itself is not covered)"},
+ {"skill": "motion", "start": 2749.53, "end": 2834.52, "type": "explain", "what": "Velocity, speed and acceleration defined from the position vector"},
+ {"skill": "motion", "start": 2834.52, "end": 3142.33, "type": "example", "what": "Finding velocity from acceleration <1, t, t^2> and initial velocity <1,2,3>"},
+ {"skill": "projectiles", "start": 2834.52, "end": 3142.33, "type": "example", "what": "Initial value problem: integrate acceleration <1, t, t^2> and fix the vector constant with the initial velocity <1,2,3>"}
+]

@@ -1,0 +1,12 @@
+[
+ {"skill": "domains-levels", "start": 411.43, "end": 766.87, "type": "explain", "what": "Inputs, output and domain of a function of two variables, showing that the domain is now a region of the plane."},
+ {"skill": "domains-levels", "start": 766.87, "end": 867.19, "type": "explain", "what": "Using solid and dashed boundary lines to show which edges belong to the domain."},
+ {"skill": "domains-levels", "start": 1080.46, "end": 1243.69, "type": "explain", "what": "What level curves (contours) are: set z equal to a constant in the range and graph f(x,y) = constant."},
+ {"skill": "domains-levels", "start": 871.63, "end": 996.82, "type": "example", "what": "Range of z = sqrt(9 - x^2) - sqrt(25 - y^2), found from the extreme values of each part."},
+ {"skill": "domains-levels", "start": 1231.91, "end": 1601.72, "type": "example", "what": "Identify z = 5 - x^2 - y^2 as a paraboloid opening down and find its domain and range."},
+ {"skill": "domains-levels", "start": 1601.72, "end": 2044.48, "type": "example", "what": "Level curves of z = 5 - x^2 - y^2 at z = 5, 1 and 0, collected into a contour map."},
+ {"skill": "domains-levels", "start": 2044.48, "end": 2278.74, "type": "example", "what": "Domain and range of f(x,y) = sin(xy)."},
+ {"skill": "domains-levels", "start": 2278.74, "end": 2807.09, "type": "example", "what": "Level curves of f(x,y) = sin(xy): hyperbolas xy = k, with the height z = sin k for several values of k."},
+ {"skill": "domains-levels", "start": 2807.61, "end": 3023.62, "type": "example", "what": "Compare the coloured contour plot of sin(xy) with its 3D surface and its sine wave slices."},
+ {"skill": "level-surfaces", "start": 996.82, "end": 1078.98, "type": "explain", "what": "Functions of three variables: the domain gains a dimension, the range does not, and the graph can no longer be pictured (level surfaces themselves are not worked out here)."}
+]

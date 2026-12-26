@@ -1,0 +1,127 @@
+{
+  "repair.symmetry_zero#0": {
+    "answer": "D",
+    "why": "Since x cos(x) is odd on the symmetric interval [-pi/2, pi/2], its integral is 0, whereas the other four integrals are strictly positive.",
+    "issue": ""
+  },
+  "surf_divergence.reverse_param#0": {
+    "answer": "D",
+    "why": "By the Divergence Theorem, div(F) = k + 3 + 4z integrates over the paraboloid solid to 8*pi*(k + 3) + 128*pi/3 = 224*pi/3, yielding k = 1.",
+    "issue": ""
+  },
+  "vec_green.clockwise#0": {
+    "answer": "E",
+    "why": "Since C is oriented clockwise, Green's Theorem gives -int_0^2 int_{x^2}^{2x} (8x - (x + 1)) dy dx = -int_0^2 (7x - 1)(2x - x^2) dx = -8.",
+    "issue": ""
+  },
+  "curves_motion.parametric_orientation#0": {
+    "answer": "C",
+    "why": "On [-pi/2, pi/2], x = cos(t) >= 0 gives the right half of x^2 + (y - 3)^2/9 = 1, moving from (0, 6) through (1, 3) to (0, 0), which is clockwise.",
+    "issue": ""
+  },
+  "vec_conservative.potential_find_error#0": {
+    "answer": "A",
+    "why": "Adding the two antiderivatives double-counts the shared term 3x^2*y; combining them properly gives phi(x,y) = 3x^2*y + x^2 - y^2 with grad(phi) = F.",
+    "issue": ""
+  },
+  "pd_gradient.directional_missing_info#0": {
+    "answer": "D",
+    "why": "Since u = <-3/5, 4/5> is a unit vector with grad(f)(-2,3) . u = (-3)(-3/5) + 5(4/5) = 29/5, differentiability of f at (-2,3) guarantees D_u f(-2,3) = 29/5.",
+    "issue": ""
+  },
+  "vec_line.scalar_circle_symmetry#0": {
+    "answer": "B",
+    "why": "On x^2 + y^2 = 9 (circumference 6*pi), the odd term -2x/(y^2+1) integrates to 0 and int_C x^2 ds = int_C y^2 ds = (9/2)(6*pi) = 27*pi, so int_C (4x^2 + y^2) ds = 5(27*pi) = 135*pi.",
+    "issue": ""
+  },
+  "muse_optimization.count_saddles_separable#0": {
+    "answer": "E",
+    "why": "The six critical points are x = +-1 with y in {0, +-sqrt(2)}, and D = f_xx*f_yy = 6x(12y^2 - 8) < 0 at (1, 0), (-1, sqrt(2)), and (-1, -sqrt(2)), giving 3 saddle points.",
+    "issue": ""
+  },
+  "surf_param.quadratic_area#0": {
+    "answer": "E",
+    "why": "With z_x = 2y and z_y = 2x, the surface area is int_0^{2*pi} int_0^{sqrt(6)} sqrt(1 + 4r^2) r dr dtheta = (pi/6)(25^{3/2} - 1) = 62*pi/3.",
+    "issue": ""
+  },
+  "vec_green.area_form#0": {
+    "answer": "B",
+    "why": "By Green's Theorem, P = -3y and Q = 3x satisfy Q_x - P_y = 3 - (-3) = 6, so the counterclockwise line integral equals 6 times the area of R.",
+    "issue": ""
+  },
+  "muse_line_integrals.one_loop_zero#0": {
+    "answer": "C",
+    "why": "Having zero circulation around a single circle is consistent with both conservative fields (e.g. F = <0,0>) and non-conservative fields (e.g. F = <0, x^2>), so conservativeness is undecided.",
+    "issue": ""
+  },
+  "mixed.spherical_student_error#0": {
+    "answer": "D",
+    "why": "All four steps are valid: div(F) = 6*rho^2, the region below z = r/sqrt(3) and above z = 0 is pi/3 <= phi <= pi/2 with 0 <= rho <= 1, dV = rho^2 sin(phi) drho dphi dtheta, and the integral equals 2*pi*(1/2)*(6/5) = 6*pi/5.",
+    "issue": ""
+  },
+  "vec_curl_div.zero_curl_domain#0": {
+    "answer": "D",
+    "why": "F = grad(4 / sqrt((x+1)^2 + (y-1)^2 + z^2)) has curl 0 and is conservative on D = R^3 \\ {(-1,1,0)}, which is simply connected.",
+    "issue": ""
+  },
+  "curves_motion.projectile_missing_info#0": {
+    "answer": "E",
+    "why": "Vertical motion y(t) = 144 - 16t^2 = 0 uniquely gives impact time t = 3 s independent of v_0, whereas all other listed quantities depend on v_0.",
+    "issue": ""
+  },
+  "vec_line.work_sign_and_reversal#0": {
+    "answer": "C",
+    "why": "Along the counterclockwise circle of radius 2, F = 5<-y, x> = 10*T so F . T = 10 > 0 gives W > 0, and reversing C negates the vector line integral.",
+    "issue": ""
+  },
+  "surf_flux.radial_sphere#0": {
+    "answer": "A",
+    "why": "On the sphere of radius 4, F = -n so F . n = -1, giving outward flux -Area(S) = -4*pi*(4^2) = -64*pi.",
+    "issue": ""
+  },
+  "muse_surfaces.curl_flux_cap_swap#0": {
+    "answer": "B",
+    "why": "Since curl(F) = <-2, -2, 6>, Stokes' Theorem allows replacing S with the upward disk x^2 + y^2 <= 9 at z = 0, giving flux 6 * pi * 3^2 = 54*pi.",
+    "issue": ""
+  },
+  "pd_functions.continuity_repair_value#0": {
+    "answer": "D",
+    "why": "With u = x^2 + y^2, -2(e^{2u} - 1)/(3u) -> -4/3 while |-x^3/(3(x^2 + y^2))| <= r/3 -> 0, so continuity at (0,0) requires c = -4/3.",
+    "issue": ""
+  },
+  "geom_lines_planes.distance_skew_lines#0": {
+    "answer": "E",
+    "why": "With n = <-1, 1, -1> x <-1, -1, 2> = <1, 3, 2> and P1P2 = <-3, 2, 3>, the distance is |P1P2 . n| / ||n|| = 9 / sqrt(14) = 9*sqrt(14)/14.",
+    "issue": ""
+  },
+  "pd_partials.linear_approximation#0": {
+    "answer": "D",
+    "why": "At (-1, 2), f = 2, f_x = 1/4, and f_y = 1/2, so L(-11/10, 11/5) = 2 + (1/4)(-1/10) + (1/2)(1/5) = 2 + 3/40 = 83/40.",
+    "issue": ""
+  },
+  "surf_flux.cylinder_lateral#0": {
+    "answer": "B",
+    "why": "Parametrizing r = 5 with n = <cos(theta), sin(theta), 0> and dS = 5 dtheta dz gives int_0^3 int_0^{2*pi} (-15z cos^2(theta) + 5 sin^2(theta)) 5 dtheta dz = 5*pi[-15z^2/2 + 5z]_0^3 = -525*pi/2.",
+    "issue": ""
+  },
+  "vec_line.equiv_flux_form#0": {
+    "answer": "E",
+    "why": "For counterclockwise C, n ds = <dy, -dx>, so F . n ds = P dy - Q dx = <-Q, P> . dr = <-3x - 4y^2, 3x^2*y> . dr.",
+    "issue": ""
+  },
+  "muse_transfer.singular_flux_through_sphere#0": {
+    "answer": "E",
+    "why": "On the sphere of radius R = 2, F . n = 1/R^2 = 1/4, so the outward flux is (1/4)(4*pi*2^2) = 4*pi.",
+    "issue": ""
+  },
+  "muse_integrals.reverse_under_parabola#0": {
+    "answer": "B",
+    "why": "The region 0 <= x <= 3, 0 <= y <= x^2 describes 0 <= y <= 9 with sqrt(y) <= x <= 3.",
+    "issue": ""
+  },
+  "int_double.missing_cross_term#0": {
+    "answer": "C",
+    "why": "Expanding (x + 7y)^2 = x^2 + 14xy + 49y^2 shows the missing cross term is C(x,y) = 14xy.",
+    "issue": ""
+  }
+}

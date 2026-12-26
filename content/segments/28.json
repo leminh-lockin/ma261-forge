@@ -1,0 +1,13 @@
+[
+  {"skill": "conservative-test", "start": 234.99, "end": 512.83, "type": "explain", "what": "Why a two-dimensional field <f, g> is tested for being conservative with f_y = g_x, using equal mixed partials of the potential."},
+  {"skill": "conservative-test", "start": 483.4, "end": 674.51, "type": "example", "what": "Testing two fields: <x, y> is conservative and <-y, x> is not."},
+  {"skill": "potentials", "start": 680.95, "end": 1366.14, "type": "explain", "what": "Full method for recovering a potential function: integrate one component, then use the other to find the missing part, shown on F = <x + y, x>."},
+  {"skill": "potentials", "start": 740.74, "end": 1366.14, "type": "example", "what": "Finding the potential of F = <x + y, x>, which is x^2/2 + xy + C, and checking it by taking the gradient."},
+  {"skill": "potentials", "start": 976.94, "end": 1122.32, "type": "explain", "what": "Why integrating with respect to x leaves an unknown function of y instead of just a constant."},
+  {"skill": "conservative-test", "start": 1516.51, "end": 1712.24, "type": "explain", "what": "The three equal-partials conditions that test whether a three-dimensional field <f, g, h> is conservative."},
+  {"skill": "ftli", "start": 1773.7, "end": 2145.45, "type": "explain", "what": "Why line integrals of a conservative field do not depend on the path: the chain rule turns the integral into phi(B) - phi(A)."},
+  {"skill": "ftli", "start": 2145.45, "end": 2361.02, "type": "explain", "what": "Statement of the fundamental theorem of line integrals, with a picture of several paths from A to B that give the same value."},
+  {"skill": "ftli", "start": 2361.02, "end": 2983.28, "type": "example", "what": "Integrating F = <x + y, x> from (1, 0) to (0, -1) to (0, 1) in two ways, by parametrizing and by the fundamental theorem; both give -1/2."},
+  {"skill": "ftli", "start": 2754.97, "end": 2983.28, "type": "example", "what": "Only the fundamental theorem part of that example: evaluating the potential of <x + y, x> at (0, 1) and (1, 0) to get -1/2."},
+  {"skill": "ftli", "start": 2983.42, "end": 3170.94, "type": "explain", "what": "For a conservative field you can swap a hard path for a simpler one with the same endpoints, and any closed loop gives zero."}
+]

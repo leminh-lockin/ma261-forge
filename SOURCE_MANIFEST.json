@@ -1,0 +1,2632 @@
+[
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/01.mp4",
+  "type": "lecture",
+  "title": "13.1–13.4 Review of Vectors",
+  "bytes": 709384449,
+  "fingerprint": "sha256-first-last-MiB:c4120ba680875c90262588c8b6079547c84eb58323b240f3db012606dd24ca4b",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/02.mp4",
+  "type": "lecture",
+  "title": "13.5 Lines and Planes in Space",
+  "bytes": 910351042,
+  "fingerprint": "sha256-first-last-MiB:6abf83f454960c755f241d1f51189ade95ab6dbe8220785b1af76ca085b7ef8f",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/03.mp4",
+  "type": "lecture",
+  "title": "13.6 Part 1: Quadric Surfaces",
+  "bytes": 934600192,
+  "fingerprint": "sha256-first-last-MiB:a6724982d3ad261c3821d7027a807248aba263543e3b6cbb26e11c8bf43423a1",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/04.mp4",
+  "type": "lecture",
+  "title": "13.6 Part 2: Quadric Surfaces",
+  "bytes": 1486699796,
+  "fingerprint": "sha256-first-last-MiB:5f3d39f96008734e687708c71aaa05c27f7248c45e0ac664670db0ff1f93729c",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/05.mp4",
+  "type": "lecture",
+  "title": "14.1 Vector-Valued Functions",
+  "bytes": 1581531230,
+  "fingerprint": "sha256-first-last-MiB:49e6b7ca6af177c54918cfb8c852cb2b04494a2169c311130d1204c01b987e3c",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/06.mp4",
+  "type": "lecture",
+  "title": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+  "bytes": 1556035955,
+  "fingerprint": "sha256-first-last-MiB:cc3c63d699838c36091fc6eb98702514c4fb908fe0996a313e318af7b478285e",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/07.mp4",
+  "type": "lecture",
+  "title": "14.3 Part 2: Motion in Space",
+  "bytes": 1540776101,
+  "fingerprint": "sha256-first-last-MiB:5d1d0ffa9e80f31ba3454af2ad4841c937f31b399c2bca75da80ccc8bc43bea0",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/08.mp4",
+  "type": "lecture",
+  "title": "14.4 Length of Curves and 14.5 Curvature",
+  "bytes": 1003550854,
+  "fingerprint": "sha256-first-last-MiB:d8764337ffa235523b231d7880017d3045d673718688870f128226b0efebdbd3",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/09.mp4",
+  "type": "lecture",
+  "title": "15.1 Functions of Several Variables",
+  "bytes": 1497687088,
+  "fingerprint": "sha256-first-last-MiB:a8aac428e5f046dca250a98aed779ed06fa19ef751899305e42ca76ad41986e5",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/10.mp4",
+  "type": "lecture",
+  "title": "15.2 Limits and Continuity",
+  "bytes": 997426322,
+  "fingerprint": "sha256-first-last-MiB:bbf337d636a739b803294e8d1e9be6d35fd68996cf933ec1cef297dc2ededdc9",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/11.mp4",
+  "type": "lecture",
+  "title": "15.3 Partial Derivatives",
+  "bytes": 992183975,
+  "fingerprint": "sha256-first-last-MiB:3714cdd52d9871de4d035b6c94ab0d792e37631cff9763ba1e968ff66ddfe3bd",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/12.mp4",
+  "type": "lecture",
+  "title": "15.4 The Chain Rule",
+  "bytes": 980799819,
+  "fingerprint": "sha256-first-last-MiB:cd35914d32410013ed5c7dd9398e88f1a1d8320ed32ea99eb890746f5fe6bc19",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/13.mp4",
+  "type": "lecture",
+  "title": "15.5 Directional Derivative and the Gradient",
+  "bytes": 1600505066,
+  "fingerprint": "sha256-first-last-MiB:3e9e4addd93b320d77fbfabb68e4c9e3f6afbd325b0e16b5a0d4a20342fd246a",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/14.mp4",
+  "type": "lecture",
+  "title": "15.6 Tangent Plane and Linear Approximation",
+  "bytes": 1235229917,
+  "fingerprint": "sha256-first-last-MiB:4e8e08b17a7ecd8d0758ec33aa79d66a39111d88faa1b385ac3c76a276ca8004",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/15.mp4",
+  "type": "lecture",
+  "title": "15.7 Part 1: Maximum and Minimum Problems",
+  "bytes": 957164639,
+  "fingerprint": "sha256-first-last-MiB:ec98426cc5b260c65b49054e05766bb9ec6c975a167ad03548a8884b7cf93a87",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/16.mp4",
+  "type": "lecture",
+  "title": "15.7 Part 2: Maximum and Minimum Problems",
+  "bytes": 985039494,
+  "fingerprint": "sha256-first-last-MiB:4840fd95d06c810cbd2e37ea70372c1dc46e077214bf36d640f6122c7d1a5fa1",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/17.mp4",
+  "type": "lecture",
+  "title": "15.8 Lagrange Multipliers",
+  "bytes": 986389825,
+  "fingerprint": "sha256-first-last-MiB:ebf612988a18841dd85902944dc7a724e90e29340bae60442aa4a0ad57379a89",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/18.mp4",
+  "type": "lecture",
+  "title": "16.1 Double Integrals over Rectangular Regions",
+  "bytes": 962470751,
+  "fingerprint": "sha256-first-last-MiB:400d9cff43a7c3e7a5005c2ae3bdc5d4c7ac6e2d492b8edf8438f06428744147",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/19.mp4",
+  "type": "lecture",
+  "title": "16.2 Double Integrals over General Regions",
+  "bytes": 1465425430,
+  "fingerprint": "sha256-first-last-MiB:7a7d7bc0023f604544748651565d1f36ef88bcc6503644e755dcbb7314c1df68",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/20.mp4",
+  "type": "lecture",
+  "title": "16.3 Double Integrals in Polar Coordinates",
+  "bytes": 1515580044,
+  "fingerprint": "sha256-first-last-MiB:b4d5c475fc883d09ac6524d57ec00101d8568b75a26e4e7d52ccae2a1ba066c1",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/21.mp4",
+  "type": "lecture",
+  "title": "16.4 Triple Integrals",
+  "bytes": 956676815,
+  "fingerprint": "sha256-first-last-MiB:c9017a273383bd4bb21b858533cf787c7ae49fe38d6e7f5fc842e19003c06485",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/22.mp4",
+  "type": "lecture",
+  "title": "16.5 Cylindrical Coordinates",
+  "bytes": 1503567281,
+  "fingerprint": "sha256-first-last-MiB:4c7361e65c94bcc988e9d06e9ee04488b0cfdd42ade42e7aadb9ac3e064754a8",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/23.mp4",
+  "type": "lecture",
+  "title": "16.5 Spherical Coordinates",
+  "bytes": 1599448639,
+  "fingerprint": "sha256-first-last-MiB:da4c1bb0129a866822e462e263704a7e5e169ba37cfe938be8f43d6aa2e2b6a5",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/24.mp4",
+  "type": "lecture",
+  "title": "16.6 Integrals in Mass Calculations",
+  "bytes": 1577413505,
+  "fingerprint": "sha256-first-last-MiB:8831b4f0393eeedcffbd817feb7974893f66afd9c114172e8474914ba8ab5693",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/25.mp4",
+  "type": "lecture",
+  "title": "17.1 Vector Fields",
+  "bytes": 714541801,
+  "fingerprint": "sha256-first-last-MiB:db81e0b408584cf461ba55f0f2b9b8a16a50a3368da04535fd9457133d8f8799",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/26.mp4",
+  "type": "lecture",
+  "title": "17.2 Part 1: Line Integrals of Functions",
+  "bytes": 966971831,
+  "fingerprint": "sha256-first-last-MiB:e394ba9ea71f193896a21ed44de80b0adfff2908dd79f74a360a8f99d7a8c7a6",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/27.mp4",
+  "type": "lecture",
+  "title": "17.2 Part 2: Line Integrals of Vector Fields",
+  "bytes": 1620427137,
+  "fingerprint": "sha256-first-last-MiB:dac8c7646544c5c7b4beffc3d3e161ff986ec7981051a1554f911a7b7470482f",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/28.mp4",
+  "type": "lecture",
+  "title": "17.3 Conservative Vector Fields and the Fundamental Theorem of Line Integrals",
+  "bytes": 1607921219,
+  "fingerprint": "sha256-first-last-MiB:764a3a54e90a5b9fa4c5a3f221616716279f41362c3d1b4a15f300199d613710",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/29.mp4",
+  "type": "lecture",
+  "title": "17.4 Green's Theorem",
+  "bytes": 974831605,
+  "fingerprint": "sha256-first-last-MiB:6f95b96aea98310c0575f903c89d1b5e07deb994c9c712ebbfce8acae89a0809",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/30.mp4",
+  "type": "lecture",
+  "title": "17.5 Curl and Divergence",
+  "bytes": 1401585389,
+  "fingerprint": "sha256-first-last-MiB:f545fb3c028950aae246cd28413b294f7b35e7d4cbd881be05edbf701ceff5be",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/31.mp4",
+  "type": "lecture",
+  "title": "17.6 Part 1: Surface Integrals",
+  "bytes": 937843614,
+  "fingerprint": "sha256-first-last-MiB:fb5efce4562b0b0397fc43b562472e3ec68a7e9c133e47b37d67c96495f055cc",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/32.mp4",
+  "type": "lecture",
+  "title": "17.6 Part 2: Surface Integrals",
+  "bytes": 1648859878,
+  "fingerprint": "sha256-first-last-MiB:d903ac3f7bbc9be26d5dcbf56f2d107a4167215055bf2bd3e1205e487130c28e",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/33.mp4",
+  "type": "lecture",
+  "title": "17.6 Part 3: Surface Integrals",
+  "bytes": 943759959,
+  "fingerprint": "sha256-first-last-MiB:6d066554fca148fbd1acf236a1e20b73fe20ec20d540fb49f9ecab5613137f59",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/34.mp4",
+  "type": "lecture",
+  "title": "17.7 Part 1: Stokes' Theorem",
+  "bytes": 1056178549,
+  "fingerprint": "sha256-first-last-MiB:427d1f8edbbbc81ca7b6a605044d08f5c7b894d34fa3297b6dc2322d3204cc78",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/35.mp4",
+  "type": "lecture",
+  "title": "17.7 Part 2: Stokes' Theorem",
+  "bytes": 958347890,
+  "fingerprint": "sha256-first-last-MiB:3557fce95112bbe130b46ad39265adddaeaeb54ec48e3bb984907fa6e4fb660b",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/36.mp4",
+  "type": "lecture",
+  "title": "17.8 Part 1: Divergence Theorem",
+  "bytes": 1486037566,
+  "fingerprint": "sha256-first-last-MiB:90afde65d7f9b8197d2e7b2f90e4098b19b53485308b5b057842ea70e4d56a32",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/37.mp4",
+  "type": "lecture",
+  "title": "17.8 Part 2: Divergence Theorem",
+  "bytes": 1612046754,
+  "fingerprint": "sha256-first-last-MiB:f8fe8055459a63505e2f11a778ac930fe9a6cf7f7d652e4c520faadcacba005a",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/38.mp4",
+  "type": "lecture",
+  "title": "Exam 1 Review",
+  "bytes": 1023731592,
+  "fingerprint": "sha256-first-last-MiB:b48ac7b82b6535c12e702f2795d02fb1fb9594dc0cd1c1119a3c4a16b9dc9304",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/39.mp4",
+  "type": "lecture",
+  "title": "Exam 2 Review",
+  "bytes": 1006144997,
+  "fingerprint": "sha256-first-last-MiB:200d1f0c8042f138dca0577f638298216b9ea7a251864ab5c65b31305619eb99",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/40.mp4",
+  "type": "lecture",
+  "title": "Final Exam Review, Part 1",
+  "bytes": 986907720,
+  "fingerprint": "sha256-first-last-MiB:feccbdee6cebd2dec051c21109f273d23f962511ccd49a87a0777d8072809826",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/41.mp4",
+  "type": "lecture",
+  "title": "Final Exam Review, Part 2",
+  "bytes": 1091891052,
+  "fingerprint": "sha256-first-last-MiB:d0a2990067fe3fb13aab81d527cbba8edd3bdee73a5fc63ca8ca09119ffd986f",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/raw/42.mp4",
+  "type": "lecture",
+  "title": "Final Exam Review, Part 3",
+  "bytes": 1484926367,
+  "fingerprint": "sha256-first-last-MiB:acab815ba0cf07c34b7d09ad120a61bda92479ec201c8db40728cfa0ad5822c7",
+  "source": "Chen, MA 261 Spring 2023, Purdue MediaSpace",
+  "available": true,
+  "status": "transcribed"
+ },
+ {
+  "path": "~/Downloads/Chenflix_MA261/MA261_Complete_42_Videos.mp4",
+  "type": "merged video",
+  "title": "All 42 lectures",
+  "bytes": 11129982120,
+  "fingerprint": "sha256-first-last-MiB:d3597d8ef4fb95fc5b857c168953cd7e4f0001f5e093baa8e088e359c60f1e7a",
+  "source": "made from the individual lectures",
+  "available": true,
+  "status": "chapter offsets recorded"
+ },
+ {
+  "path": "~/Downloads/Book-20261001T024208Z-1-001/Book/Calculus_ Early Transcendentals (3rd Ed) -- William L_ Briggs_ Lyle Cochran_ Bernard Gillett_ Eric L_ -- 3RD ed, UPPER SADDLE RIVER, 2018 -- Pearson -- isbn13 9780134763644 -- 23b075287bd1a7fb4136be0de8643a48.pdf",
+  "type": "textbook",
+  "title": "Calculus_ Early Transcendentals (3rd Ed) -- William L_ Briggs_ Lyle Cochran_ Ber",
+  "bytes": 84176247,
+  "fingerprint": "sha256-first-last-MiB:8835208160b13c026bf123341159655464fa7e721beff45c265932e5e57bd861",
+  "source": "local copy supplied by the student",
+  "available": true,
+  "status": "exercises and solutions cut into local pictures, never uploaded"
+ },
+ {
+  "path": "~/Downloads/Book-20261001T024208Z-1-001/Book/Solution/1 - 5.pdf",
+  "type": "solutions manual",
+  "title": "1 - 5",
+  "bytes": 12631204,
+  "fingerprint": "sha256:4e6b6b128f83f7a6dd5cb0c240d1835b4d6677bd953a11f809973d23d7113a68",
+  "source": "local copy supplied by the student",
+  "available": true,
+  "status": "exercises and solutions cut into local pictures, never uploaded"
+ },
+ {
+  "path": "~/Downloads/Book-20261001T024208Z-1-001/Book/Solution/11 - 15.pdf",
+  "type": "solutions manual",
+  "title": "11 - 15",
+  "bytes": 15709314,
+  "fingerprint": "sha256:7f01c0727a184194dd25f25036444a0115d98c52dd1bdfaa17e8b635307c3b0d",
+  "source": "local copy supplied by the student",
+  "available": true,
+  "status": "exercises and solutions cut into local pictures, never uploaded"
+ },
+ {
+  "path": "~/Downloads/Book-20261001T024208Z-1-001/Book/Solution/16.pdf",
+  "type": "solutions manual",
+  "title": "16",
+  "bytes": 7444976,
+  "fingerprint": "sha256:f2c927b28fe93e151cafd3843d9f7174f299122d9e8ace44e1f9ca18cfd84ff6",
+  "source": "local copy supplied by the student",
+  "available": true,
+  "status": "exercises and solutions cut into local pictures, never uploaded"
+ },
+ {
+  "path": "~/Downloads/Book-20261001T024208Z-1-001/Book/Solution/6 - 10.pdf",
+  "type": "solutions manual",
+  "title": "6 - 10",
+  "bytes": 7215394,
+  "fingerprint": "sha256:da3a3007f7ffeb75aa61e4557318aa07bd570ced764289a2cb3f826c0668df55",
+  "source": "local copy supplied by the student",
+  "available": true,
+  "status": "exercises and solutions cut into local pictures, never uploaded"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f1998.pdf",
+  "type": "exam paper",
+  "title": "Fall 1998 1",
+  "bytes": 34348,
+  "fingerprint": "sha256:9c378dc5115cad21f3d64eda56b91860db42035743dbb148f46f490bbd0a95a9",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f1998.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-f1998.pdf",
+  "type": "exam solution",
+  "title": "Fall 1998 1",
+  "bytes": 174555,
+  "fingerprint": "sha256:ea025669a42c2ac5b5a79a630478d7f1ff8566a075418d17c17406fa1b678e42",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f1998.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f1998.pdf",
+  "type": "exam paper",
+  "title": "Fall 1998 2",
+  "bytes": 41994,
+  "fingerprint": "sha256:74bcc421d2937509a81fdcd75ed3aca734291bec85b7fc134243541f7345b93e",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f1998.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e2-f1998.pdf",
+  "type": "exam solution",
+  "title": "Fall 1998 2",
+  "bytes": 21916,
+  "fingerprint": "sha256:e75c587f894e5b2571e4c4f292cb3acb393141db23f2aceba2f187892c3aa658",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-f1998.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f1998.pdf",
+  "type": "exam paper",
+  "title": "Fall 1998 Final",
+  "bytes": 57714,
+  "fingerprint": "sha256:f2f713c0f30e354b9880504138bb002563f51b99d6bf5dbc8ae98714ad266d14",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f1998.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f1999.pdf",
+  "type": "exam paper",
+  "title": "Fall 1999 1",
+  "bytes": 44045,
+  "fingerprint": "sha256:33910e1984ceaf9144fa507c96341fdb8a1638a62d9a2324b5a5cf3f1480ba72",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f1999.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-f1999.pdf",
+  "type": "exam solution",
+  "title": "Fall 1999 1",
+  "bytes": 827280,
+  "fingerprint": "sha256:5f3b4c8125f6943eff04939d4045d2d5276e348d8827335b62a078da5113b984",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f1999.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2000.pdf",
+  "type": "exam paper",
+  "title": "Fall 2000 1",
+  "bytes": 44275,
+  "fingerprint": "sha256:cce69924dbc6c6118aba6f0724367be72254f200fe2e2daf6f4eec21e10eff23",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2000.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-f2000.pdf",
+  "type": "exam solution",
+  "title": "Fall 2000 1",
+  "bytes": 67287,
+  "fingerprint": "sha256:1b25e5f16a280a7fb2b33adca7b089dcd1fa062eb610d124ee6430353371345f",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f2000.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2000.pdf",
+  "type": "exam paper",
+  "title": "Fall 2000 2",
+  "bytes": 51000,
+  "fingerprint": "sha256:66521e030e05eca9dab36929f9baa4965bf7e7ebd45cca54f9595183551e2884",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2000.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e2-f2000.pdf",
+  "type": "exam solution",
+  "title": "Fall 2000 2",
+  "bytes": 112891,
+  "fingerprint": "sha256:abb73d8762b7c5259605dbbdc2e5493e084d59963444f06b792d00004a1cc601",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-f2000.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2000.pdf",
+  "type": "exam paper",
+  "title": "Fall 2000 Final",
+  "bytes": 66188,
+  "fingerprint": "sha256:d57bc43475c573e1d1aeeb5ec36815b842e965ac3a18cb46c5a9d419bb69094d",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2000.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100fe-f2000.pdf",
+  "type": "exam solution",
+  "title": "Fall 2000 Final",
+  "bytes": 7520,
+  "fingerprint": "sha256:7408b259b99af41d8154edb4fc4054fbb33aeaa94d4e5e5a250fbb289f5d109c",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100fe-f2000.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2001.pdf",
+  "type": "exam paper",
+  "title": "Fall 2001 1",
+  "bytes": 102437,
+  "fingerprint": "sha256:065275d40ae24a23426523d918401d6e944da751946c5f6d6bcbb7b4c57daebb",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2001.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-f2001.pdf",
+  "type": "exam solution",
+  "title": "Fall 2001 1",
+  "bytes": 127093,
+  "fingerprint": "sha256:51be660afee1136d0bbff9a10f2be76120effa7c97d3ba0e0333aca77746a70d",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f2001.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2001.pdf",
+  "type": "exam paper",
+  "title": "Fall 2001 2",
+  "bytes": 81774,
+  "fingerprint": "sha256:df10e1bffc43acb15b74638ec395242b41119f61ba4e8accfdde98391f86fd99",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2001.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2001.pdf",
+  "type": "exam paper",
+  "title": "Fall 2001 Final",
+  "bytes": 111727,
+  "fingerprint": "sha256:ab70c3d5a53a73e94772bfdce4463e4aa242bcc5dc06a0aa2d9938d6af13d0eb",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2001.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2001.pdf",
+  "type": "exam key",
+  "title": "Fall 2001 Final",
+  "bytes": 35920,
+  "fingerprint": "sha256:2a3c007be4bd9dbf6a4404704d9322da1f381e6693b37500305ac1ed015bbda0",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2001.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2002.pdf",
+  "type": "exam paper",
+  "title": "Fall 2002 1",
+  "bytes": 362972,
+  "fingerprint": "sha256:55a9e860425505e7b1f49f1b2b9128c243dbbf564457888c609e43f685744d35",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2002.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2002.pdf",
+  "type": "exam paper",
+  "title": "Fall 2002 2",
+  "bytes": 392153,
+  "fingerprint": "sha256:5e924576f624d1273b05a33fd85fa3a4f7b4fd5b76241cb562bd88d4a3cb170b",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2002.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2002.pdf",
+  "type": "exam paper",
+  "title": "Fall 2002 Final",
+  "bytes": 534607,
+  "fingerprint": "sha256:92348ba7bc19e2c6bd3d24d2f226d714eded512139cc91e909d48c55747dd8d3",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2002.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2002.pdf",
+  "type": "exam key",
+  "title": "Fall 2002 Final",
+  "bytes": 35756,
+  "fingerprint": "sha256:fd38bf6ee02483bb611fe76ff5cc2dbcf54c5b6e8752c719348ee69782aa6ec2",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2002.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2005.pdf",
+  "type": "exam paper",
+  "title": "Fall 2005 1",
+  "bytes": 32747,
+  "fingerprint": "sha256:7470b16b6ecbba8fae3070d366082bcfe8b779447ebd77f2271f2a1a1123aa75",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2005.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-f2005.pdf",
+  "type": "exam key",
+  "title": "Fall 2005 1",
+  "bytes": 11391,
+  "fingerprint": "sha256:83ec5302cad35ec398ed38063ffeb03a9eddc7deeed8f892d81a56eef3c34fe5",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2005.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2005.pdf",
+  "type": "exam paper",
+  "title": "Fall 2005 2",
+  "bytes": 28994,
+  "fingerprint": "sha256:8555148f0996deb0b5de8faadb9e8224782340717733e3fedb794d8fdc04b304",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2005.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-f2005.pdf",
+  "type": "exam key",
+  "title": "Fall 2005 2",
+  "bytes": 10507,
+  "fingerprint": "sha256:4653ce4391b077b1a7336b555830a6e2bcc9bf8dfaa38680e604197af01d6241",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2005.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2005.pdf",
+  "type": "exam paper",
+  "title": "Fall 2005 Final",
+  "bytes": 52766,
+  "fingerprint": "sha256:5459c568ccdba72a6e45e676488e6073aad5fddbe31b8e396741b9c8b914450c",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2005.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2005.pdf",
+  "type": "exam key",
+  "title": "Fall 2005 Final",
+  "bytes": 13540,
+  "fingerprint": "sha256:a06426ac814d006261c0d3e2160887af665a43ab61fda6797c1e24484cfdd8d9",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2005.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-f2006.pdf",
+  "type": "exam solution",
+  "title": "Fall 2006 1",
+  "bytes": 112641,
+  "fingerprint": "sha256:e803be25f41b57caac8065cc2075df7acdeff77ca438fa9551f8baea03fd67d0",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f2006.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e2-f2006.pdf",
+  "type": "exam solution",
+  "title": "Fall 2006 2",
+  "bytes": 283217,
+  "fingerprint": "sha256:8186efb0d0d5d6f244a01848c41fe68117a50bec698dbc16d48c827f04e6f228",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-f2006.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2007.pdf",
+  "type": "exam paper",
+  "title": "Fall 2007 1",
+  "bytes": 56171,
+  "fingerprint": "sha256:4d909429f7e159140108f302fc33b13bc774387b9666a0cc4241f3ae8e13444a",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2007.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-f2007.pdf",
+  "type": "exam key",
+  "title": "Fall 2007 1",
+  "bytes": 18487,
+  "fingerprint": "sha256:3d1a5a07a16b5759779a542b58ca47e81fa4a89d9a8036b56f00f2f4fe59e3d9",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2007.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2007.pdf",
+  "type": "exam paper",
+  "title": "Fall 2007 2",
+  "bytes": 70113,
+  "fingerprint": "sha256:1650d91222cff8ca486ee677f24154f316733d0290118d4afbc5641887187901",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2007.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-f2007.pdf",
+  "type": "exam key",
+  "title": "Fall 2007 2",
+  "bytes": 15470,
+  "fingerprint": "sha256:93ae2a3cf4996715ce9e7398142cf6a96bff4001943ebbff4606236f1a512ffa",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2007.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2007.pdf",
+  "type": "exam paper",
+  "title": "Fall 2007 Final",
+  "bytes": 74665,
+  "fingerprint": "sha256:7187a4a417832d7368125ee38dce78b45a6e89642f7dc32f209e47eb9447d3a0",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2007.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2007.pdf",
+  "type": "exam key",
+  "title": "Fall 2007 Final",
+  "bytes": 14905,
+  "fingerprint": "sha256:5630fd89bb7a1ec438d46cd620b717afb2aa6c9adcc4dd27f9325d3350ec4c12",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2007.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2008.pdf",
+  "type": "exam paper",
+  "title": "Fall 2008 1",
+  "bytes": 63564,
+  "fingerprint": "sha256:8393ba889b274b774db6381241c90e729717adc53b2dee65845574b74bb5c9a3",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2008.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-f2008.pdf",
+  "type": "exam key",
+  "title": "Fall 2008 1",
+  "bytes": 14384,
+  "fingerprint": "sha256:994060f11729c2252b5af62a217352b385c9df5be6eb1a538c7ea64c26ad549f",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2008.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2008.pdf",
+  "type": "exam paper",
+  "title": "Fall 2008 2",
+  "bytes": 69031,
+  "fingerprint": "sha256:c0a47e8021b49c72e6cb747432605298ab18bde233c85e85be919a668eafda60",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2008.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2008.pdf",
+  "type": "exam paper",
+  "title": "Fall 2008 Final",
+  "bytes": 102908,
+  "fingerprint": "sha256:27099ed0b90a24f745735ff93d9e99fb23a9b98c7f692887d17da20e16494923",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2008.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2008.pdf",
+  "type": "exam key",
+  "title": "Fall 2008 Final",
+  "bytes": 27779,
+  "fingerprint": "sha256:d321d242f766675f5cfe7e13536646527d98326bb3856a05177995a6417f53ab",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2008.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2011.pdf",
+  "type": "exam paper",
+  "title": "Fall 2011 1",
+  "bytes": 250689,
+  "fingerprint": "sha256:c62b985174a8e5e5d307c1db0f96ac7faa429d9014f4f563d0d4a435311a1bda",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2011.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2011.pdf",
+  "type": "exam paper",
+  "title": "Fall 2011 2",
+  "bytes": 257544,
+  "fingerprint": "sha256:233e9850d4c7e847fe5eb2b67c2eaf17da4906148d3348b5e86bbdaf49d05914",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2011.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-f2011.pdf",
+  "type": "exam key",
+  "title": "Fall 2011 2",
+  "bytes": 45695,
+  "fingerprint": "sha256:b75058814be39fc222c3d6114c30643c27b1a13fb3cb40da9651c618a0250b2a",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2011.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2011.pdf",
+  "type": "exam paper",
+  "title": "Fall 2011 Final",
+  "bytes": 205084,
+  "fingerprint": "sha256:ec646d38769efa742c956222b33fb6b547696bbc0f2c20b8a74bbf87687e3e06",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2011.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2011.pdf",
+  "type": "exam key",
+  "title": "Fall 2011 Final",
+  "bytes": 49177,
+  "fingerprint": "sha256:ddb83ebb9e7f60a35081c7a511f3b122ec89e5f5a67f3219d3147c8c791806af",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2011.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-f2013.pdf",
+  "type": "exam solution",
+  "title": "Fall 2013 1",
+  "bytes": 384997,
+  "fingerprint": "sha256:eab262752bf88e89ef80077f763e59062716178484a2c07832ebba530163d291",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f2013.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e2-f2013.pdf",
+  "type": "exam solution",
+  "title": "Fall 2013 2",
+  "bytes": 352435,
+  "fingerprint": "sha256:7b5546e1dd2439c2f8b0aea5110a41217a7655e78c821e4dead3d0b5a8ac814b",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-f2013.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2013.pdf",
+  "type": "exam paper",
+  "title": "Fall 2013 Final",
+  "bytes": 67339,
+  "fingerprint": "sha256:df5810d5392494fa2e77ccdc0d52744fb201f3e48cbd2b02f3d9a9d1e252fe6c",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2013.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2013.pdf",
+  "type": "exam key",
+  "title": "Fall 2013 Final",
+  "bytes": 174121,
+  "fingerprint": "sha256:8dcf43e564b6fb9c31578680db95d669cc0aeadd03546b523d57171fc1b18928",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2013.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-f2014.pdf",
+  "type": "exam solution",
+  "title": "Fall 2014 1",
+  "bytes": 429969,
+  "fingerprint": "sha256:1f89c8aef30de4108fc3c3bed5ac679018fbd54dfe186ed17cb99b566821b0fb",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f2014.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2014.pdf",
+  "type": "exam paper",
+  "title": "Fall 2014 2",
+  "bytes": 52934,
+  "fingerprint": "sha256:14ce19bdeb5d44f74d6e68e362e8db175ebba3c5ef1270d8c48c8e5b4b8e957b",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2014.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-f2014.pdf",
+  "type": "exam key",
+  "title": "Fall 2014 2",
+  "bytes": 221354,
+  "fingerprint": "sha256:81b38c3cc68cf3dfcfe286caca8dc502f5c5936b4f708fb8ab8a43a03d266ab2",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2014.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e2-f2014.pdf",
+  "type": "exam solution",
+  "title": "Fall 2014 2",
+  "bytes": 403975,
+  "fingerprint": "sha256:73335535bd86e5c2019501894fba2f8c75073ceb700ed7e177aa61974042137d",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-f2014.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2014.pdf",
+  "type": "exam paper",
+  "title": "Fall 2014 Final",
+  "bytes": 52039,
+  "fingerprint": "sha256:156fa8865b3a759a85c962536acb0da8b5f8cf007fcaa8e61469929f7e8e5d9f",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2014.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2014.pdf",
+  "type": "exam key",
+  "title": "Fall 2014 Final",
+  "bytes": 173297,
+  "fingerprint": "sha256:316a3d93e9640c96b2d199cf1b4c99d827849e1f4a28714ef8edb809a5907746",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2014.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2015.pdf",
+  "type": "exam paper",
+  "title": "Fall 2015 1",
+  "bytes": 133174,
+  "fingerprint": "sha256:c3536c7eb10d8376a7f716f497d355fa7c0beda544f093654cb8abc9fb15192f",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2015.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-f2015.pdf",
+  "type": "exam solution",
+  "title": "Fall 2015 1",
+  "bytes": 2134700,
+  "fingerprint": "sha256:4ec6cc89d4dd846572e19459fb86f39fa083428f8d6d50978d3553cb98580d27",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f2015.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2015.pdf",
+  "type": "exam paper",
+  "title": "Fall 2015 2",
+  "bytes": 150045,
+  "fingerprint": "sha256:ae5c4f99ad13b1abad4026e31e3cf1a2d03cbf953f0908d76dc8cd8dd7ea79fc",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2015.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-f2015.pdf",
+  "type": "exam key",
+  "title": "Fall 2015 2",
+  "bytes": 169757,
+  "fingerprint": "sha256:aeae78975d8d4010703c7e2624d165e2c8c461760e1ebe509259efb97baf399d",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2015.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e2-f2015.pdf",
+  "type": "exam solution",
+  "title": "Fall 2015 2",
+  "bytes": 109348,
+  "fingerprint": "sha256:4578a1fa2d7feb25c39f74081766becd882116e39068d41bfcbd1c2c0dd37cee",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-f2015.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2015.pdf",
+  "type": "exam paper",
+  "title": "Fall 2015 Final",
+  "bytes": 162880,
+  "fingerprint": "sha256:8e7e3fcef4b4e65a7fe8cbb2076a6df66082cb2aecebfdd8d044fb24440bf715",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2015.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2015.pdf",
+  "type": "exam key",
+  "title": "Fall 2015 Final",
+  "bytes": 174794,
+  "fingerprint": "sha256:72dc5f20f1a3f678cf877831518f5a8df75d3c99783e52fd849c64f4f6289a61",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2015.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2016.pdf",
+  "type": "exam paper",
+  "title": "Fall 2016 1",
+  "bytes": 125728,
+  "fingerprint": "sha256:3e2e74dbccabdb792fe1b51969509196e5f99ae677faa2353cbef02c923b834b",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2016.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-f2016.pdf",
+  "type": "exam key",
+  "title": "Fall 2016 1",
+  "bytes": 191081,
+  "fingerprint": "sha256:3d2842eed2d52566330dd46db929d777c2e2d6f783f2b9381340b3713b0baf7a",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2016.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2016.pdf",
+  "type": "exam paper",
+  "title": "Fall 2016 2",
+  "bytes": 127323,
+  "fingerprint": "sha256:b2b9f412028f7f05994ff641e507fd02cb465e948b6500a877e0b618ffb4896d",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2016.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-f2016.pdf",
+  "type": "exam key",
+  "title": "Fall 2016 2",
+  "bytes": 192529,
+  "fingerprint": "sha256:2de54c1efba651fddb3d1926c77feef52da05986d851154ebef93b5ce0689734",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2016.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2017.pdf",
+  "type": "exam paper",
+  "title": "Fall 2017 1",
+  "bytes": 271663,
+  "fingerprint": "sha256:0822191990f8285ab9c504db7875e2638a40615f5580f2e4d466b93ef891a530",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2017.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-f2017.pdf",
+  "type": "exam key",
+  "title": "Fall 2017 1",
+  "bytes": 191087,
+  "fingerprint": "sha256:ae70999881819aebbc13d515dbe7564f3dcf45f92a2f81d98cb1d3b92c20bee5",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2017.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-f2017.pdf",
+  "type": "exam solution",
+  "title": "Fall 2017 1",
+  "bytes": 160436,
+  "fingerprint": "sha256:195ebcf0d3bc0e9db456931b58fe19d2ecad754c3ab4144afe44a1676bd4455b",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f2017.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2017.pdf",
+  "type": "exam paper",
+  "title": "Fall 2017 2",
+  "bytes": 150018,
+  "fingerprint": "sha256:343cca518883f1a4e3463fa36414a3c71e7ff1bf77d2be650a7b2dd2009b5454",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2017.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-f2017.pdf",
+  "type": "exam key",
+  "title": "Fall 2017 2",
+  "bytes": 190481,
+  "fingerprint": "sha256:d82671ddc7ab188b8c1406788d54b3c969fd9a519ca7da578c18008e56ddfd1b",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2017.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e2-f2017.pdf",
+  "type": "exam solution",
+  "title": "Fall 2017 2",
+  "bytes": 77617,
+  "fingerprint": "sha256:d0f3a9505b3dd0f8d2b8d50b1d4b08c9d22f6db9fdfa5e0fd1b4ee3f32279ba2",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-f2017.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2017.pdf",
+  "type": "exam paper",
+  "title": "Fall 2017 Final",
+  "bytes": 131553,
+  "fingerprint": "sha256:5d89e1492d00e1dddf72018d5da1955df53fb138408a8f28e751bc84edb242b9",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2017.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2017.pdf",
+  "type": "exam key",
+  "title": "Fall 2017 Final",
+  "bytes": 192759,
+  "fingerprint": "sha256:c33f8f12cea6312cf6a9467af4e3ab4ea6ff7414f3284718d6eb8af2c70b7291",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2017.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2018.pdf",
+  "type": "exam paper",
+  "title": "Fall 2018 1",
+  "bytes": 130256,
+  "fingerprint": "sha256:89900ae6b04af0cdc293105ea40219de24c5b14040188a2e2f95a9b4df0e72d5",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2018.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-f2018.pdf",
+  "type": "exam key",
+  "title": "Fall 2018 1",
+  "bytes": 312232,
+  "fingerprint": "sha256:acd3777c733525940842bdbec900acd5cd3eb3dddf0859ef0e41dec0fa64e73a",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2018.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2018.pdf",
+  "type": "exam paper",
+  "title": "Fall 2018 2",
+  "bytes": 358283,
+  "fingerprint": "sha256:df3e6680bbbfacceeb19422e18c87a436463f258a7e037c85d6e05572bdb9d17",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2018.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-f2018.pdf",
+  "type": "exam key",
+  "title": "Fall 2018 2",
+  "bytes": 312239,
+  "fingerprint": "sha256:078d98d1474c830e1718ed82f5ad68efc310ffdd88fb34b2ac3f56a976d62e3d",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2018.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2018.pdf",
+  "type": "exam paper",
+  "title": "Fall 2018 Final",
+  "bytes": 417145,
+  "fingerprint": "sha256:9ec6725030a4ce64d69ec6031e942fb9719523fd2ce91858f30a54a5d546f98d",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2018.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2018.pdf",
+  "type": "exam key",
+  "title": "Fall 2018 Final",
+  "bytes": 313640,
+  "fingerprint": "sha256:9735c9ef602ed2bac9126d787ba635e61e51f2b6dedc7bcd26ed902bdf46852f",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2018.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2019.pdf",
+  "type": "exam paper",
+  "title": "Fall 2019 1",
+  "bytes": 118358,
+  "fingerprint": "sha256:45d72e4bec17633edf9945ad9ad84a3766702cf9f4e58c6d14bc48295e359526",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2019.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-f2019.pdf",
+  "type": "exam key",
+  "title": "Fall 2019 1",
+  "bytes": 312008,
+  "fingerprint": "sha256:2ea813464d3d28e3666b8bf44d833c578074feef6b02605fcbfd1377bfe52c76",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2019.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2019.pdf",
+  "type": "exam paper",
+  "title": "Fall 2019 2",
+  "bytes": 130218,
+  "fingerprint": "sha256:eee15295cd1b561471e443d6cd880ad962ae3c946b00de5bd6ca1985bb57d8fb",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2019.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-f2019.pdf",
+  "type": "exam key",
+  "title": "Fall 2019 2",
+  "bytes": 311997,
+  "fingerprint": "sha256:80818053214c25937b5197fe530cc65d65bd7317f33ca4d29983c55c7408f2b5",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2019.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2019.pdf",
+  "type": "exam paper",
+  "title": "Fall 2019 Final",
+  "bytes": 136663,
+  "fingerprint": "sha256:974fc5d80f72faa959e1ac4e84976a75415e5bbe2bc2cc01c956a2e32326639a",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2019.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2019.pdf",
+  "type": "exam key",
+  "title": "Fall 2019 Final",
+  "bytes": 66716,
+  "fingerprint": "sha256:89d771982dba302c33727e0fc33a68bdb028edb7cc76d4dc86bd313eff9c5c1b",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2019.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2022.pdf",
+  "type": "exam paper",
+  "title": "Fall 2022 1",
+  "bytes": 179647,
+  "fingerprint": "sha256:beebfbc5cec63738c0c08bb213746a99d685cb9ddca9da4a1ea1a1b6fdb18d99",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2022.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-f2022.pdf",
+  "type": "exam key",
+  "title": "Fall 2022 1",
+  "bytes": 71626,
+  "fingerprint": "sha256:dd6348677065d02855a5a8f4147d1c8f5820eff63d83813c02e570d537bd2c44",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2022.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2022.pdf",
+  "type": "exam paper",
+  "title": "Fall 2022 2",
+  "bytes": 199552,
+  "fingerprint": "sha256:adbd597a20b0bbfc31dcf2c252e8bda1c8e63f067424e29f3b172ef4ce24cf93",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2022.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-f2022.pdf",
+  "type": "exam key",
+  "title": "Fall 2022 2",
+  "bytes": 71627,
+  "fingerprint": "sha256:e7a2fd2219daf9ce2e5b82db04db3271c790c59c01ad018c45428d6a84a85d13",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2022.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2022.pdf",
+  "type": "exam paper",
+  "title": "Fall 2022 Final",
+  "bytes": 126954,
+  "fingerprint": "sha256:296c97b39bb53b886667b29bfaab08207ad73ad5ea8cefd3ba97f44c66f2fe3c",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2022.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2022.pdf",
+  "type": "exam key",
+  "title": "Fall 2022 Final",
+  "bytes": 69691,
+  "fingerprint": "sha256:8a8b317a2137cf443f76d8626480b3a5abd05e6411a37b1dc362a23383200b58",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2022.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2023.pdf",
+  "type": "exam paper",
+  "title": "Fall 2023 1",
+  "bytes": 147189,
+  "fingerprint": "sha256:d5280c9a6afdab78a8843bc6cc8c11276b9597336fcb6476cb88fdd8de5d05fd",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2023.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-f2023.pdf",
+  "type": "exam key",
+  "title": "Fall 2023 1",
+  "bytes": 71715,
+  "fingerprint": "sha256:ede274d89286327b34677023c62aa49d3ce609c696989e2ba526fe7e94da8c97",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2023.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2023.pdf",
+  "type": "exam paper",
+  "title": "Fall 2023 2",
+  "bytes": 214944,
+  "fingerprint": "sha256:6de55d685884b3abbe7dabed260459275fd660d7ffca6445190bec524f3628ff",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2023.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-f2023.pdf",
+  "type": "exam key",
+  "title": "Fall 2023 2",
+  "bytes": 30098,
+  "fingerprint": "sha256:8947172bb149296b14932d09988fc56743fde74a1706d41762627f1289420c0c",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2023.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2023.pdf",
+  "type": "exam paper",
+  "title": "Fall 2023 Final",
+  "bytes": 171659,
+  "fingerprint": "sha256:896ea76ac8f780eba9933c60b0bee2ef86e4d89dd8943bd156b4d180273254e5",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2023.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2023.pdf",
+  "type": "exam key",
+  "title": "Fall 2023 Final",
+  "bytes": 34932,
+  "fingerprint": "sha256:ace7bf35cf75992f66c9ce604d37034ff7c0a3437dfeb8edd64e0d89b8ac1212",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2023.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2024.pdf",
+  "type": "exam paper",
+  "title": "Fall 2024 1",
+  "bytes": 99348,
+  "fingerprint": "sha256:9b5751b4af8a1aac6d46207b120153cf7463536354fc958bfa4f57c859492752",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2024.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-f2024.pdf",
+  "type": "exam key",
+  "title": "Fall 2024 1",
+  "bytes": 72901,
+  "fingerprint": "sha256:2dd9fd90eb325a7a1b7ba3ee2a5ad584237f8b3ec8c0782dbd0064a5afa781f0",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2024.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2024.pdf",
+  "type": "exam paper",
+  "title": "Fall 2024 2",
+  "bytes": 106715,
+  "fingerprint": "sha256:3cf7e128dbfba26e05e59382f7ebb6c8b6008993bb9875ae64dc5da853ba2dfa",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2024.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-f2024.pdf",
+  "type": "exam key",
+  "title": "Fall 2024 2",
+  "bytes": 72904,
+  "fingerprint": "sha256:d7110bc152c07c45dad43e067017bc49f8220c4ae405f771e6f56a57f001188d",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2024.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2024.pdf",
+  "type": "exam paper",
+  "title": "Fall 2024 Final",
+  "bytes": 120055,
+  "fingerprint": "sha256:925238012b9fb9e3dce9cc026da7630deba94e16b66ac2c1e889ce3a31705b00",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2024.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2024.pdf",
+  "type": "exam key",
+  "title": "Fall 2024 Final",
+  "bytes": 74384,
+  "fingerprint": "sha256:89c529a0266dff84a2dbcf28ef19dc11f479035641d25ce1d86dc5b89bb8c177",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2024.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-f2025.pdf",
+  "type": "exam paper",
+  "title": "Fall 2025 1",
+  "bytes": 150273,
+  "fingerprint": "sha256:5cfa2d6e4552e167708c36c80fefdcddca868a3f68daed5d5e29a756020f7808",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2025.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-f2025.pdf",
+  "type": "exam key",
+  "title": "Fall 2025 1",
+  "bytes": 44574,
+  "fingerprint": "sha256:9173979ab84c823a9a99a296860781d6cad8e23804f4aa2a971605e8b250cbbd",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2025.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-f2025.pdf",
+  "type": "exam paper",
+  "title": "Fall 2025 2",
+  "bytes": 183555,
+  "fingerprint": "sha256:e120b4ed729da611a248eb5c43a929c2ebfe671fd6053cd876959b7f8583b511",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2025.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-f2025.pdf",
+  "type": "exam key",
+  "title": "Fall 2025 2",
+  "bytes": 44065,
+  "fingerprint": "sha256:8928eb6c8304b499aaf28105e3e44766599879f35465f8b16575729921ead96e",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2025.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-f2025.pdf",
+  "type": "exam paper",
+  "title": "Fall 2025 Final",
+  "bytes": 185183,
+  "fingerprint": "sha256:dda8e279cdbb6a50f3f964318e32b26976705f8397ece1d72f792da119f48754",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2025.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-f2025.pdf",
+  "type": "exam key",
+  "title": "Fall 2025 Final",
+  "bytes": 44410,
+  "fingerprint": "sha256:8fc38c6491de366e1f6bb9d31f819113dc050bbde968f7bb787f97a3465efe90",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2025.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s1998.pdf",
+  "type": "exam paper",
+  "title": "Spring 1998 1",
+  "bytes": 43629,
+  "fingerprint": "sha256:871f80cb2e6a1c245dc8ea6fb530d2292dd2725002178378b548ad6ac9b6ed88",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s1998.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-s1998.pdf",
+  "type": "exam solution",
+  "title": "Spring 1998 1",
+  "bytes": 481236,
+  "fingerprint": "sha256:82d315dc33d91fdbaf15880313ce28138f25ce36a85c2f55d19f4bbeb6ee96bd",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-s1998.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s1999.pdf",
+  "type": "exam paper",
+  "title": "Spring 1999 2",
+  "bytes": 42841,
+  "fingerprint": "sha256:1df1ed0348f65ed27c6019af5b0ac8fda8e52dd058d028be5cad5f923ea99bc6",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s1999.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e2-s1999.pdf",
+  "type": "exam solution",
+  "title": "Spring 1999 2",
+  "bytes": 21439,
+  "fingerprint": "sha256:ddc7e2763d91556c1814800c7dd709bd4a08c991f6e1531cb4e8ac2f90bd138c",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-s1999.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s1999.pdf",
+  "type": "exam paper",
+  "title": "Spring 1999 Final",
+  "bytes": 62107,
+  "fingerprint": "sha256:d116049af30da98075c34d7549b8e66fe301ef493d4866382c27287c91fc29d6",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s1999.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2000.pdf",
+  "type": "exam paper",
+  "title": "Spring 2000 1",
+  "bytes": 42565,
+  "fingerprint": "sha256:9f202c31ff1144db6e19b40c58c6f2e8b278f8f77f97c63d746b748f2b13bad7",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2000.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-s2000.pdf",
+  "type": "exam solution",
+  "title": "Spring 2000 1",
+  "bytes": 195317,
+  "fingerprint": "sha256:66430dd743d5946219b89d90b7742ba8fa9b26a6b3a92144627847306d86951c",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-s2000.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2000.pdf",
+  "type": "exam paper",
+  "title": "Spring 2000 2",
+  "bytes": 41633,
+  "fingerprint": "sha256:af74d3f9c6e1d1efc3baee978df69f415d58753bbcb2d805f8001ab496566d19",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2000.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e2-s2000.pdf",
+  "type": "exam solution",
+  "title": "Spring 2000 2",
+  "bytes": 23651,
+  "fingerprint": "sha256:53ec5458309ee15c6c827cc4ae47c0387593e94d7e0517bf86d501202d53aa22",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-s2000.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2000.pdf",
+  "type": "exam paper",
+  "title": "Spring 2000 Final",
+  "bytes": 54658,
+  "fingerprint": "sha256:647f609fc81174522021758c383386735019c4932d97061123a65c50ac74ca02",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2000.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100fe-s2000.pdf",
+  "type": "exam solution",
+  "title": "Spring 2000 Final",
+  "bytes": 8851,
+  "fingerprint": "sha256:766e0786bbe4f5dc045559bb536858d60deef98e1c30c0be68ed473ffe3c63fd",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100fe-s2000.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2001.pdf",
+  "type": "exam paper",
+  "title": "Spring 2001 1",
+  "bytes": 36573,
+  "fingerprint": "sha256:6991bcdd6742247a98e5b014c71c2b4bb9ef8ae65d87d3942d29c3970333c7b0",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2001.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-s2001.pdf",
+  "type": "exam solution",
+  "title": "Spring 2001 1",
+  "bytes": 164370,
+  "fingerprint": "sha256:1b1cdde2c61841dca0145e28505a57274fa7e8aab34ddba5d16360f021136ca8",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-s2001.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2001.pdf",
+  "type": "exam paper",
+  "title": "Spring 2001 2",
+  "bytes": 102469,
+  "fingerprint": "sha256:a15024fc87b212cedd7a86f9ac50d989510da0c1c17a80549fa015b099afe2c6",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2001.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e2-s2001.pdf",
+  "type": "exam solution",
+  "title": "Spring 2001 2",
+  "bytes": 422301,
+  "fingerprint": "sha256:a39003fa2c0b0fcd9c22ac287dab815fccaf841536539ff81ea818ec65ec9d3d",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-s2001.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2001.pdf",
+  "type": "exam paper",
+  "title": "Spring 2001 Final",
+  "bytes": 58959,
+  "fingerprint": "sha256:93a866596215278a6cb1313652f9619fe087f5ecb70b8536799e180efbbda253",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2001.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100fe-s2001.pdf",
+  "type": "exam solution",
+  "title": "Spring 2001 Final",
+  "bytes": 160027,
+  "fingerprint": "sha256:11aa9e129e9e131d60ed806cbd260fd937ed95aa23fb4335bc7ca14480aef476",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100fe-s2001.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2002.pdf",
+  "type": "exam paper",
+  "title": "Spring 2002 1",
+  "bytes": 375899,
+  "fingerprint": "sha256:188a9ae75d3a42de893a0165aef3338fbd3ae373d1a9d98ae4182a369702b73a",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2002.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2002.pdf",
+  "type": "exam paper",
+  "title": "Spring 2002 2",
+  "bytes": 387977,
+  "fingerprint": "sha256:33ef815bdbbafec49a138b231917ff2c0b1088ca9bc5c8461ab932bfb4873b7e",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2002.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2002.pdf",
+  "type": "exam paper",
+  "title": "Spring 2002 Final",
+  "bytes": 665054,
+  "fingerprint": "sha256:1db7c32a3b911f82807a5f601c199add5367bdc894beeea0051db03145f87abb",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2002.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-s2002.pdf",
+  "type": "exam key",
+  "title": "Spring 2002 Final",
+  "bytes": 37000,
+  "fingerprint": "sha256:b74fc0d59a7fe30d729110f7b653872dfe1eef1b3e29216204bf2f48193eabd1",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2002.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2003.pdf",
+  "type": "exam paper",
+  "title": "Spring 2003 1",
+  "bytes": 407295,
+  "fingerprint": "sha256:b502a3fd2b3e90cb06217c82aa5c27a631dc849087ddec4877e80034195046fc",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2003.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2003.pdf",
+  "type": "exam paper",
+  "title": "Spring 2003 2",
+  "bytes": 346579,
+  "fingerprint": "sha256:1761d3edfbe1ac623f31b94a6fc8ebf654b982920f9845653f8cc787a4aa65d4",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2003.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2003.pdf",
+  "type": "exam paper",
+  "title": "Spring 2003 Final",
+  "bytes": 573938,
+  "fingerprint": "sha256:c3e7b0a4922c776fe5379be9921de52ec37596206c4300ac47320be2c5f92f0e",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2003.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-s2003.pdf",
+  "type": "exam key",
+  "title": "Spring 2003 Final",
+  "bytes": 37486,
+  "fingerprint": "sha256:f102d809246d6aa6d33fcb6ff51c3851c3d59d4825c3d03a72f635ce35b1c63d",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2003.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2006.pdf",
+  "type": "exam paper",
+  "title": "Spring 2006 1",
+  "bytes": 31593,
+  "fingerprint": "sha256:50c686e144ec226c9b18ed4ee347e996eab296e03c88190ee4ebc8a70e9dfaee",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2006.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-s2006.pdf",
+  "type": "exam key",
+  "title": "Spring 2006 1",
+  "bytes": 9495,
+  "fingerprint": "sha256:951637b6ee1b33a89f7d9b482c55c836d052e9ea5564da6b2754ebc5ff50ffc8",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2006.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2006.pdf",
+  "type": "exam paper",
+  "title": "Spring 2006 2",
+  "bytes": 27529,
+  "fingerprint": "sha256:f921d2a21d0496495e411728137b32da84f645612f1a6a82071c2e5148a2446e",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2006.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-s2006.pdf",
+  "type": "exam key",
+  "title": "Spring 2006 2",
+  "bytes": 5812,
+  "fingerprint": "sha256:894df1ee0985d3b3cd086c4a7efea50cf7cfa0556db1985f293a839b6ce6da14",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2006.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2006.pdf",
+  "type": "exam paper",
+  "title": "Spring 2006 Final",
+  "bytes": 55070,
+  "fingerprint": "sha256:9a0fbd7f84a39e5c479a44a7082dc8127bf8b65b85dcb646d0cd4faeaab008a0",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2006.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-s2006.pdf",
+  "type": "exam key",
+  "title": "Spring 2006 Final",
+  "bytes": 7456,
+  "fingerprint": "sha256:9ce51f6b12dd14e87d527b071e992d15fcb36f76760c827de403ba2874a3f4af",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2006.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2008.pdf",
+  "type": "exam paper",
+  "title": "Spring 2008 1",
+  "bytes": 31201,
+  "fingerprint": "sha256:71bc0eb1a6b40a2e104abb61b12c43198d0cd587b36194a054b475ac8444feab",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2008.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2008.pdf",
+  "type": "exam paper",
+  "title": "Spring 2008 2",
+  "bytes": 50370,
+  "fingerprint": "sha256:ac919dd46baa978b307ab092feb91c7de7dedd11b63d7faee0742f624da93e45",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2008.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-s2008.pdf",
+  "type": "exam key",
+  "title": "Spring 2008 2",
+  "bytes": 19519,
+  "fingerprint": "sha256:e93942b584de45ba4cfbdf48b8f4afafbdc03e2799a0b48f30303af75b365d22",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2008.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2008.pdf",
+  "type": "exam paper",
+  "title": "Spring 2008 Final",
+  "bytes": 47696,
+  "fingerprint": "sha256:58903602462b482ae88e7a29525dbdf486593d6274f3ce8bd6917cb6df7725c3",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2008.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-s2008.pdf",
+  "type": "exam key",
+  "title": "Spring 2008 Final",
+  "bytes": 47993,
+  "fingerprint": "sha256:f68a9a4a0994aea44d31cefa8aee8ea919f4651c5f9718f3e99c1b85b5e4330a",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2008.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2009.pdf",
+  "type": "exam paper",
+  "title": "Spring 2009 1",
+  "bytes": 209814,
+  "fingerprint": "sha256:a15b9bce0318791cf1bf82d2c55c1f892d470d2eb88a919a41e3ab514225a3e4",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2009.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-s2009.pdf",
+  "type": "exam key",
+  "title": "Spring 2009 1",
+  "bytes": 43723,
+  "fingerprint": "sha256:d73d8c59f198a2ef675c15575a2598210121207abc96d6e05be7723cd8650876",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2009.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2009.pdf",
+  "type": "exam paper",
+  "title": "Spring 2009 2",
+  "bytes": 230338,
+  "fingerprint": "sha256:1c83b2ae755d7a1d7394e0ae13f7f43e810902f4b2ba5b10b9d29dab7ccd0d1e",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2009.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-s2009.pdf",
+  "type": "exam key",
+  "title": "Spring 2009 2",
+  "bytes": 52230,
+  "fingerprint": "sha256:5c745f25925b13c47a7f36fa424efd5b5b45d629fe94400f8ad0adb9b2e10f24",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2009.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2014.pdf",
+  "type": "exam paper",
+  "title": "Spring 2014 1",
+  "bytes": 55006,
+  "fingerprint": "sha256:a9e0000025ff8f978ba82cd6b5ea73de698b026287a530638503de45f0fa86bf",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2014.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-s2014.pdf",
+  "type": "exam key",
+  "title": "Spring 2014 1",
+  "bytes": 171742,
+  "fingerprint": "sha256:4cb6175e2aa9afef4006085b259afe76525ff0a4dc6d9d48aec40e214d16f768",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2014.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2014.pdf",
+  "type": "exam paper",
+  "title": "Spring 2014 2",
+  "bytes": 53491,
+  "fingerprint": "sha256:006f4552f7c4245c6b4d74189fec49dbc20e327f398fec91a3b242ce7f5296f2",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2014.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-s2014.pdf",
+  "type": "exam key",
+  "title": "Spring 2014 2",
+  "bytes": 171486,
+  "fingerprint": "sha256:dc50dcd0d199928e94d4137686d8bf5565dbfa01187ed1c2c6a8fc368b626fe6",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2014.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2014.pdf",
+  "type": "exam paper",
+  "title": "Spring 2014 Final",
+  "bytes": 76801,
+  "fingerprint": "sha256:f744ae905131bd28a20a946d7fd6ae96d57ad10e959654a328ffac95abe7abc5",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2014.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2015.pdf",
+  "type": "exam paper",
+  "title": "Spring 2015 1",
+  "bytes": 55342,
+  "fingerprint": "sha256:5924476367c7aa82f237277dd6329e62df6fbf2f9c371135e0e42176ba6be356",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2015.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-s2015.pdf",
+  "type": "exam solution",
+  "title": "Spring 2015 1",
+  "bytes": 338611,
+  "fingerprint": "sha256:8eb2041e85186261eb8b37a1f60b995d06053aecedfac4ffb426f13c9af6a88f",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-s2015.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2015.pdf",
+  "type": "exam paper",
+  "title": "Spring 2015 2",
+  "bytes": 53676,
+  "fingerprint": "sha256:94cdbbbf3d2d582e34bc666122a355db83bd76c9663ba1dad6ccb81bcaa24872",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2015.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-s2015.pdf",
+  "type": "exam key",
+  "title": "Spring 2015 2",
+  "bytes": 172653,
+  "fingerprint": "sha256:c7484398bb79a48297b3ba0fa9016ae220e430862841f0ed17c51faa21e7445b",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2015.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2015.pdf",
+  "type": "exam paper",
+  "title": "Spring 2015 Final",
+  "bytes": 120377,
+  "fingerprint": "sha256:9743e8ce70b01b19e7084737adebc5b9353dd5122cdc04e9a0724d459a3c568d",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2015.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-s2015.pdf",
+  "type": "exam key",
+  "title": "Spring 2015 Final",
+  "bytes": 11631,
+  "fingerprint": "sha256:04c945a003cbe240cb83e81b51da4f3c6247f929b02dfa0c83133cde4b38d827",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2015.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2016.pdf",
+  "type": "exam paper",
+  "title": "Spring 2016 1",
+  "bytes": 46548,
+  "fingerprint": "sha256:91200c3050cef7b98a69f18a45b33651af651dd917160e4f5e7cbda463ab4a29",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2016.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-s2016.pdf",
+  "type": "exam key",
+  "title": "Spring 2016 1",
+  "bytes": 174499,
+  "fingerprint": "sha256:e0466096b87fba29dc9a7c4056ed89578d993b56395c0e84354bd4d8ba3ac6f8",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2016.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-s2016.pdf",
+  "type": "exam solution",
+  "title": "Spring 2016 1",
+  "bytes": 3350888,
+  "fingerprint": "sha256:9cb2650e46e9b21a125b3037f7778a081c75b1c16d77a06446993195dfb30a18",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-s2016.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2016.pdf",
+  "type": "exam paper",
+  "title": "Spring 2016 2",
+  "bytes": 43582,
+  "fingerprint": "sha256:adf01bf6c553aa9ecf0635bcfa13c3f3df71f2624268ee82cbea35ae404851ee",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2016.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-s2016.pdf",
+  "type": "exam key",
+  "title": "Spring 2016 2",
+  "bytes": 173914,
+  "fingerprint": "sha256:53be64e6e5e48af5235089374c9dcc6f253907aadffe3c3e3f867e500adcbb4c",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2016.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e2-s2016.pdf",
+  "type": "exam solution",
+  "title": "Spring 2016 2",
+  "bytes": 2612077,
+  "fingerprint": "sha256:01885d6b68a78a3cb38e0a9be76d2b2952f3d9b63869a765713a83c8e7b3a685",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-s2016.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2016.pdf",
+  "type": "exam paper",
+  "title": "Spring 2016 Final",
+  "bytes": 139061,
+  "fingerprint": "sha256:67de529e010d3194333b73b7efc05ed2d857ee349c2601eafc95a76872826b86",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2016.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-s2016.pdf",
+  "type": "exam key",
+  "title": "Spring 2016 Final",
+  "bytes": 176729,
+  "fingerprint": "sha256:79296c45ccbe6067f5dab81bbf695344dd30826ee90f0275c8d889040a029f55",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2016.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2017.pdf",
+  "type": "exam paper",
+  "title": "Spring 2017 1",
+  "bytes": 107851,
+  "fingerprint": "sha256:7da7f434aa6214a02d9d8bdaa3b8f38bf09ead598e0c271c34506824ed48a167",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2017.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-s2017.pdf",
+  "type": "exam key",
+  "title": "Spring 2017 1",
+  "bytes": 192532,
+  "fingerprint": "sha256:36f49dec11756f78b8ee89c63b5a0844378e23f282897c8113a846a0df558f03",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2017.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-s2017.pdf",
+  "type": "exam solution",
+  "title": "Spring 2017 1",
+  "bytes": 344904,
+  "fingerprint": "sha256:0f228ea0ab987aee9a62e539e9dbae9cb623dd2fd888150b1ce3a1b2c0136277",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-s2017.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2017.pdf",
+  "type": "exam paper",
+  "title": "Spring 2017 2",
+  "bytes": 112468,
+  "fingerprint": "sha256:7a40cb7328febd4669de70d1e5a45772fd438d207019fdc84cd558205d0180ac",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2017.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-s2017.pdf",
+  "type": "exam key",
+  "title": "Spring 2017 2",
+  "bytes": 192536,
+  "fingerprint": "sha256:ffd88f2d26e57cdb1e8eaf4d2efec2767cb3e7d4df3e28fddd8d7426a27e1269",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2017.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2017.pdf",
+  "type": "exam paper",
+  "title": "Spring 2017 Final",
+  "bytes": 128124,
+  "fingerprint": "sha256:c28bc827d67bb4abe88afbbf8f6718ca51ac710943bd8c68f5aacd0585edaed8",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2017.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-s2017.pdf",
+  "type": "exam key",
+  "title": "Spring 2017 Final",
+  "bytes": 194407,
+  "fingerprint": "sha256:46b73dd81bf0f023fbc349e62175f647eafd8dfdc345e175e08ecbca66519f91",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2017.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2018.pdf",
+  "type": "exam paper",
+  "title": "Spring 2018 1",
+  "bytes": 156209,
+  "fingerprint": "sha256:e1c31009ce57996617eb4bbfae61e52df185ab4efd9e14a03c3d338a81ec1455",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2018.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-s2018.pdf",
+  "type": "exam key",
+  "title": "Spring 2018 1",
+  "bytes": 192535,
+  "fingerprint": "sha256:2ed9a3ac25533307d4fc34c27f90c8df7d8832b558b9857d4a611f4826b71868",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2018.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/sol-26100e1-s2018.pdf",
+  "type": "exam solution",
+  "title": "Spring 2018 1",
+  "bytes": 1930040,
+  "fingerprint": "sha256:72a608c10055bae7b9971fa3d0a0adf7a12ef6f30677d08a36ebfc06c13f65f5",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-s2018.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2018.pdf",
+  "type": "exam paper",
+  "title": "Spring 2018 2",
+  "bytes": 137245,
+  "fingerprint": "sha256:9d2ed2165ac78691a9e7b7b8993f6c380423c7baf89b695f0526eeff70fca8dd",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2018.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-s2018.pdf",
+  "type": "exam key",
+  "title": "Spring 2018 2",
+  "bytes": 313388,
+  "fingerprint": "sha256:db178bec26d4e0f3059af1471950f8223d00a73adaafc1b9695b26fb250e3e0b",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2018.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2018.pdf",
+  "type": "exam paper",
+  "title": "Spring 2018 Final",
+  "bytes": 150588,
+  "fingerprint": "sha256:18c08c2f10f3671d3e80d99d67f7e75ee1eab3e6b10b9d5c395c047a6378dcbd",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2018.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-s2018.pdf",
+  "type": "exam key",
+  "title": "Spring 2018 Final",
+  "bytes": 315856,
+  "fingerprint": "sha256:0bc9b3006584cb0462aea3eebdf0a07b9fdd305fff4d99dcb818ce1c7a47a7ce",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2018.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2019.pdf",
+  "type": "exam paper",
+  "title": "Spring 2019 1",
+  "bytes": 111757,
+  "fingerprint": "sha256:a9eacf715b2fd13268faf09ed01cadc5e3fbc4f77ec05fd7acd47584c3bc4e58",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2019.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-s2019.pdf",
+  "type": "exam key",
+  "title": "Spring 2019 1",
+  "bytes": 312714,
+  "fingerprint": "sha256:051ffec4ce41f5ea77940b6ff127d5377ac03656101e531f28a898507a2c0738",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2019.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2019.pdf",
+  "type": "exam paper",
+  "title": "Spring 2019 2",
+  "bytes": 134166,
+  "fingerprint": "sha256:20276a62a0f47ea5c0d650b2f52bc4c6239d73a7b9567e8224ace80d88432e91",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2019.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-s2019.pdf",
+  "type": "exam key",
+  "title": "Spring 2019 2",
+  "bytes": 312107,
+  "fingerprint": "sha256:e5739d2bba9c3ff9ce4cb27838fb362128cdeb239083c2adcb6656545b7b7d8d",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2019.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2019.pdf",
+  "type": "exam paper",
+  "title": "Spring 2019 Final",
+  "bytes": 134331,
+  "fingerprint": "sha256:2e3deaca2394b1a2847d81b84a06ba5ce686f8af2f311530d9380aafb0534396",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2019.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-s2019.pdf",
+  "type": "exam key",
+  "title": "Spring 2019 Final",
+  "bytes": 315859,
+  "fingerprint": "sha256:c67744160e760f40f784648cb3b9d0aedea54fdda1221e1f9c89fc159eac2ba6",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2019.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2020.pdf",
+  "type": "exam paper",
+  "title": "Spring 2020 1",
+  "bytes": 134126,
+  "fingerprint": "sha256:e6f7e4cbe313ee23693f7badd0cab94f01719a86f90fd44604383d69ec0a54d2",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2020.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-s2020.pdf",
+  "type": "exam key",
+  "title": "Spring 2020 1",
+  "bytes": 312797,
+  "fingerprint": "sha256:4587cb7a4ad869a9f86187b9201c0ca4b3b92bc58c6d60b59a95e9b1116d39c9",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2020.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2022.pdf",
+  "type": "exam paper",
+  "title": "Spring 2022 1",
+  "bytes": 840022,
+  "fingerprint": "sha256:8a1460ea670f6ed248e0e437921abc2dc30e254c14e5ad6c1177c8cc2d0d02e1",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2022.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-s2022.pdf",
+  "type": "exam key",
+  "title": "Spring 2022 1",
+  "bytes": 186938,
+  "fingerprint": "sha256:f6ef41f2d1873a74dc7bfd2bae764fb4d689233c48de4690f16eec0bcbe97962",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2022.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2022.pdf",
+  "type": "exam paper",
+  "title": "Spring 2022 2",
+  "bytes": 392907,
+  "fingerprint": "sha256:c99645add6b5b8888836a3aaca2bb6d9357971475d40d318affae803512566d4",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2022.pdf",
+  "available": true,
+  "status": "archived only"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-s2022.pdf",
+  "type": "exam key",
+  "title": "Spring 2022 2",
+  "bytes": 188834,
+  "fingerprint": "sha256:136613c7a5fee5c8dec396c8319195274ca7b2004aa8e47ae8f8c3a6afb54bce",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2022.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2023.pdf",
+  "type": "exam paper",
+  "title": "Spring 2023 1",
+  "bytes": 156262,
+  "fingerprint": "sha256:c6ddd0a6c12c8e03637fb73fcd807c211cb41a19316299ba818ad4f421dbd4d1",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2023.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-s2023.pdf",
+  "type": "exam key",
+  "title": "Spring 2023 1",
+  "bytes": 72066,
+  "fingerprint": "sha256:87b42255c69e4542068e210b78207f61dcdb0b4380a48aef5fc4ec507b43e683",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2023.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2023.pdf",
+  "type": "exam paper",
+  "title": "Spring 2023 2",
+  "bytes": 176369,
+  "fingerprint": "sha256:624396acf56989c99f400463885b1195fe77c23f287e4589bfd2fc4b66cdb8f7",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2023.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-s2023.pdf",
+  "type": "exam key",
+  "title": "Spring 2023 2",
+  "bytes": 71362,
+  "fingerprint": "sha256:0258366102e4b3847cbcb31d34dfd3c604bb233c0b9dcc01f1c03f76e866b297",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2023.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2023.pdf",
+  "type": "exam paper",
+  "title": "Spring 2023 Final",
+  "bytes": 181773,
+  "fingerprint": "sha256:8e990b619c704ff89ec4722fe080173aaf83fe259f3cf4a828246dd8c5d90bc5",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2023.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-s2023.pdf",
+  "type": "exam key",
+  "title": "Spring 2023 Final",
+  "bytes": 71285,
+  "fingerprint": "sha256:2d8012a27a29ea697a08126177a9b65ee842d52d5d6150ba6697bc8b3f440d7a",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2023.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2024.pdf",
+  "type": "exam paper",
+  "title": "Spring 2024 1",
+  "bytes": 148609,
+  "fingerprint": "sha256:e365f17185b93612946c909304024a88d10d433e913c69262bf4566cb18d2088",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2024.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-s2024.pdf",
+  "type": "exam key",
+  "title": "Spring 2024 1",
+  "bytes": 17047,
+  "fingerprint": "sha256:61663f6772671633540e87b3426c90e2e5e31fe22bedca0cbd1f835abab40681",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2024.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2024.pdf",
+  "type": "exam paper",
+  "title": "Spring 2024 2",
+  "bytes": 178382,
+  "fingerprint": "sha256:82f943a4b3cb9ebef41cd977d8360a7614e104a4fe11a23f139bc10a665abdb1",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2024.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-s2024.pdf",
+  "type": "exam key",
+  "title": "Spring 2024 2",
+  "bytes": 17047,
+  "fingerprint": "sha256:7421eac091beb272ba02c910de70c90600c64e45e90aedd30aa3cb60974e503c",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2024.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2024.pdf",
+  "type": "exam paper",
+  "title": "Spring 2024 Final",
+  "bytes": 175994,
+  "fingerprint": "sha256:f28dab14c0122c424b43ea4ef37c5024a2d81eb5f13795f57931aafd75a0781b",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2024.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-s2024.pdf",
+  "type": "exam key",
+  "title": "Spring 2024 Final",
+  "bytes": 20140,
+  "fingerprint": "sha256:5e02886ce694819d7b67f44f7aaafa154cad322faf678432593de238fa8bedfc",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2024.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e1-s2025.pdf",
+  "type": "exam paper",
+  "title": "Spring 2025 1",
+  "bytes": 158498,
+  "fingerprint": "sha256:306b90427ed2780b486ad02d981951f5a20809db901852b93ab4365655b3321a",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2025.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e1-s2025.pdf",
+  "type": "exam key",
+  "title": "Spring 2025 1",
+  "bytes": 30093,
+  "fingerprint": "sha256:7d54dc16e6ca739d26bd0d2638c167a90838340c40d59eff4b6849e56f723882",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2025.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100e2-s2025.pdf",
+  "type": "exam paper",
+  "title": "Spring 2025 2",
+  "bytes": 232708,
+  "fingerprint": "sha256:805028cdb18ab160c079e0c41f097abae4e354ee47c59efce4c976cebfe7a934",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2025.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100e2-s2025.pdf",
+  "type": "exam key",
+  "title": "Spring 2025 2",
+  "bytes": 32845,
+  "fingerprint": "sha256:5d20a9a2aa98d3de6a0ca5965cd5d22bf7ce93bcd82507c15acdff02a25465b8",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2025.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/26100fe-s2025.pdf",
+  "type": "exam paper",
+  "title": "Spring 2025 Final",
+  "bytes": 255888,
+  "fingerprint": "sha256:d5101a78bdfe3d19391c8eed0892f381a55ef8ababf319265f056ee2eb41c9ce",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2025.pdf",
+  "available": true,
+  "status": "published"
+ },
+ {
+  "path": "~/MA261-FORGE/data/exams/ans-26100fe-s2025.pdf",
+  "type": "exam key",
+  "title": "Spring 2025 Final",
+  "bytes": 33058,
+  "fingerprint": "sha256:184a3e91ecc76b102204f2cee1be410b472201d165e809483057c21d0e3b0ca1",
+  "source": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2025.pdf",
+  "available": true,
+  "status": "archived"
+ },
+ {
+  "path": "~/MA261-FORGE/data/raw/official/261StudyGuide.pdf",
+  "type": "official study guide",
+  "title": "Credit exam study guide, June 2011",
+  "bytes": 151372,
+  "fingerprint": "sha256:abc6efacad82a7e9ff38fac87ae0f8a9a67af71905787115cbe8ae8295c4ae8e",
+  "source": "Purdue Department of Mathematics",
+  "available": true,
+  "status": "52 practice problems imported"
+ }
+]

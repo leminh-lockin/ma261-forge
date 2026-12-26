@@ -1,0 +1,13 @@
+- `geom_vectors.unit_displacement`: ok
+- `geom_vectors.triangle_equality`: stem called the inequality options a "set", solution skipped solving `({k})t>0`, and the opposite-direction distractor reason read like all real `t`; changed stem to "condition", showed the solved strict inequality in the solution, and sharpened the distractor reason.
+- `geom_vectors.dot_cross_constraints`: primary skill was `vector-ops` (13.1-13.2) for a level-5 triple cross/dot product problem, and the solution skipped evaluating `c*u` and `b x u`; changed skills to `["cross-product", "dot-product"]` and added the explicit intermediate vectors in the solution.
+- `geom_vectors.sphere_radius`: third distractor reason ambiguously referred to taking the square root of "the negative constant term", and the solution skipped showing how the completing-square constants yield `r^2`; rewrote the distractor reason to describe moving the constant term without adding completing-square constants and added that step to the solution.
+- `geom_vectors.sphere_slice`: ok
+- `geom_vectors.vector_projection`: ok
+- `geom_vectors.reverse_projection_axis`: second distractor (`comp_a v = c`) reason called `c` unsigned, which fails when `u.v < 0` (where unsigned is `-c`); changed reason to say it assumes the scalar component depends only on the line and misses the direction reversal.
+- `geom_vectors.work_broken_path`: ok
+- `geom_vectors.torque_vector`: ok
+- `geom_vectors.nested_cross_identity`: ok
+- `geom_vectors.sheared_area`: first distractor (`|n+km|*area`) reason said "adds instead of subtracting", which is backwards when `n` and `k*m` have opposite signs; changed reason to say it treats `v x u` as `u x v` instead of reversing its sign.
+- `geom_vectors.orthogonal_parameter`: ok
+- `geom_vectors.dot_sign_from_lengths`: sign-distractor reasons did not match the given data (claiming students replaced the given `||u+v||`, or that dropping the mixed term gives dot product 0); replaced with case-specific reasons matching the sign error in expanding `||u+v||^2`, the Pythagorean condition for zero, and unsquared-length misconceptions in the zero case.

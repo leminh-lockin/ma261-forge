@@ -1,0 +1,127 @@
+{
+  "muse_partials.implicit_tangent_approx#0": {
+    "answer": "D",
+    "why": "Implicit differentiation gives dy/dx = -F_x/F_y = 1/6 at (-2,-3), so at x = -2.2 (dx = -1/5) we estimate y = -3 + (1/6)(-1/5) = -91/30.",
+    "issue": ""
+  },
+  "int_polar.cyl_order_change#0": {
+    "answer": "B",
+    "why": "The region 0 <= r <= 3, 3r <= z <= 9 reverses to 0 <= z <= 9, 0 <= r <= z/3 while preserving the cylindrical Jacobian factor r.",
+    "issue": ""
+  },
+  "pd_functions.level_curves_punctured#0": {
+    "answer": "A",
+    "why": "The level curves f=-1 (y=0, x!=0) and f=-4 (x=0, y!=0) cannot intersect in D since f is single-valued, and approaching (0,0) along these two lines gives distinct limits -1 and -4 so the limit does not exist.",
+    "issue": ""
+  },
+  "opt_lagrange.closed_disk_multitopic#0": {
+    "answer": "C",
+    "why": "Completing the square gives f(x,y) = (x+8)^2 + (y-6)^2 - 97; since (-8,6) has distance 10 <= 12 from the origin, m = -97 at (-8,6) and M = (10+12)^2 - 97 = 387 on the boundary, so M + m = 290.",
+    "issue": ""
+  },
+  "geom_vectors.triangle_equality#0": {
+    "answer": "B",
+    "why": "Since v = -4u and u != 0, equality ||u + tv|| = ||u|| + ||tv|| holds iff tv = (-4t)u is a nonnegative scalar multiple of u, i.e., t <= 0.",
+    "issue": ""
+  },
+  "opt_critical.zero_discriminant#0": {
+    "answer": "B",
+    "why": "For f(x,y) = 4(x+1)^4 + 4(y+2)^4, f(-1,-2) = 0 < f(x,y) for all (x,y) != (-1,-2) giving a strict local minimum, while f_xx = f_yy = f_xy = 0 at (-1,-2) so D = 0.",
+    "issue": ""
+  },
+  "muse_line_integrals.semicircle_flux#0": {
+    "answer": "D",
+    "why": "With r(t) = <2 cos t, 2 sin t>, n = <cos t, sin t>, and ds = 2 dt for 0 <= t <= pi, the flux is int_0^pi (8 cos^2 t + 2 sin^2 t) * 2 dt = 2(4pi + pi) = 10pi.",
+    "issue": ""
+  },
+  "curves_length.helix_curvature#0": {
+    "answer": "D",
+    "why": "With speed ||r'(t)|| = sqrt(8^2 + 6^2) = 10 and ||r'(t) x r''(t)|| = 80 (or a/(a^2+b^2) = 8/100), the curvature is 2/25.",
+    "issue": ""
+  },
+  "vec_green.flux_integrand#0": {
+    "answer": "D",
+    "why": "By Green's theorem in flux form, the outward flux equals the double integral of div F = P_x + Q_y = (-y) + (4x^2 - 3) = 4x^2 - y - 3 over R.",
+    "issue": ""
+  },
+  "vec_green.flux_circ_profile#0": {
+    "answer": "A",
+    "why": "For choice A, div F = (-2x+3) + (2x-4) = -1 < 0 and Q_x - P_y = (2y+2) - (2y+2) = 0 identically, so by Green's theorem every simple closed curve has negative outward flux and zero circulation.",
+    "issue": ""
+  },
+  "mixed.one_valid_claim#0": {
+    "answer": "D",
+    "why": "Since <0,0,3> is smooth everywhere with divergence 0, the Divergence Theorem on the upper half-ball shows its upward flux through H equals its upward flux through the flat unit disk, which is 3*pi.",
+    "issue": ""
+  },
+  "vec_conservative.domain_topology#0": {
+    "answer": "A",
+    "why": "Choice A equals the gradient of phi(x,y) = -1/(2(x^2 + (y-1)^2)), which is smooth on all of D = R^2 \\ {(0,1)}, whereas B and E have nonzero curl and C and D have nonzero circulation around (0,1).",
+    "issue": ""
+  },
+  "muse_integrals.spherical_cone_moment#0": {
+    "answer": "A",
+    "why": "In spherical coordinates the integral is int_0^(2pi) dtheta * int_0^(2pi/3) sin(phi) dphi * int_0^2 2 rho^3 drho = (2pi)(3/2)(8) = 24pi.",
+    "issue": ""
+  },
+  "pd_gradient.directional_3d_compute#0": {
+    "answer": "C",
+    "why": "At (-1,1,-1) we have grad f = <-3, 3, -1> and unit direction u = <4, -4, -2>/6, giving D_u f = (-12 - 12 + 2)/6 = -11/3.",
+    "issue": ""
+  },
+  "vec_conservative.ftli_ugly_path_3d#0": {
+    "answer": "C",
+    "why": "F = grad phi for phi(x,y,z) = 3xy cos(pi z) + xz - 3y^2 + 2z, and the endpoints are r(0) = (1,-1,-1) and r(1) = (-1,1,0), giving phi(-1,1,0) - phi(1,-1,-1) = -6 - (-3) = -3.",
+    "issue": ""
+  },
+  "opt_lagrange.box_in_ellipsoid#0": {
+    "answer": "D",
+    "why": "Maximizing V = 8xyz subject to x^2/9 + y^2/4 + z^2/9 = 1 gives x = 3/sqrt(3), y = 2/sqrt(3), z = 3/sqrt(3), so V_max = 8(18)/(3 sqrt(3)) = 16 sqrt(3).",
+    "issue": ""
+  },
+  "muse_optimization.parameter_two_minima#0": {
+    "answer": "E",
+    "why": "Setting f_x = 4x(x^2 - (a-3)) = 0 and f_y = 6y = 0 yields two distinct local minima at (+-sqrt(a-3), 0) (with a saddle at the origin) if and only if a > 3.",
+    "issue": ""
+  },
+  "vec_conservative.ftli_ugly_path_2d#0": {
+    "answer": "C",
+    "why": "F = grad phi for phi(x,y) = 3x^2 y - x^2 + 2xy - y^2, and with r(0) = (1,2) and r(1) = (2,1) we get phi(2,1) - phi(1,2) = 11 - 5 = 6.",
+    "issue": ""
+  },
+  "surf_param.cylinder_integral#0": {
+    "answer": "B",
+    "why": "Parametrizing by <3 cos t, 3 sin t, z> with dS = 3 dt dz gives int_0^6 int_0^(2pi) (9 sin^2 t + z) * 3 dt dz = 162pi + 108pi = 270pi.",
+    "issue": ""
+  },
+  "opt_lagrange.sensitivity_multiplier#0": {
+    "answer": "A",
+    "why": "By Cauchy-Schwarz the maximum of 4x - 3y on x^2 + y^2 = c is M(c) = 5 sqrt(c), so M'(4) = 5/(2 sqrt(4)) = 5/4.",
+    "issue": ""
+  },
+  "int_polar.cyl_cartesian_setup#0": {
+    "answer": "E",
+    "why": "The xy-domain is the full disk 0 <= r <= 3, 0 <= theta <= 2pi, z runs from r^2 to 9, and dV = r dz dr dtheta gives integrand r z.",
+    "issue": ""
+  },
+  "curves_length.line_parameter#0": {
+    "answer": "C",
+    "why": "Since ||r'(t)|| = ||<-3, 4, 0>|| = 5, arc length from t=0 is s = 5t, so substituting t = s/5 gives <3 - 3s/5, 4s/5 - 3, 2> for s >= 0.",
+    "issue": ""
+  },
+  "int_spherical.ice_cream_cone_integral#0": {
+    "answer": "E",
+    "why": "The cone z = (1/sqrt(3))sqrt(x^2+y^2) corresponds to phi = pi/3, so int_0^(2pi) dtheta * int_0^(pi/3) cos(phi) sin(phi) dphi * int_0^2 3 rho^3 drho = (2pi)(3/8)(12) = 9pi.",
+    "issue": ""
+  },
+  "opt_critical.nondifferentiable_minimum#0": {
+    "answer": "E",
+    "why": "Since f(-2,2) = 0 and 2(y-2)^2 + 4|x+2| > 0 for all (x,y) != (-2,2), P is a strict local minimum, and f_x(-2,2) does not exist due to |x+2| so the gradient does not exist.",
+    "issue": ""
+  },
+  "int_order.find_error_2d#0": {
+    "answer": "E",
+    "why": "Reversing I over -1 <= x <= 1, x^2 <= y <= 1 gives int_0^1 int_{-sqrt(y)}^{sqrt(y)} f(x,y) dx dy, so the lower limit 0 omits the x < 0 half of R.",
+    "issue": ""
+  }
+}

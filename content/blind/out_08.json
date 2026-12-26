@@ -1,0 +1,127 @@
+{
+  "pd_partials.mixed_at_origin#0": {
+    "answer": "B",
+    "why": "Since f(0,y)=0 and f(x,0)=0, we get f_x(0,y)=-4y-3y=-7y and f_y(x,0)=4x-3x=x, so f_xy(0,0)=-7 and f_yx(0,0)=1.",
+    "issue": ""
+  },
+  "muse_curves.speed_from_normal_acceleration#0": {
+    "answer": "A",
+    "why": "Using a_N = kappa * u^2 gives 3 = (3/4)u^2, so u^2 = 4 and the speed is u = 2.",
+    "issue": ""
+  },
+  "surf_stokes.enough_information#0": {
+    "answer": "E",
+    "why": "Here curl(F) = <1, 4, -3> and the plane's unit normal is +-<2, -2, 1>/3, so |curl(F) . n| = |-9|/3 = 3 is a nonzero constant and Stokes' theorem yields |oint_C F . dr| = 3 * Area(S).",
+    "issue": ""
+  },
+  "vec_curl_div.defined_expressions#0": {
+    "answer": "A",
+    "why": "Because grad(u) is a vector field and grad is defined only on scalar functions, grad(grad(u)) is not defined whereas the other four expressions are valid combinations of scalar/vector operators.",
+    "issue": ""
+  },
+  "pd_functions.limit_find_error#0": {
+    "answer": "C",
+    "why": "Both iterated limits are indeed 0, but Step 3 is invalid because equal iterated limits do not imply the two-variable limit exists, as shown by f(x,x) = 4x^2/(2x^2) = 2 != 0.",
+    "issue": ""
+  },
+  "pd_partials.implicit_second#0": {
+    "answer": "E",
+    "why": "Implicit differentiation of xz + yz^2 = 10 at (1,2,2) gives z_x = -z/(x+2yz) = -2/9, z_y = -z^2/(x+2yz) = -4/9, and z_xy = (2z^2 - x*z_y)/(x+2yz)^2 = (8 + 4/9)/81 = 76/729.",
+    "issue": ""
+  },
+  "int_double.paraboloid_lens#0": {
+    "answer": "C",
+    "why": "The surfaces meet on r^2 = 16 (r = 4), so the volume is 2*pi * int_0^4 (32 - 2r^2)r dr = 2*pi * (256 - 128) = 256*pi.",
+    "issue": ""
+  },
+  "int_polar.annulus_radial#0": {
+    "answer": "C",
+    "why": "In polar coordinates, int_0^(pi/2) int_1^2 r * r dr dtheta = (pi/2) * (2^3 - 1^3)/3 = 7*pi/6.",
+    "issue": ""
+  },
+  "surf_stokes.first_error#0": {
+    "answer": "B",
+    "why": "We have curl(F) = <-2, -2, 1>, upward normal N = <-g_x, -g_y, 1> = <3, 3, 1>, dot product -6 - 6 + 1 = -11, and disk area 25*pi giving -275*pi, so every step is correct.",
+    "issue": ""
+  },
+  "curves_motion.speed_rate_vs_accel#0": {
+    "answer": "B",
+    "why": "At t=1, v(1) = <9, 2, -6> with ||v(1)|| = 11 and a(1) = <2, -6, -2>, so d/dt ||v(t)|| = (v(1) . a(1))/||v(1)|| = (18 - 12 + 12)/11 = 18/11.",
+    "issue": ""
+  },
+  "int_spherical.triple_tetrahedron#0": {
+    "answer": "C",
+    "why": "The tetrahedron has intercepts 2, 3, 6, so its volume is (1/6)(2)(3)(6) = 6 and centroid height is z_bar = 6/4 = 3/2, giving iiint_E z dV = (3/2)(6) = 9.",
+    "issue": ""
+  },
+  "geom_quadrics.level_through_point#0": {
+    "answer": "B",
+    "why": "Evaluating f at (-1, 2, -2) gives k = 2(-1)^2 + 2(2)^2 - (-2)^2 - 2 = 2 + 8 - 4 - 2 = 4.",
+    "issue": ""
+  },
+  "vec_line.level_curve_gradient#0": {
+    "answer": "D",
+    "why": "The gradient of phi(x,y) = -5x^2 + y is grad(phi) = <-10x, 1>, which is orthogonal to the level curves and points toward increasing c.",
+    "issue": ""
+  },
+  "vec_curl_div.curl_formula#0": {
+    "answer": "B",
+    "why": "Computing <R_y - Q_z, P_z - R_x, Q_x - P_y> yields <-x - 3x*sin(z), y*e^z + y, -3*cos(z) - e^z> = <-x(3*sin(z)+1), y(e^z+1), -e^z - 3*cos(z)>.",
+    "issue": ""
+  },
+  "pd_partials.chain_table#0": {
+    "answer": "C",
+    "why": "By the chain rule, df/dt|_{t=0} = f_x(1,-1)x'(0) + f_y(1,-1)y'(0) = (-1)(1) + (3)(-3) = -10.",
+    "issue": ""
+  },
+  "muse_curves.accel_magnitude_from_speed_function#0": {
+    "answer": "B",
+    "why": "At t=1, v(1) = 8, a_T = v'(1) = -6, and a_N = kappa*v(1)^2 = (1/8)(64) = 8, so ||a(1)|| = sqrt((-6)^2 + 8^2) = 10.",
+    "issue": ""
+  },
+  "vec_curl_div.radial_div#0": {
+    "answer": "A",
+    "why": "The divergence of F = r^2 r_vec is div(r^2 r_vec) = 5r^2, and at P(0, 3, -4) we have r^2 = 25, so div(F) = 5(25) = 125.",
+    "issue": ""
+  },
+  "curves_motion.projectile_target_speed#0": {
+    "answer": "B",
+    "why": "From x(t) = (5/13)v_0 t = 225 we get v_0 t = 585, and then y(t) = (12/13)(585) - 16t^2 = 540 - 16t^2 = 396 yields t = 3 and v_0 = 585/3 = 195.",
+    "issue": ""
+  },
+  "surf_param.identify#0": {
+    "answer": "C",
+    "why": "With x = 4*cos(u) and z = 4*sin(u), every point on the surface satisfies x^2 + z^2 = 16(cos^2(u) + sin^2(u)) = 16.",
+    "issue": ""
+  },
+  "vec_line.circ_vs_flux_circle#0": {
+    "answer": "B",
+    "why": "On the disk of radius 2 (area 4*pi), Green's theorem gives circulation = (Q_x - P_y)(4*pi) = (-4 - 3)(4*pi) = -28*pi and outward flux = (P_x + Q_y)(4*pi) = (-2 + 1)(4*pi) = -4*pi.",
+    "issue": ""
+  },
+  "surf_flux.missing_orientation#0": {
+    "answer": "D",
+    "why": "Since div(F) = -12 != 0, the flux across the sphere of radius 6 is nonzero (magnitude 12 * (4/3)*pi*6^3 = 3456*pi), so its magnitude is fixed but its sign depends on the missing orientation.",
+    "issue": ""
+  },
+  "surf_param.plane_integral#0": {
+    "answer": "B",
+    "why": "Here dS = sqrt(1 + 1^2 + 2^2) dA = sqrt(6) dA and 4x + z = 5x + 2y + 2, whose integral over [0,4]x[0,2] is int_0^4 (10x + 8) dx = 112, giving 112*sqrt(6).",
+    "issue": ""
+  },
+  "surf_divergence.sphere_flux_orientation#0": {
+    "answer": "A",
+    "why": "By the Divergence Theorem with div(F) = 6rho^2 - 9 on the ball of radius 3, the outward flux is 4*pi * int_0^3 (6rho^4 - 9rho^2) drho = 4*pi * ((6/5)*243 - 81) = 4212*pi/5.",
+    "issue": ""
+  },
+  "repair.square_equivalent#0": {
+    "answer": "B",
+    "why": "Completing the square gives -3x^2 + 18x + 8 = -3(x^2 - 6x + 9) + 27 + 8 = -3(x - 3)^2 + 35.",
+    "issue": ""
+  },
+  "vec_green.singular_point#0": {
+    "answer": "A",
+    "why": "The origin (0,0) lies inside R since (0-1)^2 + (0+3)^2 = 10 < 16, and although g_x - f_y = 0 away from (0,0), deforming C to a small counterclockwise circle around the origin gives oint_C F . dr = 4(2*pi) = 8*pi.",
+    "issue": ""
+  }
+}

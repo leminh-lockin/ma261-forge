@@ -1,0 +1,17 @@
+[
+ {"skill": "tangent-planes", "start": 224.24, "end": 307.08, "type": "explain", "what": "Why the gradient of F = f(x,y) - z is normal to the surface and can serve as the normal vector of the tangent plane."},
+ {"skill": "tangent-planes", "start": 210.24, "end": 435.99, "type": "example", "what": "Find the tangent plane to f = x - y^2/2 at (1,2,-1) using the normal vector (1,-2,-1)."},
+ {"skill": "greens-circulation", "start": 471.86, "end": 790.5, "type": "example", "what": "Compute the line integral of (x^2+2xy) dx + (x^2+2x+y) dy once counterclockwise around the unit circle with Green's theorem, giving 2 pi."},
+ {"skill": "surface-area", "start": 816.37, "end": 883.87, "type": "explain", "what": "Once a surface is parametrized, its area is the double integral of the magnitude of r_u x r_v, whatever the surface is."},
+ {"skill": "surface-area", "start": 790.5, "end": 1074.74, "type": "example", "what": "Find the area of r(u,v) = (u cos v, u sin v, v) for u from 0 to pi and v from 0 to u."},
+ {"skill": "scalar-line", "start": 1113.56, "end": 1345.12, "type": "example", "what": "Compute the integral of 12y ds along y = x^3/3 for x from 0 to 1 by parametrizing with x = t and using ds = |r'| dt."},
+ {"skill": "vector-derivatives", "start": 1358.16, "end": 1684.95, "type": "example", "what": "Find where the tangent line to r(t) = (4 sqrt(t), t, 5-t^2) at (4,1,4) meets the xy-plane, using r'(1) as the direction vector."},
+ {"skill": "line-plane-relations", "start": 1575.67, "end": 1684.95, "type": "example", "what": "Intersect the line (4+2t, 1+t, 4-2t) with the xy-plane by setting z = 0, giving the point (8,3,0)."},
+ {"skill": "lagrange", "start": 1791.64, "end": 2161.32, "type": "example", "what": "Maximize x^2+y^2 subject to x^2-2x+y^2-4y=0 with Lagrange multipliers, giving a maximum of 20 at (2,4)."},
+ {"skill": "lagrange", "start": 2237.9, "end": 2330.32, "type": "explain", "what": "Solving for lambda assumes the denominators are not zero, so the excluded values x=1 and y=2 may need a separate check against the constraint."},
+ {"skill": "cylindrical", "start": 2330.32, "end": 2679.42, "type": "example", "what": "Convert a Cartesian triple integral of x^2+y^2 over a half disk of radius 2 and under the cone z = sqrt(x^2+y^2) to cylindrical coordinates."},
+ {"skill": "ftli", "start": 2781.91, "end": 2849.25, "type": "explain", "what": "The fundamental theorem for line integrals: for F = grad phi, the integral equals phi at the end minus phi at the start."},
+ {"skill": "ftli", "start": 2739.57, "end": 3096.11, "type": "example", "what": "Evaluate the integral of F = (y e^(xy), x e^(xy) + cos y) along the segment from (1,0) to (0,2) using a potential function, giving sin 2."},
+ {"skill": "potentials", "start": 2849.25, "end": 3033.34, "type": "example", "what": "Find a potential for (y e^(xy), x e^(xy) + cos y) by integrating in x and then solving for the missing function h(y) = sin y + C; the instructor misspeaks and says cosine in the final line."},
+ {"skill": "conservative-test", "start": 3122.01, "end": 3173.7, "type": "explain", "what": "When to suspect a field is conservative, and the general test that its curl is the zero vector."}
+]

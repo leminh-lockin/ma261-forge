@@ -1,0 +1,302 @@
+[
+ {
+  "id": "surf_stokes.find_parameter#0",
+  "family": "surf_stokes.find_parameter",
+  "question": "Let $\\mathbf F=\\langle 2 z, x, k y\\rangle$, where $k$ is a constant. For which $k$ is $\\oint_C\\mathbf F\\cdot d\\mathbf r=0$ for every simple closed curve $C$ in the plane $- x + 2 y + z=1$?",
+  "choices": {
+   "A": "$-3$",
+   "B": "$4$",
+   "C": "$1$",
+   "D": "$-5$",
+   "E": "$5$"
+  }
+ },
+ {
+  "id": "surf_flux.equivalent_setup#0",
+  "family": "surf_flux.equivalent_setup",
+  "question": "Let $S$ be the surface $y = x^{2} + z$ for $0 \\le x \\le 3$, $0 \\le z \\le 1$, oriented with unit normal $\\mathbf n$ pointing in the positive $y$-direction, and let $\\mathbf F = \\langle -3, - 2 y, - 3 x\\rangle$. Which double integral equals the flux $\\iint_S \\mathbf F \\cdot \\mathbf n\\,dS$?",
+  "choices": {
+   "A": "$\\int_0^{1} \\int_0^{3} \\left(- 2 x^{2} - 9 x - 2 z\\right)\\,dx\\,dz$",
+   "B": "$\\int_0^{1} \\int_0^{3} \\left(4 x^{2} - 2 z + 3\\right)\\,dx\\,dz$",
+   "C": "$\\int_0^{1} \\int_0^{3} \\left(- 2 x^{2} + 9 x - 2 z\\right)\\,dx\\,dz$",
+   "D": "$\\int_0^{1} \\int_0^{3} \\left(2 x^{2} - 9 x + 2 z\\right)\\,dx\\,dz$",
+   "E": "$\\int_0^{1} \\int_0^{3} \\left(- 2 x^{2} + 3 x - 2 z\\right)\\,dx\\,dz$"
+  }
+ },
+ {
+  "id": "surf_stokes.surface_with_rim#0",
+  "family": "surf_stokes.surface_with_rim",
+  "question": "Let $C$ be the circle $x^2+y^2=16$ in the plane $z=1$, and let $\\mathbf F$ have continuous partial derivatives on all of space. You want to write $\\oint_C\\mathbf F\\cdot d\\mathbf r$ as the flux of $\\nabla\\times\\mathbf F$ through one surface $S$, with a suitable normal. Which $S$ is a correct choice?",
+  "choices": {
+   "A": "The whole sphere $x^2+y^2+z^2=17$",
+   "B": "The flat disk $x^2+y^2\\le 16$, $z=0$",
+   "C": "The paraboloid piece $z=x^2+y^2$, $z\\le 1$",
+   "D": "The cylinder side $x^2+y^2=16$, $0\\le z\\le 1$",
+   "E": "The cone piece $z=5-\\sqrt{x^2+y^2}$, $z\\ge 1$"
+  }
+ },
+ {
+  "id": "geom_lines_planes.missing_info_plane#0",
+  "family": "geom_lines_planes.missing_info_plane",
+  "question": "A plane in space is known to pass through $P(3, 1, 2)$ and $Q(2, 0, 3)$. Which additional condition uniquely determines the plane?",
+  "choices": {
+   "A": "The plane has normal vector $\\langle 2, -3, -3\\rangle$.",
+   "B": "The plane is parallel to the vector $\\langle -3, -3, 3\\rangle$.",
+   "C": "The plane also passes through $R(2, -2, -3)$.",
+   "D": "The plane also passes through $R(1, -1, 4)$.",
+   "E": "The plane is perpendicular to the plane $x + y - z = 2$."
+  }
+ },
+ {
+  "id": "repair.power_reduction_integral#0",
+  "family": "repair.power_reduction_integral",
+  "question": "Evaluate $\\displaystyle\\int_0^{\\frac{\\pi}{12}}6\\cos^2(3t)\\,dt$.",
+  "choices": {
+   "A": "$- \\frac{1}{2} + \\frac{\\pi}{4}$",
+   "B": "$\\frac{1}{2} + \\frac{\\pi}{4}$",
+   "C": "$\\frac{\\pi}{4} + 3$",
+   "D": "$\\frac{\\sqrt{2}}{2}$",
+   "E": "$1 + \\frac{\\pi}{2}$"
+  }
+ },
+ {
+  "id": "int_order.combine_two_to_one#0",
+  "family": "int_order.combine_two_to_one",
+  "question": "Let $f(x,y)$ be continuous on the plane. Combine $\\int_{0}^{2} \\int_{0}^{2 y} f(x,y)\\,dx\\,dy + \\int_{2}^{6} \\int_{0}^{6 - y} f(x,y)\\,dx\\,dy$ into a single iterated integral by reversing the order of integration.",
+  "choices": {
+   "A": "$\\int_{0}^{4} \\int_{6 - x}^{\\frac{x}{2}} f(x,y)\\,dy\\,dx$",
+   "B": "$\\int_{0}^{4} \\int_{\\frac{x}{2}}^{2 - x} f(x,y)\\,dy\\,dx$",
+   "C": "$\\int_{0}^{4} \\int_{\\frac{x}{2}}^{6 - x} f(x,y)\\,dy\\,dx$",
+   "D": "$\\int_{0}^{6} \\int_{\\frac{x}{2}}^{6 - x} f(x,y)\\,dy\\,dx$",
+   "E": "$\\int_{0}^{4} \\int_{0}^{6 - x} f(x,y)\\,dy\\,dx$"
+  }
+ },
+ {
+  "id": "surf_param.symmetry_zero#0",
+  "family": "surf_param.symmetry_zero",
+  "question": "Let $S$ be the cone $z=\\sqrt{x^2+y^2}$, $0\\le z\\le 3$. Which of these surface integrals equals zero?",
+  "choices": {
+   "A": "$\\iint_S y^2z\\,dS$",
+   "B": "$\\iint_S (y+1)\\,dS$",
+   "C": "$\\iint_S x^2y^2\\,dS$",
+   "D": "$\\iint_S xy^2\\,dS$",
+   "E": "$\\iint_S x^2\\,dS$"
+  }
+ },
+ {
+  "id": "pd_gradient.tangent_plane_parallel#0",
+  "family": "pd_gradient.tangent_plane_parallel",
+  "question": "Find the point $(x,y,z)$ on the surface $z=- 2 x^{2} - 4 x - 2 y^{2} + 2 y - 1$ where the tangent plane is parallel to the plane $8 x - 12 y - 2 z=-7$.",
+  "choices": {
+   "A": "$\\left( -4, \\  4, \\  -41\\right)$",
+   "B": "$\\left( -3, \\  \\frac{7}{2}, \\  - \\frac{49}{2}\\right)$",
+   "C": "$\\left( -2, \\  2, \\  - \\frac{33}{2}\\right)$",
+   "D": "$\\left( -2, \\  2, \\  -5\\right)$",
+   "E": "$\\left( 0, \\  -1, \\  -5\\right)$"
+  }
+ },
+ {
+  "id": "muse_surfaces.cylinder_side_close#0",
+  "family": "muse_surfaces.cylinder_side_close",
+  "question": "Let $\\mathbf F(x,y,z)=\\langle 2 x, - 3 y, 3 z - 1\\rangle$ and let $S$ be the side of the cylinder $x^2+y^2=9$, $0\\le z\\le 4$, oriented outward (away from the $z$-axis), without the top and bottom caps. Find the flux of $\\mathbf F$ through $S$.",
+  "choices": {
+   "A": "$72 \\pi$",
+   "B": "$- 24 \\pi$",
+   "C": "$- 9 \\pi$",
+   "D": "$180 \\pi$",
+   "E": "$- 36 \\pi$"
+  }
+ },
+ {
+  "id": "geom_lines_planes.line_of_intersection#0",
+  "family": "geom_lines_planes.line_of_intersection",
+  "question": "Which vector equation describes the line of intersection of the two planes $x + y + z = 2$ and $3x + 2y - z = 8$?",
+  "choices": {
+   "A": "$\\mathbf{r}(t) = \\langle -4 + 3t, 2 - 4t, t \\rangle$",
+   "B": "$\\mathbf{r}(t) = \\langle 4 + 3t, -2 - 4t, t \\rangle$",
+   "C": "$\\mathbf{r}(t) = \\langle 4 - 2t, -2 - t, 2t \\rangle$",
+   "D": "$\\mathbf{r}(t) = \\langle 4 + 4t, -2 + 3t, 0 \\rangle$",
+   "E": "$\\mathbf{r}(t) = \\langle 4 + 3t, -2 + 4t, t \\rangle$"
+  }
+ },
+ {
+  "id": "repair.parts_exponential#0",
+  "family": "repair.parts_exponential",
+  "question": "Evaluate $\\displaystyle\\int_0^{1}9xe^{-2x}\\,dx$.",
+  "choices": {
+   "A": "$\\frac{9}{4} - \\frac{27}{4 e^{2}}$",
+   "B": "$\\frac{9}{4} - \\frac{9}{4 e^{2}}$",
+   "C": "$- \\frac{9}{4} - \\frac{9}{4 e^{2}}$",
+   "D": "$9$",
+   "E": "$- \\frac{27}{4 e^{2}}$"
+  }
+ },
+ {
+  "id": "int_polar.cyl_symmetry_vanish#0",
+  "family": "int_polar.cyl_symmetry_vanish",
+  "question": "Let $D$ be the shifted cylinder $x^2 + (y - 3)^2 \\le 9$, $0 \\le z \\le 4$. Which of the following triple integrals equals $0$?",
+  "choices": {
+   "A": "$\\iiint_D z(x^2 + y^2)\\,dV$",
+   "B": "$\\iiint_D (y^2 - x^2)z\\,dV$",
+   "C": "$\\iiint_D x(x^2 + y^2 + z)\\,dV$",
+   "D": "$\\iiint_D y(x^2 + y^2 + z)\\,dV$",
+   "E": "$\\iiint_D x^2 y\\,dV$"
+  }
+ },
+ {
+  "id": "muse_transfer.stokes_gradient_plus_rotation#0",
+  "family": "muse_transfer.stokes_gradient_plus_rotation",
+  "question": "Let $\\mathbf F=\\langle 4x + 3y,\\ -z - 3x,\\ -y\\rangle$ and let $C$ be the circle $x^2+y^2=16$ in the plane $z=0$, traversed counterclockwise as viewed from above. Find $\\oint_C\\mathbf F\\cdot d\\mathbf r$.",
+  "choices": {
+   "A": "$- 48 \\pi$",
+   "B": "$- 24 \\pi$",
+   "C": "$- 96 \\pi$",
+   "D": "$0$",
+   "E": "$96 \\pi$"
+  }
+ },
+ {
+  "id": "pd_gradient.direction_no_change#0",
+  "family": "pd_gradient.direction_no_change",
+  "question": "Find the unit vector $\\mathbf u=\\langle u_1,u_2\\rangle$ with $u_1>0$ in whose direction the directional derivative of $f(x,y)=2 x^{2} y - 3 x + 10 y$ at $(1,2)$ is zero.",
+  "choices": {
+   "A": "$\\left( 12, \\  -5\\right)$",
+   "B": "$\\left( - \\frac{12}{13}, \\  \\frac{5}{13}\\right)$",
+   "C": "$\\left( \\frac{5}{13}, \\  \\frac{12}{13}\\right)$",
+   "D": "$\\left( \\frac{12}{13}, \\  - \\frac{5}{13}\\right)$",
+   "E": "$\\left( \\frac{12}{13}, \\  \\frac{5}{13}\\right)$"
+  }
+ },
+ {
+  "id": "muse_geometry.symmetric_line_meets_plane#0",
+  "family": "muse_geometry.symmetric_line_meets_plane",
+  "question": "A line is given by $y = -1$ and $\\dfrac{x - 1}{1} = \\dfrac{z}{3}$. It meets the plane $- x - y - 2 z = -21$ at one point. What is the $x$-coordinate of that point?",
+  "choices": {
+   "A": "$1$",
+   "B": "$-2$",
+   "C": "$-1$",
+   "D": "$9$",
+   "E": "$4$"
+  }
+ },
+ {
+  "id": "surf_flux.up_down_normal#0",
+  "family": "surf_flux.up_down_normal",
+  "question": "Let $S$ be the surface $z = 4 x y - 4 x + 5$ over $R = [-1, 1] \\times [-1, 1]$ in the $xy$-plane, oriented with downward unit normal $\\mathbf n$. When rewriting the flux integral $\\iint_S \\mathbf F \\cdot \\mathbf n\\,dS = \\iint_R \\mathbf F \\cdot \\mathbf N\\,dA$, which vector $\\mathbf N$ should be used?",
+  "choices": {
+   "A": "$\\langle 4 x, 4 y - 4, -1\\rangle$",
+   "B": "$\\langle 4 - 4 y, - 4 x, -1\\rangle$",
+   "C": "$\\langle 4 y - 4, 4 x, -1\\rangle$",
+   "D": "$\\langle 4 - 4 y, - 4 x, 1\\rangle$",
+   "E": "$\\langle 4 y - 4, - 4 x, -1\\rangle$"
+  }
+ },
+ {
+  "id": "geom_quadrics.logarithmic_levels#0",
+  "family": "geom_quadrics.logarithmic_levels",
+  "question": "Let $f(x,y,z)=\\ln\\!\\left(- y^{2} - z^{2} - \\left(x - 2\\right)^{2} + 16\\right)$ on its real domain $(x - 2)^2+y^2+z^2<16$. For which real $k$ is the level set $f(x,y,z)=k$ nonempty? Count a single point as nonempty.",
+  "choices": {
+   "A": "$k\\in \\left(-\\infty, \\ln{\\left(16 \\right)}\\right)$",
+   "B": "$k\\in \\left[\\ln{\\left(16 \\right)}, \\infty\\right)$",
+   "C": "$k\\in \\mathbb{R}$",
+   "D": "$k\\in \\left[0, \\ln{\\left(16 \\right)}\\right]$",
+   "E": "$k\\in \\left(-\\infty, \\ln{\\left(16 \\right)}\\right]$"
+  }
+ },
+ {
+  "id": "muse_geometry.line_as_two_planes_distance#0",
+  "family": "muse_geometry.line_as_two_planes_distance",
+  "question": "A line $L$ is the intersection of the planes $- 2 x - y + 3 z = -10$ and $- x - 2 y + 3 z = -8$. Find the distance from $P(0, 3, 0)$ to $L$.",
+  "choices": {
+   "A": "$\\frac{\\sqrt{14}}{7}$",
+   "B": "$\\sqrt{17}$",
+   "C": "$\\sqrt{14}$",
+   "D": "$\\sqrt{3}$",
+   "E": "$\\frac{\\sqrt{14}}{2}$"
+  }
+ },
+ {
+  "id": "vec_conservative.noncons_missing_info#0",
+  "family": "vec_conservative.noncons_missing_info",
+  "question": "Let $\\mathbf F(x,y) = \\langle - x^{2} + 4 x y, - 2 x y + 2 y^{2}\\rangle$ on $\\mathbb R^2$. A student wants to evaluate $\\int_C \\mathbf F \\cdot d\\mathbf r$ along a smooth curve $C$ from $A(-2, 0)$ to $B(4, 3)$, with no other description of $C$ given. Which conclusion is correct?",
+  "choices": {
+   "A": "Not enough information: $f_y \\ne g_x$, so $\\mathbf F$ is not conservative and $\\int_C \\mathbf F \\cdot d\\mathbf r$ depends on the path $C$.",
+   "B": "Not enough information: $\\mathbf F$ is conservative, but we also need the value of a potential function $\\varphi$ at $A$.",
+   "C": "Enough information: because $A$ and $B$ are fixed, $\\int_C \\mathbf F \\cdot d\\mathbf r = 0$ for every curve from $A$ to $B$.",
+   "D": "Enough information: the integral must equal $-42$, the value along the horizontal-then-vertical path from $A$ to $B$.",
+   "E": "Enough information: the integral must equal $48$, the value along the straight line segment from $A$ to $B$."
+  }
+ },
+ {
+  "id": "int_double.reverse_parabola#0",
+  "family": "int_double.reverse_parabola",
+  "question": "Let $f$ be any continuous real function on $[0,3]\\times[0,36]$. Reverse the order of $\\int_0^{3}\\int_0^{4x^2} f(x,y)\\,dy\\,dx$, preserving the region and the value for every such $f$.",
+  "choices": {
+   "A": "$\\int_0^{36}\\int_{\\frac{\\sqrt{y}}{2}}^{3} f(x,y)\\,dx\\,dy$",
+   "B": "$\\int_0^{12}\\int_{\\frac{\\sqrt{y}}{2}}^{3} f(x,y)\\,dx\\,dy$",
+   "C": "$\\int_0^{36}\\int_{3}^{\\frac{\\sqrt{y}}{2}} f(x,y)\\,dx\\,dy$",
+   "D": "$\\int_0^{36}\\int_{0}^{\\frac{\\sqrt{y}}{2}} f(x,y)\\,dx\\,dy$",
+   "E": "$\\int_0^{36}\\int_{\\frac{y}{12}}^{3} f(x,y)\\,dx\\,dy$"
+  }
+ },
+ {
+  "id": "pd_partials.implicit_gradient#0",
+  "family": "pd_partials.implicit_gradient",
+  "question": "On the upper sheet $z>0$ of $x^2+4y^2+4z^2=24$, regard $z=z(x,y)$ on the open domain $x^2+4y^2<24$. Find $(z_x,z_y)$ at $(2,1,2)$.",
+  "choices": {
+   "A": "$\\left( - \\frac{1}{4}, \\  - \\frac{1}{2}\\right)$",
+   "B": "$\\left( -4, \\  -2\\right)$",
+   "C": "$\\left( -1, \\  - \\frac{1}{2}\\right)$",
+   "D": "$\\left( - \\frac{1}{2}, \\  -1\\right)$",
+   "E": "$\\left( \\frac{1}{4}, \\  \\frac{1}{2}\\right)$"
+  }
+ },
+ {
+  "id": "curves_length.helix_turns#0",
+  "family": "curves_length.helix_turns",
+  "question": "For $\\mathbf r(t)=\\langle 8 \\cos{\\left(4 t \\right)}, 8 \\sin{\\left(4 t \\right)}, 24 t\\rangle$, find the length traveled as $t$ increases from $0$ to $\\frac{3 \\pi}{2}$ (3 complete turns).",
+  "choices": {
+   "A": "$600 \\pi$",
+   "B": "$36 \\pi$",
+   "C": "$15 \\pi$",
+   "D": "$48 \\pi$",
+   "E": "$60 \\pi$"
+  }
+ },
+ {
+  "id": "surf_stokes.tilted_ellipse#0",
+  "family": "surf_stokes.tilted_ellipse",
+  "question": "The curve $C$ is the intersection of the plane $z=2 x + 3 y + 8$ and the cylinder $x^2+y^2=9$, counterclockwise when seen from above. For $\\mathbf F=\\langle - 2 z, x, 2 y\\rangle$, find $\\oint_C\\mathbf F\\cdot d\\mathbf r$.",
+  "choices": {
+   "A": "$27 \\pi$",
+   "B": "$9 \\pi$",
+   "C": "$27 \\sqrt{14} \\pi$",
+   "D": "$- 9 \\pi$",
+   "E": "$- 27 \\pi$"
+  }
+ },
+ {
+  "id": "opt_lagrange.equivalent_scaling#0",
+  "family": "opt_lagrange.equivalent_scaling",
+  "question": "Maximizing $f(x,y) = 3 x - 4 y$ subject to $g(x,y) = x^2 + y^2 = 16$ gives a unique maximizer $P_0$ with Lagrange multiplier $\\lambda_0$. If we keep $f$ unchanged and rewrite the constraint as $G(x,y) = 5x^2 + 5y^2 = 80$, what happens to the maximizer and multiplier?",
+  "choices": {
+   "A": "The maximizer becomes $P_0 / 5$, and the multiplier becomes $5\\lambda_0$.",
+   "B": "The maximizer $P_0$ is unchanged, and the multiplier becomes $5\\lambda_0$.",
+   "C": "The maximizer becomes $5P_0$, and the multiplier $\\lambda_0$ is unchanged.",
+   "D": "Both the maximizer $P_0$ and the multiplier $\\lambda_0$ are unchanged.",
+   "E": "The maximizer $P_0$ is unchanged, and the multiplier becomes $\\lambda_0 / 5$."
+  }
+ },
+ {
+  "id": "mixed.gradient_flow#0",
+  "family": "mixed.gradient_flow",
+  "question": "The concentration $c(x,y)$ has continuous partial derivatives. A particle moves in the plane so that at every time $t$\n\n$$\\mathbf r'(t)=\\langle -c_y(\\mathbf r(t)),\\,c_x(\\mathbf r(t))\\rangle.$$\n\nThe gradient of $c$ is never zero on the path. Which statement holds for every such $c$?",
+  "choices": {
+   "A": "$\\frac{d}{dt}\\,c(\\mathbf r(t))=0$",
+   "B": "$\\frac{d}{dt}\\,c(\\mathbf r(t))=-|\\nabla c(\\mathbf r(t))|^2$",
+   "C": "$\\frac{d}{dt}\\,c(\\mathbf r(t))=-|\\nabla c(\\mathbf r(t))|$",
+   "D": "$\\frac{d}{dt}\\,c(\\mathbf r(t))=|\\nabla c(\\mathbf r(t))|$",
+   "E": "$\\frac{d}{dt}\\,c(\\mathbf r(t))=|\\nabla c(\\mathbf r(t))|^2$"
+  }
+ }
+]

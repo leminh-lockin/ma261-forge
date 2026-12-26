@@ -1,0 +1,211 @@
+{
+ "f2024-final-1": {
+  "answer": "B",
+  "skills": ["order-reversal", "pre-integration"],
+  "steps": [
+   "The region is $0 \\le x \\le 1$, $\\sqrt[3]{x} \\le y \\le 1$, which is the same as $0 \\le y \\le 1$, $0 \\le x \\le y^3$.",
+   "Reversed integral: $\\int_0^1 \\int_0^{y^3} \\frac{1}{y^4+1}\\,dx\\,dy = \\int_0^1 \\frac{y^3}{y^4+1}\\,dy$.",
+   "With $u = y^4+1$, $du = 4y^3\\,dy$, this is $\\frac14 \\left[\\ln(y^4+1)\\right]_0^1 = \\frac{\\ln 2}{4}$."
+  ],
+  "note": ""
+ },
+ "f2024-final-2": {
+  "answer": "C",
+  "skills": ["polar-integrals", "pre-trig"],
+  "steps": [
+   "The curves meet where $2\\cos(2\\theta) = 1$, so $\\cos(2\\theta) = \\frac12$ and $\\theta = \\pm\\frac{\\pi}{6}$ on the right-hand petal.",
+   "For $-\\frac{\\pi}{6} \\le \\theta \\le \\frac{\\pi}{6}$ we have $2\\cos(2\\theta) \\ge 1$, so $r$ runs from $1$ to $2\\cos(2\\theta)$.",
+   "The area is $\\int_{-\\pi/6}^{\\pi/6} \\int_1^{2\\cos(2\\theta)} r\\,dr\\,d\\theta$."
+  ],
+  "note": "The figure mentioned in the question is not in the picture file. D was taken as the region inside the right-hand petal and outside the circle; C is the only choice that describes a region between the two curves."
+ },
+ "f2024-final-3": {
+  "answer": "D",
+  "skills": ["mass-center", "double-general"],
+  "steps": [
+   "Use $\\bar{x} = \\frac{1}{M} \\iint x\\rho\\,dA$ with $\\rho = x$ and $M = \\frac14$.",
+   "The moment is $\\int_0^1 \\int_0^{x^2} x^2\\,dy\\,dx = \\int_0^1 x^4\\,dx = \\frac15$.",
+   "So $\\bar{x} = \\frac{1/5}{1/4} = \\frac45$."
+  ],
+  "note": ""
+ },
+ "f2024-final-4": {
+  "answer": "C",
+  "skills": ["spherical", "triple-integrals"],
+  "steps": [
+   "The solid lies between $z = 0$ and the cone $z = \\sqrt{x^2+y^2}$, inside the cylinder $x^2+y^2 = 9$.",
+   "The cone is $\\phi = \\frac{\\pi}{4}$ and the plane $z = 0$ is $\\phi = \\frac{\\pi}{2}$, so $a = \\frac{\\pi}{4}$.",
+   "The integrand is $y = \\rho\\sin\\phi\\sin\\theta$ and $dV = \\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$.",
+   "Multiplying gives $b = \\rho^3\\sin^2\\phi\\sin\\theta$."
+  ],
+  "note": ""
+ },
+ "f2024-final-5": {
+  "answer": "E",
+  "skills": ["surface-flux", "divergence-open"],
+  "steps": [
+   "On the unit sphere the outward normal is $\\vec{n} = \\langle x, y, z \\rangle$, so $\\vec{F}\\cdot\\vec{n} = xy - xy + 2z = 2z$.",
+   "On the top half, $dS = \\frac{1}{z}\\,dA$, where $dA$ is the area element on the unit disk $D$.",
+   "The flux is $\\iint_D 2z \\cdot \\frac{1}{z}\\,dA = 2 \\cdot \\text{area}(D) = 2\\pi$."
+  ],
+  "note": "The orientation is not stated; the outward (upward) normal is assumed."
+ },
+ "f2024-final-6": {
+  "answer": "E",
+  "skills": ["tangent-planes", "partials"],
+  "steps": [
+   "At $(1,-2)$: $x^2+y^2 = 5$, so $z = 5^3 = 125$.",
+   "$z_x = 6x(x^2+y^2)^2 = 150$ and $z_y = 6y(x^2+y^2)^2 = -300$.",
+   "The tangent plane is $z - 125 = 150(x-1) - 300(y+2)$.",
+   "Simplifying gives $150x - 300y - z - 625 = 0$."
+  ],
+  "note": ""
+ },
+ "f2024-final-7": {
+  "answer": "B",
+  "skills": ["potentials", "ftli"],
+  "steps": [
+   "Integrate $f_x = 2xe^{2y} - 2$ in $x$: $f = x^2e^{2y} - 2x + g(y)$.",
+   "Matching $f_y = 2x^2e^{2y} + 2y$ gives $g'(y) = 2y$, so $f = x^2e^{2y} - 2x + y^2 + C$.",
+   "$f(1,1) = e^2 - 1 + C$ and $f(1,0) = -1 + C$.",
+   "The difference is $f(1,1) - f(1,0) = e^2$."
+  ],
+  "note": ""
+ },
+ "f2024-final-8": {
+  "answer": "D",
+  "skills": ["stokes", "curl"],
+  "steps": [
+   "The boundary is the circle $x^2+y^2 = 1$ at height $z = \\sqrt{3+1} = 2$, counterclockwise for the upward orientation.",
+   "By Stokes' theorem, replace $\\Sigma$ by the flat disk $x^2+y^2 \\le 1$, $z = 2$, with normal $\\vec{k}$.",
+   "The $\\vec{k}$ component of the curl is $\\frac{\\partial}{\\partial x}(2y+x) - \\frac{\\partial}{\\partial y}(2x+z) = 1$.",
+   "The integral is $1 \\cdot \\text{area of disk} = \\pi$."
+  ],
+  "note": ""
+ },
+ "f2024-final-9": {
+  "answer": "C",
+  "skills": ["volume-between", "polar-integrals"],
+  "steps": [
+   "The surfaces meet where $x^2+3y^2-20 = -3x^2-y^2+16$, that is $x^2+y^2 = 9$.",
+   "The height is top minus bottom: $36 - 4x^2 - 4y^2 = 36 - 4r^2$.",
+   "The volume is $\\int_0^{2\\pi} \\int_0^3 (36-4r^2)\\,r\\,dr\\,d\\theta = 2\\pi\\left[18r^2 - r^4\\right]_0^3$.",
+   "This equals $2\\pi(162 - 81) = 162\\pi$."
+  ],
+  "note": ""
+ },
+ "f2024-final-10": {
+  "answer": "A",
+  "skills": ["curvature", "vector-derivatives"],
+  "steps": [
+   "$\\vec{r}\\,' = \\langle -3\\sin t, 3\\cos t, 2 \\rangle$, so $|\\vec{r}\\,'| = \\sqrt{9+4} = \\sqrt{13}$.",
+   "The unit tangent is $\\vec{T} = \\frac{1}{\\sqrt{13}}\\langle -3\\sin t, 3\\cos t, 2 \\rangle$, so $|\\vec{T}\\,'| = \\frac{3}{\\sqrt{13}}$.",
+   "$\\kappa = \\frac{|\\vec{T}\\,'|}{|\\vec{r}\\,'|} = \\frac{3/\\sqrt{13}}{\\sqrt{13}} = \\frac{3}{13}$."
+  ],
+  "note": ""
+ },
+ "f2024-final-11": {
+  "answer": "E",
+  "skills": ["chain-rule", "partials"],
+  "steps": [
+   "At $(u,v) = (1,1)$: $x = 3+2 = 5$ and $y = 1-4 = -3$, so the given partials apply.",
+   "The chain rule gives $\\frac{\\partial f}{\\partial u} = \\frac{\\partial f}{\\partial x}\\frac{\\partial x}{\\partial u} + \\frac{\\partial f}{\\partial y}\\frac{\\partial y}{\\partial u}$.",
+   "With $\\frac{\\partial x}{\\partial u} = 3$ and $\\frac{\\partial y}{\\partial u} = 1$, this is $1 \\cdot 3 + 2 \\cdot 1 = 5$."
+  ],
+  "note": ""
+ },
+ "f2024-final-12": {
+  "answer": "B",
+  "skills": ["line-plane-relations", "cross-product"],
+  "steps": [
+   "The direction is the cross product of the normals: $\\langle 1,2,3 \\rangle \\times \\langle 3,1,-1 \\rangle = \\langle -5,10,-5 \\rangle$, parallel to $\\langle 1,-2,1 \\rangle$.",
+   "For a point, set $z = 0$: $x+2y = 1$ and $3x+y = 2$ give $x = \\frac35$, $y = \\frac15$.",
+   "The line is $\\left(\\frac35, \\frac15, 0\\right) + t\\,(1,-2,1)$."
+  ],
+  "note": ""
+ },
+ "f2024-final-13": {
+  "answer": "D",
+  "skills": ["divergence-theorem", "divergence"],
+  "steps": [
+   "$\\nabla\\cdot\\vec{F} = 2e^{2x}\\sin(2y) - 2e^{2x}\\sin(2y) + 2y^2z = 2y^2z$.",
+   "By the divergence theorem, the flux is $\\int_0^1 \\int_0^1 \\int_0^2 2y^2z\\,dz\\,dy\\,dx$.",
+   "The $z$ integral gives $\\int_0^2 2z\\,dz = 4$ and the $y$ integral gives $\\int_0^1 y^2\\,dy = \\frac13$.",
+   "The flux is $4 \\cdot \\frac13 = \\frac43$."
+  ],
+  "note": ""
+ },
+ "f2024-final-14": {
+  "answer": "D",
+  "skills": ["quadrics", "pre-algebra"],
+  "steps": [
+   "Complete the squares: $-(x-3)^2 + 9 + (y-5)^2 - 25 - (z-4)^2 + 16 = 1$.",
+   "Since $9 - 25 + 16 = 0$, this is $(y-5)^2 - (x-3)^2 - (z-4)^2 = 1$.",
+   "Two negative squares and one positive square equal to $1$ give a hyperboloid of two sheets, opening along the $y$ direction."
+  ],
+  "note": ""
+ },
+ "f2024-final-15": {
+  "answer": "A",
+  "skills": ["greens-circulation"],
+  "steps": [
+   "Here $P = -y$ and $Q = x$, so $Q_x - P_y = 1 + 1 = 2$.",
+   "By Green's theorem, $\\oint_C x\\,dy - y\\,dx = \\iint_D 2\\,dA = 2 \\cdot \\text{area}(D)$.",
+   "The circle has $r^2 = 3$, so its area is $3\\pi$ and the integral is $6\\pi$."
+  ],
+  "note": ""
+ },
+ "f2024-final-16": {
+  "answer": "A",
+  "skills": ["surface-area"],
+  "steps": [
+   "Write the plane as $z = 6 - x - 2y$, so $z_x = -1$ and $z_y = -2$.",
+   "$dS = \\sqrt{1 + z_x^2 + z_y^2}\\,dA = \\sqrt{6}\\,dA$.",
+   "The rectangle has area $2 \\cdot 1 = 2$, so the surface area is $2\\sqrt{6}$."
+  ],
+  "note": ""
+ },
+ "f2024-final-17": {
+  "answer": "B",
+  "skills": ["gradient", "directional"],
+  "steps": [
+   "The direction of greatest increase is $\\nabla f = \\langle 2xy+y^2, x^2+2xy \\rangle$, which must be a positive multiple of $\\langle 1,1 \\rangle$.",
+   "Equal components: $2xy + y^2 = x^2 + 2xy$, so $y^2 = x^2$ and $y = \\pm x$.",
+   "If $y = x$: $\\nabla f = 3x^2\\langle 1,1 \\rangle$, the same direction for every $x \\ne 0$.",
+   "If $y = -x$: $\\nabla f = -x^2\\langle 1,1 \\rangle$, the opposite direction, so these points are rejected.",
+   "The points are $(x,x)$ with $x \\ne 0$."
+  ],
+  "note": ""
+ },
+ "f2024-final-18": {
+  "answer": "D",
+  "skills": ["polar-integrals"],
+  "steps": [
+   "In polar coordinates $R$ is $0 \\le r \\le 4$, $0 \\le \\theta \\le 2\\pi$, and the integrand is $e^{-r^2}$.",
+   "The integral is $\\int_0^{2\\pi} \\int_0^4 e^{-r^2} r\\,dr\\,d\\theta = 2\\pi\\left[-\\frac12 e^{-r^2}\\right]_0^4$.",
+   "This equals $\\pi(1 - e^{-16})$."
+  ],
+  "note": ""
+ },
+ "f2024-final-19": {
+  "answer": "E",
+  "skills": ["arc-length", "vector-derivatives"],
+  "steps": [
+   "$\\vec{r}\\,' = \\langle -2\\sin t, \\cos t, \\sqrt{3}\\cos t \\rangle$.",
+   "$|\\vec{r}\\,'| = \\sqrt{4\\sin^2 t + \\cos^2 t + 3\\cos^2 t} = \\sqrt{4} = 2$.",
+   "The length is $\\int_{\\pi/4}^{\\pi/2} 2\\,dt = 2 \\cdot \\frac{\\pi}{4} = \\frac{\\pi}{2}$."
+  ],
+  "note": ""
+ },
+ "f2024-final-20": {
+  "answer": "A",
+  "skills": ["critical-points", "partials"],
+  "steps": [
+   "Set both partials to zero: $f_x = 2x - y^3 = 0$ and $f_y = -3y^2x = 0$.",
+   "The second equation gives $y = 0$ or $x = 0$.",
+   "If $y = 0$, then $2x = 0$ so $x = 0$; if $x = 0$, then $y^3 = 0$ so $y = 0$.",
+   "The only critical point is $(0,0)$."
+  ],
+  "note": ""
+ }
+}

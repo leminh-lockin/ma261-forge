@@ -1,0 +1,8 @@
+[
+  {"skill": "vector-fields", "start": 350.83, "end": 640.21, "type": "explain", "what": "What a vector field is: a function that attaches a vector to each point, shown with F = <x, y> and with gravity in a room."},
+  {"skill": "vector-fields", "start": 640.21, "end": 1017.83, "type": "example", "what": "Sketching F = <x, y>/sqrt(x^2 + y^2) by finding its magnitude and direction: unit vectors pointing away from the origin."},
+  {"skill": "vector-fields", "start": 1028.29, "end": 1382.64, "type": "example", "what": "Sketching F = <y, -x> by testing simple points: clockwise rotation with longer vectors farther from the origin."},
+  {"skill": "vector-fields", "start": 1394.08, "end": 1499.53, "type": "explain", "what": "A gradient field is the gradient of a scalar function, and that scalar function is called its potential function."},
+  {"skill": "vector-fields", "start": 1484.58, "end": 1742.72, "type": "example", "what": "Computing the gradient field of U = 1/sqrt(x^2 + y^2) and seeing that its vectors are perpendicular to the level curves of U."},
+  {"skill": "vector-fields", "start": 1760.26, "end": 2027.6, "type": "explain", "what": "Not every vector field has a potential function; force fields that do are called conservative, and their work does not depend on the path."}
+]

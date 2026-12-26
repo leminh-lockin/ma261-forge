@@ -1,0 +1,127 @@
+{
+  "vec_green.inner_to_outer#0": {
+    "answer": "C",
+    "why": "By Green's theorem on the region between the circle and square, the outer integral equals 6*pi plus the area 10^2 - pi = 100 - pi, giving 5*pi + 100.",
+    "issue": ""
+  },
+  "geom_lines_planes.same_side_of_plane#0": {
+    "answer": "E",
+    "why": "Evaluating 3x + y - 2z gives -5 at A(-3,-4,-4) (so A lies on the plane) and -3 at B(-1,2,1) (so B does not), meaning the segment meets the plane only at endpoint A.",
+    "issue": ""
+  },
+  "pd_gradient.steepest_descent_unit#0": {
+    "answer": "A",
+    "why": "The gradient at (1,-1) is (-15/1, 4(-1)+12) = (-15, 8), so the unit vector in the steepest descent direction -grad f is (15, -8)/sqrt(15^2 + 8^2) = (15/17, -8/17).",
+    "issue": ""
+  },
+  "surf_param.sphere_quadratic#0": {
+    "answer": "A",
+    "why": "By symmetry on the sphere of radius R = 4, the integral of xy vanishes and each of x^2, y^2, z^2 integrates to (1/3)*R^2*(4*pi*R^2) = 1024*pi/3, so (4+1+4)*(1024*pi/3) = 3072*pi.",
+    "issue": ""
+  },
+  "opt_lagrange.candidate_count#0": {
+    "answer": "E",
+    "why": "Solving (4, 2y) = lambda*(2x, 2y) with x^2 + y^2 = 25 yields y = 0 giving (5, 0) and (-5, 0), plus lambda = 1 giving x = 2 and y = +-sqrt(21), for 4 distinct real points.",
+    "issue": ""
+  },
+  "surf_stokes.open_box#0": {
+    "answer": "C",
+    "why": "Since div(curl F) = 0, the outward flux of curl F through S equals minus its upward flux through the top face z = 1, namely -integral_0^4 integral_0^3 (4x - 1) dx dy = -4*(18 - 3) = -60.",
+    "issue": ""
+  },
+  "opt_lagrange.product_constraint_3d#0": {
+    "answer": "E",
+    "why": "By AM-GM on positive terms, 2x + y + 4z >= 3*(8*x*y*z)^(1/3) = 3*(512)^(1/3) = 24, with equality attained at (x, y, z) = (4, 8, 2).",
+    "issue": ""
+  },
+  "pd_partials.polynomial_partials#0": {
+    "answer": "D",
+    "why": "Computing f_x = 2xy - 3 and f_y = x^2 + 6y at (-2, -1) gives f_x(-2,-1) = 4 - 3 = 1 and f_y(-2,-1) = 4 - 6 = -2.",
+    "issue": ""
+  },
+  "vec_curl_div.div_error#0": {
+    "answer": "A",
+    "why": "The partial derivatives P_x = 6xy, Q_y = 6y^2, and R_z = 4xz are all differentiated correctly, but divergence is their scalar sum rather than a vector.",
+    "issue": ""
+  },
+  "geom_lines_planes.distance_point_plane#0": {
+    "answer": "D",
+    "why": "The point-to-plane distance from (0,-1,-1) to 3y - 4z + 4 = 0 is |3(-1) - 4(-1) + 4| / sqrt(3^2 + (-4)^2) = 5/5 = 1.",
+    "issue": ""
+  },
+  "geom_vectors.sphere_slice#0": {
+    "answer": "A",
+    "why": "Substituting x = 2 into (x - 1)^2 + (y - 3)^2 + (z - 3)^2 = 4 yields 1 + (y - 3)^2 + (z - 3)^2 = 4, or (y - 3)^2 + (z - 3)^2 = 3.",
+    "issue": ""
+  },
+  "mixed.two_boxes#0": {
+    "answer": "D",
+    "why": "The shared face fluxes cancel so the outward flux through D is 6 + 6 = 12 over volume 4, giving average divergence 3 on the connected box D, which a continuous divergence must attain at some point of D.",
+    "issue": ""
+  },
+  "int_polar.cyl_paraboloid_cone#0": {
+    "answer": "B",
+    "why": "The surfaces z = 2r and z = 8 - r^2 meet at r = 2, so the volume is 2*pi * integral_0^2 (8 - r^2 - 2r)*r dr = 2*pi*(16 - 4 - 16/3) = 40*pi/3.",
+    "issue": ""
+  },
+  "geom_lines_planes.param_line_parallel_plane#0": {
+    "answer": "C",
+    "why": "Setting the dot product of the line direction (-2, 4, k) and plane normal (1, -2, -1) to zero gives -2 - 8 - k = 0, so k = -10.",
+    "issue": ""
+  },
+  "muse_line_integrals.ftli_endpoints#0": {
+    "answer": "A",
+    "why": "Since F = grad(2x^2*y - x*y^2 - x) is conservative on the whole plane, the line integral equals f(1,-2) - f(2,0) = (-4 - 4 - 1) - (-2) = -7.",
+    "issue": ""
+  },
+  "muse_surfaces.annulus_inner_boundary#0": {
+    "answer": "A",
+    "why": "The upward orientation of the annulus induces clockwise traversal on the inner circle r(t) = (cos t, -sin t, 0), giving integral_0^(2*pi) (sin t, cos t, -2).(-sin t, -cos t, 0) dt = -2*pi.",
+    "issue": ""
+  },
+  "int_double.rectangle_product#0": {
+    "answer": "A",
+    "why": "Factoring the separable integral over [0,3] x [0,3] gives (integral_0^3 (x+1) dx)*(integral_0^3 (y+4) dy) = (15/2)*(33/2) = 495/4.",
+    "issue": ""
+  },
+  "curves_motion.ivp_position#0": {
+    "answer": "B",
+    "why": "Integrating twice with the initial velocity and position gives r(t) = (t^2 - t^3 + 3t - 1, 2t^3 + 3t^2 + t - 2, t^3 - 2t^2 + t + 3), so r(2) = (1, 28, 5).",
+    "issue": ""
+  },
+  "curves_motion.intersection_curve#0": {
+    "answer": "D",
+    "why": "Parametrizing x^2 + y^2 = 4 counterclockwise as x = 2 cos t, y = 2 sin t and solving -3x + 2y + z = -3 gives z = 6 cos t - 4 sin t - 3.",
+    "issue": ""
+  },
+  "int_double.rectangle_average#0": {
+    "answer": "A",
+    "why": "Dividing integral_0^2 integral_0^3 (5x^2 + 2y) dx dy = integral_0^2 (45 + 6y) dy = 102 by the rectangle area 6 yields 17.",
+    "issue": ""
+  },
+  "opt_lagrange.linear_on_sphere#0": {
+    "answer": "E",
+    "why": "The linear function (-2, 1, -2).(x, y, z) is minimized on the sphere of radius 2 in the direction opposite to (-2, 1, -2), at -2*(-2, 1, -2)/3 = (4/3, -2/3, 4/3).",
+    "issue": ""
+  },
+  "geom_quadrics.rotated_long_axis#0": {
+    "answer": "E",
+    "why": "Using orthonormal coordinates u = (x-y)/sqrt(2) and v = (x+y)/sqrt(2) rewrites the ellipsoid as z^2 + u^2/8 + v^2/50 = 1, whose longest semiaxis is sqrt(50) = 5*sqrt(2).",
+    "issue": ""
+  },
+  "vec_line.scalar_orientation_reparam#0": {
+    "answer": "B",
+    "why": "A scalar line integral with respect to arc length ds is unchanged by reversing orientation or changing the speed of a one-to-one parametrization, so the integral remains 8.",
+    "issue": ""
+  },
+  "int_double.patch_average#0": {
+    "answer": "E",
+    "why": "The area-weighted average over the disjoint-interior union is (6*6 + 2*4)/(6 + 2) = 44/8 = 11/2.",
+    "issue": ""
+  },
+  "muse_line_integrals.find_k_conservative#0": {
+    "answer": "E",
+    "why": "On the whole plane, F is conservative iff P_y = Q_x, i.e., -12x^2*y - 3 = 3k*x^2*y - 3, which holds identically when k = -4.",
+    "issue": ""
+  }
+}

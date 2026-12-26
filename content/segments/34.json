@@ -1,0 +1,9 @@
+[
+ {"skill": "stokes", "start": 386.36, "end": 667.21, "type": "explain", "what": "How the right-hand rule matches the direction of the boundary curve with the normal of the surface."},
+ {"skill": "stokes", "start": 890.26, "end": 1036.87, "type": "explain", "what": "States Stokes' theorem: the surface integral of the curl equals the line integral of F around the boundary curve."},
+ {"skill": "stokes", "start": 1036.87, "end": 1318.63, "type": "explain", "what": "Why Stokes' theorem works: rotation cancels along shared edges of a grid, so only the flow along the boundary remains."},
+ {"skill": "stokes", "start": 1324.83, "end": 1410.48, "type": "explain", "what": "Green's theorem is the flat-surface special case of Stokes' theorem."},
+ {"skill": "stokes", "start": 1447.3, "end": 2344.05, "type": "example", "what": "Verifying Stokes for F = (y, -x, 0) on the cap of the radius 3 sphere above z = 3/2, part one: the surface integral of the curl."},
+ {"skill": "stokes", "start": 2391.32, "end": 2810.14, "type": "example", "what": "Verifying Stokes for the same spherical cap, part two: the line integral around the boundary circle gives the same -27 pi/2."},
+ {"skill": "stokes-surface-choice", "start": 2867.24, "end": 3162.66, "type": "explain", "what": "Surfaces with the same boundary curve have the same surface integral of the curl, so a curved surface can be swapped for a flat disk."}
+]

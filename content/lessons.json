@@ -1,0 +1,254 @@
+[
+ {
+  "video": "01",
+  "lesson": 1,
+  "title": "13.1–13.4 Review of Vectors",
+  "merged_start": 0
+ },
+ {
+  "video": "02",
+  "lesson": 2,
+  "title": "13.5 Lines and Planes in Space",
+  "merged_start": 3240
+ },
+ {
+  "video": "03",
+  "lesson": 3,
+  "title": "13.6 Part 1: Quadric Surfaces",
+  "merged_start": 6479
+ },
+ {
+  "video": "04",
+  "lesson": 4,
+  "title": "13.6 Part 2: Quadric Surfaces",
+  "merged_start": 9718
+ },
+ {
+  "video": "05",
+  "lesson": 5,
+  "title": "14.1 Vector-Valued Functions",
+  "merged_start": 12958
+ },
+ {
+  "video": "06",
+  "lesson": 6,
+  "title": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+  "merged_start": 16198
+ },
+ {
+  "video": "07",
+  "lesson": 7,
+  "title": "14.3 Part 2: Motion in Space",
+  "merged_start": 19437
+ },
+ {
+  "video": "08",
+  "lesson": 8,
+  "title": "14.4 Length of Curves and 14.5 Curvature",
+  "merged_start": 22677
+ },
+ {
+  "video": "09",
+  "lesson": 9,
+  "title": "15.1 Functions of Several Variables",
+  "merged_start": 25916
+ },
+ {
+  "video": "10",
+  "lesson": 10,
+  "title": "15.2 Limits and Continuity",
+  "merged_start": 29156
+ },
+ {
+  "video": "11",
+  "lesson": 11,
+  "title": "15.3 Partial Derivatives",
+  "merged_start": 32396
+ },
+ {
+  "video": "12",
+  "lesson": 12,
+  "title": "15.4 The Chain Rule",
+  "merged_start": 35635
+ },
+ {
+  "video": "13",
+  "lesson": 13,
+  "title": "15.5 Directional Derivative and the Gradient",
+  "merged_start": 38875
+ },
+ {
+  "video": "14",
+  "lesson": 14,
+  "title": "15.6 Tangent Plane and Linear Approximation",
+  "merged_start": 42114
+ },
+ {
+  "video": "15",
+  "lesson": 15,
+  "title": "15.7 Part 1: Maximum and Minimum Problems",
+  "merged_start": 45354
+ },
+ {
+  "video": "16",
+  "lesson": 16,
+  "title": "15.7 Part 2: Maximum and Minimum Problems",
+  "merged_start": 48594
+ },
+ {
+  "video": "17",
+  "lesson": 17,
+  "title": "15.8 Lagrange Multipliers",
+  "merged_start": 51833
+ },
+ {
+  "video": "18",
+  "lesson": 18,
+  "title": "16.1 Double Integrals over Rectangular Regions",
+  "merged_start": 55072
+ },
+ {
+  "video": "19",
+  "lesson": 19,
+  "title": "16.2 Double Integrals over General Regions",
+  "merged_start": 58312
+ },
+ {
+  "video": "20",
+  "lesson": 20,
+  "title": "16.3 Double Integrals in Polar Coordinates",
+  "merged_start": 61551
+ },
+ {
+  "video": "21",
+  "lesson": 21,
+  "title": "16.4 Triple Integrals",
+  "merged_start": 64791
+ },
+ {
+  "video": "22",
+  "lesson": 22,
+  "title": "16.5 Cylindrical Coordinates",
+  "merged_start": 68031
+ },
+ {
+  "video": "23",
+  "lesson": 23,
+  "title": "16.5 Spherical Coordinates",
+  "merged_start": 71270
+ },
+ {
+  "video": "24",
+  "lesson": 24,
+  "title": "16.6 Integrals in Mass Calculations",
+  "merged_start": 74509
+ },
+ {
+  "video": "25",
+  "lesson": 25,
+  "title": "17.1 Vector Fields",
+  "merged_start": 77749
+ },
+ {
+  "video": "26",
+  "lesson": 26,
+  "title": "17.2 Part 1: Line Integrals of Functions",
+  "merged_start": 80989
+ },
+ {
+  "video": "27",
+  "lesson": 27,
+  "title": "17.2 Part 2: Line Integrals of Vector Fields",
+  "merged_start": 84228
+ },
+ {
+  "video": "28",
+  "lesson": 28,
+  "title": "17.3 Conservative Vector Fields and the Fundamental Theorem of Line Integrals",
+  "merged_start": 87468
+ },
+ {
+  "video": "29",
+  "lesson": 29,
+  "title": "17.4 Green's Theorem",
+  "merged_start": 90707
+ },
+ {
+  "video": "30",
+  "lesson": 30,
+  "title": "17.5 Curl and Divergence",
+  "merged_start": 93946
+ },
+ {
+  "video": "31",
+  "lesson": 31,
+  "title": "17.6 Part 1: Surface Integrals",
+  "merged_start": 97186
+ },
+ {
+  "video": "32",
+  "lesson": 32,
+  "title": "17.6 Part 2: Surface Integrals",
+  "merged_start": 100426
+ },
+ {
+  "video": "33",
+  "lesson": 33,
+  "title": "17.6 Part 3: Surface Integrals",
+  "merged_start": 103665
+ },
+ {
+  "video": "34",
+  "lesson": 34,
+  "title": "17.7 Part 1: Stokes' Theorem",
+  "merged_start": 106905
+ },
+ {
+  "video": "35",
+  "lesson": 35,
+  "title": "17.7 Part 2: Stokes' Theorem",
+  "merged_start": 110144
+ },
+ {
+  "video": "36",
+  "lesson": 36,
+  "title": "17.8 Part 1: Divergence Theorem",
+  "merged_start": 113384
+ },
+ {
+  "video": "37",
+  "lesson": 37,
+  "title": "17.8 Part 2: Divergence Theorem",
+  "merged_start": 116624
+ },
+ {
+  "video": "38",
+  "lesson": null,
+  "title": "Exam 1 Review",
+  "merged_start": 119863
+ },
+ {
+  "video": "39",
+  "lesson": null,
+  "title": "Exam 2 Review",
+  "merged_start": 123103
+ },
+ {
+  "video": "40",
+  "lesson": null,
+  "title": "Final Exam Review, Part 1",
+  "merged_start": 126342
+ },
+ {
+  "video": "41",
+  "lesson": null,
+  "title": "Final Exam Review, Part 2",
+  "merged_start": 129582
+ },
+ {
+  "video": "42",
+  "lesson": null,
+  "title": "Final Exam Review, Part 3",
+  "merged_start": 132821
+ }
+]

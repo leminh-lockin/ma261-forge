@@ -1,0 +1,160 @@
+{
+  "s2023-2-1": {
+    "answer": "E",
+    "skills": [
+      "second-derivative-test",
+      "critical-points"
+    ],
+    "steps": [
+      "Set the first partial derivatives to zero: $f_x = -2x^2 + 4y = 0$ and $f_y = 4x - 4y = 0$.",
+      "From $f_y = 0$, we get $y = x$; substituting into $f_x = 0$ gives $-2x(x - 2) = 0$, so the critical points are $(0,0)$ and $(2,2)$.",
+      "Compute the second partial derivatives: $f_{xx} = -4x$, $f_{yy} = -4$, and $f_{xy} = 4$, giving $D(x,y) = f_{xx}f_{yy} - f_{xy}^2 = 16x - 16$.",
+      "At $(0,0)$, $D = -16 < 0$ (saddle point); at $(2,2)$, $D = 16 > 0$ and $f_{xx}(2,2) = -8 < 0$, so $(2,2)$ is a local maximum."
+    ],
+    "note": ""
+  },
+  "s2023-2-2": {
+    "answer": "B",
+    "skills": [
+      "tangent-planes",
+      "partials"
+    ],
+    "steps": [
+      "A tangent plane to $z = 3 - x^2 - y^2 + 4y$ is horizontal when $z_x = 0$ and $z_y = 0$.",
+      "Solve $z_x = -2x = 0$ and $z_y = -2y + 4 = 0$ to obtain $x = 0$ and $y = 2$.",
+      "Substitute into the surface equation: $z = 3 - 0^2 - 2^2 + 4(2) = 7$, giving the point $(0, 2, 7)$."
+    ],
+    "note": ""
+  },
+  "s2023-2-3": {
+    "answer": "A",
+    "skills": [
+      "lagrange"
+    ],
+    "steps": [
+      "Set $\\nabla f = \\lambda \\nabla g$ with $g(x,y,z) = (x - 1)^2 + y^2 + z^2 = 1$: $1 = 2\\lambda(x - 1)$, $1 = 2\\lambda y$, and $1 = 2\\lambda z$.",
+      "This implies $x - 1 = y = z = \\frac{1}{2\\lambda}$.",
+      "Substitute into the constraint: $3(x - 1)^2 = 1$, so $x - 1 = y = z = \\pm \\frac{1}{\\sqrt{3}}$.",
+      "Evaluating $f(x,y,z) = 1 + (x - 1) + y + z$ gives $1 \\pm \\frac{3}{\\sqrt{3}} = 1 \\pm \\sqrt{3}$, so the maximum value is $1 + \\sqrt{3}$."
+    ],
+    "note": ""
+  },
+  "s2023-2-4": {
+    "answer": "B",
+    "skills": [
+      "applied-optimization",
+      "critical-points"
+    ],
+    "steps": [
+      "Minimize the squared distance from $(x, y, x + y)$ on the plane to $(1, 1, 1)$: $D(x,y) = (x - 1)^2 + (y - 1)^2 + (x + y - 1)^2$.",
+      "Set the partial derivatives to zero: $D_x = 4x + 2y - 4 = 0$ and $D_y = 2x + 4y - 4 = 0$.",
+      "Simplifying gives $2x + y = 2$ and $x + 2y = 2$, whose unique solution is $x = \\frac{2}{3}$, $y = \\frac{2}{3}$.",
+      "Thus the $x$-coordinate of the closest point is $\\frac{2}{3}$."
+    ],
+    "note": ""
+  },
+  "s2023-2-5": {
+    "answer": "D",
+    "skills": [
+      "average-value",
+      "double-rect"
+    ],
+    "steps": [
+      "The rectangle is $R = [-1, 1] \\times [0, 5]$, which has area $A(R) = (1 - (-1))(5 - 0) = 10$.",
+      "Evaluate the double integral: $\\iint_R x^2 y \\, dA = \\left(\\int_{-1}^{1} x^2 \\, dx\\right)\\left(\\int_{0}^{5} y \\, dy\\right) = \\left[\\frac{x^3}{3}\\right]_{-1}^{1} \\left[\\frac{y^2}{2}\\right]_{0}^{5} = \\frac{2}{3} \\cdot \\frac{25}{2} = \\frac{25}{3}$.",
+      "Divide by the area to find the average value: $f_{\\text{avg}} = \\frac{1}{10} \\cdot \\frac{25}{3} = \\frac{5}{6}$."
+    ],
+    "note": ""
+  },
+  "s2023-2-6": {
+    "answer": "A",
+    "skills": [
+      "double-general"
+    ],
+    "steps": [
+      "Describe the triangular region $R$ bounded by $y = 0$, $y = x$, and $x = 1$ as $0 \\le x \\le 1$ and $0 \\le y \\le x$.",
+      "Integrate with respect to $y$ first: $\\int_0^1 \\int_0^x \\frac{\\sin x}{x} \\, dy \\, dx = \\int_0^1 \\frac{\\sin x}{x} \\cdot x \\, dx = \\int_0^1 \\sin x \\, dx$.",
+      "Evaluate the remaining integral: $\\left[-\\cos x\\right]_0^1 = -\\cos(1) - (-\\cos(0)) = 1 - \\cos(1)$."
+    ],
+    "note": ""
+  },
+  "s2023-2-7": {
+    "answer": "C",
+    "skills": [
+      "polar-integrals"
+    ],
+    "steps": [
+      "The bounds $0 \\le y \\le 1$ and $-\\sqrt{1 - y^2} \\le x \\le \\sqrt{1 - y^2}$ describe the upper half of the unit disk $x^2 + y^2 \\le 1$ with $y \\ge 0$.",
+      "In polar coordinates, this region is given by $0 \\le r \\le 1$ and $0 \\le \\theta \\le \\pi$.",
+      "Substitute $(x^2 + y^2)^{1/2} = r$ and $dx \\, dy = r \\, dr \\, d\\theta$ to obtain $\\int_0^{\\pi} \\int_0^1 r^2 \\, dr \\, d\\theta$."
+    ],
+    "note": ""
+  },
+  "s2023-2-8": {
+    "answer": "E",
+    "skills": [
+      "order-reversal",
+      "double-general"
+    ],
+    "steps": [
+      "The original bounds $0 \\le y \\le 2\\sqrt{\\ln 3}$ and $\\frac{y}{2} \\le x \\le \\sqrt{\\ln 3}$ describe the triangle $0 \\le x \\le \\sqrt{\\ln 3}$, $0 \\le y \\le 2x$.",
+      "Reverse the order of integration: $\\int_0^{\\sqrt{\\ln 3}} \\int_0^{2x} e^{x^2} \\, dy \\, dx = \\int_0^{\\sqrt{\\ln 3}} 2x e^{x^2} \\, dx$.",
+      "Substitute $u = x^2$ ($du = 2x \\, dx$): $\\int_0^{\\ln 3} e^u \\, du = \\left[e^u\\right]_0^{\\ln 3} = 3 - 1 = 2$."
+    ],
+    "note": ""
+  },
+  "s2023-2-9": {
+    "answer": "D",
+    "skills": [
+      "cylindrical",
+      "triple-integrals"
+    ],
+    "steps": [
+      "The $xy$-bounds $0 \\le x \\le 10$ and $0 \\le y \\le \\sqrt{100 - x^2}$ form the first-quadrant quarter-disk $0 \\le \\theta \\le \\frac{\\pi}{2}$, $0 \\le r \\le 10$, while $0 \\le z \\le \\sqrt{x^2 + y^2}$ becomes $0 \\le z \\le r$.",
+      "Convert the integrand and volume element: $\\frac{1}{\\sqrt{x^2 + y^2}} \\, dz \\, dy \\, dx = \\frac{1}{r} \\cdot r \\, dz \\, dr \\, d\\theta = dz \\, dr \\, d\\theta$.",
+      "Evaluate: $\\int_0^{\\pi/2} \\int_0^{10} \\int_0^{r} 1 \\, dz \\, dr \\, d\\theta = \\int_0^{\\pi/2} \\int_0^{10} r \\, dr \\, d\\theta = \\frac{\\pi}{2} \\left[\\frac{r^2}{2}\\right]_0^{10} = 25\\pi$."
+    ],
+    "note": ""
+  },
+  "s2023-2-10": {
+    "answer": "C",
+    "skills": [
+      "triple-integrals",
+      "volume-between"
+    ],
+    "steps": [
+      "Find where the two paraboloids intersect: $x^2 + y^2 = 6 - x^2 - y^2 \\implies x^2 + y^2 = 3$.",
+      "Inside the disk $x^2 + y^2 \\le 3$, we have $x^2 + y^2 \\le z \\le 6 - x^2 - y^2$, so the upper $z$-limit is $b = 6 - x^2 - y^2$.",
+      "Projecting the disk $x^2 + y^2 \\le 3$ onto the $xy$-plane gives $-\\sqrt{3 - x^2} \\le y \\le \\sqrt{3 - x^2}$ for $-\\sqrt{3} \\le x \\le \\sqrt{3}$, so $a = -\\sqrt{3 - x^2}$."
+    ],
+    "note": ""
+  },
+  "s2023-2-11": {
+    "answer": "A",
+    "skills": [
+      "spherical",
+      "triple-integrals"
+    ],
+    "steps": [
+      "The sphere of radius $2$ centered at $(0,0,0)$ is $x^2 + y^2 + z^2 = 4$, or $\\rho = 2$, so outside it means $\\rho \\ge 2$.",
+      "The sphere of radius $2$ centered at $(0,0,2)$ is $x^2 + y^2 + (z - 2)^2 = 4 \\implies \\rho^2 = 4\\rho\\cos\\phi$, or $\\rho = 4\\cos\\phi$, so inside it means $\\rho \\le 4\\cos\\phi$.",
+      "The spheres intersect where $4\\cos\\phi = 2$, giving $\\cos\\phi = \\frac{1}{2}$ and $0 \\le \\phi \\le \\frac{\\pi}{3}$, with $0 \\le \\theta \\le 2\\pi$.",
+      "With $dV = \\rho^2 \\sin\\phi \\, d\\rho \\, d\\phi \\, d\\theta$, the volume is $\\int_0^{2\\pi} \\int_0^{\\pi/3} \\int_2^{4\\cos\\phi} \\rho^2 \\sin\\phi \\, d\\rho \\, d\\phi \\, d\\theta$."
+    ],
+    "note": ""
+  },
+  "s2023-2-12": {
+    "answer": "D",
+    "skills": [
+      "mass-center",
+      "double-general"
+    ],
+    "steps": [
+      "The region $R$ bounded by $y = \\frac{1}{2}x$, $y = x$, and $x = 1$ is described by $0 \\le x \\le 1$ and $\\frac{1}{2}x \\le y \\le x$.",
+      "Compute the mass: $m = \\int_0^1 \\int_{x/2}^{x} 2x \\, dy \\, dx = \\int_0^1 2x\\left(x - \\frac{x}{2}\\right) dx = \\int_0^1 x^2 \\, dx = \\frac{1}{3}$.",
+      "Compute the moment about the $y$-axis: $M_y = \\int_0^1 \\int_{x/2}^{x} x(2x) \\, dy \\, dx = \\int_0^1 x^3 \\, dx = \\frac{1}{4}$.",
+      "Find the $x$-coordinate of the center of mass: $\\bar{x} = \\frac{M_y}{m} = \\frac{1/4}{1/3} = \\frac{3}{4}$."
+    ],
+    "note": ""
+  }
+}

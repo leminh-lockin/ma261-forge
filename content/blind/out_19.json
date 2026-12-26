@@ -1,0 +1,97 @@
+{
+  "curves_motion.collide_vs_cross#0": {
+    "answer": "E",
+    "why": "Solving 2 - t = t - 6 gives t = 4 >= 0, where r_1(4) = r_2(4) = (-2, 3, -4), so the particles collide there.",
+    "issue": ""
+  },
+  "opt_critical.classify_quadratic#0": {
+    "answer": "B",
+    "why": "At (-1, 1), f_x = f_y = 0 and D = f_xx*f_yy - f_xy^2 = (-2)(4) - 2^2 = -12 < 0, so it is a saddle point.",
+    "issue": ""
+  },
+  "geom_quadrics.impossible_trace#0": {
+    "answer": "E",
+    "why": "Setting z = -2 gives x^2/4 + y^2 = 1, which is an ellipse rather than a hyperbola.",
+    "issue": ""
+  },
+  "int_polar.cyl_solid_basic#0": {
+    "answer": "B",
+    "why": "In cylindrical coordinates, the integral is (int_0^{2pi} dtheta)(int_2^3 r^3 dr)(int_0^2 2z dz) = 2*pi * (65/4) * 4 = 130*pi.",
+    "issue": ""
+  },
+  "surf_stokes.triangle#0": {
+    "answer": "D",
+    "why": "Integrating F dot dr over the three edges gives -9 + (-2) + 9 = -2, matching Stokes' theorem with curl(F) = <-4y, 2z, -6x>.",
+    "issue": ""
+  },
+  "muse_line_integrals.parabola_work#0": {
+    "answer": "D",
+    "why": "With r(t) = <t, t^2> for 0 <= t <= 1, the work is int_0^1 (t^2 - 8t^2) dt = int_0^1 -7t^2 dt = -7/3.",
+    "issue": ""
+  },
+  "repair.sphere_center_radius#0": {
+    "answer": "D",
+    "why": "Completing the square gives (x + 1)^2 + (y + 1)^2 + (z - 1)^2 = 25, so the center is (-1, -1, 1) and radius is 5.",
+    "issue": ""
+  },
+  "muse_transfer.lagrange_closest_point_plane#0": {
+    "answer": "C",
+    "why": "The minimum squared distance from the origin to -7x - 4y + 4z = -18 is (-18)^2 / ((-7)^2 + (-4)^2 + 4^2) = 324/81 = 4.",
+    "issue": ""
+  },
+  "muse_surfaces.inverse_square_enclosing#0": {
+    "answer": "A",
+    "why": "Since the origin lies inside (x - 1)^2 + y^2 + z^2 = 9 and div(F) = 0 away from the origin, Gauss's law gives flux -3 * 4*pi = -12*pi.",
+    "issue": ""
+  },
+  "surf_stokes.boundary_direction#0": {
+    "answer": "D",
+    "why": "With upward normal on the cone, Stokes' theorem requires the base circle x^2 + y^2 = 16 at z = 0 to be oriented counterclockwise, which <-4 cos t, -4 sin t, 0> achieves.",
+    "issue": ""
+  },
+  "opt_critical.curved_saddle_path#0": {
+    "answer": "E",
+    "why": "Substituting y = 4(x + 2)^2 + 2 makes the squared term vanish, leaving f = -(x + 2)^4 < 0 for all x != -2.",
+    "issue": ""
+  },
+  "geom_vectors.orthogonal_parameter#0": {
+    "answer": "C",
+    "why": "Perpendicularity requires u dot v = 3t + 3 + 0 = 0, so t = -1.",
+    "issue": ""
+  },
+  "mixed.curl_from_three_circles#0": {
+    "answer": "B",
+    "why": "The constant curl is <-3pi/pi, 8pi/(4pi), 4pi/(4pi)> = <-3, 2, 1>, so with unit normal <-2, 6, 3>/7 and area 4*pi the circulation is (21/7)*4*pi = 12*pi.",
+    "issue": ""
+  },
+  "geom_lines_planes.counterexample_space#0": {
+    "answer": "B",
+    "why": "The direction vector <0, 1, 1> is perpendicular to u = <0, 1, -1> since their dot product is 0, yet it is parallel rather than perpendicular to the plane x = 5.",
+    "issue": ""
+  },
+  "surf_stokes.closed_box_reason#0": {
+    "answer": "E",
+    "why": "Here curl(F) = <2x, -4y, 6x + 2z> is nonzero, and the flux of curl(F) across the complete box is 0 by Stokes' theorem because S is closed with no boundary curve.",
+    "issue": ""
+  },
+  "vec_conservative.find_param_2d#0": {
+    "answer": "B",
+    "why": "Setting P_y = Q_x gives 18xy^2 + 1 = 2kxy^2 + 1, so k = 9.",
+    "issue": ""
+  },
+  "vec_curl_div.incompressible_param#0": {
+    "answer": "D",
+    "why": "Computing div(F) = -8xy + 2kxy + 2xy = (2k - 6)xy = 0 everywhere gives k = 3.",
+    "issue": ""
+  },
+  "pd_functions.limit_parabolic_path#0": {
+    "answer": "D",
+    "why": "Along y = 3x^2 with x != 0, f(x, 3x^2) = 12x^4 / (3x^4 + 36x^4) = 12/39 = 4/13.",
+    "issue": ""
+  },
+  "geom_vectors.vector_projection#0": {
+    "answer": "E",
+    "why": "proj_u(v) = ((v dot u)/(u dot u)) u = (-25/25)<-3, 4, 0> = <3, -4, 0>.",
+    "issue": ""
+  }
+}

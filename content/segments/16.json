@@ -1,0 +1,9 @@
+[
+  {"skill": "absolute-extrema", "start": 394.71, "end": 700.14, "type": "explain", "what": "Method for absolute extrema on a region: find interior critical points, search the boundary curves, then compare values."},
+  {"skill": "absolute-extrema", "start": 737.04, "end": 1221.42, "type": "example", "what": "Triangle example, part 1: setting up x^2 + y^2 - 2x - 4y + 10 over the triangle (0,0), (0,4), (4,0) and finding the interior critical point."},
+  {"skill": "absolute-extrema", "start": 1221.42, "end": 1796.26, "type": "example", "what": "Triangle example, part 2: reducing the function to one variable on each of the three edges and collecting candidate points."},
+  {"skill": "absolute-extrema", "start": 1796.26, "end": 2068.66, "type": "example", "what": "Triangle example, part 3: comparing the function at all candidates to get the absolute maximum 18 and minimum 5."},
+  {"skill": "absolute-extrema", "start": 2099.97, "end": 2766.42, "type": "example", "what": "Absolute extrema of x^2 + y^2 - 6x + 9 on the disk x^2 + y^2 <= 25, splitting the circle into upper and lower halves."},
+  {"skill": "applied-optimization", "start": 2811.14, "end": 3161.21, "type": "example", "what": "Setting up the point on the plane 3x + 2y + z = 6 closest to the origin; the final calculation is left to the student."},
+  {"skill": "applied-optimization", "start": 3029.55, "end": 3151.14, "type": "explain", "what": "Why the constraint is used to remove a variable and why minimizing the squared distance is equivalent and easier."}
+]

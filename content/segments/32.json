@@ -1,0 +1,10 @@
+[
+ {"skill": "surface-scalar", "start": 139.66, "end": 291.18, "type": "explain", "what": "The general recipe for a scalar surface integral: parametrize, rewrite the function in u and v, and use dS = |r_u x r_v| dA in any coordinate system."},
+ {"skill": "surface-scalar", "start": 285.46, "end": 653.03, "type": "explain", "what": "Derives the Cartesian form for a surface z = f(x, y), with dS = sqrt(1 + f_x^2 + f_y^2) dA, and compares it with arc length."},
+ {"skill": "surface-scalar", "start": 653.03, "end": 1012.99, "type": "example", "what": "Integrates x + y over the plane z = 6 - 3x - 2y above a rectangle using the Cartesian formula."},
+ {"skill": "surface-scalar", "start": 2395.3, "end": 2564.52, "type": "explain", "what": "The average value of a function on a surface is its surface integral divided by the surface area, explained with mass and density."},
+ {"skill": "surface-scalar", "start": 2578.14, "end": 3165.38, "type": "example", "what": "Finds the average distance from the origin of points on the paraboloid z = x^2 + y^2 with z between 1 and 4, evaluating the hard integrals numerically."},
+ {"skill": "surface-area", "start": 1098.78, "end": 1619.14, "type": "example", "what": "Finds the lateral surface area of the cone z = sqrt(x^2 + y^2) from z = 0 to 2 with the Cartesian formula, using the area of a circle to finish."},
+ {"skill": "surface-area", "start": 1636.24, "end": 1769.98, "type": "example", "what": "Redoes the cone's area integral in polar coordinates and stresses the extra factor r in dA."},
+ {"skill": "surface-area", "start": 1886.88, "end": 2291.92, "type": "example", "what": "Parametrizes the same cone in cylindrical coordinates and shows that |r_u x r_v| supplies the factor r automatically."}
+]

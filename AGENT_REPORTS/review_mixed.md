@@ -1,0 +1,17 @@
+- `mixed.table_chain_gradient`: ok
+- `mixed.gradient_flow`: fixed imprecise distractor reason ("The speed here is not 1" could fail for a function with unit gradient) to state that the speed is $|\nabla f(\mathbf r(t))|$, which need not be $1$.
+- `mixed.max_work_to_ellipse`: ok
+- `mixed.extremum_from_velocity`: ok
+- `mixed.reversal_unknown_function`: ok
+- `mixed.symmetric_integrand`: ok
+- `mixed.flux_ice_cream`: ok
+- `mixed.cylinder_in_spherical`: ok
+- `mixed.spherical_student_error`: ok
+- `mixed.unknown_factor_work`: clarified distractor reason for $q(x_2)(y_2-y_1)$ to specify the vertical move at $x=x_2$ so it uniquely matches the distractor value.
+- `mixed.ring_missing_fact`: ok
+- `mixed.curl_from_three_circles`: fixed mismatched distractor reason for $\pi R^2(\mathrm{raw}/L)$ (omitting the area $\pi r^2$ would introduce an extra factor of $\pi$); updated it to state that each measured circulation was divided by $\pi$ instead of by $\pi r^2$.
+- `mixed.can_it_be_a_curl`: ok
+- `mixed.divergence_from_flux_profile`: fixed distractor reason for $4\pi r_0^2\delta(r_0)$ to say $\Phi'(r_0)$ instead of the function $\Phi'(r)$.
+- `mixed.two_boxes`: ok
+- `mixed.split_field_two_theorems`: fixed distractor reason for $\pi(q-p)R^2+2\pi b R^3$ ("sign of the first component was lost" was inaccurate when $p<0$, where $-py$ is positive); updated it to state that $g_x+f_y$ was used instead of $g_x-f_y$.
+- `mixed.one_valid_claim`: ok

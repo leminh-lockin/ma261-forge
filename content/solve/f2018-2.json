@@ -1,0 +1,130 @@
+{
+ "f2018-2-1": {
+  "answer": "D",
+  "skills": ["line-plane-relations", "applied-optimization"],
+  "steps": [
+   "Write the plane as $x+y+z-1=0$, with normal $\\langle 1,1,1\\rangle$.",
+   "The distance formula gives $d=\\frac{|1+1+0-1|}{\\sqrt{1^2+1^2+1^2}}$.",
+   "So $d=\\frac{1}{\\sqrt3}=\\frac{\\sqrt3}{3}$."
+  ],
+  "note": ""
+ },
+ "f2018-2-2": {
+  "answer": "B",
+  "skills": ["lagrange"],
+  "steps": [
+   "Set $\\nabla f=\\lambda\\nabla g$ with $g=x^2+y^2$: $2=2\\lambda x$ and $6=2\\lambda y$, so $y=3x$.",
+   "Substitute into the constraint: $x^2+9x^2=10$, so $x=\\pm1$ and the points are $(1,3)$ and $(-1,-3)$.",
+   "$f(1,3)=2+18=20$ and $f(-1,-3)=-20$.",
+   "So $M=20$ and $m=-20$."
+  ],
+  "note": ""
+ },
+ "f2018-2-3": {
+  "answer": "B",
+  "skills": ["double-rect"],
+  "steps": [
+   "Each square is $3\\times3$, so $\\Delta A=9$.",
+   "The upper right corners are $(3,3),(3,6),(6,3),(6,6)$.",
+   "The values of $\\frac{x+y}{3}$ there are $2,3,3,4$, with sum $12$.",
+   "The approximation is $9\\cdot12=108$."
+  ],
+  "note": ""
+ },
+ "f2018-2-4": {
+  "answer": "D",
+  "skills": ["order-reversal", "double-general"],
+  "steps": [
+   "The region is $0\\le x\\le1$, $\\sqrt x\\le y\\le1$, which is the same as $0\\le y\\le1$, $0\\le x\\le y^2$.",
+   "Reversing the order gives $\\int_0^1\\int_0^{y^2}e^{y^3}\\,dx\\,dy=\\int_0^1y^2e^{y^3}\\,dy$.",
+   "With $u=y^3$, this is $\\frac13\\int_0^1e^u\\,du=\\frac13(e-1)$."
+  ],
+  "note": ""
+ },
+ "f2018-2-5": {
+  "answer": "C",
+  "skills": ["polar-integrals", "volume-between"],
+  "steps": [
+   "The base is the disk $x^2+y^2\\le49$, so $0\\le r\\le7$ and $0\\le\\theta\\le2\\pi$.",
+   "The height is $z=x^2+y^2=r^2$ and $dA=r\\,dr\\,d\\theta$.",
+   "So $V=\\int_0^{2\\pi}\\int_0^7r^2\\cdot r\\,dr\\,d\\theta=\\int_0^{2\\pi}\\int_0^7r^3\\,dr\\,d\\theta$."
+  ],
+  "note": ""
+ },
+ "f2018-2-6": {
+  "answer": "A",
+  "skills": ["mass-center", "double-general"],
+  "steps": [
+   "The slanted side is $y=2-2x$, so the triangle is $0\\le x\\le1$, $0\\le y\\le2-2x$.",
+   "Inside the triangle $x\\le1$, so the distance to $x=1$ is $1-x$ and the density is $\\rho=\\frac12(1-x)$.",
+   "$m=\\int_0^1\\int_0^{2-2x}\\frac12(1-x)\\,dy\\,dx=\\int_0^1(1-x)^2\\,dx$.",
+   "So $m=\\frac13$."
+  ],
+  "note": ""
+ },
+ "f2018-2-7": {
+  "answer": "A",
+  "skills": ["triple-order"],
+  "steps": [
+   "The region is $0\\le x\\le1$, $0\\le y\\le x^2$, $0\\le z\\le y$.",
+   "For fixed $y$, the condition $y\\le x^2$ with $x\\le1$ gives $\\sqrt y\\le x\\le1$.",
+   "The variable $z$ still runs over $0\\le z\\le y$, and $y$ runs over $0\\le y\\le1$.",
+   "The integral becomes $\\int_0^1\\int_0^y\\int_{\\sqrt y}^1f(x,y,z)\\,dx\\,dz\\,dy$."
+  ],
+  "note": "The picture is cropped at the top and the extracted text shows the upper limit of y as x. The limit was read as x^2 because the horizontal spacing after it matches the x^2 limit in choice B, not a single-letter limit. With a plain x, no choice would be correct."
+ },
+ "f2018-2-8": {
+  "answer": "B",
+  "skills": ["cylindrical", "triple-integrals"],
+  "steps": [
+   "The surfaces meet where $2-r^2=1$, so $r=1$. The solid is $1\\le z\\le2-r^2$, $0\\le r\\le1$.",
+   "The integral is $\\int_0^{2\\pi}\\int_0^1\\int_1^{2-r^2}2z\\,r\\,dz\\,dr\\,d\\theta$.",
+   "The inner integral gives $\\left((2-r^2)^2-1\\right)r=3r-4r^3+r^5$.",
+   "So the value is $2\\pi\\left(\\frac32-1+\\frac16\\right)=\\frac{4\\pi}{3}$."
+  ],
+  "note": ""
+ },
+ "f2018-2-9": {
+  "answer": "E",
+  "skills": ["cylindrical", "volume-between"],
+  "steps": [
+   "The surfaces meet where $10-r^2=2+r^2$, so $r=2$.",
+   "$V=\\int_0^{2\\pi}\\int_0^2\\left[(10-r^2)-(2+r^2)\\right]r\\,dr\\,d\\theta=2\\pi\\int_0^2(8r-2r^3)\\,dr$.",
+   "So $V=2\\pi(16-8)=16\\pi$."
+  ],
+  "note": ""
+ },
+ "f2018-2-10": {
+  "answer": "D",
+  "skills": ["spherical"],
+  "steps": [
+   "In spherical coordinates the ball is $0\\le\\rho\\le\\sqrt2$, and the integrand is $6e^{\\rho^3}$.",
+   "The integral is $\\int_0^{2\\pi}\\int_0^\\pi\\int_0^{\\sqrt2}6e^{\\rho^3}\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$.",
+   "The angles contribute $4\\pi$, and $\\int_0^{\\sqrt2}6\\rho^2e^{\\rho^3}\\,d\\rho=2\\left(e^{2\\sqrt2}-1\\right)$.",
+   "So the value is $8\\pi\\left(e^{2\\sqrt2}-1\\right)$."
+  ],
+  "note": ""
+ },
+ "f2018-2-11": {
+  "answer": "C",
+  "skills": ["gradient", "partials"],
+  "steps": [
+   "$\\nabla f=\\langle 2x+y,\\;x,\\;4z^3-1\\rangle$.",
+   "The second component gives $a=5$, and then $2a+b=3$ gives $b=-7$.",
+   "From $4c^3-1=-5$ we get $c^3=-1$, so $c=-1$.",
+   "So $a+b-c=5-7+1=-1$."
+  ],
+  "note": ""
+ },
+ "f2018-2-12": {
+  "answer": "E",
+  "skills": ["vector-fields", "gradient"],
+  "steps": [
+   "On the $x$-axis the arrows point toward the origin, so $f_x$ has the opposite sign to $x$.",
+   "On the $y$-axis the arrows point away from the origin, so $f_y$ has the same sign as $y$.",
+   "For $f=y^2-x^2-10$, $\\nabla f=\\langle-2x,2y\\rangle$, which fits both facts.",
+   "The other choices fail. For example, $x^2+y^2+10$ has gradient $\\langle2x,2y\\rangle$, which points outward everywhere. So the function is $f=y^2-x^2-10$."
+  ],
+  "note": ""
+ }
+}

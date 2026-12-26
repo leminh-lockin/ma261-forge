@@ -1,0 +1,118 @@
+{
+  "f2019-2-1": {
+    "answer": "A",
+    "skills": ["lagrange"],
+    "steps": [
+      "Let $g(x,y)=(x-1)^2+y^2$. The condition $\\nabla f=\\lambda\\nabla g$ gives $8=2\\lambda(x-1)$ and $-6=2\\lambda y$.",
+      "So $x-1=\\frac{4}{\\lambda}$ and $y=-\\frac{3}{\\lambda}$. The constraint gives $\\frac{25}{\\lambda^2}=1$, so $\\lambda=\\pm5$.",
+      "The candidates are $\\left(\\frac95,-\\frac35\\right)$ and $\\left(\\frac15,\\frac35\\right)$.",
+      "$f\\left(\\frac95,-\\frac35\\right)=\\frac{72+18}{5}=18$ and $f\\left(\\frac15,\\frac35\\right)=\\frac{8-18}{5}=-2$, so the maximum is $18$."
+    ],
+    "note": ""
+  },
+  "f2019-2-2": {
+    "answer": "C",
+    "skills": ["double-rect", "pre-integration"],
+    "steps": [
+      "The region is a rectangle and the integrand factors, so the integral is $\\left(\\int_0^4 y\\,dy\\right)\\left(\\int_1^2\\frac{x^2}{2+x^3}\\,dx\\right)$.",
+      "The first factor is $\\int_0^4 y\\,dy=8$.",
+      "With $u=2+x^3$, $du=3x^2\\,dx$, the second factor is $\\frac13\\int_3^{10}\\frac{du}{u}=\\frac13(\\ln 10-\\ln 3)$.",
+      "The product is $\\frac83(\\ln 10-\\ln 3)$."
+    ],
+    "note": "Choices C and E are both correct: ln(5) - ln(1.5) = ln(10/3) = ln(10) - ln(3), so E has the same value. C is given because it is the form the direct computation produces; the key could list either one."
+  },
+  "f2019-2-3": {
+    "answer": "D",
+    "skills": ["order-reversal", "double-general"],
+    "steps": [
+      "The region is $0\\le y\\le\\sqrt{2\\pi}$, $y^2\\le x\\le 2\\pi$, which is the same as $0\\le x\\le 2\\pi$, $0\\le y\\le\\sqrt{x}$.",
+      "Switching the order, $I=\\int_0^{2\\pi}\\int_0^{\\sqrt{x}} y\\cos(x^2)\\,dy\\,dx=\\int_0^{2\\pi}\\frac{x}{2}\\cos(x^2)\\,dx$.",
+      "With $u=x^2$, $I=\\left[\\frac14\\sin(x^2)\\right]_0^{2\\pi}=\\frac{\\sin(4\\pi^2)}{4}$."
+    ],
+    "note": ""
+  },
+  "f2019-2-4": {
+    "answer": "D",
+    "skills": ["triple-integrals"],
+    "steps": [
+      "The solid lies above $z=0$ and below $z=2-x-y$, so $0\\le z\\le 2-x-y$.",
+      "Setting $z=0$ in the slanted plane gives $x+y=2$. The base in the $xy$-plane is the triangle bounded by $x=0$, $y=x$ and $x+y=2$.",
+      "The lines $y=x$ and $y=2-x$ meet at $x=1$, so $0\\le x\\le1$ and $x\\le y\\le 2-x$.",
+      "The integral is $\\int_0^1\\int_x^{2-x}\\int_0^{2-x-y} f(x,y,z)\\,dz\\,dy\\,dx$."
+    ],
+    "note": ""
+  },
+  "f2019-2-5": {
+    "answer": "B",
+    "skills": ["cylindrical"],
+    "steps": [
+      "The base is the quarter disk $0\\le r\\le2$, $0\\le\\theta\\le\\frac{\\pi}{2}$, and $z$ runs from $r$ to $\\sqrt2\\,r$.",
+      "With $dV=r\\,dz\\,dr\\,d\\theta$, the integral is $\\int_0^{\\pi/2}\\int_0^2\\int_r^{\\sqrt2 r} r\\,dz\\,dr\\,d\\theta=\\int_0^{\\pi/2}\\int_0^2(\\sqrt2-1)r^2\\,dr\\,d\\theta$.",
+      "This equals $\\frac{\\pi}{2}(\\sqrt2-1)\\cdot\\frac83=\\frac{4\\pi}{3}(\\sqrt2-1)$."
+    ],
+    "note": ""
+  },
+  "f2019-2-6": {
+    "answer": "E",
+    "skills": ["spherical"],
+    "steps": [
+      "The top $z=\\sqrt{4-x^2-y^2}$ is the sphere $\\rho=2$, so $c=2$.",
+      "The bottom $z=\\sqrt{3(x^2+y^2)}$ is the cone $\\rho\\cos\\varphi=\\sqrt3\\,\\rho\\sin\\varphi$, so $\\tan\\varphi=\\frac{1}{\\sqrt3}$ and $b=\\frac{\\pi}{6}$.",
+      "The two surfaces meet where $x^2+y^2=1$, which matches the full unit disk in the outer limits, so $a=2\\pi$.",
+      "$\\frac{bc}{a}=\\frac{(\\pi/6)(2)}{2\\pi}=\\frac16$."
+    ],
+    "note": ""
+  },
+  "f2019-2-7": {
+    "answer": "A",
+    "skills": ["spherical"],
+    "steps": [
+      "Multiply by $\\rho$: $\\rho^2=12\\rho\\cos\\varphi$ becomes $x^2+y^2+z^2=12z$.",
+      "Completing the square gives $x^2+y^2+(z-6)^2=36$, a sphere of radius $6$.",
+      "The volume is $\\frac43\\pi(6)^3=288\\pi$."
+    ],
+    "note": ""
+  },
+  "f2019-2-8": {
+    "answer": "B",
+    "skills": ["mass-center", "triple-integrals"],
+    "steps": [
+      "The slanted face is $x+\\frac{y}{2}+\\frac{z}{4}=1$, that is $z=4-4x-2y$.",
+      "The mass is $m=\\int_0^1\\int_0^{2-2x}\\int_0^{4-4x-2y}2z\\,dz\\,dy\\,dx=\\int_0^1\\int_0^{2-2x}(4-4x-2y)^2\\,dy\\,dx$.",
+      "The $y$-integral is $\\left[-\\frac{(4-4x-2y)^3}{6}\\right]_0^{2-2x}=\\frac{(4-4x)^3}{6}=\\frac{32}{3}(1-x)^3$.",
+      "So $m=\\frac{32}{3}\\int_0^1(1-x)^3\\,dx=\\frac{32}{3}\\cdot\\frac14=\\frac83$."
+    ],
+    "note": ""
+  },
+  "f2019-2-9": {
+    "answer": "E",
+    "skills": ["potentials"],
+    "steps": [
+      "We need a scalar function $f$ with $f_x=\\sin y$ and $f_y=x\\cos y$.",
+      "Integrating $f_x$ in $x$ gives $f=x\\sin y+h(y)$.",
+      "Then $f_y=x\\cos y+h'(y)=x\\cos y$, so $h'(y)=0$ and $h$ is a constant.",
+      "Every potential has the form $x\\sin y+C$. Taking $C=1$ gives $x\\sin(y)+1$."
+    ],
+    "note": ""
+  },
+  "f2019-2-10": {
+    "answer": "A",
+    "skills": ["scalar-line"],
+    "steps": [
+      "$\\mathbf r'(t)=\\langle-\\sin t,\\cos t,1\\rangle$, so $|\\mathbf r'(t)|=\\sqrt{\\sin^2t+\\cos^2t+1}=\\sqrt2$ and $ds=\\sqrt2\\,dt$.",
+      "On the curve $f=xy=\\cos t\\sin t$, so the integral is $\\sqrt2\\int_0^{\\pi/2}\\sin t\\cos t\\,dt$.",
+      "This equals $\\sqrt2\\left[\\frac{\\sin^2t}{2}\\right]_0^{\\pi/2}=\\frac{\\sqrt2}{2}=\\frac{1}{\\sqrt2}$."
+    ],
+    "note": "The exam prints f(x,y,x) in the integral, a typo for f(x,y,z). It does not matter because f = xy does not depend on the third variable."
+  },
+  "f2019-2-11": {
+    "answer": "C",
+    "skills": ["scalar-line"],
+    "steps": [
+      "Parametrize the right half circle by $\\mathbf r(t)=\\langle2\\cos t,2\\sin t\\rangle$ with $-\\frac{\\pi}{2}\\le t\\le\\frac{\\pi}{2}$.",
+      "Then $|\\mathbf r'(t)|=2$, so $ds=2\\,dt$.",
+      "$\\int_C x\\,ds=\\int_{-\\pi/2}^{\\pi/2}(2\\cos t)(2)\\,dt=4\\left[\\sin t\\right]_{-\\pi/2}^{\\pi/2}=8$."
+    ],
+    "note": ""
+  }
+}

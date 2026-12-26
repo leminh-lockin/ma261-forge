@@ -1,0 +1,158 @@
+{
+  "s2017-1-1": {
+    "answer": "E",
+    "skills": [
+      "line-plane-relations",
+      "lines-space"
+    ],
+    "steps": [
+      "The planes have normal vectors $\\mathbf{n}_1 = \\langle 1, -1, 1 \\rangle$ and $\\mathbf{n}_2 = \\langle 2, 1, 1 \\rangle$. Since $L$ is parallel to both planes, its direction vector is $\\mathbf{v} = \\mathbf{n}_1 \\times \\mathbf{n}_2 = \\langle -2, 1, 3 \\rangle$.",
+      "Using the point $(1, 3, -3)$, the parametric equations of $L$ are $x = 1 - 2t$, $y = 3 + t$, and $z = -3 + 3t$.",
+      "Setting $z = 0$ gives $-3 + 3t = 0$, so $t = 1$.",
+      "Substituting $t = 1$ yields the intersection point $(1 - 2(1), 3 + 1, 0) = (-1, 4, 0)$."
+    ],
+    "note": ""
+  },
+  "s2017-1-2": {
+    "answer": "C",
+    "skills": [
+      "quadrics"
+    ],
+    "steps": [
+      "Divide both sides of $4x^2 - y^2 - z^2 = 4$ by $4$ to obtain standard form: $x^2 - \\frac{y^2}{4} - \\frac{z^2}{4} = 1$.",
+      "Since there is one positive squared term and two negative squared terms equal to $1$, $x^2 = 1 + \\frac{y^2 + z^2}{4} \\ge 1$, giving two separate sheets along the $x$-axis.",
+      "Therefore, the surface is a hyperboloid of two sheets."
+    ],
+    "note": ""
+  },
+  "s2017-1-3": {
+    "answer": "C",
+    "skills": [
+      "vector-derivatives",
+      "dot-product"
+    ],
+    "steps": [
+      "At a collision, $\\mathbf{r}_1(t) = \\mathbf{r}_2(t)$. Comparing the first components gives $t + 1 = 2t$, so $t = 1$, which also satisfies the second and third components ($2 = 2$ and $\\sqrt{2} = \\sqrt{2}$).",
+      "Differentiate to find the tangent vectors: $\\mathbf{r}_1'(t) = \\langle 1, t^{-1/2}, \\sqrt{2} \\rangle$ and $\\mathbf{r}_2'(t) = \\langle 2, 2t, 2t - 2 \\rangle$.",
+      "At $t = 1$, $\\mathbf{r}_1'(1) = \\langle 1, 1, \\sqrt{2} \\rangle$ with $|\\mathbf{r}_1'(1)| = 2$, and $\\mathbf{r}_2'(1) = \\langle 2, 2, 0 \\rangle$ with $|\\mathbf{r}_2'(1)| = 2\\sqrt{2}$.",
+      "The angle $\\theta$ satisfies $\\cos\\theta = \\frac{\\mathbf{r}_1'(1) \\cdot \\mathbf{r}_2'(1)}{|\\mathbf{r}_1'(1)|\\,|\\mathbf{r}_2'(1)|} = \\frac{1(2) + 1(2) + \\sqrt{2}(0)}{2(2\\sqrt{2})} = \\frac{4}{4\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$, so $\\theta = \\frac{\\pi}{4}$."
+    ],
+    "note": ""
+  },
+  "s2017-1-4": {
+    "answer": "A",
+    "skills": [
+      "projectiles",
+      "motion"
+    ],
+    "steps": [
+      "Integrate $\\mathbf{a}(t) = \\langle 0, 0, e^t \\rangle$ to get $\\mathbf{v}(t) = \\langle 0, 0, e^t \\rangle + \\mathbf{C}_1$. Using $\\mathbf{v}(0) = \\mathbf{0}$ gives $\\mathbf{C}_1 = \\langle 0, 0, -1 \\rangle$, so $\\mathbf{v}(t) = \\langle 0, 0, e^t - 1 \\rangle$.",
+      "Integrate $\\mathbf{v}(t)$ to get $\\mathbf{r}(t) = \\langle 0, 0, e^t - t \\rangle + \\mathbf{C}_2$. Using $\\mathbf{r}(0) = \\langle 0, 1, 1 \\rangle$ gives $\\mathbf{C}_2 = \\langle 0, 1, 0 \\rangle$, so $\\mathbf{r}(t) = \\langle 0, 1, e^t - t \\rangle$.",
+      "Evaluating at $t = 2$ gives the position $(0, 1, e^2 - 2)$."
+    ],
+    "note": ""
+  },
+  "s2017-1-5": {
+    "answer": "B",
+    "skills": [
+      "arc-parameter",
+      "arc-length"
+    ],
+    "steps": [
+      "Compute the velocity vector $\\mathbf{r}'(t) = \\langle 5, -3, 4 \\rangle$ and constant speed $|\\mathbf{r}'(t)| = \\sqrt{5^2 + (-3)^2 + 4^2} = \\sqrt{50} = 5\\sqrt{2}$.",
+      "The distance traveled from $t = 0$ to $t$ is $s(t) = \\int_0^t 5\\sqrt{2}\\,du = 5\\sqrt{2}\\,t$.",
+      "Setting $s(t) = 2$ gives $5\\sqrt{2}\\,t = 2$, so $t = \\frac{2}{5\\sqrt{2}} = \\frac{\\sqrt{2}}{5}$.",
+      "The $x$-coordinate at this time is $x = 5t = 5 \\cdot \\frac{\\sqrt{2}}{5} = \\sqrt{2}$."
+    ],
+    "note": ""
+  },
+  "s2017-1-6": {
+    "answer": "C",
+    "skills": [
+      "limits-2d",
+      "continuity-2d"
+    ],
+    "steps": [
+      "For $\\mathrm{I}$, approaching $(0, 0)$ along $y = 0$ with $x > 0$ gives $\\lim_{x \\to 0^+} \\frac{3x}{|x|} = 3$, whereas approaching with $x < 0$ gives $\\lim_{x \\to 0^-} \\frac{3x}{|x|} = -3$. Thus $\\mathrm{I}$ does not exist.",
+      "For $\\mathrm{II}$, the function $\\frac{e^{x+y}}{1 + e^{x-y}}$ is continuous at $(0, 0)$ because the denominator is $1 + e^0 = 2 \\ne 0$.",
+      "By direct substitution, $\\mathrm{II} = \\frac{e^{0+0}}{1 + e^{0-0}} = \\frac{1}{1 + 1} = \\frac{1}{2}$."
+    ],
+    "note": ""
+  },
+  "s2017-1-7": {
+    "answer": "B",
+    "skills": [
+      "domains-levels"
+    ],
+    "steps": [
+      "For $f(x, y) = \\ln\\left(\\frac{x}{y + 2}\\right)$ to be defined, we require $y + 2 \\ne 0$ and $\\frac{x}{y + 2} > 0$.",
+      "The quotient $\\frac{x}{y + 2}$ is positive precisely when $x$ and $y + 2$ have the same sign: either $x > 0$ and $y + 2 > 0$, or $x < 0$ and $y + 2 < 0$.",
+      "Hence the domain is $y > -2, x > 0$ or $y < -2, x < 0$."
+    ],
+    "note": ""
+  },
+  "s2017-1-8": {
+    "answer": "D",
+    "skills": [
+      "chain-rule"
+    ],
+    "steps": [
+      "By the chain rule, $z_t = f_x x_t + f_y y_t$, where $x_t = 2$ and $y_t = 2t$.",
+      "At $(s, t) = (2, 1)$, we have $x = 2 + 2(1) = 4$, $y = 1^2 = 1$, $x_t = 2$, and $y_t = 2(1) = 2$.",
+      "Evaluating the given partials at $(x, y) = (4, 1)$ gives $f_x = 4(1)^2 = 4$ and $f_y = 4^2(1) + 1^2 = 17$.",
+      "Therefore, $z_t(2, 1) = (4)(2) + (17)(2) = 8 + 34 = 42$."
+    ],
+    "note": ""
+  },
+  "s2017-1-9": {
+    "answer": "A",
+    "skills": [
+      "higher-partials",
+      "partials"
+    ],
+    "steps": [
+      "Factor inside the logarithm: $f(x, y) = \\ln(x(y^2 + 1)) = \\ln x + \\ln(y^2 + 1)$ (since $y^2 + 1 > 0$, the domain requires $x > 0$).",
+      "Differentiate with respect to $x$: $f_x = \\frac{1}{x}$.",
+      "Differentiate $f_x$ with respect to $y$: $f_{xy} = \\frac{\\partial}{\\partial y}\\left(\\frac{1}{x}\\right) = 0$."
+    ],
+    "note": ""
+  },
+  "s2017-1-10": {
+    "answer": "D",
+    "skills": [
+      "tangent-planes",
+      "partials"
+    ],
+    "steps": [
+      "At $(u, v) = (2, 1)$, $z = \\frac{9}{2 + 1^2} = 3$.",
+      "Compute the partial derivatives: $z_u = -\\frac{9}{(u + v^2)^2}$ and $z_v = -\\frac{18v}{(u + v^2)^2}$.",
+      "At $(2, 1)$, $z_u(2, 1) = -\\frac{9}{9} = -1$ and $z_v(2, 1) = -\\frac{18}{9} = -2$.",
+      "The tangent plane is $z - 3 = -1(u - 2) - 2(v - 1)$, which simplifies to $z + u + 2v = 7$."
+    ],
+    "note": ""
+  },
+  "s2017-1-11": {
+    "answer": "E",
+    "skills": [
+      "partials"
+    ],
+    "steps": [
+      "Intersecting $z = g(x, y)$ with the plane $x = 0$ gives the single-variable function $g(0, y) = y^3 + 2y^2 + 1$.",
+      "Differentiating with respect to $y$ while holding $x = 0$ fixed gives $g_y(0, y) = 3y^2 + 4y$.",
+      "Evaluating at $y = 2$ yields $g_y(0, 2) = 3(2)^2 + 4(2) = 12 + 8 = 20$."
+    ],
+    "note": ""
+  },
+  "s2017-1-12": {
+    "answer": "A",
+    "skills": [
+      "implicit-diff"
+    ],
+    "steps": [
+      "Differentiate $x^2 - y^3 + z^2 - z = 12$ implicitly with respect to $y$ (treating $x$ as constant): $-3y^2 + 2z z_y - z_y = 0$.",
+      "Solve for $z_y$: $(2z - 1)z_y = 3y^2$, so $z_y = \\frac{3y^2}{2z - 1}$.",
+      "Substituting $(x, y, z) = (3, -1, 2)$ gives $z_y = \\frac{3(-1)^2}{2(2) - 1} = \\frac{3}{3} = 1$."
+    ],
+    "note": ""
+  }
+}

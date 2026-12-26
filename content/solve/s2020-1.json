@@ -1,0 +1,61 @@
+{
+ "s2020-1-1": {"answer": "D", "skills": ["lines-space", "line-plane-relations"], "steps": [
+  "The line is perpendicular to the plane, so its direction is the plane's normal $\\langle 1,1,-2\\rangle$.",
+  "Parametrize the line: $x=1+t,\\; y=1+t,\\; z=-2-2t$.",
+  "On the $yz$-plane $x=0$, so $t=-1$.",
+  "Then $y=0$ and $z=0$, so the point is $(0,0,0)$."], "note": ""},
+ "s2020-1-2": {"answer": "A", "skills": ["planes", "cross-product"], "steps": [
+  "The normal must be perpendicular to both given normals $\\langle 2,2,-1\\rangle$ and $\\langle 1,0,3\\rangle$.",
+  "Take the cross product: $\\langle 2,2,-1\\rangle\\times\\langle 1,0,3\\rangle=\\langle 6,-7,-2\\rangle$.",
+  "Use the point $(1,1,-2)$: $6(1)-7(1)-2(-2)=3$.",
+  "The plane is $6x-7y-2z=3$."], "note": ""},
+ "s2020-1-3": {"answer": "C", "skills": ["quadrics", "pre-algebra"], "steps": [
+  "Complete the square: $2z-z^2=1-(z-1)^2$.",
+  "The equation becomes $x^2-y^2-(z-1)^2=1$.",
+  "One squared term is positive and two are negative, with $1$ on the right. This forces $|x|\\ge 1$, so the surface has two separate pieces.",
+  "It is a hyperboloid of two sheets with axis parallel to the $x$-axis."], "note": ""},
+ "s2020-1-4": {"answer": "B", "skills": ["vector-functions", "cylinders-traces"], "steps": [
+  "Parametrize the cylinder $y^2+z^2=1$ with $y=\\cos t,\\; z=\\sin t$, $0\\le t\\le 2\\pi$.",
+  "Solve the plane equation for $x$: $x=1-2y-z=1-2\\cos t-\\sin t$.",
+  "So $\\mathbf r(t)=\\langle 1-2\\cos t-\\sin t,\\; \\cos t,\\; \\sin t\\rangle$."], "note": ""},
+ "s2020-1-5": {"answer": "E", "skills": ["arc-length", "pre-integration"], "steps": [
+  "Differentiate: $\\mathbf r'(t)=\\langle 2t,\\; t^2,\\; 0\\rangle$.",
+  "The speed is $|\\mathbf r'(t)|=\\sqrt{4t^2+t^4}=t\\sqrt{4+t^2}$ for $t\\ge 0$.",
+  "Integrate with $u=4+t^2$: $L=\\int_0^{\\sqrt{12}}t\\sqrt{4+t^2}\\,dt=\\frac12\\int_4^{16}\\sqrt u\\,du=\\frac13\\left[u^{3/2}\\right]_4^{16}$.",
+  "So $L=\\frac{64-8}{3}=\\frac{56}{3}$."], "note": ""},
+ "s2020-1-6": {"answer": "D", "skills": ["motion", "vector-derivatives"], "steps": [
+  "Integrate the acceleration and use $\\mathbf v(0)=\\langle -2,2,-1\\rangle$: $\\mathbf v(t)=\\langle -2,\\; 3t^2+2,\\; 4t-1\\rangle$.",
+  "The displacement from $t=1$ to $t=2$ is $\\int_1^2\\mathbf v\\,dt=\\left[\\langle -2t,\\; t^3+2t,\\; 2t^2-t\\rangle\\right]_1^2=\\langle -2,9,5\\rangle$.",
+  "Add the position at $t=1$: $\\mathbf r(2)=\\langle 0,5,1\\rangle+\\langle -2,9,5\\rangle=\\langle -2,14,6\\rangle$."], "note": ""},
+ "s2020-1-7": {"answer": "A", "skills": ["limits-2d"], "steps": [
+  "Factor the numerator: $y^4-x^4=(y^2-x^2)(y^2+x^2)$.",
+  "Cancel $x^2+y^2$ for $(x,y)\\ne(0,0)$: the expression equals $(y^2-x^2)e^{x^2+y^2}$.",
+  "This is continuous at the origin, so substitute: $(0-0)e^0=0$."], "note": ""},
+ "s2020-1-8": {"answer": "D", "skills": ["chain-rule", "partials"], "steps": [
+  "The partials of $f$ are $f_x=f_y=e^{x+y-z}$ and $f_z=-e^{x+y-z}$.",
+  "At $s=0,\\; t=-1$: $x=0,\\; y=2,\\; z=1$, so $e^{x+y-z}=e$.",
+  "Chain rule in $s$: $\\frac{\\partial f}{\\partial s}=e\\,(t+2-1)=e\\,(-1+1)=0$.",
+  "Chain rule in $t$: $\\frac{\\partial f}{\\partial t}=e\\,(s-2+1)=-e$.",
+  "So $\\frac{\\partial f}{\\partial s}-2\\frac{\\partial f}{\\partial t}=0-2(-e)=2e$."], "note": ""},
+ "s2020-1-9": {"answer": "B", "skills": ["tangent-planes", "partials"], "steps": [
+  "Differentiate: $z_x=\\frac{2x}{3}(x^2+y^2)^{-2/3}$ and $z_y=\\frac{2y}{3}(x^2+y^2)^{-2/3}$.",
+  "At $(2,2)$, $8^{-2/3}=\\frac14$, so $z_x=z_y=\\frac43\\cdot\\frac14=\\frac13$.",
+  "The tangent plane is $z=2+\\frac13(x-2)+\\frac13(y-2)$.",
+  "Multiply by $3$: $3z=x+y+2$."], "note": ""},
+ "s2020-1-10": {"answer": "E", "skills": ["second-derivative-test", "critical-points"], "steps": [
+  "Second partials: $f_{xx}=12x^2-4$, $f_{yy}=12y^2-36$, $f_{xy}=0$.",
+  "At $(1,3)$, $(1,-3)$ and $(-1,-3)$: $f_{xx}=8$ and $f_{yy}=72$, so $D=576>0$ with $f_{xx}>0$. These are local minima.",
+  "At $(-1,0)$: $f_{xx}=8$ and $f_{yy}=-36$, so $D=-288<0$. This is a saddle point.",
+  "So three are local minima and one is a saddle point."], "note": ""},
+ "s2020-1-11": {"answer": "C", "skills": ["absolute-extrema", "critical-points"], "steps": [
+  "Critical points: $2x+5y=0$ and $2y+5x=0$ give only $(0,0)$, where $f=0$.",
+  "On the legs, $f(x,0)=x^2$ and $f(0,y)=y^2$, so the largest value there is $1$.",
+  "On the hypotenuse $y=1-x$: $f=(x+y)^2+3xy=1+3x(1-x)$.",
+  "This is largest at $x=\\frac12$, giving $f\\left(\\frac12,\\frac12\\right)=1+\\frac34=\\frac74$.",
+  "The absolute maximum is $\\frac74$."], "note": ""},
+ "s2020-1-12": {"answer": "A", "skills": ["directional", "gradient"], "steps": [
+  "The gradient is $\\nabla f=\\frac{1}{1+x^2+y^2+e^z}\\langle 2x,\\; 2y,\\; e^z\\rangle$.",
+  "At $P(1,1,0)$ the denominator is $4$, so $\\nabla f=\\frac14\\langle 2,2,1\\rangle$.",
+  "Normalize the direction: $|\\mathbf u|=\\sqrt{1+4+9}=\\sqrt{14}$.",
+  "The directional derivative is $\\frac{1}{4\\sqrt{14}}\\left(2\\cdot1+2\\cdot2+1\\cdot3\\right)=\\frac{9}{4\\sqrt{14}}$."], "note": ""}
+}

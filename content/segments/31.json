@@ -1,0 +1,9 @@
+[
+ {"skill": "surface-param", "start": 571.6, "end": 691.7, "type": "explain", "what": "Why a surface needs two parameters u and v, and why their ranges must be stated, by analogy with parametrizing a curve."},
+ {"skill": "surface-param", "start": 694.62, "end": 1137.21, "type": "example", "what": "Parametrizes the part of the plane 3x + 2y + z = 6 in the first octant with u = x and v = y, including the triangular bounds."},
+ {"skill": "surface-param", "start": 1173.14, "end": 1492.08, "type": "example", "what": "Parametrizes the part of the sphere x^2 + y^2 + z^2 = 9 above z = 1 in the first octant using Cartesian parameters."},
+ {"skill": "surface-param", "start": 1560.84, "end": 1840.95, "type": "example", "what": "Parametrizes the same piece of the radius 3 sphere above z = 1 with cylindrical parameters u = r and v = theta."},
+ {"skill": "surface-area", "start": 1916.14, "end": 2489.68, "type": "explain", "what": "Derives dS = |r_u x r_v| du dv as the area of a small parallelogram patch of the surface."},
+ {"skill": "surface-area", "start": 2804.63, "end": 2903.89, "type": "example", "what": "Computes dS = sqrt(14) du dv for the plane 3x + 2y + z = 6 from the cross product of the two partials."},
+ {"skill": "surface-scalar", "start": 2522.91, "end": 3109.15, "type": "example", "what": "Integrates x + y over the part of the plane 3x + 2y + z = 6 above the rectangle 0 to 1 by 0 to 3/2, and reads the answer as a mass."}
+]

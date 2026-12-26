@@ -1,0 +1,14 @@
+- `opt_critical.count_grid`: ok
+- `opt_critical.critical_locus`: ok
+- `opt_critical.nondifferentiable_minimum`: Distractor 4 said "the gradient is nonzero", contradicting its reason (assuming a missing gradient excludes a point from being critical) and leaving the stem's critical-point convention unused; changed distractor 4 to "It is not a critical point, and the gradient does not exist." and updated `check()` to test `not critical` under the stated definition.
+- `opt_critical.parameter_threshold`: ok
+- `opt_critical.classify_quadratic`: Solution jumped from $f_{xx}$ to $D$ without stating $f_{yy}$ and $f_{xy}$; added $f_{yy}$ and $f_{xy}$ to the second solution step.
+- `opt_critical.zero_discriminant`: ok
+- `opt_critical.curved_saddle_path`: Solution formatted $f=-d(x-a)^4$ as `-{d}{tex(u**4)}`, producing `-1(x-a)^4` when $d=1$; changed to `tex(-d*u**4)`.
+- `opt_critical.disk_extrema`: Solution used LaTeX `Cauchy--Schwarz` in Markdown prose and omitted adding the constant $c$ when going from $|ax+by|\le 5R$ to the final answer pair; changed to `Cauchy-Schwarz` and added the constant-shift step.
+- `opt_critical.triangle_product`: ok
+- `opt_critical.rectangle_outside_center`: Tagged as level 4 / `multi-topic` despite being a single-skill completed-the-square rectangle optimization problem, and the solution omitted why $(p,q)$ is discarded, the numerical ranges and farthest $y$-endpoint, and the added constant $c$; changed metadata to level 3 / `region` (150 s) and filled in the missing steps in `solution`.
+- `opt_critical.missing_boundary`: Solution step 2 began with "Equality requires..." without any preceding inequality; rewrote steps 1–2 to state the rectangle bounds $|x-a|\le \text{width}$ and $|y-b|\le \text{height}$ and when both reach their maxima simultaneously.
+- `opt_critical.closest_plane_distance`: Distractor 4 ($-\text{distance}$) had a reason describing the signed plane residual ($-3\cdot\text{distance}$) rather than the signed distance, and `skills` omitted `line-plane-relations` even though the worked solution and three distractors use the normal-projection plane-distance formula; fixed the reason and added `line-plane-relations` as a secondary skill.
+- `opt_critical.open_box`: ok
+- `opt_critical.distance_objective`: Solution printed `$1(d_2^2-d_1^2)=1(d_2-d_1)(d_2+d_1)>0$` when $c=1$; omitted the leading `1` factor when $c=1$.

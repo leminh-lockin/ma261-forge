@@ -1,0 +1,302 @@
+[
+ {
+  "id": "muse_partials.linear_approx_from_table#0",
+  "family": "muse_partials.linear_approx_from_table",
+  "question": "The table gives data for a differentiable function $f$ at $(3,2)$.\n\n| quantity | value |\n|---|---|\n| $f(3,2)$ | $-3$ |\n| $f_x(3,2)$ | $6$ |\n| $f_y(3,2)$ | $1$ |\n\nUse the linear approximation at $(3,2)$ to estimate $f(2.9,1.7)$.",
+  "choices": {
+   "A": "$- \\frac{21}{10}$",
+   "B": "$- \\frac{39}{10}$",
+   "C": "$- \\frac{18}{5}$",
+   "D": "$- \\frac{9}{10}$",
+   "E": "$- \\frac{49}{10}$"
+  }
+ },
+ {
+  "id": "pd_gradient.tangent_plane_equivalent#0",
+  "family": "pd_gradient.tangent_plane_equivalent",
+  "question": "For the surface $z=- 2 x y - 2 x + 3 y$ at the point $P(-2,1,11)$, which description gives the same plane as the tangent plane at $P$?",
+  "choices": {
+   "A": "The plane through $P$ perpendicular to $\\mathbf n=\\langle -2, 1, 11\\rangle$.",
+   "B": "The plane through the origin perpendicular to $\\mathbf n=\\langle -4, 7, -1\\rangle$.",
+   "C": "The plane through $P$ perpendicular to $\\mathbf n=\\langle 8, -14, 2\\rangle$.",
+   "D": "The plane through $P$ spanned by $\\mathbf v_1=\\langle -4, 0, -1\\rangle$ and $\\mathbf v_2=\\langle 0, 7, -1\\rangle$.",
+   "E": "The plane through $P$ perpendicular to $\\mathbf n=\\langle -4, 7, 1\\rangle$."
+  }
+ },
+ {
+  "id": "mixed.split_field_two_theorems#0",
+  "family": "mixed.split_field_two_theorems",
+  "question": "Let $\\mathbf A=\\langle y^{2} z + 3 y, - x + z e^{y}, x y z\\rangle$ and $\\mathbf G=\\nabla\\times\\mathbf A+4\\langle x,y,z\\rangle$. The surface $S$ is the hemisphere $x^2+y^2+z^2=9$, $z\\ge0$, without its base, with upward normal. Find $\\iint_S\\mathbf G\\cdot\\mathbf n\\,dS$.",
+  "choices": {
+   "A": "$180 \\pi$",
+   "B": "$216 \\pi$",
+   "C": "$234 \\pi$",
+   "D": "$- 36 \\pi$",
+   "E": "$396 \\pi$"
+  }
+ },
+ {
+  "id": "muse_partials.table_central_diff_directional#0",
+  "family": "muse_partials.table_central_diff_directional",
+  "question": "The table gives values of a function $f(x,y)$ near $(2,2)$.\n\n| row $y$, column $x$ | $1$ | $2$ | $3$ |\n|---|---|---|---|\n| $3$ | $2$ | $-3$ | $-6$ |\n| $2$ | $1$ | $-2$ | $-3$ |\n| $1$ | $4$ | $3$ | $4$ |\n\nEstimate the directional derivative of $f$ at $(2,2)$ in the direction of the vector $\\langle -5, 12\\rangle$, estimating each partial derivative by a central difference from the table.",
+  "choices": {
+   "A": "$2$",
+   "B": "$-26$",
+   "C": "$- \\frac{9}{13}$",
+   "D": "$- \\frac{7}{13}$",
+   "E": "$-2$"
+  }
+ },
+ {
+  "id": "geom_lines_planes.line_coord_plane_pierce#0",
+  "family": "geom_lines_planes.line_coord_plane_pierce",
+  "question": "Find the point where the line through $P(5, 6, 8)$ and $Q(0, -9, -2)$ intersects the $xz$-plane ($y=0$).",
+  "choices": {
+   "A": "$\\left( \\frac{5}{2}, \\  0, \\  3\\right)$",
+   "B": "$\\left( 7, \\  0, \\  12\\right)$",
+   "C": "$\\left( 3, \\  0, \\  4\\right)$",
+   "D": "$\\left( \\frac{15}{2}, \\  0, \\  10\\right)$",
+   "E": "$\\left( 15, \\  0, \\  20\\right)$"
+  }
+ },
+ {
+  "id": "vec_curl_div.irrotational_param#0",
+  "family": "vec_curl_div.irrotational_param",
+  "question": "Find the ordered pair $(a,b)$ of constants for which the vector field $\\mathbf{F}(x,y,z)=\\langle 3 x y^{2} - 2 z^{2}, a x^{2} y - z, b x z - y\\rangle$ is irrotational ($\\nabla\\times\\mathbf{F}=\\mathbf{0}$ everywhere in $\\mathbb{R}^3$).",
+  "choices": {
+   "A": "$\\left( -3, \\  -4\\right)$",
+   "B": "$\\left( -4, \\  3\\right)$",
+   "C": "$\\left( 3, \\  -4\\right)$",
+   "D": "$\\left( 3, \\  4\\right)$",
+   "E": "$\\left( 3, \\  -2\\right)$"
+  }
+ },
+ {
+  "id": "repair.ftc_singularity#0",
+  "family": "repair.ftc_singularity",
+  "question": "A student writes $\\displaystyle\\int_{-2}^{2}\\frac{1}{(x+1)^2}\\,dx=\\left[-\\frac{1}{x+1}\\right]_{-2}^{2}=- \\frac{4}{3}$. Which statement about this work is correct?",
+  "choices": {
+   "A": "The integrand is unbounded at $x=-1$, so the Fundamental Theorem cannot be used on $[-2,2]$.",
+   "B": "The limits were inserted with an arithmetic mistake, so the difference is not $- \\frac{4}{3}$.",
+   "C": "Nothing is wrong. The integral equals $- \\frac{4}{3}$.",
+   "D": "The function $-\\frac{1}{x+1}$ is not an antiderivative of the integrand for $x\\ne -1$.",
+   "E": "The limits were used in the wrong order. The integral equals $\\frac{4}{3}$."
+  }
+ },
+ {
+  "id": "int_polar.cyl_icecream_sphere#0",
+  "family": "int_polar.cyl_icecream_sphere",
+  "question": "Find the volume of the solid $D$ that lies inside the sphere $x^2 + y^2 + z^2 \\le 25$ and outside the cylinder $x^2 + y^2 = 9$.",
+  "choices": {
+   "A": "$\\frac{244 \\pi}{3}$",
+   "B": "$\\frac{284 \\pi}{3}$",
+   "C": "$\\frac{128 \\pi}{3}$",
+   "D": "$\\frac{512 \\pi}{3}$",
+   "E": "$\\frac{256 \\pi}{3}$"
+  }
+ },
+ {
+  "id": "muse_curves.reparametrized_normal_acceleration#0",
+  "family": "muse_curves.reparametrized_normal_acceleration",
+  "question": "A curve has curvature $\\kappa=\\frac{1}{4}$ at a point $P$. One particle passes through $P$ with speed $4$. A second particle traverses the same curve in the same direction and passes through $P$ exactly $2$ times as fast. Find the second particle's normal acceleration at $P$.",
+  "choices": {
+   "A": "$16$",
+   "B": "$64$",
+   "C": "$8$",
+   "D": "$4$",
+   "E": "$2$"
+  }
+ },
+ {
+  "id": "muse_surfaces.graph_flux_slopes#0",
+  "family": "muse_surfaces.graph_flux_slopes",
+  "question": "Let $\\mathbf F=\\langle 3, -1, -1\\rangle$ be a constant field and let $S$ be the part of the graph $z=x^{2} - x + y^{2} + 2 y$ over the disk $x^2+y^2\\le 1$, oriented upward. Find the flux of $\\mathbf F$ through $S$.",
+  "choices": {
+   "A": "$- 4 \\pi$",
+   "B": "$- 6 \\pi$",
+   "C": "$- \\pi$",
+   "D": "$4 \\sqrt{6} \\pi$",
+   "E": "$4 \\pi$"
+  }
+ },
+ {
+  "id": "vec_conservative.potential_2d#0",
+  "family": "vec_conservative.potential_2d",
+  "question": "The vector field $\\mathbf F(x,y) = \\langle 6 x - 3 y \\cos{\\left(3 x \\right)}, - 12 y^{2} - \\sin{\\left(3 x \\right)}\\rangle$ is conservative on $\\mathbb R^2$. Find the potential function $\\varphi(x,y)$ satisfying $\\varphi(0,0) = 2$.",
+  "choices": {
+   "A": "$3 x^{2} - 4 y^{3} - y \\sin{\\left(3 x \\right)} + 2$",
+   "B": "$3 x^{2} - 4 y^{3} - 2 y \\sin{\\left(3 x \\right)} + 2$",
+   "C": "$3 x^{2} + 4 y^{3} - y \\sin{\\left(3 x \\right)} + 2$",
+   "D": "$3 x^{2} - 4 y^{3} - y \\sin{\\left(3 x \\right)}$",
+   "E": "$3 x^{2} - y \\sin{\\left(3 x \\right)} + 2$"
+  }
+ },
+ {
+  "id": "muse_curves.initial_velocity_from_endpoints#0",
+  "family": "muse_curves.initial_velocity_from_endpoints",
+  "question": "A particle moves in the plane with constant acceleration $\\mathbf{a}=\\langle -1, 2\\rangle$. Its position satisfies $\\mathbf{r}(0)=\\langle -3, -1\\rangle$ and $\\mathbf{r}(3)=\\langle - \\frac{33}{2}, 2\\rangle$. Find the $x$-component of its initial velocity $\\mathbf{v}(0)$.",
+  "choices": {
+   "A": "$- \\frac{3}{2}$",
+   "B": "$-6$",
+   "C": "$-3$",
+   "D": "$-4$",
+   "E": "$- \\frac{9}{2}$"
+  }
+ },
+ {
+  "id": "int_spherical.triple_shadow_concept#0",
+  "family": "int_spherical.triple_shadow_concept",
+  "question": "A solid $E$ is bounded by the two paraboloids $x = 2(y^2 + z^2)$ and $x = 48 - (y^2 + z^2)$. When setting up $\\iiint_E f(x,y,z)\\,dV$ with $x$ as the innermost variable of integration, what is the 2D region $D$ (shadow) over which the outer double integral is taken?",
+  "choices": {
+   "A": "The disk $y^2 + z^2 \\le 24$ in the $yz$-plane.",
+   "B": "The disk $y^2 + z^2 \\le 16$ in the $yz$-plane.",
+   "C": "The disk $y^2 + z^2 \\le 48$ in the $yz$-plane.",
+   "D": "The region in the $yx$-plane between $x = 2 y^{2}$ and $x = 48 - y^{2}$.",
+   "E": "The disk $y^2 + z^2 \\le 4$ in the $yz$-plane."
+  }
+ },
+ {
+  "id": "pd_functions.level_curve_radius#0",
+  "family": "pd_functions.level_curve_radius",
+  "question": "For $f(x,y) = x^{2} + 6 x + y^{2} + 2 y + 5$, the level curve $f(x,y) = 20$ is a circle in the $xy$-plane. Find its radius.",
+  "choices": {
+   "A": "$5$",
+   "B": "$\\sqrt{5}$",
+   "C": "$25$",
+   "D": "$\\sqrt{35}$",
+   "E": "$\\sqrt{15}$"
+  }
+ },
+ {
+  "id": "surf_param.shell_mass#0",
+  "family": "surf_param.shell_mass",
+  "question": "A thin shell has the shape of the hemisphere $x^2+y^2+z^2=9$, $z\\ge 0$, without a base. Its density is $\\delta(x,y,z)=2z$ mass units per unit area. Find its mass.",
+  "choices": {
+   "A": "$54 \\pi$",
+   "B": "$108 \\pi$",
+   "C": "$6 \\pi$",
+   "D": "$\\frac{81 \\pi}{2}$",
+   "E": "$36 \\pi$"
+  }
+ },
+ {
+  "id": "curves_motion.vector_limit#0",
+  "family": "curves_motion.vector_limit",
+  "question": "Evaluate the limit $\\lim_{t \\to 2} \\mathbf r(t)$ for $\\mathbf r(t) = \\left\\langle \\frac{t^{2} - 6 t + 8}{t - 2},\\; \\frac{\\sin(10 - 5 t)}{t - 2},\\; \\frac{e^{2 t - 4} - 1}{t - 2} \\right\\rangle$. Give the resulting vector as an ordered triple $(x, y, z)$.",
+  "choices": {
+   "A": "$\\left( -2, \\  1, \\  2\\right)$",
+   "B": "$\\left( -2, \\  0, \\  2\\right)$",
+   "C": "$\\left( -2, \\  -5, \\  1\\right)$",
+   "D": "$\\left( 6, \\  -5, \\  2\\right)$",
+   "E": "$\\left( -2, \\  -5, \\  2\\right)$"
+  }
+ },
+ {
+  "id": "surf_divergence.inverse_square_flux#0",
+  "family": "surf_divergence.inverse_square_flux",
+  "question": "Let $\\mathbf{r}=\\langle x,y,z\\rangle$ and $\\mathbf{F}(x,y,z)=\\frac{-4\\mathbf{r}}{\\lVert\\mathbf{r}\\rVert^3} + \\langle 2 x, - y, - 2 z\\rangle$. Find the outward flux $\\iint_S \\mathbf{F}\\cdot\\mathbf{n}\\,dS$ across the closed sphere $S: x^{2} + \\left(y - 1\\right)^{2} + \\left(z - 1\\right)^{2}=9$, oriented outward.",
+  "choices": {
+   "A": "$- 16 \\pi$",
+   "B": "$- 180 \\pi$",
+   "C": "$- 20 \\pi$",
+   "D": "$- 36 \\pi$",
+   "E": "$- 52 \\pi$"
+  }
+ },
+ {
+  "id": "muse_geometry.quadric_trace#0",
+  "family": "muse_geometry.quadric_trace",
+  "question": "The surface $x^{2} + \\frac{y^{2}}{9} - \\frac{z^{2}}{4} = 1$ is sliced by the plane $z = 3$. Which best describes the trace (the intersection curve) in that plane?",
+  "choices": {
+   "A": "A single point.",
+   "B": "The empty set.",
+   "C": "A hyperbola.",
+   "D": "An ellipse.",
+   "E": "A parabola."
+  }
+ },
+ {
+  "id": "repair.parts_missing_info#0",
+  "family": "repair.parts_missing_info",
+  "question": "The function $f$ has a continuous derivative on $[0,3]$ and $f(3)=-2$. Which one extra piece of information is enough to find $\\displaystyle \\int_0^{3} xf'(x)\\,dx$?",
+  "choices": {
+   "A": "The value of $f'(3)$",
+   "B": "The value of $\\displaystyle \\int_0^{3} f(x)\\,dx$",
+   "C": "The value of $\\displaystyle \\int_0^{3} f'(x)\\,dx$",
+   "D": "The value of $\\displaystyle \\int_0^{3} xf(x)\\,dx$",
+   "E": "The value of $f(0)$"
+  }
+ },
+ {
+  "id": "geom_vectors.torque_vector#0",
+  "family": "geom_vectors.torque_vector",
+  "question": "Use a right-handed Cartesian system and the standard right-hand rule for torque. A force $\\mathbf F=\\langle -1, 2, -3\\rangle$ newtons is applied at position $\\mathbf r=\\langle -3, 2, 3\\rangle$ meters relative to the origin. Find the torque vector about the origin, in newton-meters.",
+  "choices": {
+   "A": "$\\left( - \\frac{6 \\sqrt{22}}{11}, \\  - \\frac{6 \\sqrt{22}}{11}, \\  - \\frac{2 \\sqrt{22}}{11}\\right)$",
+   "B": "$\\left( 3, \\  4, \\  -9\\right)$",
+   "C": "$\\left( -12, \\  -12, \\  -4\\right)$",
+   "D": "$\\left( 12, \\  12, \\  4\\right)$",
+   "E": "$\\left( -12, \\  12, \\  -4\\right)$"
+  }
+ },
+ {
+  "id": "muse_optimization.lagrange_divide_by_x#0",
+  "family": "muse_optimization.lagrange_divide_by_x",
+  "question": "A student extremises $f(x,y)=3x^2+y^2$ subject to $x^2+y^2=9$. The Lagrange equations are $3x=\\lambda x$ and $y=\\lambda y$. The student divides the first equation by $x$ to get $\\lambda=3$, then $y=0$, and concludes the only extreme points are $(\\pm3,0)$. Which diagnosis is correct?",
+  "choices": {
+   "A": "Dividing by $x$ discards the case $x=0$, which gives the points $(0,\\pm3)$ with $f=9$. So the absolute minimum is $9$, while the maximum $27$ at $(\\pm3,0)$ is still correct.",
+   "B": "The student is right: the absolute maximum and minimum are both $27$.",
+   "C": "The only error is the sign of the multiplier; the extrema still occur only at $(\\pm3,0)$.",
+   "D": "The discarded case $x=0$ gives a larger maximum than $27$ at $(0,\\pm3)$.",
+   "E": "The error is that $(\\pm3,0)$ do not satisfy the constraint $x^2+y^2=9$."
+  }
+ },
+ {
+  "id": "pd_partials.polar_chain#0",
+  "family": "pd_partials.polar_chain",
+  "question": "Let $z=f(x,y)=- 3 x^{2} + 2 x y + 3 y^{2}$ on $\\mathbb R^2$, with $x=r\\cos\\theta$, $y=r\\sin\\theta$, $r>0$, and $\\theta$ in radians increasing counterclockwise. Find $\\partial z/\\partial\\theta$ at $(r,\\theta)=(3,\\frac{\\pi}{2})$, holding $r$ fixed.",
+  "choices": {
+   "A": "$0$",
+   "B": "$-36$",
+   "C": "$-6$",
+   "D": "$18$",
+   "E": "$-18$"
+  }
+ },
+ {
+  "id": "vec_line.flux_across_segment#0",
+  "family": "vec_line.flux_across_segment",
+  "question": "Compute the flux $\\int_C \\mathbf F\\cdot\\mathbf n\\,ds$ of $\\mathbf F(x,y)=\\langle 2 y, 3 x^{2}\\rangle$ across the line segment $C$ from $A(0,2)$ to $B(2,1)$, where $\\mathbf n$ is the unit normal pointing to the right of the direction from $A$ to $B$ (so $\\mathbf n$ has negative $y$-component).",
+  "choices": {
+   "A": "$11$",
+   "B": "$-10$",
+   "C": "$-11$",
+   "D": "$2$",
+   "E": "$5$"
+  }
+ },
+ {
+  "id": "muse_geometry.plane_through_line_and_point#0",
+  "family": "muse_geometry.plane_through_line_and_point",
+  "question": "A plane contains the line $\\mathbf{r} = \\langle 2, 0, 1\\rangle + t\\langle -1, -2, 1\\rangle$ and the point $P(0, -1, 3)$, which is not on the line. Find the distance from the origin to this plane.",
+  "choices": {
+   "A": "$\\frac{3 \\sqrt{2}}{2}$",
+   "B": "$\\sqrt{5}$",
+   "C": "$\\frac{3}{2}$",
+   "D": "$\\frac{\\sqrt{6}}{6}$",
+   "E": "$\\frac{\\sqrt{174}}{6}$"
+  }
+ },
+ {
+  "id": "pd_functions.limit_exists_classify#0",
+  "family": "pd_functions.limit_exists_classify",
+  "question": "For which of the following functions does $\\lim_{(x,y)\\to(0,0)} F(x,y)$ exist?",
+  "choices": {
+   "A": "$F(x,y) = \\dfrac{4 x^{2} y^{2}}{2 x^{4} + 4 y^{4}}$",
+   "B": "$F(x,y) = \\dfrac{4 x^{2} y^{2}}{2 x^{2} + 4 y^{2}}$",
+   "C": "$F(x,y) = \\dfrac{4 x^{2} y}{2 x^{4} + 4 y^{2}}$",
+   "D": "$F(x,y) = \\dfrac{4 x^{3} y}{2 x^{6} + 4 y^{2}}$",
+   "E": "$F(x,y) = \\dfrac{4 x y}{2 x^{2} + 4 y^{2}}$"
+  }
+ }
+]

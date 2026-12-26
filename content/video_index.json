@@ -1,0 +1,4148 @@
+{
+ "vector-ops": [
+  {
+   "video": "01",
+   "start": 1355.7,
+   "end": 1480.72,
+   "merged_start": 1355.7,
+   "title": "How to write the vector from one point to another: destination minus start, in brackets or with i and j",
+   "type": "explain",
+   "lecture": "13.1\u201313.4 Review of Vectors",
+   "confidence": "high"
+  },
+  {
+   "video": "01",
+   "start": 1672.47,
+   "end": 1801.04,
+   "merged_start": 1672.47,
+   "title": "Magnitude of a vector as the hypotenuse of a triangle, computed for u = <1,2>",
+   "type": "explain",
+   "lecture": "13.1\u201313.4 Review of Vectors",
+   "confidence": "high"
+  },
+  {
+   "video": "01",
+   "start": 1801.04,
+   "end": 2003.58,
+   "merged_start": 1801.04,
+   "title": "Adding and subtracting vectors component by component, and the head-to-tail picture",
+   "type": "explain",
+   "lecture": "13.1\u201313.4 Review of Vectors",
+   "confidence": "high"
+  },
+  {
+   "video": "01",
+   "start": 2040.73,
+   "end": 2244.92,
+   "merged_start": 2040.73,
+   "title": "What a unit vector is and how dividing by the magnitude produces one",
+   "type": "explain",
+   "lecture": "13.1\u201313.4 Review of Vectors",
+   "confidence": "high"
+  },
+  {
+   "video": "01",
+   "start": 1480.72,
+   "end": 1637.07,
+   "merged_start": 1480.72,
+   "title": "Vector from P(1,2) to Q(3,-5), what its components mean as steps, and why QP is the negative of PQ",
+   "type": "example",
+   "lecture": "13.1\u201313.4 Review of Vectors",
+   "confidence": "high"
+  },
+  {
+   "video": "01",
+   "start": 2099.52,
+   "end": 2244.92,
+   "merged_start": 2099.52,
+   "title": "Unit vector along v = <1,2,3>, then the opposite direction, then a vector of length 3 along v",
+   "type": "example",
+   "lecture": "13.1\u201313.4 Review of Vectors",
+   "confidence": "high"
+  }
+ ],
+ "spheres-space": [
+  {
+   "video": "01",
+   "start": 2291.48,
+   "end": 2456.3,
+   "merged_start": 2291.48,
+   "title": "How shapes change from the plane to space: x = 5 is a line in 2D but a plane in 3D",
+   "type": "explain",
+   "lecture": "13.1\u201313.4 Review of Vectors",
+   "confidence": "high"
+  },
+  {
+   "video": "01",
+   "start": 2456.3,
+   "end": 2524.92,
+   "merged_start": 2456.3,
+   "title": "Equation of a sphere with center (h,k,l) and radius r, built up from the circle equation",
+   "type": "explain",
+   "lecture": "13.1\u201313.4 Review of Vectors",
+   "confidence": "high"
+  }
+ ],
+ "dot-product": [
+  {
+   "video": "01",
+   "start": 2542.54,
+   "end": 2757.44,
+   "merged_start": 2542.54,
+   "title": "The dot product: how to compute it, why it is a scalar, its link to the angle, and the test for perpendicular vectors",
+   "type": "explain",
+   "lecture": "13.1\u201313.4 Review of Vectors",
+   "confidence": "high"
+  },
+  {
+   "video": "01",
+   "start": 2678.87,
+   "end": 2757.44,
+   "merged_start": 2678.87,
+   "title": "The formula |u||v|cos(theta) and why a zero dot product means perpendicular vectors",
+   "type": "explain",
+   "lecture": "13.1\u201313.4 Review of Vectors",
+   "confidence": "high"
+  },
+  {
+   "video": "01",
+   "start": 2565.7,
+   "end": 2644.43,
+   "merged_start": 2565.7,
+   "title": "Dot product of <1,2,3> and <4,5,6>, which gives 32",
+   "type": "example",
+   "lecture": "13.1\u201313.4 Review of Vectors",
+   "confidence": "high"
+  }
+ ],
+ "projection": [
+  {
+   "video": "01",
+   "start": 2644.43,
+   "end": 2695.67,
+   "merged_start": 2644.43,
+   "title": "Brief remark that the dot product is tied to projection, the shadow of one vector on another (no projection formula is given)",
+   "type": "explain",
+   "lecture": "13.1\u201313.4 Review of Vectors",
+   "confidence": "high"
+  }
+ ],
+ "cross-product": [
+  {
+   "video": "01",
+   "start": 2827.84,
+   "end": 3120.53,
+   "merged_start": 2827.84,
+   "title": "Cross product as a 3 by 3 determinant with i, j, k, including the minus sign on j and what reversing the order does",
+   "type": "explain",
+   "lecture": "13.1\u201313.4 Review of Vectors",
+   "confidence": "high"
+  },
+  {
+   "video": "01",
+   "start": 2838.31,
+   "end": 3089.95,
+   "merged_start": 2838.31,
+   "title": "Cross product of <2,1,1> and <5,0,1> worked step by step to get <1,3,-5>",
+   "type": "example",
+   "lecture": "13.1\u201313.4 Review of Vectors",
+   "confidence": "high"
+  },
+  {
+   "video": "38",
+   "start": 475.4,
+   "end": 578.08,
+   "merged_start": 120338.4,
+   "title": "Compute the cross product of (1,-1,-3) and (3,1,1) with a determinant to get the normal vector (2,-10,4).",
+   "type": "example",
+   "lecture": "Exam 1 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 2163.01,
+   "end": 2248.19,
+   "merged_start": 131745.01,
+   "title": "Compute the cross product of (-1,1,-1) and (1,1,2) to get the normal vector (3,1,-2).",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  }
+ ],
+ "lines-space": [
+  {
+   "video": "02",
+   "start": 276.51,
+   "end": 680.37,
+   "merged_start": 3516.51,
+   "title": "Why a line needs one point and a direction vector, leading to the vector form r = r0 + t v",
+   "type": "explain",
+   "lecture": "13.5 Lines and Planes in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "02",
+   "start": 716.98,
+   "end": 900.56,
+   "merged_start": 3956.98,
+   "title": "Vector form and parametric form of a line, and why they describe the same line",
+   "type": "explain",
+   "lecture": "13.5 Lines and Planes in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "02",
+   "start": 2297.33,
+   "end": 2552.22,
+   "merged_start": 5537.33,
+   "title": "Why two non-parallel lines in space can miss each other, and what skew lines are",
+   "type": "explain",
+   "lecture": "13.5 Lines and Planes in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 1942.76,
+   "end": 2011.74,
+   "merged_start": 131524.76,
+   "title": "Turn symmetric equations of a line into parametric form by setting each part equal to t; the z-coordinate of the point is misspoken as 2 and corrected to -2 later.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  },
+  {
+   "video": "02",
+   "start": 900.56,
+   "end": 1190.61,
+   "merged_start": 4140.5599999999995,
+   "title": "Line through P(0,1,2) and Q(-3,4,7), in vector form and parametric form",
+   "type": "example",
+   "lecture": "13.5 Lines and Planes in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "02",
+   "start": 1190.61,
+   "end": 1404.52,
+   "merged_start": 4430.61,
+   "title": "Restricting t to 0 through 1 to get only the segment from P(0,1,2) to Q(-3,4,7)",
+   "type": "example",
+   "lecture": "13.5 Lines and Planes in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "02",
+   "start": 2392.51,
+   "end": 2530.5,
+   "merged_start": 5632.51,
+   "title": "Picture of two skew lines: <1,0,1> + t<1,2,3> and t<1,0,0>",
+   "type": "example",
+   "lecture": "13.5 Lines and Planes in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "38",
+   "start": 293.08,
+   "end": 391.38,
+   "merged_start": 120156.08,
+   "title": "Read a point and a direction vector off the parametric equations of the line 1+3t, 2+t, 4+t.",
+   "type": "example",
+   "lecture": "Exam 1 Review",
+   "confidence": "high"
+  }
+ ],
+ "parametric-2d": [
+  {
+   "video": "02",
+   "start": 743.04,
+   "end": 900.56,
+   "merged_start": 3983.04,
+   "title": "Parametric form: each coordinate is its own function of t, shown on a line in space and compared with y = mx + b",
+   "type": "explain",
+   "lecture": "13.5 Lines and Planes in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "05",
+   "start": 729.6,
+   "end": 1051.75,
+   "merged_start": 13687.6,
+   "title": "Plotting x = cos t, y = sin t from a table of t values to get a quarter circle and its direction of travel",
+   "type": "example",
+   "lecture": "14.1 Vector-Valued Functions",
+   "confidence": "high"
+  }
+ ],
+ "planes": [
+  {
+   "video": "03",
+   "start": 515.02,
+   "end": 693.18,
+   "merged_start": 6994.02,
+   "title": "Why z = 5 and x = 5 are planes in space, each parallel to a coordinate plane",
+   "type": "explain",
+   "lecture": "13.6 Part 1: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "03",
+   "start": 324.47,
+   "end": 395.8,
+   "merged_start": 6803.47,
+   "title": "Recognising a plane equation and reading off its normal vector <1,3,5> and the point (2,1,-4)",
+   "type": "explain",
+   "lecture": "13.6 Part 1: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "02",
+   "start": 1427.08,
+   "end": 1712.56,
+   "merged_start": 4667.08,
+   "title": "Equation of a plane from one point and a normal vector, using a zero dot product",
+   "type": "explain",
+   "lecture": "13.5 Lines and Planes in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "02",
+   "start": 2903.12,
+   "end": 3053.36,
+   "merged_start": 6143.12,
+   "title": "Reading a normal vector from the coefficients of x, y and z in a plane equation",
+   "type": "explain",
+   "lecture": "13.5 Lines and Planes in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "02",
+   "start": 2220.52,
+   "end": 2297.33,
+   "merged_start": 5460.52,
+   "title": "Why any nonzero multiple of a normal vector still works as the normal",
+   "type": "explain",
+   "lecture": "13.5 Lines and Planes in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "38",
+   "start": 181.93,
+   "end": 746.78,
+   "merged_start": 120044.93,
+   "title": "Find the equation of the plane containing the point (2,1,1) and the line x=1+3t, y=2+t, z=4+t by crossing two vectors in the plane to get the normal.",
+   "type": "example",
+   "lecture": "Exam 1 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "02",
+   "start": 1712.56,
+   "end": 2137.7,
+   "merged_start": 4952.5599999999995,
+   "title": "Plane through (-4,7,5) containing <0,1,2> and <-1,-3,0>, with the normal found by a cross product",
+   "type": "example",
+   "lecture": "13.5 Lines and Planes in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 1924.92,
+   "end": 2295.16,
+   "merged_start": 131506.92,
+   "title": "Find the plane containing (1,2,-3) and the line x-2 = y-1 = (z+2)/2 by crossing two vectors in the plane.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  }
+ ],
+ "line-plane-relations": [
+  {
+   "video": "03",
+   "start": 402.54,
+   "end": 456.94,
+   "merged_start": 6881.54,
+   "title": "Short answer to a student question: two infinite planes that are not parallel always intersect",
+   "type": "explain",
+   "lecture": "13.6 Part 1: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "02",
+   "start": 2552.22,
+   "end": 2701.59,
+   "merged_start": 5792.219999999999,
+   "title": "Two planes are parallel or perpendicular exactly when their normal vectors are",
+   "type": "explain",
+   "lecture": "13.5 Lines and Planes in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "02",
+   "start": 2701.59,
+   "end": 2903.12,
+   "merged_start": 5941.59,
+   "title": "Two planes meet in a line whose direction is the cross product of the two normals, and whose points lie on both planes",
+   "type": "explain",
+   "lecture": "13.5 Lines and Planes in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 1575.67,
+   "end": 1684.95,
+   "merged_start": 127917.67,
+   "title": "Intersect the line (4+2t, 1+t, 4-2t) with the xy-plane by setting z = 0, giving the point (8,3,0).",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  }
+ ],
+ "cylinders-traces": [
+  {
+   "video": "03",
+   "start": 428.28,
+   "end": 699.28,
+   "merged_start": 6907.28,
+   "title": "A variable missing from an equation in space is free to take every value, shown with z = 5 and x = 5",
+   "type": "explain",
+   "lecture": "13.6 Part 1: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "03",
+   "start": 699.28,
+   "end": 954.89,
+   "merged_start": 7178.28,
+   "title": "Why x^2 + y^2 = 1 is a circle in the plane but a cylinder in space, by stacking circular slices",
+   "type": "explain",
+   "lecture": "13.6 Part 1: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "03",
+   "start": 1119.22,
+   "end": 1234.62,
+   "merged_start": 7598.22,
+   "title": "What a trace is, and what the xy, xz and yz traces mean",
+   "type": "explain",
+   "lecture": "13.6 Part 1: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "03",
+   "start": 954.89,
+   "end": 1119.06,
+   "merged_start": 7433.89,
+   "title": "Sketching x^2 + z^2 = 1, a circular cylinder lying along the y-axis",
+   "type": "example",
+   "lecture": "13.6 Part 1: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "03",
+   "start": 1199.96,
+   "end": 1541.47,
+   "merged_start": 7678.96,
+   "title": "Sketching z = 9 - x^2, a parabolic cylinder that runs along the y-axis",
+   "type": "example",
+   "lecture": "13.6 Part 1: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "03",
+   "start": 1585.89,
+   "end": 2074.22,
+   "merged_start": 8064.89,
+   "title": "Rebuilding the sphere of radius 4 from its three traces and from slices at fixed z",
+   "type": "example",
+   "lecture": "13.6 Part 1: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 1209.34,
+   "end": 1347.85,
+   "merged_start": 130791.34,
+   "title": "Find the three coordinate-plane traces of w^2 - y^2 + (3/2)z^2 = 1, two hyperbolas and an ellipse, and combine them into a sketch.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  }
+ ],
+ "quadrics": [
+  {
+   "video": "04",
+   "start": 1534.58,
+   "end": 1869.51,
+   "merged_start": 11252.58,
+   "title": "Why vertical slices of a one-sheet hyperboloid switch direction, depending on whether the cut passes through the neck",
+   "type": "explain",
+   "lecture": "13.6 Part 2: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "04",
+   "start": 2788.41,
+   "end": 2887.9,
+   "merged_start": 12506.41,
+   "title": "How a two-sheet hyperboloid differs from a one-sheet one, and how its missing intercepts and traces show the gap",
+   "type": "explain",
+   "lecture": "13.6 Part 2: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "04",
+   "start": 2900.8,
+   "end": 3229.3,
+   "merged_start": 12618.8,
+   "title": "Summary of the quadric surfaces and their standard equations: ellipsoid, paraboloid, both hyperboloids, cone and saddle",
+   "type": "explain",
+   "lecture": "13.6 Part 2: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 1348.51,
+   "end": 1426.43,
+   "merged_start": 130930.51,
+   "title": "How the one-sheet hyperboloid, the detached two-sheet hyperboloid and the saddle-shaped hyperbolic paraboloid differ in shape.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  },
+  {
+   "video": "04",
+   "start": 182.58,
+   "end": 498.98,
+   "merged_start": 9900.58,
+   "title": "x^2 + y^2 - z^2 = 1, part 1: intercepts and horizontal slices, which are circles that grow away from the xy-plane",
+   "type": "example",
+   "lecture": "13.6 Part 2: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "04",
+   "start": 511.04,
+   "end": 896.47,
+   "merged_start": 10229.04,
+   "title": "x^2 + y^2 - z^2 = 1, part 2: the xz trace and slices at fixed y, which are hyperbolas that switch direction",
+   "type": "example",
+   "lecture": "13.6 Part 2: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "04",
+   "start": 1149.93,
+   "end": 1534.58,
+   "merged_start": 10867.93,
+   "title": "x^2 + y^2 - z^2 = 1, part 3: putting the three traces together into a vase shape, the hyperboloid of one sheet",
+   "type": "example",
+   "lecture": "13.6 Part 2: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "04",
+   "start": 1878.81,
+   "end": 2542.78,
+   "merged_start": 11596.81,
+   "title": "Intercepts, traces and slices of -x^2 - y^2 + z^2 = 1, the hyperboloid of two sheets",
+   "type": "example",
+   "lecture": "13.6 Part 2: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 938.3,
+   "end": 1374.7,
+   "merged_start": 130520.3,
+   "title": "Identify 2x^2+3z^2 = 4x+2y^2 as a hyperboloid of one sheet by completing the square, checking signs and sketching traces.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  },
+  {
+   "video": "03",
+   "start": 2084.76,
+   "end": 2693.73,
+   "merged_start": 8563.76,
+   "title": "Sketching x^2 + y^2 = z^2 from intercepts, traces and slices to find a double cone",
+   "type": "example",
+   "lecture": "13.6 Part 1: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "03",
+   "start": 2693.73,
+   "end": 3025.64,
+   "merged_start": 9172.73,
+   "title": "Sketching z = x^2 + y^2 from its traces to find a paraboloid (includes a pause to try it yourself)",
+   "type": "example",
+   "lecture": "13.6 Part 1: Quadric Surfaces",
+   "confidence": "high"
+  },
+  {
+   "video": "03",
+   "start": 3025.64,
+   "end": 3237.62,
+   "merged_start": 9504.64,
+   "title": "Quick look at z = x^2 - y^2, the hyperbolic paraboloid, through its parabola and hyperbola slices",
+   "type": "example",
+   "lecture": "13.6 Part 1: Quadric Surfaces",
+   "confidence": "high"
+  }
+ ],
+ "vector-functions": [
+  {
+   "video": "05",
+   "start": 179.56,
+   "end": 306.13,
+   "merged_start": 13137.56,
+   "title": "What a vector-valued function is: a scalar goes in and a vector comes out",
+   "type": "explain",
+   "lecture": "14.1 Vector-Valued Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "05",
+   "start": 311.39,
+   "end": 463.59,
+   "merged_start": 13269.39,
+   "title": "The equation of a line as a vector function whose tip traces out the points of the line",
+   "type": "explain",
+   "lecture": "14.1 Vector-Valued Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "05",
+   "start": 581.24,
+   "end": 696.02,
+   "merged_start": 13539.24,
+   "title": "Positive orientation: the direction of travel along a curve as t increases",
+   "type": "explain",
+   "lecture": "14.1 Vector-Valued Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "05",
+   "start": 1071.81,
+   "end": 1421.99,
+   "merged_start": 14029.81,
+   "title": "Identifying a curve by relating x, y and z to find a surface that holds it, shown with <cos t, sin t, 0> on a cylinder",
+   "type": "explain",
+   "lecture": "14.1 Vector-Valued Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "05",
+   "start": 2911.77,
+   "end": 3156.33,
+   "merged_start": 15869.77,
+   "title": "Domain of a vector function as the overlap of its component domains, with an example that gives 0 to 1",
+   "type": "explain",
+   "lecture": "14.1 Vector-Valued Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "05",
+   "start": 463.59,
+   "end": 581.24,
+   "merged_start": 13421.59,
+   "title": "Line starting at (1,2,3) with direction <3,3,3>, written as a vector function",
+   "type": "example",
+   "lecture": "14.1 Vector-Valued Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "05",
+   "start": 729.6,
+   "end": 1051.75,
+   "merged_start": 13687.6,
+   "title": "Graphing <cos t, sin t, 0> for t from 0 to pi/2 by plotting points, with its counterclockwise direction",
+   "type": "example",
+   "lecture": "14.1 Vector-Valued Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "05",
+   "start": 1428.01,
+   "end": 1822.91,
+   "merged_start": 14386.01,
+   "title": "Sketching <0, cos t, 2 sin t> as a quarter ellipse on an elliptic cylinder",
+   "type": "example",
+   "lecture": "14.1 Vector-Valued Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "05",
+   "start": 1822.91,
+   "end": 2151.2,
+   "merged_start": 14780.91,
+   "title": "Sketching <cos t, sin t, t> as a spiral that climbs around a cylinder",
+   "type": "example",
+   "lecture": "14.1 Vector-Valued Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "05",
+   "start": 2151.2,
+   "end": 2609.04,
+   "merged_start": 15109.2,
+   "title": "Showing that <t cos t, t, t sin t> lies on the cone x^2 + z^2 = y^2 and sketching the curve",
+   "type": "example",
+   "lecture": "14.1 Vector-Valued Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "05",
+   "start": 2613.86,
+   "end": 2911.77,
+   "merged_start": 15571.86,
+   "title": "Finding where <t cos t, t, t sin t> meets the plane x - z = 0, for t from 0 to 2 pi",
+   "type": "example",
+   "lecture": "14.1 Vector-Valued Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "06",
+   "start": 1403.34,
+   "end": 1615.66,
+   "merged_start": 17601.34,
+   "title": "Showing that <t cos t, t sin t, t> is a spiral on the cone x^2 + y^2 = z^2",
+   "type": "example",
+   "lecture": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+   "confidence": "high"
+  }
+ ],
+ "vector-derivatives": [
+  {
+   "video": "06",
+   "start": 226.26,
+   "end": 484.12,
+   "merged_start": 16424.26,
+   "title": "Limit definition of the derivative, reviewed for scalar functions and then extended to vector functions",
+   "type": "explain",
+   "lecture": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "06",
+   "start": 484.12,
+   "end": 988.16,
+   "merged_start": 16682.12,
+   "title": "Why the derivative of a vector function is a vector tangent to the curve",
+   "type": "explain",
+   "lecture": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "06",
+   "start": 988.16,
+   "end": 1174.89,
+   "merged_start": 17186.16,
+   "title": "Why a vector function is differentiated one component at a time",
+   "type": "explain",
+   "lecture": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "06",
+   "start": 2198.3,
+   "end": 2448.15,
+   "merged_start": 18396.3,
+   "title": "Product rules for the dot product and the cross product, and why order matters for the cross product",
+   "type": "explain",
+   "lecture": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "06",
+   "start": 2448.15,
+   "end": 2703.7,
+   "merged_start": 18646.15,
+   "title": "Integrating vector functions: the vector constant, and the definite integral as displacement",
+   "type": "explain",
+   "lecture": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "06",
+   "start": 1635.29,
+   "end": 1770.94,
+   "merged_start": 17833.29,
+   "title": "Derivative of <t cos t, t sin t, t> and how to get the tangent vector at t = pi/2",
+   "type": "example",
+   "lecture": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "06",
+   "start": 1770.94,
+   "end": 1941.67,
+   "merged_start": 17968.94,
+   "title": "Length of the tangent vector to the spiral <t cos t, t sin t, t>, and why it grows with t",
+   "type": "example",
+   "lecture": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 1358.16,
+   "end": 1684.95,
+   "merged_start": 127700.16,
+   "title": "Find where the tangent line to r(t) = (4 sqrt(t), t, 5-t^2) at (4,1,4) meets the xy-plane, using r'(1) as the direction vector.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  }
+ ],
+ "curvature": [
+  {
+   "video": "08",
+   "start": 2096.21,
+   "end": 2467.04,
+   "merged_start": 24773.21,
+   "title": "Curvature as how fast the unit tangent vector turns per unit of arc length, compared on a straight line, a gentle curve and a sharp curve.",
+   "type": "explain",
+   "lecture": "14.4 Length of Curves and 14.5 Curvature",
+   "confidence": "high"
+  },
+  {
+   "video": "08",
+   "start": 2468.28,
+   "end": 2878.56,
+   "merged_start": 25145.28,
+   "title": "Use the chain rule and ds/dt = |r'(t)| to get the practical formula: curvature is |T'(t)| divided by |r'(t)|.",
+   "type": "explain",
+   "lecture": "14.4 Length of Curves and 14.5 Curvature",
+   "confidence": "high"
+  },
+  {
+   "video": "08",
+   "start": 2878.56,
+   "end": 2961.1,
+   "merged_start": 25555.56,
+   "title": "The alternative curvature formula using the cross product of acceleration and velocity.",
+   "type": "explain",
+   "lecture": "14.4 Length of Curves and 14.5 Curvature",
+   "confidence": "high"
+  },
+  {
+   "video": "06",
+   "start": 1941.67,
+   "end": 2092.18,
+   "merged_start": 18139.67,
+   "title": "The unit tangent vector T, the tangent vector divided by its length, computed for a spiral (curvature itself is not covered)",
+   "type": "explain",
+   "lecture": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "38",
+   "start": 3065.01,
+   "end": 3129.37,
+   "merged_start": 122928.01,
+   "title": "The two curvature formulas, |T'|/|v| and |r'' x r'|/|r'|^3, and when to use each.",
+   "type": "explain",
+   "lecture": "Exam 1 Review",
+   "confidence": "high"
+  }
+ ],
+ "motion": [
+  {
+   "video": "06",
+   "start": 2749.53,
+   "end": 2834.52,
+   "merged_start": 18947.53,
+   "title": "Velocity, speed and acceleration defined from the position vector",
+   "type": "explain",
+   "lecture": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "06",
+   "start": 2834.52,
+   "end": 3142.33,
+   "merged_start": 19032.52,
+   "title": "Finding velocity from acceleration <1, t, t^2> and initial velocity <1,2,3>",
+   "type": "example",
+   "lecture": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "38",
+   "start": 889.13,
+   "end": 947.01,
+   "merged_start": 120752.13,
+   "title": "Compute the speed of r(t)=(3t^2-1, 4t^2+5) as the magnitude of r'(t), giving 10t.",
+   "type": "example",
+   "lecture": "Exam 1 Review",
+   "confidence": "high"
+  }
+ ],
+ "projectiles": [
+  {
+   "video": "07",
+   "start": 1901.16,
+   "end": 2231.64,
+   "merged_start": 21338.16,
+   "title": "Projectile setup with gravity only, and what time of flight, range and maximum height mean.",
+   "type": "explain",
+   "lecture": "14.3 Part 2: Motion in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "07",
+   "start": 2216.62,
+   "end": 2526.09,
+   "merged_start": 21653.62,
+   "title": "Integrate the acceleration to get velocity and again to get position, using the initial velocity and initial position to fix each vector constant.",
+   "type": "explain",
+   "lecture": "14.3 Part 2: Motion in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "07",
+   "start": 2499.42,
+   "end": 2935.26,
+   "merged_start": 21936.42,
+   "title": "Object launched from the origin with initial velocity (1.25, 2.5, 5) and g = 10: find the time of flight, range and maximum height (the lecturer says 1.5 m, but the height formula gives 1.25 m).",
+   "type": "example",
+   "lecture": "14.3 Part 2: Motion in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "07",
+   "start": 2941.18,
+   "end": 3172.49,
+   "merged_start": 22378.18,
+   "title": "Same launch with the initial velocity doubled: the time of flight doubles and the range becomes four times as large.",
+   "type": "example",
+   "lecture": "14.3 Part 2: Motion in Space",
+   "confidence": "high"
+  },
+  {
+   "video": "06",
+   "start": 2834.52,
+   "end": 3142.33,
+   "merged_start": 19032.52,
+   "title": "Initial value problem: integrate acceleration <1, t, t^2> and fix the vector constant with the initial velocity <1,2,3>",
+   "type": "example",
+   "lecture": "14.2, 14.3 Part 1: Calculus of Vector-Valued Functions, Motion in Space",
+   "confidence": "high"
+  }
+ ],
+ "arc-length": [
+  {
+   "video": "08",
+   "start": 225.55,
+   "end": 758.83,
+   "merged_start": 22902.55,
+   "title": "Approximate a short piece of the curve by h times the length of r'(t), then add the pieces to get the arc length integral.",
+   "type": "explain",
+   "lecture": "14.4 Length of Curves and 14.5 Curvature",
+   "confidence": "high"
+  },
+  {
+   "video": "08",
+   "start": 779.96,
+   "end": 1054.84,
+   "merged_start": 23456.96,
+   "title": "Length of the helix (cos t, sin t, t) from t = pi/2 to t = 2 pi.",
+   "type": "example",
+   "lecture": "14.4 Length of Curves and 14.5 Curvature",
+   "confidence": "high"
+  }
+ ],
+ "arc-parameter": [
+  {
+   "video": "08",
+   "start": 1054.84,
+   "end": 1279.7,
+   "merged_start": 23731.84,
+   "title": "The arc length function s(t): leave the upper limit as t and integrate the speed in a dummy variable u.",
+   "type": "explain",
+   "lecture": "14.4 Length of Curves and 14.5 Curvature",
+   "confidence": "high"
+  },
+  {
+   "video": "08",
+   "start": 1439.68,
+   "end": 1681.66,
+   "merged_start": 24116.68,
+   "title": "Why a curve can be tracked by distance travelled s instead of time t, with the highway marker comparison.",
+   "type": "explain",
+   "lecture": "14.4 Length of Curves and 14.5 Curvature",
+   "confidence": "high"
+  },
+  {
+   "video": "08",
+   "start": 1279.7,
+   "end": 1415.75,
+   "merged_start": 23956.7,
+   "title": "Arc length function of the helix (cos t, sin t, t) starting at t = pi/2, checked at t = 2 pi.",
+   "type": "example",
+   "lecture": "14.4 Length of Curves and 14.5 Curvature",
+   "confidence": "high"
+  },
+  {
+   "video": "08",
+   "start": 1684.71,
+   "end": 2007.12,
+   "merged_start": 24361.71,
+   "title": "Rewrite the helix (cos t, sin t, t) in terms of arc length s, including the new bounds for s.",
+   "type": "example",
+   "lecture": "14.4 Length of Curves and 14.5 Curvature",
+   "confidence": "high"
+  },
+  {
+   "video": "38",
+   "start": 772.12,
+   "end": 1070.3,
+   "merged_start": 120635.12,
+   "title": "Find the speed of an object on r(t)=(3t^2-1, 4t^2+5) at the moment it has traveled a distance of 5, using the arc length function s(t).",
+   "type": "example",
+   "lecture": "Exam 1 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 1086.16,
+   "end": 1321.39,
+   "merged_start": 133907.16,
+   "title": "Find the x-coordinate of a particle on r(t) = (2t, 1-2t, 5+t) after it has traveled a distance of 3, using the arc length function s(t) = 3t.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  }
+ ],
+ "domains-levels": [
+  {
+   "video": "09",
+   "start": 411.43,
+   "end": 766.87,
+   "merged_start": 26327.43,
+   "title": "Inputs, output and domain of a function of two variables, showing that the domain is now a region of the plane.",
+   "type": "explain",
+   "lecture": "15.1 Functions of Several Variables",
+   "confidence": "high"
+  },
+  {
+   "video": "09",
+   "start": 766.87,
+   "end": 867.19,
+   "merged_start": 26682.87,
+   "title": "Using solid and dashed boundary lines to show which edges belong to the domain.",
+   "type": "explain",
+   "lecture": "15.1 Functions of Several Variables",
+   "confidence": "high"
+  },
+  {
+   "video": "09",
+   "start": 1080.46,
+   "end": 1243.69,
+   "merged_start": 26996.46,
+   "title": "What level curves (contours) are: set z equal to a constant in the range and graph f(x,y) = constant.",
+   "type": "explain",
+   "lecture": "15.1 Functions of Several Variables",
+   "confidence": "high"
+  },
+  {
+   "video": "09",
+   "start": 871.63,
+   "end": 996.82,
+   "merged_start": 26787.63,
+   "title": "Range of z = sqrt(9 - x^2) - sqrt(25 - y^2), found from the extreme values of each part.",
+   "type": "example",
+   "lecture": "15.1 Functions of Several Variables",
+   "confidence": "high"
+  },
+  {
+   "video": "09",
+   "start": 1231.91,
+   "end": 1601.72,
+   "merged_start": 27147.91,
+   "title": "Identify z = 5 - x^2 - y^2 as a paraboloid opening down and find its domain and range.",
+   "type": "example",
+   "lecture": "15.1 Functions of Several Variables",
+   "confidence": "high"
+  },
+  {
+   "video": "09",
+   "start": 1601.72,
+   "end": 2044.48,
+   "merged_start": 27517.72,
+   "title": "Level curves of z = 5 - x^2 - y^2 at z = 5, 1 and 0, collected into a contour map.",
+   "type": "example",
+   "lecture": "15.1 Functions of Several Variables",
+   "confidence": "high"
+  },
+  {
+   "video": "09",
+   "start": 2044.48,
+   "end": 2278.74,
+   "merged_start": 27960.48,
+   "title": "Domain and range of f(x,y) = sin(xy).",
+   "type": "example",
+   "lecture": "15.1 Functions of Several Variables",
+   "confidence": "high"
+  },
+  {
+   "video": "09",
+   "start": 2278.74,
+   "end": 2807.09,
+   "merged_start": 28194.739999999998,
+   "title": "Level curves of f(x,y) = sin(xy): hyperbolas xy = k, with the height z = sin k for several values of k.",
+   "type": "example",
+   "lecture": "15.1 Functions of Several Variables",
+   "confidence": "high"
+  },
+  {
+   "video": "09",
+   "start": 2807.61,
+   "end": 3023.62,
+   "merged_start": 28723.61,
+   "title": "Compare the coloured contour plot of sin(xy) with its 3D surface and its sine wave slices.",
+   "type": "example",
+   "lecture": "15.1 Functions of Several Variables",
+   "confidence": "high"
+  }
+ ],
+ "level-surfaces": [
+  {
+   "video": "09",
+   "start": 996.82,
+   "end": 1078.98,
+   "merged_start": 26912.82,
+   "title": "Functions of three variables: the domain gains a dimension, the range does not, and the graph can no longer be pictured (level surfaces themselves are not worked out here).",
+   "type": "explain",
+   "lecture": "15.1 Functions of Several Variables",
+   "confidence": "high"
+  }
+ ],
+ "limits-2d": [
+  {
+   "video": "10",
+   "start": 625.1,
+   "end": 789.71,
+   "merged_start": 29781.1,
+   "title": "Meaning and notation of a limit of f(x,y) as (x,y) approaches (a,b).",
+   "type": "explain",
+   "lecture": "15.2 Limits and Continuity",
+   "confidence": "high"
+  },
+  {
+   "video": "10",
+   "start": 794.89,
+   "end": 1129.98,
+   "merged_start": 29950.89,
+   "title": "Why a two-variable limit must be the same along every path, and why checking paths one by one can never finish.",
+   "type": "explain",
+   "lecture": "15.2 Limits and Continuity",
+   "confidence": "high"
+  },
+  {
+   "video": "10",
+   "start": 1685.48,
+   "end": 1792.26,
+   "merged_start": 30841.48,
+   "title": "The two-path test: two paths giving different numbers prove that the limit does not exist.",
+   "type": "explain",
+   "lecture": "15.2 Limits and Continuity",
+   "confidence": "high"
+  },
+  {
+   "video": "38",
+   "start": 1120.94,
+   "end": 1274.54,
+   "merged_start": 120983.94,
+   "title": "Strategy for two-variable limits: check vertical, horizontal and diagonal paths, and why equal path limits do not prove the limit exists.",
+   "type": "explain",
+   "lecture": "Exam 1 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "10",
+   "start": 1799.46,
+   "end": 2045.85,
+   "merged_start": 30955.46,
+   "title": "Show that (y^2 - 4x^2)/(2x^2 + y^2) has no limit at (0,0) by comparing the paths x = 0 and y = 0.",
+   "type": "example",
+   "lecture": "15.2 Limits and Continuity",
+   "confidence": "high"
+  },
+  {
+   "video": "10",
+   "start": 2076.82,
+   "end": 2177.3,
+   "merged_start": 31232.82,
+   "title": "See on the surface of (y^2 - 4x^2)/(2x^2 + y^2) how the ridge and the valley head to different heights at the origin.",
+   "type": "example",
+   "lecture": "15.2 Limits and Continuity",
+   "confidence": "high"
+  },
+  {
+   "video": "10",
+   "start": 2183.56,
+   "end": 2672.08,
+   "merged_start": 31339.56,
+   "title": "Limit of (x^2 - y^2)/(x + y) at (0,0): matching paths are not enough, so factor and cancel to get 0 for every path.",
+   "type": "example",
+   "lecture": "15.2 Limits and Continuity",
+   "confidence": "high"
+  },
+  {
+   "video": "10",
+   "start": 2719.14,
+   "end": 2939.44,
+   "merged_start": 31875.14,
+   "title": "Limit of sin(x^2 + y^2)/(x^2 + y^2) at (0,0), using the substitution u = x^2 + y^2.",
+   "type": "example",
+   "lecture": "15.2 Limits and Continuity",
+   "confidence": "high"
+  },
+  {
+   "video": "38",
+   "start": 1098.54,
+   "end": 1871.56,
+   "merged_start": 120961.54,
+   "title": "Show the limit of (x^4+y^4)/(x^2+y^2) at the origin is 0 by checking simple paths and then rewriting the numerator in a path-independent way.",
+   "type": "example",
+   "lecture": "Exam 1 Review",
+   "confidence": "high"
+  }
+ ],
+ "continuity-2d": [
+  {
+   "video": "10",
+   "start": 398.36,
+   "end": 618.34,
+   "merged_start": 29554.36,
+   "title": "Review of continuity in one variable (limit equals function value) and the common functions that are continuous wherever defined.",
+   "type": "explain",
+   "lecture": "15.2 Limits and Continuity",
+   "confidence": "high"
+  },
+  {
+   "video": "10",
+   "start": 1181.38,
+   "end": 1296.78,
+   "merged_start": 30337.38,
+   "title": "If a two-variable function is continuous at a point, its limit there is simply its function value.",
+   "type": "explain",
+   "lecture": "15.2 Limits and Continuity",
+   "confidence": "high"
+  },
+  {
+   "video": "10",
+   "start": 1499.12,
+   "end": 1680.64,
+   "merged_start": 30655.12,
+   "title": "A rational function undefined at (0,0) is not continuous there, but its limit may still exist.",
+   "type": "explain",
+   "lecture": "15.2 Limits and Continuity",
+   "confidence": "high"
+  },
+  {
+   "video": "10",
+   "start": 1129.98,
+   "end": 1405.8,
+   "merged_start": 30285.98,
+   "title": "Limit of ln((1 + y^2)/(x^2 + xy)) at (1,0), found by continuity and direct substitution.",
+   "type": "example",
+   "lecture": "15.2 Limits and Continuity",
+   "confidence": "high"
+  }
+ ],
+ "partials": [
+  {
+   "video": "11",
+   "start": 215.84,
+   "end": 446.74,
+   "merged_start": 32611.84,
+   "title": "Why partial derivatives are needed: wind chill depends on both temperature and wind speed, and we want each effect separately.",
+   "type": "explain",
+   "lecture": "15.3 Partial Derivatives",
+   "confidence": "high"
+  },
+  {
+   "video": "11",
+   "start": 451.84,
+   "end": 741.7,
+   "merged_start": 32847.84,
+   "title": "Limit definition and notation of the partial derivatives of f(x,y), and the rule of treating the other variable as a constant.",
+   "type": "explain",
+   "lecture": "15.3 Partial Derivatives",
+   "confidence": "high"
+  },
+  {
+   "video": "11",
+   "start": 757.59,
+   "end": 979.7,
+   "merged_start": 33153.59,
+   "title": "Both partial derivatives of x^2 + y^2 + xy.",
+   "type": "example",
+   "lecture": "15.3 Partial Derivatives",
+   "confidence": "high"
+  },
+  {
+   "video": "11",
+   "start": 1025.28,
+   "end": 1293.23,
+   "merged_start": 33421.28,
+   "title": "Both partial derivatives of x^3 + tan(xy), using the chain rule.",
+   "type": "example",
+   "lecture": "15.3 Partial Derivatives",
+   "confidence": "high"
+  },
+  {
+   "video": "11",
+   "start": 1293.41,
+   "end": 1520.97,
+   "merged_start": 33689.41,
+   "title": "Interpret the partial derivatives of wind chill as rates of change along a row or a column of the wind chill chart.",
+   "type": "example",
+   "lecture": "15.3 Partial Derivatives",
+   "confidence": "high"
+  }
+ ],
+ "higher-partials": [
+  {
+   "video": "11",
+   "start": 1664.05,
+   "end": 1893.97,
+   "merged_start": 34060.05,
+   "title": "Second-order partial derivatives and how to read the order of differentiation in each notation.",
+   "type": "explain",
+   "lecture": "15.3 Partial Derivatives",
+   "confidence": "high"
+  },
+  {
+   "video": "11",
+   "start": 1991.34,
+   "end": 2164.6,
+   "merged_start": 34387.34,
+   "title": "Mixed partial derivatives, and the fact that they are equal when the lower-order partials are continuous.",
+   "type": "explain",
+   "lecture": "15.3 Partial Derivatives",
+   "confidence": "high"
+  },
+  {
+   "video": "11",
+   "start": 1534.3,
+   "end": 1998.32,
+   "merged_start": 33930.3,
+   "title": "All first and second partial derivatives of e^x sin y, including both mixed partials.",
+   "type": "example",
+   "lecture": "15.3 Partial Derivatives",
+   "confidence": "high"
+  },
+  {
+   "video": "11",
+   "start": 2164.6,
+   "end": 2573.74,
+   "merged_start": 34560.6,
+   "title": "First partials and f_xx of e^(x^2 y), using the product rule.",
+   "type": "example",
+   "lecture": "15.3 Partial Derivatives",
+   "confidence": "high"
+  },
+  {
+   "video": "11",
+   "start": 2593.71,
+   "end": 2765.63,
+   "merged_start": 34989.71,
+   "title": "Mixed partial f_xy of e^(x^2 y), and why f_yx needs no extra work.",
+   "type": "example",
+   "lecture": "15.3 Partial Derivatives",
+   "confidence": "high"
+  },
+  {
+   "video": "11",
+   "start": 2774.98,
+   "end": 3003.32,
+   "merged_start": 35170.98,
+   "title": "Third-order partials f_xyz, f_yxz and f_zzz of f = xyz.",
+   "type": "example",
+   "lecture": "15.3 Partial Derivatives",
+   "confidence": "high"
+  },
+  {
+   "video": "38",
+   "start": 1886.81,
+   "end": 2199.09,
+   "merged_start": 121749.81,
+   "title": "Compute the mixed partial f_xy of f=ln(xy^2+x) with the quotient rule and find it equals 0.",
+   "type": "example",
+   "lecture": "Exam 1 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 2334.13,
+   "end": 2554.79,
+   "merged_start": 135155.13,
+   "title": "Compute the mixed second partial of f = cos(xy), differentiating in y first and then in x with the product rule.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  }
+ ],
+ "chain-rule": [
+  {
+   "video": "12",
+   "start": 210.68,
+   "end": 355.8,
+   "merged_start": 35845.68,
+   "title": "Review of the one-variable chain rule dy/dt = dy/dx times dx/dt.",
+   "type": "explain",
+   "lecture": "15.4 The Chain Rule",
+   "confidence": "high"
+  },
+  {
+   "video": "12",
+   "start": 361.5,
+   "end": 517.84,
+   "merged_start": 35996.5,
+   "title": "Tree diagrams for tracking which variable depends on which, where each step down is a derivative.",
+   "type": "explain",
+   "lecture": "15.4 The Chain Rule",
+   "confidence": "high"
+  },
+  {
+   "video": "12",
+   "start": 639.91,
+   "end": 959.24,
+   "merged_start": 36274.91,
+   "title": "Chain rule for z(x,y) with x and y depending on t: go down each branch of the tree, multiply along it, and add the branches.",
+   "type": "explain",
+   "lecture": "15.4 The Chain Rule",
+   "confidence": "high"
+  },
+  {
+   "video": "38",
+   "start": 2662.05,
+   "end": 2736.24,
+   "merged_start": 122525.05,
+   "title": "Use a tree diagram to follow every branch from f through x and y down to t and add the products of derivatives.",
+   "type": "explain",
+   "lecture": "Exam 1 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "12",
+   "start": 558.31,
+   "end": 1073.24,
+   "merged_start": 36193.31,
+   "title": "Find dz/dt for z = x^3 + y^2 with x = cos t and y = ln t, using a tree diagram.",
+   "type": "example",
+   "lecture": "15.4 The Chain Rule",
+   "confidence": "high"
+  },
+  {
+   "video": "12",
+   "start": 1080.6,
+   "end": 1194.89,
+   "merged_start": 36715.6,
+   "title": "Check dz/dt for z = x^3 + y^2 by substituting x = cos t and y = ln t before differentiating.",
+   "type": "example",
+   "lecture": "15.4 The Chain Rule",
+   "confidence": "high"
+  },
+  {
+   "video": "12",
+   "start": 1275.16,
+   "end": 1714.8,
+   "merged_start": 36910.16,
+   "title": "Find the partial of z with respect to u for z = sin(x + y), x = u^2 + v, y = 1 - 2uv.",
+   "type": "example",
+   "lecture": "15.4 The Chain Rule",
+   "confidence": "high"
+  },
+  {
+   "video": "12",
+   "start": 1893.7,
+   "end": 2028.92,
+   "merged_start": 37528.7,
+   "title": "Find the partial of z with respect to v for z = sin(x + y), x = u^2 + v, y = 1 - 2uv.",
+   "type": "example",
+   "lecture": "15.4 The Chain Rule",
+   "confidence": "high"
+  },
+  {
+   "video": "38",
+   "start": 2619.25,
+   "end": 2963.96,
+   "merged_start": 122482.25,
+   "title": "Compute the partial of f=2x^2y+xy^3 with respect to t at (s,t)=(1,2) where x=g(s,t) and y=h(s,t) using the chain rule tree.",
+   "type": "example",
+   "lecture": "Exam 1 Review",
+   "confidence": "high"
+  }
+ ],
+ "implicit-diff": [
+  {
+   "video": "12",
+   "start": 2267.28,
+   "end": 2658.72,
+   "merged_start": 37902.28,
+   "title": "Move everything to one side as F(x,y) = 0 and use the tree to derive dy/dx = -F_x/F_y, shown on x^2 + 2y^2 = 4.",
+   "type": "explain",
+   "lecture": "15.4 The Chain Rule",
+   "confidence": "high"
+  },
+  {
+   "video": "12",
+   "start": 2081.14,
+   "end": 2210.93,
+   "merged_start": 37716.14,
+   "title": "Find dy/dx for x^2 + 2y^2 = 4 with ordinary single-variable implicit differentiation.",
+   "type": "example",
+   "lecture": "15.4 The Chain Rule",
+   "confidence": "high"
+  },
+  {
+   "video": "12",
+   "start": 2748.45,
+   "end": 3168.97,
+   "merged_start": 38383.45,
+   "title": "Find the partial of z with respect to y when xy + yz + xz = 3 defines z as a function of x and y.",
+   "type": "example",
+   "lecture": "15.4 The Chain Rule",
+   "confidence": "high"
+  }
+ ],
+ "directional": [
+  {
+   "video": "13",
+   "start": 294.95,
+   "end": 628.45,
+   "merged_start": 39169.95,
+   "title": "Level curves of a hill show what the partial derivatives mean when walking east or north, and why another direction needs a directional derivative.",
+   "type": "explain",
+   "lecture": "15.5 Directional Derivative and the Gradient",
+   "confidence": "high"
+  },
+  {
+   "video": "13",
+   "start": 628.45,
+   "end": 975.6,
+   "merged_start": 39503.45,
+   "title": "Definition of the directional derivative along a unit vector, first as a limit and then as the practical formula f_x a + f_y b.",
+   "type": "explain",
+   "lecture": "15.5 Directional Derivative and the Gradient",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 1448.35,
+   "end": 1514.77,
+   "merged_start": 134269.35,
+   "title": "The directional derivative is the gradient dotted with a unit vector that specifies the direction.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  },
+  {
+   "video": "13",
+   "start": 975.6,
+   "end": 1367.49,
+   "merged_start": 39850.6,
+   "title": "Rate of change of cos(2x+3y) at (2,1) in the direction toward the origin, including making the direction a unit vector.",
+   "type": "example",
+   "lecture": "15.5 Directional Derivative and the Gradient",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 1390.2,
+   "end": 1628.37,
+   "merged_start": 134211.2,
+   "title": "Find the directional derivative of f = 5 - 4x^2 - 3y at (x,y) toward the origin by normalizing the vector (-x,-y).",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  },
+  {
+   "video": "38",
+   "start": 2209.36,
+   "end": 2619.25,
+   "merged_start": 122072.36,
+   "title": "Find the unit vector giving the minimum directional derivative of f=x^2+3y^2 at (2,1) by normalizing and reversing the gradient.",
+   "type": "example",
+   "lecture": "Exam 1 Review",
+   "confidence": "high"
+  }
+ ],
+ "gradient": [
+  {
+   "video": "13",
+   "start": 1403.62,
+   "end": 1684.98,
+   "merged_start": 40278.62,
+   "title": "Definition of the gradient, and the directional derivative as the dot product of the gradient with a unit vector.",
+   "type": "explain",
+   "lecture": "15.5 Directional Derivative and the Gradient",
+   "confidence": "high"
+  },
+  {
+   "video": "13",
+   "start": 1684.98,
+   "end": 2123.04,
+   "merged_start": 40559.98,
+   "title": "The gradient points in the direction of steepest ascent, its length is the maximum rate of change, and the opposite direction is steepest descent.",
+   "type": "explain",
+   "lecture": "15.5 Directional Derivative and the Gradient",
+   "confidence": "high"
+  },
+  {
+   "video": "13",
+   "start": 2123.04,
+   "end": 2466.47,
+   "merged_start": 40998.04,
+   "title": "The directional derivative is zero along a level curve, so the gradient is perpendicular to the level curve.",
+   "type": "explain",
+   "lecture": "15.5 Directional Derivative and the Gradient",
+   "confidence": "high"
+  },
+  {
+   "video": "13",
+   "start": 2493.45,
+   "end": 2887.92,
+   "merged_start": 41368.45,
+   "title": "Using the gradient and a tangent vector to derive the slope of a level curve, dy/dx = -f_x/f_y.",
+   "type": "explain",
+   "lecture": "15.5 Directional Derivative and the Gradient",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 1628.37,
+   "end": 1814.31,
+   "merged_start": 134449.37,
+   "title": "What the gradient tells you: direction of greatest increase, magnitude as the maximum directional derivative, and being perpendicular to level curves.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  },
+  {
+   "video": "38",
+   "start": 2283.2,
+   "end": 2427.86,
+   "merged_start": 122146.2,
+   "title": "The gradient points in the direction of greatest increase, the opposite direction gives the minimum directional derivative, and perpendicular directions give zero.",
+   "type": "explain",
+   "lecture": "Exam 1 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "13",
+   "start": 2906.1,
+   "end": 3083.02,
+   "merged_start": 41781.1,
+   "title": "Slope of the level curve of x e^y at the point (1,2).",
+   "type": "example",
+   "lecture": "15.5 Directional Derivative and the Gradient",
+   "confidence": "high"
+  }
+ ],
+ "linear-approx": [
+  {
+   "video": "14",
+   "start": 264.92,
+   "end": 421.68,
+   "merged_start": 42378.92,
+   "title": "Review of the one-variable case: the tangent line approximates a curve near the point of tangency.",
+   "type": "explain",
+   "lecture": "15.6 Tangent Plane and Linear Approximation",
+   "confidence": "high"
+  },
+  {
+   "video": "14",
+   "start": 1941.8,
+   "end": 2096.16,
+   "merged_start": 44055.8,
+   "title": "Near the point of tangency the tangent plane is close to the surface and is easier to evaluate than the function.",
+   "type": "explain",
+   "lecture": "15.6 Tangent Plane and Linear Approximation",
+   "confidence": "high"
+  },
+  {
+   "video": "14",
+   "start": 2327.8,
+   "end": 2504.21,
+   "merged_start": 44441.8,
+   "title": "Rewriting the tangent plane equation as the differential dz = f_x dx + f_y dy to estimate a change in z.",
+   "type": "explain",
+   "lecture": "15.6 Tangent Plane and Linear Approximation",
+   "confidence": "high"
+  },
+  {
+   "video": "14",
+   "start": 2788.7,
+   "end": 2859.87,
+   "merged_start": 44902.7,
+   "title": "What a differential is good for: measuring how sensitive an output is to small changes, with an aircraft illustration.",
+   "type": "explain",
+   "lecture": "15.6 Tangent Plane and Linear Approximation",
+   "confidence": "high"
+  },
+  {
+   "video": "14",
+   "start": 1966.84,
+   "end": 2238.98,
+   "merged_start": 44080.84,
+   "title": "Approximating sqrt(x^2+y^2) at (3.01, 3.99) with the tangent plane at (3,4,5) and comparing with the true value.",
+   "type": "example",
+   "lecture": "15.6 Tangent Plane and Linear Approximation",
+   "confidence": "high"
+  },
+  {
+   "video": "14",
+   "start": 2472.43,
+   "end": 2788.7,
+   "merged_start": 44586.43,
+   "title": "Estimating the change in z = x^2 y when x goes from 1 to 1.01 and y goes from 3 to 2.91.",
+   "type": "example",
+   "lecture": "15.6 Tangent Plane and Linear Approximation",
+   "confidence": "high"
+  }
+ ],
+ "tangent-planes": [
+  {
+   "video": "14",
+   "start": 421.68,
+   "end": 603.28,
+   "merged_start": 42535.68,
+   "title": "Picture of the tangent plane as the surface version of the tangent line.",
+   "type": "explain",
+   "lecture": "15.6 Tangent Plane and Linear Approximation",
+   "confidence": "high"
+  },
+  {
+   "video": "14",
+   "start": 583.91,
+   "end": 1327.82,
+   "merged_start": 42697.91,
+   "title": "Why the gradient of F = f(x,y) - z is normal to the tangent plane, using curves on the surface and the chain rule.",
+   "type": "explain",
+   "lecture": "15.6 Tangent Plane and Linear Approximation",
+   "confidence": "high"
+  },
+  {
+   "video": "14",
+   "start": 1316.25,
+   "end": 1611.77,
+   "merged_start": 43430.25,
+   "title": "Writing the tangent plane equation from the normal vector, both with F = 0 and directly for z = f(x,y).",
+   "type": "explain",
+   "lecture": "15.6 Tangent Plane and Linear Approximation",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 224.24,
+   "end": 307.08,
+   "merged_start": 126566.24,
+   "title": "Why the gradient of F = f(x,y) - z is normal to the surface and can serve as the normal vector of the tangent plane.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  },
+  {
+   "video": "14",
+   "start": 1591.15,
+   "end": 1926.2,
+   "merged_start": 43705.15,
+   "title": "Tangent plane to the cone z = sqrt(x^2+y^2) at the point (3,4,5).",
+   "type": "example",
+   "lecture": "15.6 Tangent Plane and Linear Approximation",
+   "confidence": "high"
+  },
+  {
+   "video": "39",
+   "start": 172.01,
+   "end": 426.25,
+   "merged_start": 123275.01,
+   "title": "Find the tangent plane to z=e^(2x) ln y at (1,1,0) by using the gradient of F = e^(2x) ln y - z as the normal vector.",
+   "type": "example",
+   "lecture": "Exam 2 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 210.24,
+   "end": 435.99,
+   "merged_start": 126552.24,
+   "title": "Find the tangent plane to f = x - y^2/2 at (1,2,-1) using the normal vector (1,-2,-1).",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  }
+ ],
+ "critical-points": [
+  {
+   "video": "15",
+   "start": 459.67,
+   "end": 596.95,
+   "merged_start": 45813.67,
+   "title": "A critical point of f(x,y) is where both first partial derivatives equal zero.",
+   "type": "explain",
+   "lecture": "15.7 Part 1: Maximum and Minimum Problems",
+   "confidence": "high"
+  },
+  {
+   "video": "15",
+   "start": 1427.75,
+   "end": 1707.45,
+   "merged_start": 46781.75,
+   "title": "Finding the critical points of x^3 - 48xy + 64y^3 by solving the system of two equations.",
+   "type": "example",
+   "lecture": "15.7 Part 1: Maximum and Minimum Problems",
+   "confidence": "high"
+  },
+  {
+   "video": "15",
+   "start": 1918.86,
+   "end": 2498.21,
+   "merged_start": 47272.86,
+   "title": "Finding all five critical points of xy e^(-x^2-y^2) and pairing the x and y values correctly.",
+   "type": "example",
+   "lecture": "15.7 Part 1: Maximum and Minimum Problems",
+   "confidence": "high"
+  },
+  {
+   "video": "39",
+   "start": 913.74,
+   "end": 1253.12,
+   "merged_start": 124016.74,
+   "title": "Find and classify the critical points of f=x^3-y^3-3xy+6 by setting both partial derivatives to zero.",
+   "type": "example",
+   "lecture": "Exam 2 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 1879.85,
+   "end": 2095.29,
+   "merged_start": 134700.85,
+   "title": "Find the critical points (0,0) and (-1,1) of f = 2x^3 - 6xy - 3y^2 by setting both partial derivatives to zero.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  }
+ ],
+ "second-derivative-test": [
+  {
+   "video": "15",
+   "start": 597.73,
+   "end": 842.07,
+   "merged_start": 45951.73,
+   "title": "Statement of the second derivative test with the discriminant D: minimum, maximum, saddle point, or no conclusion.",
+   "type": "explain",
+   "lecture": "15.7 Part 1: Maximum and Minimum Problems",
+   "confidence": "high"
+  },
+  {
+   "video": "15",
+   "start": 860.05,
+   "end": 1363.73,
+   "merged_start": 46214.05,
+   "title": "What the sign of D says about shape, shown on an upward paraboloid, a downward paraboloid and a saddle.",
+   "type": "explain",
+   "lecture": "15.7 Part 1: Maximum and Minimum Problems",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 2258.29,
+   "end": 2309.36,
+   "merged_start": 135079.29,
+   "title": "When D = 0 the test is inconclusive, so you check how the function behaves at neighboring points.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  },
+  {
+   "video": "15",
+   "start": 1707.45,
+   "end": 1879.08,
+   "merged_start": 47061.45,
+   "title": "Classifying the critical points (0,0) and (4,1) of x^3 - 48xy + 64y^3 with the discriminant.",
+   "type": "example",
+   "lecture": "15.7 Part 1: Maximum and Minimum Problems",
+   "confidence": "high"
+  },
+  {
+   "video": "15",
+   "start": 2485.37,
+   "end": 2725.25,
+   "merged_start": 47839.37,
+   "title": "Applying the discriminant to the five critical points of xy e^(-x^2-y^2); the maximum and minimum labels said in the video are swapped, since points with equal signs are maxima.",
+   "type": "example",
+   "lecture": "15.7 Part 1: Maximum and Minimum Problems",
+   "confidence": "high"
+  },
+  {
+   "video": "15",
+   "start": 2737.85,
+   "end": 3149.29,
+   "merged_start": 48091.85,
+   "title": "What to do when D = 0: checking the signs of xy^2 around (0,0) to show it is neither a maximum nor a minimum.",
+   "type": "example",
+   "lecture": "15.7 Part 1: Maximum and Minimum Problems",
+   "confidence": "high"
+  },
+  {
+   "video": "39",
+   "start": 1079.17,
+   "end": 1253.12,
+   "merged_start": 124182.17,
+   "title": "Use the discriminant D=f_xx f_yy - f_xy^2 to classify (0,0) as a saddle and (-1,1) as a local maximum.",
+   "type": "example",
+   "lecture": "Exam 2 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 2095.29,
+   "end": 2253.09,
+   "merged_start": 134916.29,
+   "title": "Classify the critical points of f = 2x^3 - 6xy - 3y^2 with the discriminant: a saddle at (0,0) and a maximum at (-1,1).",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "medium"
+  }
+ ],
+ "absolute-extrema": [
+  {
+   "video": "16",
+   "start": 394.71,
+   "end": 700.14,
+   "merged_start": 48988.71,
+   "title": "Method for absolute extrema on a region: find interior critical points, search the boundary curves, then compare values.",
+   "type": "explain",
+   "lecture": "15.7 Part 2: Maximum and Minimum Problems",
+   "confidence": "high"
+  },
+  {
+   "video": "16",
+   "start": 737.04,
+   "end": 1221.42,
+   "merged_start": 49331.04,
+   "title": "Triangle example, part 1: setting up x^2 + y^2 - 2x - 4y + 10 over the triangle (0,0), (0,4), (4,0) and finding the interior critical point.",
+   "type": "example",
+   "lecture": "15.7 Part 2: Maximum and Minimum Problems",
+   "confidence": "high"
+  },
+  {
+   "video": "16",
+   "start": 1221.42,
+   "end": 1796.26,
+   "merged_start": 49815.42,
+   "title": "Triangle example, part 2: reducing the function to one variable on each of the three edges and collecting candidate points.",
+   "type": "example",
+   "lecture": "15.7 Part 2: Maximum and Minimum Problems",
+   "confidence": "high"
+  },
+  {
+   "video": "16",
+   "start": 1796.26,
+   "end": 2068.66,
+   "merged_start": 50390.26,
+   "title": "Triangle example, part 3: comparing the function at all candidates to get the absolute maximum 18 and minimum 5.",
+   "type": "example",
+   "lecture": "15.7 Part 2: Maximum and Minimum Problems",
+   "confidence": "high"
+  },
+  {
+   "video": "16",
+   "start": 2099.97,
+   "end": 2766.42,
+   "merged_start": 50693.97,
+   "title": "Absolute extrema of x^2 + y^2 - 6x + 9 on the disk x^2 + y^2 <= 25, splitting the circle into upper and lower halves.",
+   "type": "example",
+   "lecture": "15.7 Part 2: Maximum and Minimum Problems",
+   "confidence": "high"
+  }
+ ],
+ "applied-optimization": [
+  {
+   "video": "16",
+   "start": 3029.55,
+   "end": 3151.14,
+   "merged_start": 51623.55,
+   "title": "Why the constraint is used to remove a variable and why minimizing the squared distance is equivalent and easier.",
+   "type": "explain",
+   "lecture": "15.7 Part 2: Maximum and Minimum Problems",
+   "confidence": "high"
+  },
+  {
+   "video": "16",
+   "start": 2811.14,
+   "end": 3161.21,
+   "merged_start": 51405.14,
+   "title": "Setting up the point on the plane 3x + 2y + z = 6 closest to the origin; the final calculation is left to the student.",
+   "type": "example",
+   "lecture": "15.7 Part 2: Maximum and Minimum Problems",
+   "confidence": "high"
+  }
+ ],
+ "lagrange": [
+  {
+   "video": "17",
+   "start": 179.27,
+   "end": 347.56,
+   "merged_start": 52012.27,
+   "title": "What constrained optimization means, and how to name the objective function and the constraint function.",
+   "type": "explain",
+   "lecture": "15.8 Lagrange Multipliers",
+   "confidence": "high"
+  },
+  {
+   "video": "17",
+   "start": 622.88,
+   "end": 1195.92,
+   "merged_start": 52455.88,
+   "title": "Geometric reason for the method: at a constrained extremum the level curve of f is tangent to the constraint, so the gradients are multiples of each other.",
+   "type": "explain",
+   "lecture": "15.8 Lagrange Multipliers",
+   "confidence": "high"
+  },
+  {
+   "video": "17",
+   "start": 1951.55,
+   "end": 2200.74,
+   "merged_start": 53784.55,
+   "title": "Picture of the previous example: circular level curves are tangent to the constraint ellipse at the four points found.",
+   "type": "explain",
+   "lecture": "15.8 Lagrange Multipliers",
+   "confidence": "high"
+  },
+  {
+   "video": "17",
+   "start": 3067.67,
+   "end": 3198.84,
+   "merged_start": 54900.67,
+   "title": "Dividing by a variable assumes it is not zero, so the zero case must be checked separately.",
+   "type": "explain",
+   "lecture": "15.8 Lagrange Multipliers",
+   "confidence": "high"
+  },
+  {
+   "video": "17",
+   "start": 1201.52,
+   "end": 1271.04,
+   "merged_start": 53034.52,
+   "title": "Short statement of the method: solve grad f = lambda grad g together with g = 0.",
+   "type": "explain",
+   "lecture": "15.8 Lagrange Multipliers",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 2237.9,
+   "end": 2330.32,
+   "merged_start": 128579.9,
+   "title": "Solving for lambda assumes the denominators are not zero, so the excluded values x=1 and y=2 may need a separate check against the constraint.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  },
+  {
+   "video": "17",
+   "start": 240.62,
+   "end": 616.54,
+   "merged_start": 52073.62,
+   "title": "Minimizing x^2 + y^2 subject to xy = 1 by substitution, as preparation for Lagrange multipliers.",
+   "type": "example",
+   "lecture": "15.8 Lagrange Multipliers",
+   "confidence": "high"
+  },
+  {
+   "video": "17",
+   "start": 1278.8,
+   "end": 1951.55,
+   "merged_start": 53111.8,
+   "title": "Maximum and minimum of 4 - x^2 - y^2 subject to 4x^2 + y^2 = 4 with Lagrange multipliers.",
+   "type": "example",
+   "lecture": "15.8 Lagrange Multipliers",
+   "confidence": "high"
+  },
+  {
+   "video": "17",
+   "start": 2251.3,
+   "end": 3010.32,
+   "merged_start": 54084.3,
+   "title": "Maximum and minimum of xyz on the sphere x^2 + y^2 + z^2 = 3, solving the system by eliminating lambda.",
+   "type": "example",
+   "lecture": "15.8 Lagrange Multipliers",
+   "confidence": "high"
+  },
+  {
+   "video": "39",
+   "start": 440.37,
+   "end": 913.74,
+   "merged_start": 123543.37,
+   "title": "Maximize f=8x-6y subject to (x-1)^2+y^2=1 with Lagrange multipliers by solving grad f = lambda grad g.",
+   "type": "example",
+   "lecture": "Exam 2 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 1791.64,
+   "end": 2161.32,
+   "merged_start": 128133.64,
+   "title": "Maximize x^2+y^2 subject to x^2-2x+y^2-4y=0 with Lagrange multipliers, giving a maximum of 20 at (2,4).",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  }
+ ],
+ "double-rect": [
+  {
+   "video": "18",
+   "start": 469.29,
+   "end": 989.49,
+   "merged_start": 55541.29,
+   "title": "The double integral over a rectangle as the volume under a surface, built from a sum of thin rectangular boxes.",
+   "type": "explain",
+   "lecture": "16.1 Double Integrals over Rectangular Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "18",
+   "start": 989.49,
+   "end": 1132.4,
+   "merged_start": 56061.49,
+   "title": "Why the order of integration does not matter over a rectangle, and how the bounds match dx and dy.",
+   "type": "explain",
+   "lecture": "16.1 Double Integrals over Rectangular Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "18",
+   "start": 1718.37,
+   "end": 1827.2,
+   "merged_start": 56790.37,
+   "title": "Interpreting the integral of 3 - x - y as the volume under a plane above a rectangle.",
+   "type": "explain",
+   "lecture": "16.1 Double Integrals over Rectangular Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "18",
+   "start": 2346.52,
+   "end": 2543.75,
+   "merged_start": 57418.52,
+   "title": "Choosing the easier order: the same exponential integral with y first would need integration by parts.",
+   "type": "explain",
+   "lecture": "16.1 Double Integrals over Rectangular Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "18",
+   "start": 1164.53,
+   "end": 1426.68,
+   "merged_start": 56236.53,
+   "title": "Integrating 3 - x - y with y from 0 to 2 and x from 0 to 1, working from the inside out and holding x constant.",
+   "type": "example",
+   "lecture": "16.1 Double Integrals over Rectangular Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "18",
+   "start": 1447.96,
+   "end": 1704.61,
+   "merged_start": 56519.96,
+   "title": "The same integral of 3 - x - y in the reversed order gives the same answer 3; includes a pause to try it yourself.",
+   "type": "example",
+   "lecture": "16.1 Double Integrals over Rectangular Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "18",
+   "start": 1811.39,
+   "end": 2342.16,
+   "merged_start": 56883.39,
+   "title": "Integrating y^5 x^2 e^(x^3 y^3) with x first, using substitution while y is held constant.",
+   "type": "example",
+   "lecture": "16.1 Double Integrals over Rectangular Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "18",
+   "start": 2854.07,
+   "end": 3148.68,
+   "merged_start": 57926.07,
+   "title": "Switching the order for x^2 cos(xy) so that two rounds of integration by parts become one; the last integral is set up but not finished.",
+   "type": "example",
+   "lecture": "16.1 Double Integrals over Rectangular Regions",
+   "confidence": "high"
+  }
+ ],
+ "average-value": [
+  {
+   "video": "18",
+   "start": 2558.58,
+   "end": 2784.06,
+   "merged_start": 57630.58,
+   "title": "Average value of f(x,y) over a rectangle as the double integral divided by the area, extended from the one-variable formula.",
+   "type": "explain",
+   "lecture": "16.1 Double Integrals over Rectangular Regions",
+   "confidence": "high"
+  }
+ ],
+ "double-general": [
+  {
+   "video": "19",
+   "start": 468.89,
+   "end": 592.95,
+   "merged_start": 58780.89,
+   "title": "Basic rule for general regions: integrate the variable with constant bounds last (outside), and put the curve bounds inside",
+   "type": "explain",
+   "lecture": "16.2 Double Integrals over General Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "19",
+   "start": 718.88,
+   "end": 866.67,
+   "merged_start": 59030.88,
+   "title": "What goes wrong if you just swap the limits: a variable is left over in the answer instead of a number",
+   "type": "explain",
+   "lecture": "16.2 Double Integrals over General Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "19",
+   "start": 318.78,
+   "end": 692.84,
+   "merged_start": 58630.78,
+   "title": "Integrate xy^2 over the region between y = x^2 and y = 2 for x from 0 to root 2, from sketch to final answer",
+   "type": "example",
+   "lecture": "16.2 Double Integrals over General Regions",
+   "confidence": "high"
+  }
+ ],
+ "order-reversal": [
+  {
+   "video": "19",
+   "start": 888.02,
+   "end": 1276.57,
+   "merged_start": 59200.02,
+   "title": "Type 1 (vertical rectangles) and type 2 (horizontal rectangles) regions, and how to redescribe the same region to switch the order",
+   "type": "explain",
+   "lecture": "16.2 Double Integrals over General Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "19",
+   "start": 1276.57,
+   "end": 1467.1,
+   "merged_start": 59588.57,
+   "title": "Integrate xy^2 again with the order switched, using x from 0 to root y, and get the same answer as before",
+   "type": "example",
+   "lecture": "16.2 Double Integrals over General Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "19",
+   "start": 1481.94,
+   "end": 1832.55,
+   "merged_start": 59793.94,
+   "title": "Integral of e^(x^2) dx dy: read the region from the limits and see why the given order cannot be done by hand",
+   "type": "example",
+   "lecture": "16.2 Double Integrals over General Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "19",
+   "start": 1832.55,
+   "end": 2306.58,
+   "merged_start": 60144.55,
+   "title": "Integral of e^(x^2), continued: switch to vertical rectangles with y from 0 to x, then finish with a substitution",
+   "type": "example",
+   "lecture": "16.2 Double Integrals over General Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "19",
+   "start": 2306.58,
+   "end": 2983.35,
+   "merged_start": 60618.58,
+   "title": "Combine two double integrals with logarithm limits into one by switching the order, with y between e^(-x) and e^x",
+   "type": "example",
+   "lecture": "16.2 Double Integrals over General Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "39",
+   "start": 1263.77,
+   "end": 1559.96,
+   "merged_start": 124366.77,
+   "title": "Reverse the order of integration of e^(y^3) over the region between y=sqrt(x) and y=1, then evaluate with a substitution.",
+   "type": "example",
+   "lecture": "Exam 2 Review",
+   "confidence": "high"
+  }
+ ],
+ "volume-between": [
+  {
+   "video": "19",
+   "start": 353.96,
+   "end": 468.89,
+   "merged_start": 58665.96,
+   "title": "Sketch the region R and read the double integral as the volume under the surface and above R",
+   "type": "explain",
+   "lecture": "16.2 Double Integrals over General Regions",
+   "confidence": "high"
+  },
+  {
+   "video": "20",
+   "start": 2803.82,
+   "end": 3107.29,
+   "merged_start": 64354.82,
+   "title": "Volume between two surfaces: find the shadow from where they intersect, then integrate top minus bottom over it",
+   "type": "explain",
+   "lecture": "16.3 Double Integrals in Polar Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "20",
+   "start": 2656.26,
+   "end": 3107.29,
+   "merged_start": 64207.26,
+   "title": "Volume between the paraboloid z = 4 - x^2 - y^2 and the plane z = 3, from sketch to answer",
+   "type": "example",
+   "lecture": "16.3 Double Integrals in Polar Coordinates",
+   "confidence": "high"
+  }
+ ],
+ "polar-integrals": [
+  {
+   "video": "20",
+   "start": 129.7,
+   "end": 337.32,
+   "merged_start": 61680.7,
+   "title": "Quick review of polar coordinates: what r and theta mean and the conversion formulas to and from x and y",
+   "type": "explain",
+   "lecture": "16.3 Double Integrals in Polar Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "20",
+   "start": 460.57,
+   "end": 899.34,
+   "merged_start": 62011.57,
+   "title": "Why dA becomes r dr d(theta) in polar: the area of a small curved patch, with its extra r",
+   "type": "explain",
+   "lecture": "16.3 Double Integrals in Polar Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "20",
+   "start": 2026.85,
+   "end": 2341.81,
+   "merged_start": 63577.85,
+   "title": "How to find the r bounds by drawing a line from the origin through the region, shown for a region between two circles",
+   "type": "explain",
+   "lecture": "16.3 Double Integrals in Polar Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "20",
+   "start": 978.42,
+   "end": 1032.87,
+   "merged_start": 62529.42,
+   "title": "When to choose polar over Cartesian: circles and parts of circles call for polar",
+   "type": "explain",
+   "lecture": "16.3 Double Integrals in Polar Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "20",
+   "start": 904.34,
+   "end": 1596.9,
+   "merged_start": 62455.34,
+   "title": "Integrate cos(x^2 + y^2) over the third-quadrant part of a circle of radius 2, set up in Cartesian and then in polar",
+   "type": "example",
+   "lecture": "16.3 Double Integrals in Polar Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "20",
+   "start": 1639.22,
+   "end": 2561.72,
+   "merged_start": 63190.22,
+   "title": "Convert a hard Cartesian integral of (x^2 + y^2)^(3/2) to polar, over the region between r = cos(theta) and r = 1",
+   "type": "example",
+   "lecture": "16.3 Double Integrals in Polar Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "20",
+   "start": 2656.26,
+   "end": 3107.29,
+   "merged_start": 64207.26,
+   "title": "Use polar coordinates to find the volume below the paraboloid z = 4 - x^2 - y^2 and above the plane z = 3",
+   "type": "example",
+   "lecture": "16.3 Double Integrals in Polar Coordinates",
+   "confidence": "high"
+  }
+ ],
+ "triple-integrals": [
+  {
+   "video": "21",
+   "start": 274.09,
+   "end": 407.76,
+   "merged_start": 65065.09,
+   "title": "What a triple integral means: adding up a function over a solid made of small boxes, which gives volume when the function is 1",
+   "type": "explain",
+   "lecture": "16.4 Triple Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "21",
+   "start": 783.36,
+   "end": 1058.68,
+   "merged_start": 65574.36,
+   "title": "How to set up the bounds: choose a floor, describe the shadow there, then go up as high as the surface allows",
+   "type": "explain",
+   "lecture": "16.4 Triple Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "21",
+   "start": 1115.51,
+   "end": 1262.6,
+   "merged_start": 65906.51,
+   "title": "Which variable goes where: constant bounds last on the outside, the bounds with the most variables first on the inside",
+   "type": "explain",
+   "lecture": "16.4 Triple Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "21",
+   "start": 2023.01,
+   "end": 2083.59,
+   "merged_start": 66814.01,
+   "title": "Why you integrate 1 to get volume and a density to get mass",
+   "type": "explain",
+   "lecture": "16.4 Triple Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "21",
+   "start": 544.26,
+   "end": 1391.72,
+   "merged_start": 65335.26,
+   "title": "Volume of the first-octant solid under the plane x + 2y + 3z = 6, using the xy-plane as the floor",
+   "type": "example",
+   "lecture": "16.4 Triple Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "21",
+   "start": 2083.59,
+   "end": 2871.78,
+   "merged_start": 66874.59,
+   "title": "Volume between an upward and a downward opening cone: sketch, circular shadow and Cartesian bounds",
+   "type": "example",
+   "lecture": "16.4 Triple Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "21",
+   "start": 2842.69,
+   "end": 3096.92,
+   "merged_start": 67633.69,
+   "title": "Volume between two cones, continued: change the floor to polar and finish the integral",
+   "type": "example",
+   "lecture": "16.4 Triple Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 2614.54,
+   "end": 2902.27,
+   "merged_start": 132196.54,
+   "title": "Find Cartesian bounds for the solid between a cone and a sphere by projecting their intersection onto the xy-plane as a circle of radius 4.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  }
+ ],
+ "triple-order": [
+  {
+   "video": "21",
+   "start": 407.76,
+   "end": 528.8,
+   "merged_start": 65198.76,
+   "title": "The six possible orders of dx, dy and dz, and why one order may be much easier than another",
+   "type": "explain",
+   "lecture": "16.4 Triple Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "21",
+   "start": 1391.72,
+   "end": 1494.4,
+   "merged_start": 66182.72,
+   "title": "Where the six orders come from: three choices of floor, then type 1 or type 2 on that floor",
+   "type": "explain",
+   "lecture": "16.4 Triple Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "21",
+   "start": 1494.4,
+   "end": 1969.09,
+   "merged_start": 66285.4,
+   "title": "Redo the volume under x + 2y + 3z = 6 in the order dx dy dz, using the yz-plane as the floor",
+   "type": "example",
+   "lecture": "16.4 Triple Integrals",
+   "confidence": "high"
+  }
+ ],
+ "cylindrical": [
+  {
+   "video": "22",
+   "start": 201.92,
+   "end": 460.4,
+   "merged_start": 68232.92,
+   "title": "What cylindrical coordinates are: polar r and theta on the floor plus the usual z, with the conversion formulas",
+   "type": "explain",
+   "lecture": "16.5 Cylindrical Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "22",
+   "start": 1432.94,
+   "end": 1503.28,
+   "merged_start": 69463.94,
+   "title": "Recap of the method: spot a circular floor, change it to polar, adjust the z bounds, then integrate",
+   "type": "explain",
+   "lecture": "16.5 Cylindrical Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "22",
+   "start": 460.4,
+   "end": 713.7,
+   "merged_start": 68491.4,
+   "title": "Sketch the solid with r from 1 to 2, theta from 0 to pi/2 and z from 3 to 4, a piece of a cylinder",
+   "type": "example",
+   "lecture": "16.5 Cylindrical Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "22",
+   "start": 744.04,
+   "end": 1432.94,
+   "merged_start": 68775.04,
+   "title": "Convert a Cartesian triple integral under the paraboloid z = 9 - x^2 - y^2 over a half disk to cylindrical and evaluate it",
+   "type": "example",
+   "lecture": "16.5 Cylindrical Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "22",
+   "start": 1503.28,
+   "end": 2284.24,
+   "merged_start": 69534.28,
+   "title": "Convert the triple integral of e^(-x^2 - y^2) to cylindrical over a wedge between the line y = x and the unit circle",
+   "type": "example",
+   "lecture": "16.5 Cylindrical Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "22",
+   "start": 2418.31,
+   "end": 3036.55,
+   "merged_start": 70449.31,
+   "title": "Mass of the solid above a cone and below the sphere of radius 2 with density z, set up in cylindrical coordinates",
+   "type": "example",
+   "lecture": "16.5 Cylindrical Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "39",
+   "start": 1559.96,
+   "end": 1839.06,
+   "merged_start": 124662.96,
+   "title": "Rewrite a Cartesian triple integral over a quarter disk between a cone and a sphere in cylindrical coordinates.",
+   "type": "example",
+   "lecture": "Exam 2 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "39",
+   "start": 1839.06,
+   "end": 2152.11,
+   "merged_start": 124942.06,
+   "title": "Set up the volume of the solid inside the cylinder x^2+y^2=1 between z=0 and the plane y+z=2 in cylindrical coordinates.",
+   "type": "example",
+   "lecture": "Exam 2 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 2330.32,
+   "end": 2679.42,
+   "merged_start": 128672.32,
+   "title": "Convert a Cartesian triple integral of x^2+y^2 over a half disk of radius 2 and under the cone z = sqrt(x^2+y^2) to cylindrical coordinates.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  },
+  {
+   "video": "21",
+   "start": 2842.69,
+   "end": 3096.92,
+   "merged_start": 67633.69,
+   "title": "Turn a hard Cartesian triple integral for the volume between two cones into one with r, theta and z",
+   "type": "example",
+   "lecture": "16.4 Triple Integrals",
+   "confidence": "high"
+  }
+ ],
+ "mass-center": [
+  {
+   "video": "24",
+   "start": 277.56,
+   "end": 508.4,
+   "merged_start": 74786.56,
+   "title": "The moment of a point mass about an axis: mass times distance, so the moment about the y-axis uses x",
+   "type": "explain",
+   "lecture": "16.6 Integrals in Mass Calculations",
+   "confidence": "high"
+  },
+  {
+   "video": "24",
+   "start": 508.4,
+   "end": 965.54,
+   "merged_start": 75017.4,
+   "title": "Moments of a flat plate: cut it into small rectangles and integrate x or y times the density",
+   "type": "explain",
+   "lecture": "16.6 Integrals in Mass Calculations",
+   "confidence": "high"
+  },
+  {
+   "video": "24",
+   "start": 965.54,
+   "end": 1343.88,
+   "merged_start": 75474.54,
+   "title": "What the centre of mass is and where its formulas come from: moments divided by mass",
+   "type": "explain",
+   "lecture": "16.6 Integrals in Mass Calculations",
+   "confidence": "high"
+  },
+  {
+   "video": "24",
+   "start": 2251.91,
+   "end": 2390.66,
+   "merged_start": 76760.91,
+   "title": "Mass and centre of mass formulas in 3D: the same idea with triple integrals and dV",
+   "type": "explain",
+   "lecture": "16.6 Integrals in Mass Calculations",
+   "confidence": "high"
+  },
+  {
+   "video": "24",
+   "start": 2928.99,
+   "end": 3083.14,
+   "merged_start": 77437.99,
+   "title": "First moments compared with second moments, and what the moment of inertia tells you",
+   "type": "explain",
+   "lecture": "16.6 Integrals in Mass Calculations",
+   "confidence": "high"
+  },
+  {
+   "video": "24",
+   "start": 165.36,
+   "end": 241.78,
+   "merged_start": 74674.36,
+   "title": "Mass is the integral of density, over a region for a plate or over a volume for a solid",
+   "type": "explain",
+   "lecture": "16.6 Integrals in Mass Calculations",
+   "confidence": "high"
+  },
+  {
+   "video": "24",
+   "start": 1322.61,
+   "end": 1729.29,
+   "merged_start": 75831.61,
+   "title": "Centre of mass of a 1 by 5 rectangular plate with density 2e^(-y/2)",
+   "type": "example",
+   "lecture": "16.6 Integrals in Mass Calculations",
+   "confidence": "high"
+  },
+  {
+   "video": "24",
+   "start": 1752.29,
+   "end": 2251.91,
+   "merged_start": 76261.29,
+   "title": "Centre of mass of the first-quadrant plate between circles of radius 1 and 2, with density r, using polar coordinates",
+   "type": "example",
+   "lecture": "16.6 Integrals in Mass Calculations",
+   "confidence": "high"
+  },
+  {
+   "video": "24",
+   "start": 2390.66,
+   "end": 2928.99,
+   "merged_start": 76899.66,
+   "title": "Centre of mass of the solid bounded by 3x + 2y + z = 6 and the coordinate planes, with density 1 + x",
+   "type": "example",
+   "lecture": "16.6 Integrals in Mass Calculations",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 2417.73,
+   "end": 2902.27,
+   "merged_start": 131999.73,
+   "title": "Set up the mass of the solid between the cone z = sqrt(x^2+y^2) and the sphere of radius sqrt(32) with density equal to the distance z from the xy-plane.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  },
+  {
+   "video": "22",
+   "start": 2418.31,
+   "end": 3036.55,
+   "merged_start": 70449.31,
+   "title": "Find the mass of an ice cream cone solid with density z by integrating the density over the volume",
+   "type": "example",
+   "lecture": "16.5 Cylindrical Coordinates",
+   "confidence": "high"
+  }
+ ],
+ "spherical": [
+  {
+   "video": "23",
+   "start": 143.06,
+   "end": 508.3,
+   "merged_start": 71413.06,
+   "title": "What rho, phi and theta mean in spherical coordinates, and why phi only runs from 0 to pi",
+   "type": "explain",
+   "lecture": "16.5 Spherical Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "23",
+   "start": 508.3,
+   "end": 960.84,
+   "merged_start": 71778.3,
+   "title": "Where the conversion formulas for x, y and z come from, using two right triangles",
+   "type": "explain",
+   "lecture": "16.5 Spherical Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "23",
+   "start": 1413.26,
+   "end": 1818.52,
+   "merged_start": 72683.26,
+   "title": "Why dV becomes rho^2 sin(phi) d(rho) d(phi) d(theta): the volume of a small spherical piece",
+   "type": "explain",
+   "lecture": "16.5 Spherical Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "23",
+   "start": 2594.76,
+   "end": 2682.06,
+   "merged_start": 73864.76,
+   "title": "How to choose between Cartesian, cylindrical and spherical coordinates from the shape of the solid",
+   "type": "explain",
+   "lecture": "16.5 Spherical Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "39",
+   "start": 2603.66,
+   "end": 2878.13,
+   "merged_start": 125706.66,
+   "title": "How to find the phi bound of a cone whose slope is not one, using trigonometry on the cone's outline in the yz-plane.",
+   "type": "explain",
+   "lecture": "Exam 2 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "23",
+   "start": 960.84,
+   "end": 1413.26,
+   "merged_start": 72230.84,
+   "title": "Convert the point (1, -1, root 2) from Cartesian to spherical, checking which quadrant theta is in",
+   "type": "example",
+   "lecture": "16.5 Spherical Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "23",
+   "start": 1818.52,
+   "end": 2594.76,
+   "merged_start": 73088.52,
+   "title": "Convert a Cartesian triple integral above a cone and below a sphere of radius root 72, in the first octant, to spherical",
+   "type": "example",
+   "lecture": "16.5 Spherical Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "23",
+   "start": 2700.95,
+   "end": 3201.94,
+   "merged_start": 73970.95,
+   "title": "Set up the volume outside the sphere rho = 1 and inside the sphere rho = 2 cos(phi)",
+   "type": "example",
+   "lecture": "16.5 Spherical Coordinates",
+   "confidence": "high"
+  },
+  {
+   "video": "39",
+   "start": 2169.78,
+   "end": 2605.58,
+   "merged_start": 125272.78,
+   "title": "Set up the volume between the spheres of radius 1 and 2 inside the cone z=sqrt(x^2+y^2) in spherical coordinates, finding phi up to pi/4.",
+   "type": "example",
+   "lecture": "Exam 2 Review",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 2921.24,
+   "end": 3108.72,
+   "merged_start": 132503.24,
+   "title": "Set up the same cone-and-sphere mass integral in spherical coordinates, with phi from 0 to pi/4, rho from 0 to sqrt(32) and z = rho cos phi.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  }
+ ],
+ "vector-fields": [
+  {
+   "video": "25",
+   "start": 350.83,
+   "end": 640.21,
+   "merged_start": 78099.83,
+   "title": "What a vector field is: a function that attaches a vector to each point, shown with F = <x, y> and with gravity in a room.",
+   "type": "explain",
+   "lecture": "17.1 Vector Fields",
+   "confidence": "high"
+  },
+  {
+   "video": "25",
+   "start": 1394.08,
+   "end": 1499.53,
+   "merged_start": 79143.08,
+   "title": "A gradient field is the gradient of a scalar function, and that scalar function is called its potential function.",
+   "type": "explain",
+   "lecture": "17.1 Vector Fields",
+   "confidence": "high"
+  },
+  {
+   "video": "25",
+   "start": 1760.26,
+   "end": 2027.6,
+   "merged_start": 79509.26,
+   "title": "Not every vector field has a potential function; force fields that do are called conservative, and their work does not depend on the path.",
+   "type": "explain",
+   "lecture": "17.1 Vector Fields",
+   "confidence": "high"
+  },
+  {
+   "video": "25",
+   "start": 640.21,
+   "end": 1017.83,
+   "merged_start": 78389.21,
+   "title": "Sketching F = <x, y>/sqrt(x^2 + y^2) by finding its magnitude and direction: unit vectors pointing away from the origin.",
+   "type": "example",
+   "lecture": "17.1 Vector Fields",
+   "confidence": "high"
+  },
+  {
+   "video": "25",
+   "start": 1028.29,
+   "end": 1382.64,
+   "merged_start": 78777.29,
+   "title": "Sketching F = <y, -x> by testing simple points: clockwise rotation with longer vectors farther from the origin.",
+   "type": "example",
+   "lecture": "17.1 Vector Fields",
+   "confidence": "high"
+  },
+  {
+   "video": "25",
+   "start": 1484.58,
+   "end": 1742.72,
+   "merged_start": 79233.58,
+   "title": "Computing the gradient field of U = 1/sqrt(x^2 + y^2) and seeing that its vectors are perpendicular to the level curves of U.",
+   "type": "example",
+   "lecture": "17.1 Vector Fields",
+   "confidence": "high"
+  }
+ ],
+ "scalar-line": [
+  {
+   "video": "26",
+   "start": 174.15,
+   "end": 453.03,
+   "merged_start": 81163.15,
+   "title": "What the line integral of a function along a curve means, and why ds is the magnitude of r'(t) times dt, as in arc length.",
+   "type": "explain",
+   "lecture": "17.2 Part 1: Line Integrals of Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "26",
+   "start": 948.85,
+   "end": 1327.35,
+   "merged_start": 81937.85,
+   "title": "A curve can be parametrized in many ways, and the choice does not change the line integral; checked on the same line segment.",
+   "type": "explain",
+   "lecture": "17.2 Part 1: Line Integrals of Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "26",
+   "start": 1948.82,
+   "end": 2032.3,
+   "merged_start": 82937.82,
+   "title": "How to tell whether a parametrization is valid: it must satisfy the equation of the curve and start and end at the right points.",
+   "type": "explain",
+   "lecture": "17.2 Part 1: Line Integrals of Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "26",
+   "start": 497.44,
+   "end": 967.49,
+   "merged_start": 81486.44,
+   "title": "Integrating x e^y ds along the line segment from (0, 0) to (4, -1), with a recap of the steps and the wire mass interpretation.",
+   "type": "example",
+   "lecture": "17.2 Part 1: Line Integrals of Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "26",
+   "start": 1335.71,
+   "end": 2347.6,
+   "merged_start": 82324.71,
+   "title": "Integrating x + sqrt(y) ds from (0, 0) to (1, 1) along y = x^2 and back along y = x, by parametrizing the two pieces separately.",
+   "type": "example",
+   "lecture": "17.2 Part 1: Line Integrals of Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "26",
+   "start": 2347.6,
+   "end": 3162.21,
+   "merged_start": 83336.6,
+   "title": "Integrating x + y + z ds around the circle where the paraboloid z = x^2 + y^2 meets the cylinder x^2 + y^2 = 1.",
+   "type": "example",
+   "lecture": "17.2 Part 1: Line Integrals of Functions",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 1113.56,
+   "end": 1345.12,
+   "merged_start": 127455.56,
+   "title": "Compute the integral of 12y ds along y = x^3/3 for x from 0 to 1 by parametrizing with x = t and using ds = |r'| dt.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  }
+ ],
+ "work-integrals": [
+  {
+   "video": "27",
+   "start": 224.84,
+   "end": 494.51,
+   "merged_start": 84452.84,
+   "title": "A line integral in a vector field adds up the component of the field along the path, using F dot T, where T is the unit tangent.",
+   "type": "explain",
+   "lecture": "17.2 Part 2: Line Integrals of Vector Fields",
+   "confidence": "high"
+  },
+  {
+   "video": "27",
+   "start": 494.51,
+   "end": 844.3,
+   "merged_start": 84722.51,
+   "title": "Why F dot T ds equals F dot r'(t) dt and F dot dr, which form is easiest to compute, and how it gives work.",
+   "type": "explain",
+   "lecture": "17.2 Part 2: Line Integrals of Vector Fields",
+   "confidence": "high"
+  },
+  {
+   "video": "27",
+   "start": 2316.32,
+   "end": 2535.22,
+   "merged_start": 86544.32,
+   "title": "Writing the vector line integral in the equivalent form f dx + g dy.",
+   "type": "explain",
+   "lecture": "17.2 Part 2: Line Integrals of Vector Fields",
+   "confidence": "high"
+  },
+  {
+   "video": "27",
+   "start": 813.14,
+   "end": 1338.0,
+   "merged_start": 85041.14,
+   "title": "Line integral of F = <xy, y - x> along the segment from (0, 1) to (2, 4), interpreted as work, with answer 25/2.",
+   "type": "example",
+   "lecture": "17.2 Part 2: Line Integrals of Vector Fields",
+   "confidence": "high"
+  }
+ ],
+ "circulation-flux": [
+  {
+   "video": "27",
+   "start": 1388.43,
+   "end": 1489.57,
+   "merged_start": 85616.43,
+   "title": "The line integral of F dot T around a closed loop is called the circulation of F on that loop.",
+   "type": "explain",
+   "lecture": "17.2 Part 2: Line Integrals of Vector Fields",
+   "confidence": "high"
+  },
+  {
+   "video": "27",
+   "start": 2541.18,
+   "end": 2860.38,
+   "merged_start": 86769.18,
+   "title": "The flux integral replaces the unit tangent T with the unit normal N, so it measures flow through the curve instead of along it.",
+   "type": "explain",
+   "lecture": "17.2 Part 2: Line Integrals of Vector Fields",
+   "confidence": "high"
+  },
+  {
+   "video": "27",
+   "start": 2865.48,
+   "end": 3046.96,
+   "merged_start": 87093.48,
+   "title": "Which normal to choose for flux: outward for a closed curve, and to the right of the tangent for a curve that is not closed.",
+   "type": "explain",
+   "lecture": "17.2 Part 2: Line Integrals of Vector Fields",
+   "confidence": "high"
+  },
+  {
+   "video": "27",
+   "start": 1479.73,
+   "end": 2316.32,
+   "merged_start": 85707.73,
+   "title": "Circulation of F = <x, y> around the triangle (0, 0) to (1, 0) to (0, 1) and back, using three parametrized segments; the total is 0.",
+   "type": "example",
+   "lecture": "17.2 Part 2: Line Integrals of Vector Fields",
+   "confidence": "high"
+  }
+ ],
+ "conservative-test": [
+  {
+   "video": "28",
+   "start": 234.99,
+   "end": 512.83,
+   "merged_start": 87702.99,
+   "title": "Why a two-dimensional field <f, g> is tested for being conservative with f_y = g_x, using equal mixed partials of the potential.",
+   "type": "explain",
+   "lecture": "17.3 Conservative Vector Fields and the Fundamental Theorem of Line Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "28",
+   "start": 1516.51,
+   "end": 1712.24,
+   "merged_start": 88984.51,
+   "title": "The three equal-partials conditions that test whether a three-dimensional field <f, g, h> is conservative.",
+   "type": "explain",
+   "lecture": "17.3 Conservative Vector Fields and the Fundamental Theorem of Line Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 302.37,
+   "end": 438.77,
+   "merged_start": 129884.37,
+   "title": "A conservative field is the gradient of a potential and has zero curl, so a field with nonzero curl has no potential function.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 3021.21,
+   "end": 3079.67,
+   "merged_start": 135842.21,
+   "title": "Check whether a field is conservative by testing that its curl is the zero vector, which makes the path irrelevant.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 3122.01,
+   "end": 3173.7,
+   "merged_start": 129464.01,
+   "title": "When to suspect a field is conservative, and the general test that its curl is the zero vector.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  },
+  {
+   "video": "28",
+   "start": 483.4,
+   "end": 674.51,
+   "merged_start": 87951.4,
+   "title": "Testing two fields: <x, y> is conservative and <-y, x> is not.",
+   "type": "example",
+   "lecture": "17.3 Conservative Vector Fields and the Fundamental Theorem of Line Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 187.96,
+   "end": 581.16,
+   "merged_start": 129769.96,
+   "title": "Decide which statements about F = (2y, -x, 3) are true: zero curl, being a gradient, path independence and zero closed-loop integrals.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  }
+ ],
+ "potentials": [
+  {
+   "video": "28",
+   "start": 680.95,
+   "end": 1366.14,
+   "merged_start": 88148.95,
+   "title": "Full method for recovering a potential function: integrate one component, then use the other to find the missing part, shown on F = <x + y, x>.",
+   "type": "explain",
+   "lecture": "17.3 Conservative Vector Fields and the Fundamental Theorem of Line Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "28",
+   "start": 976.94,
+   "end": 1122.32,
+   "merged_start": 88444.94,
+   "title": "Why integrating with respect to x leaves an unknown function of y instead of just a constant.",
+   "type": "explain",
+   "lecture": "17.3 Conservative Vector Fields and the Fundamental Theorem of Line Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "28",
+   "start": 740.74,
+   "end": 1366.14,
+   "merged_start": 88208.74,
+   "title": "Finding the potential of F = <x + y, x>, which is x^2/2 + xy + C, and checking it by taking the gradient.",
+   "type": "example",
+   "lecture": "17.3 Conservative Vector Fields and the Fundamental Theorem of Line Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 2603.9,
+   "end": 2965.68,
+   "merged_start": 135424.9,
+   "title": "Find the potential function of F = (3x^2 y + 2xy, x^3 + x^2) by integrating in x and matching the y component, giving x^3 y + x^2 y + C.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 2849.25,
+   "end": 3033.34,
+   "merged_start": 129191.25,
+   "title": "Find a potential for (y e^(xy), x e^(xy) + cos y) by integrating in x and then solving for the missing function h(y) = sin y + C; the instructor misspeaks and says cosine in the final line.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  }
+ ],
+ "ftli": [
+  {
+   "video": "28",
+   "start": 1773.7,
+   "end": 2145.45,
+   "merged_start": 89241.7,
+   "title": "Why line integrals of a conservative field do not depend on the path: the chain rule turns the integral into phi(B) - phi(A).",
+   "type": "explain",
+   "lecture": "17.3 Conservative Vector Fields and the Fundamental Theorem of Line Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "28",
+   "start": 2145.45,
+   "end": 2361.02,
+   "merged_start": 89613.45,
+   "title": "Statement of the fundamental theorem of line integrals, with a picture of several paths from A to B that give the same value.",
+   "type": "explain",
+   "lecture": "17.3 Conservative Vector Fields and the Fundamental Theorem of Line Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "28",
+   "start": 2983.42,
+   "end": 3170.94,
+   "merged_start": 90451.42,
+   "title": "For a conservative field you can swap a hard path for a simpler one with the same endpoints, and any closed loop gives zero.",
+   "type": "explain",
+   "lecture": "17.3 Conservative Vector Fields and the Fundamental Theorem of Line Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 462.07,
+   "end": 581.16,
+   "merged_start": 130044.07,
+   "title": "Line integrals are path independent only for gradient fields, and zero integrals around all closed curves follow from path independence.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 2965.68,
+   "end": 3079.67,
+   "merged_start": 135786.68,
+   "title": "Why potentials matter: for a conservative field the line integral is phi at the end minus phi at the start, whatever the path.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 2781.91,
+   "end": 2849.25,
+   "merged_start": 129123.91,
+   "title": "The fundamental theorem for line integrals: for F = grad phi, the integral equals phi at the end minus phi at the start.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  },
+  {
+   "video": "28",
+   "start": 2361.02,
+   "end": 2983.28,
+   "merged_start": 89829.02,
+   "title": "Integrating F = <x + y, x> from (1, 0) to (0, -1) to (0, 1) in two ways, by parametrizing and by the fundamental theorem; both give -1/2.",
+   "type": "example",
+   "lecture": "17.3 Conservative Vector Fields and the Fundamental Theorem of Line Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "28",
+   "start": 2754.97,
+   "end": 2983.28,
+   "merged_start": 90222.97,
+   "title": "Only the fundamental theorem part of that example: evaluating the potential of <x + y, x> at (0, 1) and (1, 0) to get -1/2.",
+   "type": "example",
+   "lecture": "17.3 Conservative Vector Fields and the Fundamental Theorem of Line Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 2739.57,
+   "end": 3096.11,
+   "merged_start": 129081.57,
+   "title": "Evaluate the integral of F = (y e^(xy), x e^(xy) + cos y) along the segment from (1,0) to (0,2) using a potential function, giving sin 2.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  }
+ ],
+ "greens-circulation": [
+  {
+   "video": "29",
+   "start": 152.02,
+   "end": 551.35,
+   "merged_start": 90859.02,
+   "title": "The two-dimensional curl g_x - f_y used in Green's theorem measures rotation, compared on <x, y> (no rotation) and a counterclockwise field.",
+   "type": "explain",
+   "lecture": "17.4 Green's Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "29",
+   "start": 551.35,
+   "end": 687.36,
+   "merged_start": 91258.35,
+   "title": "A conservative field has zero curl, so it is called irrotational.",
+   "type": "explain",
+   "lecture": "17.4 Green's Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "29",
+   "start": 687.36,
+   "end": 936.98,
+   "merged_start": 91394.36,
+   "title": "Statement of Green's theorem: a counterclockwise line integral around a simple closed curve equals the double integral of g_x - f_y inside.",
+   "type": "explain",
+   "lecture": "17.4 Green's Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "29",
+   "start": 921.17,
+   "end": 1388.14,
+   "merged_start": 91628.17,
+   "title": "Why Green's theorem is true: rotations in small boxes cancel along shared edges, leaving only the flow around the boundary.",
+   "type": "explain",
+   "lecture": "17.4 Green's Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 763.9,
+   "end": 854.09,
+   "merged_start": 130345.9,
+   "title": "Green's theorem needs a closed path and turns the line integral into the double integral of g_x - f_y over the enclosed region.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  },
+  {
+   "video": "29",
+   "start": 1398.76,
+   "end": 2047.81,
+   "merged_start": 92105.76,
+   "title": "F = <y + 2, x^2 + 1> around the region between y = x^2 and y = 2 - x^2, done as a line integral and then with Green's theorem; both give -8/3.",
+   "type": "example",
+   "lecture": "17.4 Green's Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "29",
+   "start": 1832.03,
+   "end": 2018.29,
+   "merged_start": 92539.03,
+   "title": "Only the Green's theorem part of that example: setting up and integrating 2x - 1 over the region between the two parabolas.",
+   "type": "example",
+   "lecture": "17.4 Green's Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 471.86,
+   "end": 790.5,
+   "merged_start": 126813.86,
+   "title": "Compute the line integral of (x^2+2xy) dx + (x^2+2x+y) dy once counterclockwise around the unit circle with Green's theorem, giving 2 pi.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 638.18,
+   "end": 897.5,
+   "merged_start": 130220.18,
+   "title": "Evaluate the integral of y dx + cos y dy around the rectangle (0,0), (1,0), (1,2), (0,2) with Green's theorem, giving -2.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  }
+ ],
+ "greens-flux": [
+  {
+   "video": "29",
+   "start": 2084.2,
+   "end": 2326.48,
+   "merged_start": 92791.2,
+   "title": "Using Green's theorem to write the area of a region as one half of the boundary integral of x dy - y dx.",
+   "type": "explain",
+   "lecture": "17.4 Green's Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "29",
+   "start": 2377.01,
+   "end": 2686.34,
+   "merged_start": 93084.01,
+   "title": "The flux form of Green's theorem uses the unit normal: the integral of f dy - g dx equals the double integral of the divergence f_x + g_y.",
+   "type": "explain",
+   "lecture": "17.4 Green's Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 485.62,
+   "end": 573.03,
+   "merged_start": 133306.62,
+   "title": "Use Green's theorem to find area: when g_x - f_y = 1, the circulation integral equals the area of the enclosed region.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  },
+  {
+   "video": "29",
+   "start": 2686.34,
+   "end": 2919.75,
+   "merged_start": 93393.34,
+   "title": "The divergence of F = <x, 0> is 1, and a small box carried by the field stretches, which shows what positive divergence means.",
+   "type": "example",
+   "lecture": "17.4 Green's Theorem",
+   "confidence": "high"
+  }
+ ],
+ "curl": [
+  {
+   "video": "30",
+   "start": 148.13,
+   "end": 453.11,
+   "merged_start": 94094.13,
+   "title": "The del operator behaves like a vector of partial derivatives and is the tool used to define gradient, curl and divergence.",
+   "type": "explain",
+   "lecture": "17.5 Curl and Divergence",
+   "confidence": "high"
+  },
+  {
+   "video": "30",
+   "start": 453.11,
+   "end": 877.34,
+   "merged_start": 94399.11,
+   "title": "Curl is defined as del cross F, and for a two-dimensional field the cross product reduces to g_x - f_y in the k component.",
+   "type": "explain",
+   "lecture": "17.5 Curl and Divergence",
+   "confidence": "high"
+  },
+  {
+   "video": "35",
+   "start": 175.06,
+   "end": 632.92,
+   "merged_start": 110319.06,
+   "title": "Pictures curl with a paddle wheel placed in an outward field and in a rotating field, and tilts its axis to change the spin.",
+   "type": "explain",
+   "lecture": "17.7 Part 2: Stokes' Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "35",
+   "start": 632.92,
+   "end": 988.94,
+   "merged_start": 110776.92,
+   "title": "How to read the components of a curl vector as the axis and speed of a paddle wheel's fastest spin, using three fields.",
+   "type": "explain",
+   "lecture": "17.7 Part 2: Stokes' Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "30",
+   "start": 877.34,
+   "end": 1198.74,
+   "merged_start": 94823.34,
+   "title": "Computing the curl of F = <x y^2 z^3, x^3 y z^2, x^2 y^3 z> with the determinant, then why the order del cross F matters and what a nonzero curl means.",
+   "type": "example",
+   "lecture": "17.5 Curl and Divergence",
+   "confidence": "high"
+  },
+  {
+   "video": "30",
+   "start": 2566.07,
+   "end": 2676.55,
+   "merged_start": 96512.07,
+   "title": "Checking the answer <0, 0, 4y> for the curl of F = <x^2 - y^2 - 4, 2xy>, and what it says about rotation and not being conservative.",
+   "type": "example",
+   "lecture": "17.5 Curl and Divergence",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 187.96,
+   "end": 295.92,
+   "merged_start": 129769.96,
+   "title": "Compute the curl of F = (2y, -x, 3) with a determinant, giving (0,0,-3).",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  }
+ ],
+ "curl-div-identities": [
+  {
+   "video": "30",
+   "start": 1226.67,
+   "end": 1635.9,
+   "merged_start": 95172.67,
+   "title": "Proof that the curl of a gradient is the zero vector, so every conservative field has zero curl and a field with nonzero curl is not conservative.",
+   "type": "explain",
+   "lecture": "17.5 Curl and Divergence",
+   "confidence": "high"
+  }
+ ],
+ "divergence": [
+  {
+   "video": "30",
+   "start": 1647.54,
+   "end": 1763.75,
+   "merged_start": 95593.54,
+   "title": "Divergence is defined as del dot F, which gives f_x + g_y in two dimensions.",
+   "type": "explain",
+   "lecture": "17.5 Curl and Divergence",
+   "confidence": "high"
+  },
+  {
+   "video": "30",
+   "start": 1912.87,
+   "end": 2199.98,
+   "merged_start": 95858.87,
+   "title": "Divergence as the volume change of a small imaginary box that travels with the field, read from a picture with positive divergence.",
+   "type": "explain",
+   "lecture": "17.5 Curl and Divergence",
+   "confidence": "high"
+  },
+  {
+   "video": "30",
+   "start": 1765.09,
+   "end": 1905.39,
+   "merged_start": 95711.09,
+   "title": "Computing the divergence of F = <x y^2 z^3, x^3 y z^2, x^2 y^3 z> and noting that the result is a scalar.",
+   "type": "example",
+   "lecture": "17.5 Curl and Divergence",
+   "confidence": "high"
+  },
+  {
+   "video": "30",
+   "start": 2403.6,
+   "end": 2566.07,
+   "merged_start": 96349.6,
+   "title": "The divergence of F = <x^2 - y^2 - 4, 2xy> is 4x, so a small box grows where x is positive and shrinks where x is negative.",
+   "type": "example",
+   "lecture": "17.5 Curl and Divergence",
+   "confidence": "high"
+  }
+ ],
+ "surface-param": [
+  {
+   "video": "31",
+   "start": 571.6,
+   "end": 691.7,
+   "merged_start": 97757.6,
+   "title": "Why a surface needs two parameters u and v, and why their ranges must be stated, by analogy with parametrizing a curve.",
+   "type": "explain",
+   "lecture": "17.6 Part 1: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "31",
+   "start": 694.62,
+   "end": 1137.21,
+   "merged_start": 97880.62,
+   "title": "Parametrizes the part of the plane 3x + 2y + z = 6 in the first octant with u = x and v = y, including the triangular bounds.",
+   "type": "example",
+   "lecture": "17.6 Part 1: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "31",
+   "start": 1173.14,
+   "end": 1492.08,
+   "merged_start": 98359.14,
+   "title": "Parametrizes the part of the sphere x^2 + y^2 + z^2 = 9 above z = 1 in the first octant using Cartesian parameters.",
+   "type": "example",
+   "lecture": "17.6 Part 1: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "31",
+   "start": 1560.84,
+   "end": 1840.95,
+   "merged_start": 98746.84,
+   "title": "Parametrizes the same piece of the radius 3 sphere above z = 1 with cylindrical parameters u = r and v = theta.",
+   "type": "example",
+   "lecture": "17.6 Part 1: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "35",
+   "start": 1773.76,
+   "end": 2162.46,
+   "merged_start": 111917.76,
+   "title": "Parametrizes the upper half of the ellipsoid z^2 = a^2(1 - x^2 - y^2) with cylindrical parameters and finds the bounds, with a pause to try it first.",
+   "type": "example",
+   "lecture": "17.7 Part 2: Stokes' Theorem",
+   "confidence": "high"
+  }
+ ],
+ "surface-area": [
+  {
+   "video": "31",
+   "start": 1916.14,
+   "end": 2489.68,
+   "merged_start": 99102.14,
+   "title": "Derives dS = |r_u x r_v| du dv as the area of a small parallelogram patch of the surface.",
+   "type": "explain",
+   "lecture": "17.6 Part 1: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 816.37,
+   "end": 883.87,
+   "merged_start": 127158.37,
+   "title": "Once a surface is parametrized, its area is the double integral of the magnitude of r_u x r_v, whatever the surface is.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  },
+  {
+   "video": "31",
+   "start": 2804.63,
+   "end": 2903.89,
+   "merged_start": 99990.63,
+   "title": "Computes dS = sqrt(14) du dv for the plane 3x + 2y + z = 6 from the cross product of the two partials.",
+   "type": "example",
+   "lecture": "17.6 Part 1: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "40",
+   "start": 790.5,
+   "end": 1074.74,
+   "merged_start": 127132.5,
+   "title": "Find the area of r(u,v) = (u cos v, u sin v, v) for u from 0 to pi and v from 0 to u.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 1",
+   "confidence": "high"
+  },
+  {
+   "video": "32",
+   "start": 1098.78,
+   "end": 1619.14,
+   "merged_start": 101524.78,
+   "title": "Finds the lateral surface area of the cone z = sqrt(x^2 + y^2) from z = 0 to 2 with the Cartesian formula, using the area of a circle to finish.",
+   "type": "example",
+   "lecture": "17.6 Part 2: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "32",
+   "start": 1636.24,
+   "end": 1769.98,
+   "merged_start": 102062.24,
+   "title": "Redoes the cone's area integral in polar coordinates and stresses the extra factor r in dA.",
+   "type": "example",
+   "lecture": "17.6 Part 2: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "32",
+   "start": 1886.88,
+   "end": 2291.92,
+   "merged_start": 102312.88,
+   "title": "Parametrizes the same cone in cylindrical coordinates and shows that |r_u x r_v| supplies the factor r automatically.",
+   "type": "example",
+   "lecture": "17.6 Part 2: Surface Integrals",
+   "confidence": "high"
+  }
+ ],
+ "surface-scalar": [
+  {
+   "video": "32",
+   "start": 139.66,
+   "end": 291.18,
+   "merged_start": 100565.66,
+   "title": "The general recipe for a scalar surface integral: parametrize, rewrite the function in u and v, and use dS = |r_u x r_v| dA in any coordinate system.",
+   "type": "explain",
+   "lecture": "17.6 Part 2: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "32",
+   "start": 285.46,
+   "end": 653.03,
+   "merged_start": 100711.46,
+   "title": "Derives the Cartesian form for a surface z = f(x, y), with dS = sqrt(1 + f_x^2 + f_y^2) dA, and compares it with arc length.",
+   "type": "explain",
+   "lecture": "17.6 Part 2: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "32",
+   "start": 2395.3,
+   "end": 2564.52,
+   "merged_start": 102821.3,
+   "title": "The average value of a function on a surface is its surface integral divided by the surface area, explained with mass and density.",
+   "type": "explain",
+   "lecture": "17.6 Part 2: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "32",
+   "start": 653.03,
+   "end": 1012.99,
+   "merged_start": 101079.03,
+   "title": "Integrates x + y over the plane z = 6 - 3x - 2y above a rectangle using the Cartesian formula.",
+   "type": "example",
+   "lecture": "17.6 Part 2: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "32",
+   "start": 2578.14,
+   "end": 3165.38,
+   "merged_start": 103004.14,
+   "title": "Finds the average distance from the origin of points on the paraboloid z = x^2 + y^2 with z between 1 and 4, evaluating the hard integrals numerically.",
+   "type": "example",
+   "lecture": "17.6 Part 2: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "31",
+   "start": 2522.91,
+   "end": 3109.15,
+   "merged_start": 99708.91,
+   "title": "Integrates x + y over the part of the plane 3x + 2y + z = 6 above the rectangle 0 to 1 by 0 to 3/2, and reads the answer as a mass.",
+   "type": "example",
+   "lecture": "17.6 Part 1: Surface Integrals",
+   "confidence": "high"
+  }
+ ],
+ "surface-flux": [
+  {
+   "video": "33",
+   "start": 345.03,
+   "end": 622.39,
+   "merged_start": 104010.03,
+   "title": "A surface has two normal directions, r_u x r_v and r_v x r_u, and by convention the upward or outward one is positive unless stated otherwise.",
+   "type": "explain",
+   "lecture": "17.6 Part 3: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "33",
+   "start": 659.06,
+   "end": 1016.04,
+   "merged_start": 104324.06,
+   "title": "What a flux integral means: it accumulates the component of the vector field that passes perpendicularly through the surface.",
+   "type": "explain",
+   "lecture": "17.6 Part 3: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "33",
+   "start": 1007.06,
+   "end": 1369.79,
+   "merged_start": 104672.06,
+   "title": "Derives the working formula, the double integral of F dot (r_u x r_v) dA, and states the version for a surface z = g(x, y).",
+   "type": "explain",
+   "lecture": "17.6 Part 3: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "33",
+   "start": 1401.5,
+   "end": 1961.1,
+   "merged_start": 105066.5,
+   "title": "Flux of the field (x, y, z) upward through the plane 3x + 2y + z = 6 in the first octant, including the check of the normal's direction.",
+   "type": "example",
+   "lecture": "17.6 Part 3: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "33",
+   "start": 2040.39,
+   "end": 2686.52,
+   "merged_start": 105705.39,
+   "title": "Flux of (-y, x, 1) through the parabolic cylinder y = z^2 with the normal toward positive y, where the first cross product points the wrong way and is reversed.",
+   "type": "example",
+   "lecture": "17.6 Part 3: Surface Integrals",
+   "confidence": "high"
+  },
+  {
+   "video": "33",
+   "start": 2730.36,
+   "end": 3145.98,
+   "merged_start": 106395.36,
+   "title": "Sets up the outward flux of -(x, y, z)/(x^2 + y^2 + z^2)^(3/2) through a sphere of radius a in spherical parameters and states the result -4 pi without the integration steps.",
+   "type": "example",
+   "lecture": "17.6 Part 3: Surface Integrals",
+   "confidence": "high"
+  }
+ ],
+ "stokes": [
+  {
+   "video": "34",
+   "start": 386.36,
+   "end": 667.21,
+   "merged_start": 107291.36,
+   "title": "How the right-hand rule matches the direction of the boundary curve with the normal of the surface.",
+   "type": "explain",
+   "lecture": "17.7 Part 1: Stokes' Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "34",
+   "start": 890.26,
+   "end": 1036.87,
+   "merged_start": 107795.26,
+   "title": "States Stokes' theorem: the surface integral of the curl equals the line integral of F around the boundary curve.",
+   "type": "explain",
+   "lecture": "17.7 Part 1: Stokes' Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "34",
+   "start": 1036.87,
+   "end": 1318.63,
+   "merged_start": 107941.87,
+   "title": "Why Stokes' theorem works: rotation cancels along shared edges of a grid, so only the flow along the boundary remains.",
+   "type": "explain",
+   "lecture": "17.7 Part 1: Stokes' Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "34",
+   "start": 1324.83,
+   "end": 1410.48,
+   "merged_start": 108229.83,
+   "title": "Green's theorem is the flat-surface special case of Stokes' theorem.",
+   "type": "explain",
+   "lecture": "17.7 Part 1: Stokes' Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "35",
+   "start": 1069.37,
+   "end": 1310.54,
+   "merged_start": 111213.37,
+   "title": "What the curl side of Stokes' theorem accumulates: the part of the field's spin that lines up with the surface normal.",
+   "type": "explain",
+   "lecture": "17.7 Part 2: Stokes' Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "34",
+   "start": 1447.3,
+   "end": 2344.05,
+   "merged_start": 108352.3,
+   "title": "Verifying Stokes for F = (y, -x, 0) on the cap of the radius 3 sphere above z = 3/2, part one: the surface integral of the curl.",
+   "type": "example",
+   "lecture": "17.7 Part 1: Stokes' Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "34",
+   "start": 2391.32,
+   "end": 2810.14,
+   "merged_start": 109296.32,
+   "title": "Verifying Stokes for the same spherical cap, part two: the line integral around the boundary circle gives the same -27 pi/2.",
+   "type": "example",
+   "lecture": "17.7 Part 1: Stokes' Theorem",
+   "confidence": "high"
+  }
+ ],
+ "stokes-surface-choice": [
+  {
+   "video": "35",
+   "start": 2618.25,
+   "end": 2826.04,
+   "merged_start": 112762.25,
+   "title": "Why only the boundary matters: the half ellipsoid always ends in the same unit circle, so the surface integral of the curl does not depend on its height a.",
+   "type": "explain",
+   "lecture": "17.7 Part 2: Stokes' Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "34",
+   "start": 2867.24,
+   "end": 3162.66,
+   "merged_start": 109772.24,
+   "title": "Surfaces with the same boundary curve have the same surface integral of the curl, so a curved surface can be swapped for a flat disk.",
+   "type": "explain",
+   "lecture": "17.7 Part 1: Stokes' Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "35",
+   "start": 1356.6,
+   "end": 1683.91,
+   "merged_start": 111500.6,
+   "title": "Poses the problem of choosing a to maximize the surface integral of the curl over the upper half of z^2 = a^2(1 - x^2 - y^2), and shows how a changes the ellipsoid.",
+   "type": "example",
+   "lecture": "17.7 Part 2: Stokes' Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "35",
+   "start": 2175.8,
+   "end": 2617.87,
+   "merged_start": 112319.8,
+   "title": "Computes the surface integral of the curl of (x - y, y + z, z - x) over the half ellipsoid and finds pi for every a.",
+   "type": "example",
+   "lecture": "17.7 Part 2: Stokes' Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "35",
+   "start": 2852.28,
+   "end": 3071.43,
+   "merged_start": 112996.28,
+   "title": "Checks the half ellipsoid result with the line integral around the unit circle, which contains no a.",
+   "type": "example",
+   "lecture": "17.7 Part 2: Stokes' Theorem",
+   "confidence": "high"
+  }
+ ],
+ "divergence-theorem": [
+  {
+   "video": "36",
+   "start": 225.36,
+   "end": 495.42,
+   "merged_start": 113609.36,
+   "title": "States the divergence theorem: the triple integral of the divergence over a volume equals the flux through its closed boundary, illustrated with the six faces of a cube.",
+   "type": "explain",
+   "lecture": "17.8 Part 1: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "36",
+   "start": 496.68,
+   "end": 886.06,
+   "merged_start": 113880.68,
+   "title": "Physical intuition for the divergence theorem using a small box whose net outflow matches the divergence inside.",
+   "type": "explain",
+   "lecture": "17.8 Part 1: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 216.5,
+   "end": 338.6,
+   "merged_start": 133037.5,
+   "title": "When the divergence theorem applies (closed surface, field defined everywhere inside, outward normal) and what it says.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 439.48,
+   "end": 607.25,
+   "merged_start": 133260.48,
+   "title": "When the divergence is 1 the flux integral equals the enclosed volume, just as Green's theorem can give an area.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 1646.38,
+   "end": 1746.72,
+   "merged_start": 131228.38,
+   "title": "The divergence theorem requires a closed surface and a field defined throughout the volume, and replaces flux by the triple integral of divergence.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  },
+  {
+   "video": "36",
+   "start": 1001.98,
+   "end": 1626.37,
+   "merged_start": 114385.98,
+   "title": "Checking the theorem on the closed hemisphere directly, part one: identifies the two surfaces and finds the outward normal on the dome.",
+   "type": "example",
+   "lecture": "17.8 Part 1: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "36",
+   "start": 1629.39,
+   "end": 2112.25,
+   "merged_start": 115013.39,
+   "title": "Checking the theorem on the closed hemisphere directly, part two: handles the flat base with its downward normal and sets up both flux integrals, which total 54 pi.",
+   "type": "example",
+   "lecture": "17.8 Part 1: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "36",
+   "start": 2123.53,
+   "end": 2298.36,
+   "merged_start": 115507.53,
+   "title": "Finds the outward flux of (x, y, z) through a closed hemisphere of radius 3 with one triple integral, giving 54 pi.",
+   "type": "example",
+   "lecture": "17.8 Part 1: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "36",
+   "start": 2389.8,
+   "end": 2871.37,
+   "merged_start": 115773.8,
+   "title": "Flux of (-y^3, z^2 x^4, 4xy^2) through the closed surface made by x^2 + y^2 = 1, z = 10 - y and z = 0, which is zero because the divergence is zero.",
+   "type": "example",
+   "lecture": "17.8 Part 1: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 177.16,
+   "end": 434.16,
+   "merged_start": 132998.16,
+   "title": "Find the flux of F = (4x, -z, x) out of the closed upper unit hemisphere with its base disk, giving 8 pi/3.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 1448.96,
+   "end": 1802.66,
+   "merged_start": 131030.96,
+   "title": "Find the outward flux of F = (x,y,z) through the unit sphere with the divergence theorem, giving 4 pi.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  }
+ ],
+ "divergence-open": [
+  {
+   "video": "37",
+   "start": 341.88,
+   "end": 838.1,
+   "merged_start": 116965.88,
+   "title": "For a solid with a hollow inside, such as a cube within a cube, the outward normal on the inner surface points into the hole, which flips a sign.",
+   "type": "explain",
+   "lecture": "17.8 Part 2: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "37",
+   "start": 838.1,
+   "end": 1208.16,
+   "merged_start": 117462.1,
+   "title": "Flux for a hollowed solid equals the divergence integral over the outer volume minus the one over the inner volume.",
+   "type": "explain",
+   "lecture": "17.8 Part 2: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "37",
+   "start": 2524.94,
+   "end": 2836.95,
+   "merged_start": 119148.94,
+   "title": "What to do when the field is undefined at a point inside: cut out a tiny sphere of radius epsilon, use the hollow version of the theorem, and let epsilon go to zero.",
+   "type": "explain",
+   "lecture": "17.8 Part 2: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 864.15,
+   "end": 909.4,
+   "merged_start": 133685.15,
+   "title": "The divergence theorem for a hollowed-out solid: integrate the divergence over the outer volume and subtract the inner volume.",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  },
+  {
+   "video": "41",
+   "start": 1822.1,
+   "end": 1902.27,
+   "merged_start": 131404.1,
+   "title": "What to do when the normal points inward (flip the sign) or the field is undefined at a point inside (cut out a small bubble and shrink it).",
+   "type": "explain",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  },
+  {
+   "video": "36",
+   "start": 2884.99,
+   "end": 2945.43,
+   "merged_start": 116268.99,
+   "title": "How to use the divergence theorem when a surface is open: close it, apply the theorem, then subtract the flux through the missing piece.",
+   "type": "explain",
+   "lecture": "17.8 Part 1: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "37",
+   "start": 1273.7,
+   "end": 1735.04,
+   "merged_start": 117897.7,
+   "title": "Flux of (x, y, z) for the region between spheres of radius 1 and 2, integrating the divergence directly over the shell to get 28 pi.",
+   "type": "example",
+   "lecture": "17.8 Part 2: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "37",
+   "start": 1747.38,
+   "end": 1845.45,
+   "merged_start": 118371.38,
+   "title": "Gets the same 28 pi for the region between two spheres by subtracting the small sphere's volume from the big one's.",
+   "type": "example",
+   "lecture": "17.8 Part 2: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "37",
+   "start": 1864.61,
+   "end": 2503.61,
+   "merged_start": 118488.61,
+   "title": "Sets up the flux of (x^2, -y^2, z^2) for the first-octant region between the planes z = 6 - x - y and z = 3 - x - y as a difference of two triple integrals, stating the final value without the integration.",
+   "type": "example",
+   "lecture": "17.8 Part 2: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "37",
+   "start": 2608.45,
+   "end": 3029.26,
+   "merged_start": 119232.45,
+   "title": "Flux of (x, y, z)/sqrt(x^2 + y^2 + z^2) through the unit sphere, removing the singular origin with a sphere of radius epsilon to get 4 pi.",
+   "type": "example",
+   "lecture": "17.8 Part 2: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "42",
+   "start": 639.01,
+   "end": 1030.93,
+   "merged_start": 133460.01,
+   "title": "Find the flux for the region between a capped cylinder of radius 2 along the y-axis and the unit sphere inside it, for a field with divergence 6, giving 88 pi.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 3",
+   "confidence": "high"
+  }
+ ],
+ "theorem-selection": [
+  {
+   "video": "37",
+   "start": 2524.94,
+   "end": 2691.85,
+   "merged_start": 119148.94,
+   "title": "A condition to check before choosing the divergence theorem: the field must be defined everywhere inside, shown with a field that fails at the origin.",
+   "type": "explain",
+   "lecture": "17.8 Part 2: Divergence Theorem",
+   "confidence": "high"
+  },
+  {
+   "video": "36",
+   "start": 925.8,
+   "end": 1001.98,
+   "merged_start": 114309.8,
+   "title": "Telling the two theorems apart: the divergence theorem needs a closed surface, while Stokes' theorem needs an opening.",
+   "type": "explain",
+   "lecture": "17.8 Part 1: Divergence Theorem",
+   "confidence": "high"
+  }
+ ],
+ "pre-algebra": [
+  {
+   "video": "41",
+   "start": 957.71,
+   "end": 1056.87,
+   "merged_start": 130539.71,
+   "title": "Complete the square in 2x^2-4x and balance the added constant to put the surface equation in standard form.",
+   "type": "example",
+   "lecture": "Final Exam Review, Part 2",
+   "confidence": "high"
+  }
+ ]
+}

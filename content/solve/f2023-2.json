@@ -1,0 +1,127 @@
+{
+  "f2023-2-1": {
+    "answer": "A",
+    "skills": ["lagrange"],
+    "steps": [
+      "Let $g(x,y) = x^2 + 2xy + 4y^2 = 7$. Setting $\\nabla f = \\lambda \\nabla g$ gives $2 = \\lambda(2x + 2y)$ and $-1 = \\lambda(2x + 8y)$.",
+      "Dividing the two equations yields $-2 = \\frac{2x + 2y}{2x + 8y}$, which simplifies to $-4x - 16y = 2x + 2y$, so $x = -3y$.",
+      "Substitute $x = -3y$ into the constraint: $(-3y)^2 + 2(-3y)y + 4y^2 = 7y^2 = 7$, giving $y = \\pm 1$ and critical points $(3, -1)$ and $(-3, 1)$.",
+      "Evaluate $f(x,y) = 3 + 2x - y$ at both points: $f(3,-1) = 10$ and $f(-3,1) = -4$, so the maximum value is $10$."
+    ],
+    "note": ""
+  },
+  "f2023-2-2": {
+    "answer": "C",
+    "skills": ["ftli", "potentials"],
+    "steps": [
+      "Look for a potential function $f(x,y,z)$ with $\\nabla f = \\vec{F} = \\langle 2xy - yz, x^2 - xz, -xy \\rangle$.",
+      "Integrating $f_x = 2xy - yz$ with respect to $x$ gives $f(x,y,z) = x^2y - xyz + g(y,z)$; checking $f_y = x^2 - xz$ and $f_z = -xy$ confirms $f(x,y,z) = x^2y - xyz$ is a potential function.",
+      "Since $\\vec{F}$ is conservative, apply the Fundamental Theorem for Line Integrals: $\\int_C \\vec{F} \\cdot d\\mathbf{r} = f(3,2,-1) - f(2,1,0)$.",
+      "Compute $f(3,2,-1) - f(2,1,0) = (9 \\cdot 2 - 3 \\cdot 2 \\cdot (-1)) - (4 \\cdot 1 - 0) = 24 - 4 = 20$."
+    ],
+    "note": ""
+  },
+  "f2023-2-3": {
+    "answer": "E",
+    "skills": ["polar-integrals"],
+    "steps": [
+      "The region $0 \\le x \\le 3$, $0 \\le y \\le \\sqrt{9 - x^2}$ is the quarter disk of radius $3$ in the first quadrant: $0 \\le r \\le 3$ and $0 \\le \\theta \\le \\frac{\\pi}{2}$.",
+      "Convert to polar coordinates using $\\sqrt{x^2 + y^2} = r$ and $dy\\,dx = r\\,dr\\,d\\theta$ to get $\\int_0^{\\pi/2} \\int_0^3 r^2\\,dr\\,d\\theta$.",
+      "Evaluate the separable integral: $\\left(\\int_0^{\\pi/2} d\\theta\\right)\\left(\\int_0^3 r^2\\,dr\\right) = \\frac{\\pi}{2} \\cdot \\left[\\frac{r^3}{3}\\right]_0^3 = \\frac{\\pi}{2} \\cdot 9 = \\frac{9\\pi}{2}$."
+    ],
+    "note": ""
+  },
+  "f2023-2-4": {
+    "answer": "A",
+    "skills": ["scalar-line"],
+    "steps": [
+      "Parametrize the line segment $C$ from $(1,0)$ to $(5,3)$ by $\\mathbf{r}(t) = \\langle 1 + 4t, 3t \\rangle$ for $0 \\le t \\le 1$.",
+      "Compute the arc length element: $\\mathbf{r}'(t) = \\langle 4, 3 \\rangle$, so $ds = \\sqrt{4^2 + 3^2}\\,dt = 5\\,dt$.",
+      "Along $C$, $x - y = (1 + 4t) - 3t = 1 + t$, so the integral becomes $\\int_0^1 \\frac{5}{(1+t)^2}\\,dt$.",
+      "Evaluate: $5\\left[-\\frac{1}{1+t}\\right]_0^1 = 5\\left(-\\frac{1}{2} + 1\\right) = \\frac{5}{2}$."
+    ],
+    "note": ""
+  },
+  "f2023-2-5": {
+    "answer": "B",
+    "skills": ["spherical"],
+    "steps": [
+      "In spherical coordinates, the sphere $x^2 + y^2 + z^2 = 8$ becomes $\\rho^2 = 8$, giving $0 \\le \\rho \\le \\sqrt{8}$.",
+      "The cone $z = \\sqrt{x^2 + y^2}$ becomes $\\rho \\cos\\phi = \\rho \\sin\\phi$, so $\\tan\\phi = 1$ and $0 \\le \\phi \\le \\frac{\\pi}{4}$, with $0 \\le \\theta \\le 2\\pi$.",
+      "Using the spherical volume element $dV = \\rho^2 \\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$, the volume integral is $\\int_0^{2\\pi} \\int_0^{\\pi/4} \\int_0^{\\sqrt{8}} \\rho^2 \\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$."
+    ],
+    "note": ""
+  },
+  "f2023-2-6": {
+    "answer": "E",
+    "skills": ["order-reversal", "double-general"],
+    "steps": [
+      "The region $0 \\le x \\le 27$, $\\sqrt[3]{x} \\le y \\le 3$ can be rewritten in reverse order as $0 \\le y \\le 3$, $0 \\le x \\le y^3$.",
+      "Change the order of integration: $\\int_0^3 \\int_0^{y^3} 4e^{y^4}\\,dx\\,dy = \\int_0^3 4y^3 e^{y^4}\\,dy$.",
+      "Substitute $u = y^4$ ($du = 4y^3\\,dy$, with $u$ from $0$ to $3^4 = 81$): $\\int_0^{81} e^u\\,du = e^{81} - 1$."
+    ],
+    "note": ""
+  },
+  "f2023-2-7": {
+    "answer": "B",
+    "skills": ["mass-center", "double-rect"],
+    "steps": [
+      "Compute the mass: $m = \\int_0^2 \\int_0^4 (1 + y)\\,dy\\,dx = 2\\left[y + \\frac{y^2}{2}\\right]_0^4 = 2(4 + 8) = 24$.",
+      "Since $\\rho(x,y) = 1 + y$ is independent of $x$ on $0 \\le x \\le 2$, by symmetry $\\bar{x} = 1$ (or $M_y = \\int_0^2 x\\,dx \\int_0^4 (1+y)\\,dy = 24$, so $\\bar{x} = \\frac{24}{24} = 1$).",
+      "Compute the moment $M_x = \\int_0^2 \\int_0^4 y(1 + y)\\,dy\\,dx = 2\\left[\\frac{y^2}{2} + \\frac{y^3}{3}\\right]_0^4 = 2\\left(8 + \\frac{64}{3}\\right) = \\frac{176}{3}$.",
+      "Thus $\\bar{y} = \\frac{M_x}{m} = \\frac{176/3}{24} = \\frac{22}{9}$, giving the center of mass $\\left(1, \\frac{22}{9}\\right)$."
+    ],
+    "note": ""
+  },
+  "f2023-2-8": {
+    "answer": "C",
+    "skills": ["triple-integrals"],
+    "steps": [
+      "In the first octant below $4x + 2y + z = 8$, the $z$-bounds are $0 \\le z \\le 8 - 4x - 2y$ (so $c = 8 - 4x - 2y$).",
+      "Projecting onto the $xy$-plane by setting $z = 0$ gives the triangle bounded by $x \\ge 0$, $y \\ge 0$, and $4x + 2y = 8$, or $y = 4 - 2x$.",
+      "Hence $0 \\le y \\le 4 - 2x$ and $0 \\le x \\le 2$, which gives $a = 2$ and $b = 4 - 2x$."
+    ],
+    "note": ""
+  },
+  "f2023-2-9": {
+    "answer": "D",
+    "skills": ["cylindrical"],
+    "steps": [
+      "The $xy$-region $0 \\le x \\le \\sqrt{2}$, $x \\le y \\le \\sqrt{4 - x^2}$ lies inside the circle $r = 2$, above the line $y = x$ ($\\theta = \\frac{\\pi}{4}$), and to the right of the $y$-axis ($\\theta = \\frac{\\pi}{2}$).",
+      "Thus in cylindrical coordinates $0 \\le r \\le 2$, $\\frac{\\pi}{4} \\le \\theta \\le \\frac{\\pi}{2}$, and $2 \\le z \\le 6$.",
+      "Replacing $e^{-x^2-y^2}$ with $e^{-r^2}$ and $dy\\,dx\\,dz$ with $r\\,dr\\,d\\theta\\,dz$ gives $\\int_2^6 \\int_{\\pi/4}^{\\pi/2} \\int_0^2 r e^{-r^2}\\,dr\\,d\\theta\\,dz$."
+    ],
+    "note": ""
+  },
+  "f2023-2-10": {
+    "answer": "E",
+    "skills": ["vector-fields"],
+    "steps": [
+      "Along the positive $y$-axis ($x = 0, y > 0$), the pictured vectors are horizontal and point right, meaning $P(0,y) > 0$ and $Q(0,y) = 0$.",
+      "Among the choices, only $\\vec{F}(x,y) = \\langle y, x \\rangle$ gives $\\langle y, 0 \\rangle$ when $x = 0$.",
+      "Checking the $x$-axis ($y = 0$) confirms $\\vec{F}(x,0) = \\langle 0, x \\rangle$ points up for $x > 0$ and down for $x < 0$, matching the plot."
+    ],
+    "note": ""
+  },
+  "f2023-2-11": {
+    "answer": "D",
+    "skills": ["volume-between", "double-rect"],
+    "steps": [
+      "On the rectangle $[0,3] \\times [0,2]$, $x + y \\ge 0$ so $e^{x+y} \\ge 1$, giving $V = \\int_0^3 \\int_0^2 (e^{x+y} - 1)\\,dy\\,dx$.",
+      "Split the integral: $\\int_0^3 e^x\\,dx \\int_0^2 e^y\\,dy - \\int_0^3 \\int_0^2 1\\,dy\\,dx = (e^3 - 1)(e^2 - 1) - (3)(2)$.",
+      "Expand and simplify: $V = (e^5 - e^3 - e^2 + 1) - 6 = e^5 - e^3 - e^2 - 5$."
+    ],
+    "note": ""
+  },
+  "f2023-2-12": {
+    "answer": "E",
+    "skills": ["work-integrals"],
+    "steps": [
+      "Match the endpoints on $\\vec{r}(t) = \\langle 2\\cos t, 3\\sin t \\rangle$: $(2,0)$ corresponds to $t = 0$ and $(0,3)$ corresponds to $t = \\frac{\\pi}{2}$.",
+      "Compute $\\vec{r}'(t) = \\langle -2\\sin t, 3\\cos t \\rangle$ and $\\vec{F}(\\vec{r}(t)) = \\langle -y, x \\rangle = \\langle -3\\sin t, 2\\cos t \\rangle$.",
+      "Take the dot product: $\\vec{F}(\\vec{r}(t)) \\cdot \\vec{r}'(t) = 6\\sin^2 t + 6\\cos^2 t = 6$.",
+      "Integrate to find the work: $W = \\int_0^{\\pi/2} 6\\,dt = 6 \\cdot \\frac{\\pi}{2} = 3\\pi$."
+    ],
+    "note": ""
+  }
+}

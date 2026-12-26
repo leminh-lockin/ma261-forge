@@ -1,0 +1,127 @@
+{
+  "surf_param.cap_centroid#0": {
+    "answer": "D",
+    "why": "On a sphere of radius 3, the surface area element per horizontal slice is dS = 2*pi*3 dz, so z_bar = (int_2^3 z dz) / (int_2^3 dz) = (5/2) / 1 = 5/2.",
+    "issue": ""
+  },
+  "pd_partials.third_mixed#0": {
+    "answer": "C",
+    "why": "Differentiating gives f_x = 8x^3 y^3 + 2x, f_xx = 24x^2 y^3 + 2, and f_xxy = 72x^2 y^2, so f_xxy(2,1) = 72 * 4 * 1 = 288.",
+    "issue": ""
+  },
+  "int_order.triangle_reverse_limits#0": {
+    "answer": "E",
+    "why": "The region 0 <= x <= 3, 2x <= y <= 6 is equivalently 0 <= y <= 6, 0 <= x <= y/2, giving int_0^6 int_0^(y/2) f(x,y) dx dy.",
+    "issue": ""
+  },
+  "geom_quadrics.oblique_section_area#0": {
+    "answer": "A",
+    "why": "For z = x + 2 over the disk x^2 + y^2 <= 16 of area 16*pi, dS = sqrt(1 + 1^2 + 0^2) dA = sqrt(2) dA, giving area 16*sqrt(2)*pi.",
+    "issue": ""
+  },
+  "repair.power_identity#0": {
+    "answer": "B",
+    "why": "By the power-reduction identity cos^2(u) = (1 + cos(2u))/2 with u = 2t, 10*cos^2(2t) = 5 + 5*cos(4t).",
+    "issue": ""
+  },
+  "pd_functions.level_curve_identify#0": {
+    "answer": "D",
+    "why": "The equation (x - 2)^2 + (y + 1)^2 = c for c > 0 describes circles centered at (2, -1) of radius sqrt(c), which are concentric circles.",
+    "issue": ""
+  },
+  "muse_partials.chain_two_variable_partial#0": {
+    "answer": "E",
+    "why": "By the chain rule, dz/ds = f_x * (dx/ds) + f_y * (dy/ds) = (-4)(-3) + (4)(3) = 12 + 12 = 24.",
+    "issue": ""
+  },
+  "vec_curl_div.div_with_curl_shortcut#0": {
+    "answer": "C",
+    "why": "Since div(curl G) = 0 identically, div(H - 3 curl G) = div H = 6xy - 4y - 4xz, which at (-2, -1, 2) equals 12 + 4 + 16 = 32.",
+    "issue": ""
+  },
+  "muse_curves.constant_curvature_plane_curve#0": {
+    "answer": "C",
+    "why": "A smooth plane curve with constant nonzero curvature kappa = 1/2 cannot change sign of signed curvature and therefore lies on a circle of radius 1/kappa = 2, while its speed and tangential acceleration depend on parameterization.",
+    "issue": ""
+  },
+  "muse_surfaces.tilted_disk_constant_field#0": {
+    "answer": "B",
+    "why": "The unit normal is n = <6, -2, -3>/7, so F . n = (12 + 4 - 9)/7 = 1, and multiplying by the disk area pi gives flux pi.",
+    "issue": ""
+  },
+  "vec_line.match_field_description#0": {
+    "answer": "D",
+    "why": "Multiplying the inverse-square magnitude 3/(x^2+y^2) by the outward unit radial vector <x,y>/sqrt(x^2+y^2) yields (3/(x^2+y^2)^(3/2))<x,y>.",
+    "issue": ""
+  },
+  "int_polar.reverse_radius#0": {
+    "answer": "C",
+    "why": "The volume is int_0^alpha int_0^4 r^2 * r dr dtheta = 64*alpha, and setting 64*alpha = 32*pi/3 gives alpha = pi/6.",
+    "issue": ""
+  },
+  "surf_divergence.cylinder_flux#0": {
+    "answer": "D",
+    "why": "By the Divergence Theorem, div F = -9(x^2+y^2) + 2z, so flux = int_0^(2pi) int_0^3 int_0^1 (-9r^2 + 2z) r dz dr dtheta = 2*pi*(-729/4 + 9/2) = -711*pi/2.",
+    "issue": ""
+  },
+  "int_spherical.phi_cone_region#0": {
+    "answer": "E",
+    "why": "Inside the sphere of radius 5 gives 0 <= rho <= 5, above z = sqrt(3)*r gives tan(phi) <= 1/sqrt(3) so 0 <= phi <= pi/6, and the first octant gives 0 <= theta <= pi/2.",
+    "issue": ""
+  },
+  "muse_integrals.polar_jacobian_error#0": {
+    "answer": "C",
+    "why": "The wedge has 0 <= theta <= pi and 0 <= r <= 2, and converting (x^2 + y^2) dA gives r^2 * r dr dtheta = r^3 dr dtheta.",
+    "issue": ""
+  },
+  "int_spherical.plane_in_cone_spherical#0": {
+    "answer": "B",
+    "why": "In spherical coordinates, 0 <= phi <= pi/6 and 0 <= rho <= 2/cos(phi), so the integral is int_0^(2pi) int_0^(pi/6) int_0^(2/cos(phi)) (2/rho) rho^2 sin(phi) drho dphi dtheta = 8*pi*(2/sqrt(3) - 1) = 8*pi*(-3 + 2*sqrt(3))/3.",
+    "issue": ""
+  },
+  "pd_functions.domain_log_root#0": {
+    "answer": "A",
+    "why": "The numerator requires 16 - x^2 - y^2 >= 0 (x^2 + y^2 <= 16) and the denominator requires y - 3 > 0 (y > 3).",
+    "issue": ""
+  },
+  "vec_line.radial_circ_flux_transfer#0": {
+    "answer": "B",
+    "why": "On C_R, F = (4/R)*n is perpendicular to T so circulation is 0, while outward flux is int_0^(2pi) (4/R) * R dt = 8*pi independent of R.",
+    "issue": ""
+  },
+  "muse_surfaces.close_hemisphere#0": {
+    "answer": "D",
+    "why": "Closing S with the downward-oriented base disk D gives div F = 1 over the half-ball of volume 2*pi/3 and base flux int_D (-3) dA = -3*pi, so flux through S is 2*pi/3 - (-3*pi) = 11*pi/3.",
+    "issue": ""
+  },
+  "vec_line.wire_mass_helix#0": {
+    "answer": "E",
+    "why": "Along r(t) = <3 cos t, 3 sin t, 4t>, ||r'(t)|| = 5 and rho = 2(9) + 2(4t) = 18 + 8t, so mass = int_0^pi 5(18 + 8t) dt = 20*pi^2 + 90*pi.",
+    "issue": ""
+  },
+  "int_spherical.com_symmetry_concept#0": {
+    "answer": "A",
+    "why": "On the symmetric cube [-2,2]^3, delta = 2x + y^2 + 6 > 0 is even in y and z so y_bar = z_bar = 0, while x*delta = 2x^2 + x*y^2 + 6x integrates to int 2x^2 dV > 0 so x_bar > 0.",
+    "issue": ""
+  },
+  "opt_lagrange.linear_on_ellipse#0": {
+    "answer": "B",
+    "why": "Parameterizing the ellipse as x = 6 cos t, y = 3 sin t gives f = 12 cos t - 9 sin t, whose maximum value is sqrt(12^2 + (-9)^2) = 15.",
+    "issue": ""
+  },
+  "vec_green.recover_coefficients#0": {
+    "answer": "E",
+    "why": "The ellipse encloses area 3*pi, so Green's theorem gives flux 3*pi*(k + 4) = 27*pi => k = 5 and circulation 3*pi*(m + 3) = 15*pi => m = 2.",
+    "issue": ""
+  },
+  "surf_param.cone_find_error#0": {
+    "answer": "C",
+    "why": "Lines 1 and 2 are correct (z_x^2 + z_y^2 = 16 and x^2 + y^2 <= 9), but Line 3 omits the polar Jacobian factor r in dA = r dr dtheta.",
+    "issue": ""
+  },
+  "muse_partials.gradient_from_two_directional#0": {
+    "answer": "A",
+    "why": "Writing grad f(0,-1) = <a, b>, the directional derivatives give 4a - 3b = -1 and 5a + 12b = 46, which solve uniquely to <2, 3>.",
+    "issue": ""
+  }
+}

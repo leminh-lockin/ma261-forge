@@ -1,0 +1,126 @@
+{
+  "f2016-1-1": {
+    "answer": "B",
+    "skills": ["planes", "cross-product"],
+    "steps": [
+      "Form two vectors in the plane from $P(1, 0, 0)$: $\\overrightarrow{PQ} = \\langle 2, 2, 0 \\rangle$ and $\\overrightarrow{PR} = \\langle -1, 2, 1 \\rangle$.",
+      "Take the cross product to find a normal vector: $\\vec{n} = \\overrightarrow{PQ} \\times \\overrightarrow{PR} = \\langle 2, -2, 6 \\rangle$, which simplifies to $\\langle 1, -1, 3 \\rangle$.",
+      "Using point $P(1, 0, 0)$, the plane equation is $1(x - 1) - 1(y - 0) + 3(z - 0) = 0$, giving $x - y + 3z = 1$ (choice B)."
+    ],
+    "note": ""
+  },
+  "f2016-1-2": {
+    "answer": "C",
+    "skills": ["line-plane-relations", "dot-product"],
+    "steps": [
+      "Read the normal vectors of the two planes: $\\vec{n}_1 = \\langle 3, 0, -3 \\rangle$ and $\\vec{n}_2 = \\langle 1, -1, 0 \\rangle$.",
+      "Compute the dot product and magnitudes: $\\vec{n}_1 \\cdot \\vec{n}_2 = 3$, $\\|\\vec{n}_1\\| = 3\\sqrt{2}$, and $\\|\\vec{n}_2\\| = \\sqrt{2}$.",
+      "Find the acute angle $\\theta$ between the planes: $\\cos\\theta = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{\\|\\vec{n}_1\\|\\|\\vec{n}_2\\|} = \\frac{3}{(3\\sqrt{2})(\\sqrt{2})} = \\frac{1}{2}$, so $\\theta = \\frac{\\pi}{3}$ (choice C)."
+    ],
+    "note": ""
+  },
+  "f2016-1-3": {
+    "answer": "E",
+    "skills": ["quadrics", "cylinders-traces"],
+    "steps": [
+      "Identify the four shown surfaces: top-left is the hyperbolic paraboloid $y = x^2 - z^2$ (A), and top-right is the elliptic paraboloid $y = 2x^2 + z^2$ (B).",
+      "Bottom-left is the ellipsoid $x^2 + 4y^2 + 9z^2 = 1$ (C), and bottom-right is the elliptic cylinder $x^2 + 2z^2 = 1$ along the $y$-axis (D).",
+      "Equation $-x^2 + y^2 - z^2 = 1$ represents a hyperboloid of two sheets along the $y$-axis, which is not shown (choice E)."
+    ],
+    "note": ""
+  },
+  "f2016-1-4": {
+    "answer": "A",
+    "skills": ["vector-functions"],
+    "steps": [
+      "Substitute $x = \\sqrt{2}t$, $y = t^2 + 1$, and $z = 1 - 4t$ into the surface equation $x^2 + 2y - z = 0$.",
+      "Simplify to get $2t^2 + 2(t^2 + 1) - (1 - 4t) = 4t^2 + 4t + 1 = (2t + 1)^2 = 0$, so $t = -\\frac{1}{2}$.",
+      "At $t = -\\frac{1}{2}$, $a = -\\frac{\\sqrt{2}}{2}$, $b = \\frac{5}{4}$, and $c = 3$.",
+      "Compute $a^2 + 2b = \\frac{1}{2} + \\frac{5}{2} = 3$ (which also equals $c = 3$, choice A)."
+    ],
+    "note": ""
+  },
+  "f2016-1-5": {
+    "answer": "A",
+    "skills": ["arc-length", "pre-trig"],
+    "steps": [
+      "Differentiate to obtain $\\vec{r}'(t) = \\langle 1 - \\cos t, \\sin t \\rangle$.",
+      "Compute the speed: $\\|\\vec{r}'(t)\\| = \\sqrt{(1 - \\cos t)^2 + \\sin^2 t} = \\sqrt{2 - 2\\cos t}$.",
+      "Apply $1 - \\cos t = 2\\sin^2(t/2)$: on $0 \\le t \\le \\pi$, $\\|\\vec{r}'(t)\\| = \\sqrt{4\\sin^2(t/2)} = 2\\sin(t/2)$.",
+      "Integrate: $L = \\int_0^{\\pi} 2\\sin(t/2)\\,dt = \\left[-4\\cos(t/2)\\right]_0^{\\pi} = 0 - (-4) = 4$ (choice A)."
+    ],
+    "note": ""
+  },
+  "f2016-1-6": {
+    "answer": "C",
+    "skills": ["curvature"],
+    "steps": [
+      "Recognize that $\\vec{r}(t) = \\langle 9\\cos t, 9\\sin t \\rangle$ parametrizes a circle of radius $R = 9$.",
+      "Equivalently, $\\vec{r}'(t) = \\langle -9\\sin t, 9\\cos t \\rangle$ has speed $\\|\\vec{r}'(t)\\| = 9$, so $\\vec{T}(t) = \\langle -\\sin t, \\cos t \\rangle$ and $\\|\\vec{T}'(t)\\| = 1$.",
+      "Thus the curvature at any $t$, including $t = \\pi$, is $\\kappa = \\frac{\\|\\vec{T}'(t)\\|}{\\|\\vec{r}'(t)\\|} = \\frac{1}{9}$ (choice C)."
+    ],
+    "note": ""
+  },
+  "f2016-1-7": {
+    "answer": "A",
+    "skills": ["motion", "vector-derivatives"],
+    "steps": [
+      "Integrate $\\vec{a}(t) = \\langle 2, -\\cos t, \\frac{3}{4}t^{-1/2} \\rangle$ to get $\\vec{v}(t) = \\langle 2t + c_1, -\\sin t + c_2, \\frac{3}{2}t^{1/2} + c_3 \\rangle$.",
+      "Use $\\vec{v}(0) = \\langle 1, 0, 0 \\rangle$ to find $c_1 = 1$, $c_2 = 0$, $c_3 = 0$, so $\\vec{v}(t) = \\langle 2t + 1, -\\sin t, \\frac{3}{2}t^{1/2} \\rangle$.",
+      "Integrate $\\vec{v}(t)$ to get $\\vec{r}(t) = \\langle t^2 + t + d_1, \\cos t + d_2, t^{3/2} + d_3 \\rangle$, and use $\\vec{r}(0) = \\langle 0, 1, 1 \\rangle$ to find $d_1 = 0$, $d_2 = 0$, $d_3 = 1$.",
+      "Evaluate at $t = \\pi$: $\\vec{r}(\\pi) = \\langle \\pi^2 + \\pi, \\cos\\pi, \\pi^{3/2} + 1 \\rangle = \\langle \\pi^2 + \\pi, -1, \\pi^{3/2} + 1 \\rangle$ (choice A)."
+    ],
+    "note": ""
+  },
+  "f2016-1-8": {
+    "answer": "E",
+    "skills": ["limits-2d", "continuity-2d"],
+    "steps": [
+      "Check the denominator of $f(x, y) = \\frac{2 + xy^3}{1 + x^2 - y^2}$ at $(0, 0)$: $1 + 0^2 - 0^2 = 1 \\neq 0$.",
+      "Since $f$ is a rational function defined at $(0, 0)$, it is continuous there and the limit is found by direct substitution.",
+      "Compute $\\lim_{(x, y) \\to (0, 0)} f(x, y) = \\frac{2 + 0}{1 + 0 - 0} = 2$ (choice E)."
+    ],
+    "note": ""
+  },
+  "f2016-1-9": {
+    "answer": "D",
+    "skills": ["chain-rule", "partials"],
+    "steps": [
+      "Differentiate $P = (u^2 + v^2 + w^2)^{1/2}$ with respect to $x$ by the chain rule: $P_x = \\frac{u u_x + v v_x + w w_x}{\\sqrt{u^2 + v^2 + w^2}}$.",
+      "From $v(x, y) = ye^x$, compute $v(0, 1) = 1 \\cdot e^0 = 1$ and $v_x(0, 1) = 1 \\cdot e^0 = 1$.",
+      "Substitute $u = 0$, $u_x = 2$, $v = 1$, $v_x = 1$, $w = 2$, and $w_x = 0$: $P_x(0, 1) = \\frac{0(2) + 1(1) + 2(0)}{\\sqrt{0^2 + 1^2 + 2^2}} = \\frac{1}{\\sqrt{5}} = 5^{-1/2}$ (choice D)."
+    ],
+    "note": ""
+  },
+  "f2016-1-10": {
+    "answer": "C",
+    "skills": ["linear-approx", "partials"],
+    "steps": [
+      "Compute the partial derivatives of $A = \\pi r\\sqrt{r^2 + h^2} + \\pi r^2$: $A_r = \\pi\\sqrt{r^2 + h^2} + \\frac{\\pi r^2}{\\sqrt{r^2 + h^2}} + 2\\pi r$ and $A_h = \\frac{\\pi rh}{\\sqrt{r^2 + h^2}}$.",
+      "Evaluate at $(r, h) = (3, 4)$ where $\\sqrt{r^2 + h^2} = 5$: $A_r(3, 4) = 5\\pi + \\frac{9}{5}\\pi + 6\\pi = 12.8\\pi$ and $A_h(3, 4) = \\frac{12}{5}\\pi = 2.4\\pi$.",
+      "Using $|dr| \\le 1$ and $|dh| \\le 1$, estimate the maximum error: $|dA| \\le |A_r||dr| + |A_h||dh| = 12.8\\pi(1) + 2.4\\pi(1) = 15.2\\pi$ (choice C)."
+    ],
+    "note": ""
+  },
+  "f2016-1-11": {
+    "answer": "B",
+    "skills": ["higher-partials"],
+    "steps": [
+      "Differentiate $R(p, q) = \\tan^{-1}(pq^2)$ with respect to $p$: $\\frac{\\partial R}{\\partial p} = \\frac{q^2}{1 + (pq^2)^2} = \\frac{q^2}{1 + p^2 q^4}$.",
+      "Differentiate $\\frac{\\partial R}{\\partial p}$ with respect to $q$ using the quotient rule: $\\frac{\\partial^2 R}{\\partial q \\partial p} = \\frac{2q(1 + p^2 q^4) - q^2(4p^2 q^3)}{(1 + p^2 q^4)^2}$.",
+      "Simplify the numerator: $2q + 2p^2 q^5 - 4p^2 q^5 = 2q - 2q^5 p^2$, yielding $\\frac{2q - 2q^5 p^2}{(1 + p^2 q^4)^2}$ (choice B)."
+    ],
+    "note": ""
+  },
+  "f2016-1-12": {
+    "answer": "D",
+    "skills": ["directional", "gradient"],
+    "steps": [
+      "Compute the gradient of $T(x, y) = \\frac{y - 1}{x - 2}$: $\\nabla T(x, y) = \\left\\langle -\\frac{y - 1}{(x - 2)^2}, \\frac{1}{x - 2} \\right\\rangle$.",
+      "Evaluate at $(3, -2)$: $\\nabla T(3, -2) = \\left\\langle -\\frac{-3}{1^2}, \\frac{1}{1} \\right\\rangle = \\langle 3, 1 \\rangle$.",
+      "The direction from $(3, -2)$ toward $(0, 0)$ is $\\vec{v} = \\langle -3, 2 \\rangle$, with unit vector $\\vec{u} = \\frac{1}{\\sqrt{13}}\\langle -3, 2 \\rangle$.",
+      "Take the dot product: $D_{\\vec{u}} T(3, -2) = \\langle 3, 1 \\rangle \\cdot \\frac{1}{\\sqrt{13}}\\langle -3, 2 \\rangle = \\frac{-9 + 2}{\\sqrt{13}} = \\frac{-7}{\\sqrt{13}}$ (choice D)."
+    ],
+    "note": ""
+  }
+}

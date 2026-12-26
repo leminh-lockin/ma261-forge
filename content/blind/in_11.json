@@ -1,0 +1,302 @@
+[
+ {
+  "id": "int_spherical.convert_to_spherical#0",
+  "family": "int_spherical.convert_to_spherical",
+  "question": "Which spherical-coordinate iterated integral (with $\\varphi$ measured from the positive $z$-axis) is equivalent to $\\int_0^{3}\\!\\int_0^{\\sqrt{9-x^2}}\\!\\int_0^{\\sqrt{9-x^2-y^2}} (x^2+y^2)\\,dz\\,dy\\,dx$?",
+  "choices": {
+   "A": "$\\int_{0}^{2 \\pi}\\!\\int_{0}^{\\frac{\\pi}{2}}\\!\\int_{0}^{3} \\rho^4\\sin^3\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta$",
+   "B": "$\\int_{0}^{\\frac{\\pi}{2}}\\!\\int_{0}^{\\frac{\\pi}{2}}\\!\\int_{0}^{9} \\rho^4\\sin^3\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta$",
+   "C": "$\\int_{0}^{\\frac{\\pi}{2}}\\!\\int_{0}^{\\frac{\\pi}{2}}\\!\\int_{0}^{3} \\rho^3\\sin^3\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta$",
+   "D": "$\\int_{0}^{\\frac{\\pi}{2}}\\!\\int_{0}^{\\frac{\\pi}{2}}\\!\\int_{0}^{3} \\rho^4\\sin^3\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta$",
+   "E": "$\\int_{0}^{\\frac{\\pi}{2}}\\!\\int_{0}^{\\pi}\\!\\int_{0}^{3} \\rho^4\\sin^3\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta$"
+  }
+ },
+ {
+  "id": "geom_lines_planes.plane_missing_coord#0",
+  "family": "geom_lines_planes.plane_missing_coord",
+  "question": "A plane passes through $P(0, 2, -3)$ and has normal vector $\\mathbf{n} = \\langle 2, -3, 1\\rangle$. Find the value of $k$ so that the point $Q(1, 6, k)$ lies on the plane.",
+  "choices": {
+   "A": "$25$",
+   "B": "$7$",
+   "C": "$-13$",
+   "D": "$16$",
+   "E": "$- \\frac{5}{2}$"
+  }
+ },
+ {
+  "id": "surf_stokes.flat_circle#0",
+  "family": "surf_stokes.flat_circle",
+  "question": "Let $\\mathbf F=\\langle - y + 5 z, 4 x, 3 y\\rangle$. The curve $C$ is the circle $x^2+y^2=25$ in the plane $z=2$, counterclockwise when seen from above. Find $\\oint_C\\mathbf F\\cdot d\\mathbf r$.",
+  "choices": {
+   "A": "$- 125 \\pi$",
+   "B": "$325 \\pi$",
+   "C": "$125 \\pi$",
+   "D": "$75 \\pi$",
+   "E": "$50 \\pi$"
+  }
+ },
+ {
+  "id": "muse_integrals.tetrahedron_z_moment#0",
+  "family": "muse_integrals.tetrahedron_z_moment",
+  "question": "Let $E$ be the tetrahedron $x,y,z\\ge 0$ with $\\frac{x}{2} + \\frac{y}{2} + \\frac{z}{2}\\le 1$. Evaluate $\\iiint_E z\\,dV$.",
+  "choices": {
+   "A": "$\\frac{2}{3}$",
+   "B": "$\\frac{4}{3}$",
+   "C": "$\\frac{1}{3}$",
+   "D": "$\\frac{8}{3}$",
+   "E": "$\\frac{8}{9}$"
+  }
+ },
+ {
+  "id": "surf_divergence.hollow_shell_concept#0",
+  "family": "surf_divergence.hollow_shell_concept",
+  "question": "Suppose $\\mathbf{F}$ is smooth everywhere except at the origin $(0,0,0)$ and satisfies $\\nabla\\cdot\\mathbf{F}=0$ for all $(x,y,z)\\neq(0,0,0)$. Let $S_1$ and $S_2$ be the concentric spheres of radii $r_1=2$ and $r_2=3$ centered at the origin, with $S_2$ oriented outward and $S_1$ oriented inward (toward the origin). If the flux across $S_1$ is $\\Phi_1\\neq 0$, what is the flux $\\Phi_2$ across $S_2$?",
+  "choices": {
+   "A": "$\\Phi_2 = \\Phi_1$",
+   "B": "$\\Phi_2 = \\frac{27}{8}\\Phi_1$",
+   "C": "$\\Phi_2 = 0$",
+   "D": "$\\Phi_2 = -\\Phi_1$",
+   "E": "$\\Phi_2 = -\\frac{9}{4}\\Phi_1$"
+  }
+ },
+ {
+  "id": "int_double.parabolic_strip#0",
+  "family": "int_double.parabolic_strip",
+  "question": "Let $R=\\{(x,y):0\\leq x\\leq 3,\\ x^2\\leq y\\leq 9\\}$. Evaluate $\\iint_R 1y\\,dA$.",
+  "choices": {
+   "A": "$\\frac{486}{5}$",
+   "B": "$117$",
+   "C": "$162$",
+   "D": "$\\frac{243}{2}$",
+   "E": "$- \\frac{486}{5}$"
+  }
+ },
+ {
+  "id": "muse_optimization.lagrange_product_allocation#0",
+  "family": "muse_optimization.lagrange_product_allocation",
+  "question": "Find the absolute maximum value of $f(x,y)=xy^2$ subject to $x+y=6$ with $x\\ge 0$ and $y\\ge 0$.",
+  "choices": {
+   "A": "$0$",
+   "B": "$16$",
+   "C": "$6$",
+   "D": "$32$",
+   "E": "$27$"
+  }
+ },
+ {
+  "id": "curves_length.retracing#0",
+  "family": "curves_length.retracing",
+  "question": "A particle follows $\\mathbf r(t)=\\langle 6 \\sin{\\left(t \\right)}, 8 \\sin{\\left(t \\right)}, 0\\rangle$ for $0\\le t\\le2\\pi$ as $t$ increases. A student reports zero length because the endpoints agree. What is the total length traveled, counting every retracing?",
+  "choices": {
+   "A": "$L=80$",
+   "B": "$L=40$",
+   "C": "$L=20$",
+   "D": "$L=0$",
+   "E": "$L=20 \\pi$"
+  }
+ },
+ {
+  "id": "int_spherical.hemisphere_centroid_z#0",
+  "family": "int_spherical.hemisphere_centroid_z",
+  "question": "Find the $z$-coordinate $\\bar{z}$ of the center of mass of the upper solid hemisphere $x^2+y^2+z^2 \\le 16$, $z \\ge 0$ with variable density $\\delta(x,y,z) = 3\\sqrt{x^2+y^2+z^2}$.",
+  "choices": {
+   "A": "$\\frac{8}{5}$",
+   "B": "$\\frac{3}{2}$",
+   "C": "$\\frac{4}{3}$",
+   "D": "$\\frac{72}{5}$",
+   "E": "$\\frac{16}{5}$"
+  }
+ },
+ {
+  "id": "curves_length.reverse_reparametrization#0",
+  "family": "curves_length.reverse_reparametrization",
+  "question": "Let $\\mathbf r(t)=\\langle 6 \\cos{\\left(t \\right)}, 6 \\sin{\\left(t \\right)}, 0\\rangle$ for $t\\in\\mathbb R$. Define $\\mathbf q(u)=\\mathbf r(-4u)$, $u\\in\\mathbb R$, traversed with increasing $u$ (clockwise). Which pair gives its speed $v=\\lVert\\mathbf q'(u)\\rVert$ and its ordinary, unsigned curvature $\\kappa$?",
+  "choices": {
+   "A": "$(v,\\,\\kappa)=(-24,\\,\\frac{1}{6})$",
+   "B": "$(v,\\,\\kappa)=(24,\\,\\frac{2}{3})$",
+   "C": "$(v,\\,\\kappa)=(24,\\,\\frac{1}{24})$",
+   "D": "$(v,\\,\\kappa)=(6,\\,\\frac{1}{6})$",
+   "E": "$(v,\\,\\kappa)=(24,\\,\\frac{1}{6})$"
+  }
+ },
+ {
+  "id": "vec_green.flux_triangle#0",
+  "family": "vec_green.flux_triangle",
+  "question": "Let $C$ be the triangle with vertices $(0,0)$, $(2,0)$ and $(0,4)$, and let $\\mathbf n$ be its outward unit normal. For $\\mathbf F=\\langle 2 x^{2} - 2 y^{2}, 2 x^{2} - y\\rangle$, find the outward flux $\\oint_C\\mathbf F\\cdot\\mathbf n\\,ds$.",
+  "choices": {
+   "A": "$- \\frac{20}{3}$",
+   "B": "$\\frac{20}{3}$",
+   "C": "$24$",
+   "D": "$32$",
+   "E": "$\\frac{44}{3}$"
+  }
+ },
+ {
+  "id": "vec_green.zero_on_one_curve#0",
+  "family": "vec_green.zero_on_one_curve",
+  "question": "Let $C$ be the circle $x^2+y^2=4$, oriented counterclockwise, with outward unit normal $\\mathbf n$. A student claims: \"If $\\oint_C\\mathbf F\\cdot\\mathbf n\\,ds=0$ on this circle, then $f_x+g_y=0$ at every point inside $C$.\" Which field shows that the claim is false?",
+  "choices": {
+   "A": "$\\mathbf F=\\langle - 3 x^{2}, 0\\rangle$",
+   "B": "$\\mathbf F=\\langle - y, - 4 x\\rangle$",
+   "C": "$\\mathbf F=\\langle 0, - 4 y^{3}\\rangle$",
+   "D": "$\\mathbf F=\\langle - x, - y\\rangle$",
+   "E": "$\\mathbf F=\\langle - 5 x, 5 y\\rangle$"
+  }
+ },
+ {
+  "id": "opt_critical.triangle_product#0",
+  "family": "opt_critical.triangle_product",
+  "question": "Find the absolute maximum value of $f(x,y)=xy$ on the closed triangle $x\\ge0$, $y\\ge0$, $\\frac{x}{2}+\\frac{y}{6}\\le1$.",
+  "choices": {
+   "A": "$4$",
+   "B": "$3$",
+   "C": "$12$",
+   "D": "$0$",
+   "E": "$6$"
+  }
+ },
+ {
+  "id": "mixed.can_it_be_a_curl#0",
+  "family": "mixed.can_it_be_a_curl",
+  "question": "Let $D$ be the half ball $x^2+y^2+z^2\\le 9$, $z\\ge0$. The field $\\mathbf G$ has continuous partial derivatives on all of space. Its upward flux through the curved top of $D$ is $3 \\pi$, and its upward flux through the flat base of $D$ is $12 \\pi$. Can $\\mathbf G$ be the curl of a field with continuous second partial derivatives on all of space, and what is the average of $\\nabla\\cdot\\mathbf G$ over $D$?",
+  "choices": {
+   "A": "$\\mathbf G$ cannot be the curl of such a field, and the average of $\\nabla\\cdot\\mathbf G$ over $D$ is $\\frac{1}{2}$.",
+   "B": "$\\mathbf G$ cannot be the curl of such a field, and the average of $\\nabla\\cdot\\mathbf G$ over $D$ is $- \\frac{1}{2}$.",
+   "C": "$\\mathbf G$ can be the curl of such a field, and the average of $\\nabla\\cdot\\mathbf G$ over $D$ is $- \\frac{1}{2}$.",
+   "D": "$\\mathbf G$ can be the curl of such a field, and the average of $\\nabla\\cdot\\mathbf G$ over $D$ is $0$.",
+   "E": "$\\mathbf G$ cannot be the curl of such a field, and the average of $\\nabla\\cdot\\mathbf G$ over $D$ is $\\frac{5}{6}$."
+  }
+ },
+ {
+  "id": "surf_flux.plane_triangle#0",
+  "family": "surf_flux.plane_triangle",
+  "question": "Evaluate the flux $\\iint_S \\mathbf F \\cdot \\mathbf n\\,dS$ of $\\mathbf F = \\langle - 2 x, - y, 1 - 3 z\\rangle$ across the portion $S$ of the plane $4 x + 6 y + 3 z = 12$ in the first octant ($x \\ge 0, y \\ge 0, z \\ge 0$), oriented downward.",
+  "choices": {
+   "A": "$30$",
+   "B": "$21$",
+   "C": "$-3$",
+   "D": "$-21$",
+   "E": "$9$"
+  }
+ },
+ {
+  "id": "mixed.divergence_from_flux_profile#0",
+  "family": "mixed.divergence_from_flux_profile",
+  "question": "The field $\\mathbf F$ has continuous partial derivatives on all of space, and its divergence depends only on the distance $\\rho$ from the origin. For every $r>0$, the outward flux of $\\mathbf F$ through the sphere of radius $r$ centered at the origin is\n\n$$\\Phi(r)=8 \\pi r^{5} + 8 \\pi r^{3}.$$\n\nFind $\\nabla\\cdot\\mathbf F$ at the points where $\\rho=2$.",
+  "choices": {
+   "A": "$736 \\pi$",
+   "B": "$6$",
+   "C": "$46$",
+   "D": "$20$",
+   "E": "$30$"
+  }
+ },
+ {
+  "id": "int_order.triple_recover_bounds#0",
+  "family": "int_order.triple_recover_bounds",
+  "question": "Let $p,q,t>0$ be constants such that for every continuous function $f(x,y,z)$, $\\int_{0}^{8} \\int_{0}^{32 - 4 y} \\int_{0}^{\\frac{\\sqrt{2} \\sqrt{y}}{2}} f(x,y,z)\\,dx\\,dz\\,dy$ equals $\\int_0^p \\int_0^{q(p^2-x^2)} \\int_{2x^2}^{8-tz} f(x,y,z)\\,dy\\,dz\\,dx$. Find the ordered triple $(p, q, t)$.",
+  "choices": {
+   "A": "$\\left( 2, \\  4, \\  \\frac{1}{4}\\right)$",
+   "B": "$\\left( 2, \\  2, \\  \\frac{1}{4}\\right)$",
+   "C": "$\\left( 2, \\  8, \\  4\\right)$",
+   "D": "$\\left( 2, \\  8, \\  \\frac{1}{4}\\right)$",
+   "E": "$\\left( 8, \\  8, \\  \\frac{1}{4}\\right)$"
+  }
+ },
+ {
+  "id": "muse_partials.contour_spacing_directional#0",
+  "family": "muse_partials.contour_spacing_directional",
+  "question": "A contour map of a differentiable function $f$ shows the contour $f=-3$ passing through $P(2,0)$. The next labelled contour, $f=-1$, crosses the horizontal line $y=0$ at $x=2.4$ and crosses the vertical line $x=2$ at $y=0.5$. Treating $f$ as locally linear near $P$, estimate the directional derivative of $f$ at $P$ in the direction of the vector $\\langle -3, 4\\rangle$.",
+  "choices": {
+   "A": "$\\frac{1}{5}$",
+   "B": "$- \\frac{1}{5}$",
+   "C": "$1$",
+   "D": "$\\frac{8}{5}$",
+   "E": "$\\frac{2}{25}$"
+  }
+ },
+ {
+  "id": "muse_integrals.polar_circle_reconstruct#0",
+  "family": "muse_integrals.polar_circle_reconstruct",
+  "question": "A region $D$ is integrated in polar coordinates as $\\int_{0}^{\\pi} \\int_{0}^{4 \\sin{\\left(\\theta \\right)}} f(r\\cos\\theta,r\\sin\\theta)\\,r\\,dr\\,d\\theta$ for every continuous $f$. Which region is $D$?",
+  "choices": {
+   "A": "D is the disk $x^{2} + \\left(y - 4\\right)^{2}\\le 4$.",
+   "B": "D is the half of the disk $x^{2} + \\left(y - 2\\right)^{2}\\le 4$ with $y\\ge 2$.",
+   "C": "D is the disk $y^{2} + \\left(x - 2\\right)^{2}\\le 4$.",
+   "D": "D is the disk $x^{2} + \\left(y - 2\\right)^{2}\\le 16$.",
+   "E": "D is the disk $x^{2} + \\left(y - 2\\right)^{2}\\le 4$."
+  }
+ },
+ {
+  "id": "muse_optimization.boundary_missed_disk#0",
+  "family": "muse_optimization.boundary_missed_disk",
+  "question": "A student wants the absolute maximum of $f(x,y)=x^{2} + 6 y^{2}$ on the closed disk $x^2+y^2\\le 16$. The student checks the interior critical point $(0,0)$, where $f=0$, and the boundary points $(\\pm4,0)$, where $f=16$, and concludes the absolute maximum is $16$. What is the correct absolute maximum value?",
+  "choices": {
+   "A": "$96$",
+   "B": "$24$",
+   "C": "$0$",
+   "D": "$16$",
+   "E": "$112$"
+  }
+ },
+ {
+  "id": "muse_geometry.ellipsoid_tangent_plane_distance#0",
+  "family": "muse_geometry.ellipsoid_tangent_plane_distance",
+  "question": "The ellipsoid $\\frac{x^{2}}{9} + \\frac{y^{2}}{36} + \\frac{z^{2}}{9} = 1$ has a tangent plane at $P(-2, -4, -1)$. Find the distance from the origin to that tangent plane.",
+  "choices": {
+   "A": "$4$",
+   "B": "$\\frac{3 \\sqrt{6}}{2}$",
+   "C": "$\\frac{9}{4}$",
+   "D": "$3$",
+   "E": "$\\sqrt{21}$"
+  }
+ },
+ {
+  "id": "curves_length.unit_speed_orthogonality#0",
+  "family": "curves_length.unit_speed_orthogonality",
+  "question": "The helix $\\mathbf r(s)=\\langle 3 \\cos{\\left(\\frac{s}{5} \\right)}, 3 \\sin{\\left(\\frac{s}{5} \\right)}, \\frac{4 s}{5} + 2\\rangle$, $s\\in\\mathbb R$, has unit speed and is oriented by increasing arc-length parameter $s$. Its curvature is $\\kappa=\\frac{3}{25}$. Which identity holds for all $s$?",
+  "choices": {
+   "A": "$\\mathbf r'(s)\\cdot\\mathbf r''(s)=- \\frac{9}{625}$",
+   "B": "$\\mathbf r'(s)\\cdot\\mathbf r''(s)=0$",
+   "C": "$\\mathbf r'(s)\\cdot\\mathbf r''(s)=\\frac{9}{625}$",
+   "D": "$\\mathbf r'(s)\\cdot\\mathbf r''(s)=1$",
+   "E": "$\\mathbf r'(s)\\cdot\\mathbf r''(s)=\\frac{3}{25}$"
+  }
+ },
+ {
+  "id": "geom_vectors.dot_sign_from_lengths#0",
+  "family": "geom_vectors.dot_sign_from_lengths",
+  "question": "Vectors $\\mathbf u,\\mathbf v\\in\\mathbb R^3$ satisfy $\\|\\mathbf u\\|=5$, $\\|\\mathbf v\\|=2$, and $\\|\\mathbf u+\\mathbf v\\|=4$. Which conclusion is correct?",
+  "choices": {
+   "A": "No pair of real vectors has these three lengths.",
+   "B": "The dot product is zero.",
+   "C": "The sign of the dot product cannot be determined from these lengths.",
+   "D": "The dot product is strictly positive.",
+   "E": "The dot product is strictly negative."
+  }
+ },
+ {
+  "id": "muse_transfer.lagrange_sphere_linear_max#0",
+  "family": "muse_transfer.lagrange_sphere_linear_max",
+  "question": "Find the maximum value of $f(x,y,z)=-x - 3y + 3z$ subject to $x^2+y^2+z^2=16$.",
+  "choices": {
+   "A": "$4 \\sqrt{19}$",
+   "B": "$\\sqrt{19}$",
+   "C": "$19$",
+   "D": "$28$",
+   "E": "$4 \\sqrt{10}$"
+  }
+ },
+ {
+  "id": "opt_critical.disk_extrema#0",
+  "family": "opt_critical.disk_extrema",
+  "question": "Find $(\\text{absolute minimum value},\\text{absolute maximum value})$ of $f(x,y)=3 x + 4 y - 1$ on the closed disk $x^2+y^2\\le 1$.",
+  "choices": {
+   "A": "$\\left( -1, \\  4\\right)$",
+   "B": "$\\left( -6, \\  4\\right)$",
+   "C": "$\\left( 4, \\  -6\\right)$",
+   "D": "$\\left( -5, \\  3\\right)$",
+   "E": "$\\left( -26, \\  24\\right)$"
+  }
+ }
+]

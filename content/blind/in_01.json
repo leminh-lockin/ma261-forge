@@ -1,0 +1,302 @@
+[
+ {
+  "id": "surf_param.cylinder_slanted#0",
+  "family": "surf_param.cylinder_slanted",
+  "question": "Find the area of the part of the cylinder $x^2+y^2=25$ between the plane $z=0$ and the plane $z=2 x + 11$. Count only the curved side.",
+  "choices": {
+   "A": "$25 \\sqrt{5} \\pi$",
+   "B": "$275 \\pi$",
+   "C": "$210 \\pi$",
+   "D": "$22 \\pi$",
+   "E": "$110 \\pi$"
+  }
+ },
+ {
+  "id": "muse_surfaces.vortex_circulation_singularity#0",
+  "family": "muse_surfaces.vortex_circulation_singularity",
+  "question": "Let $\\mathbf F(x,y,z)=3\\langle -y,x,0\\rangle/(x^2+y^2)$, defined where $(x,y)\\ne(0,0)$, and let $C$ be the circle $x^2+y^2=9$ in the plane $z=0$, traversed counterclockwise viewed from above. Find $\\oint_C\\mathbf F\\cdot d\\mathbf r$.",
+  "choices": {
+   "A": "$- 6 \\pi$",
+   "B": "$2 \\pi$",
+   "C": "$12 \\pi$",
+   "D": "$6 \\pi$",
+   "E": "$0$"
+  }
+ },
+ {
+  "id": "pd_partials.axes_are_not_enough#0",
+  "family": "pd_partials.axes_are_not_enough",
+  "question": "Define $f(0,0)=0$ and $f(x,y)=\\frac{2 x y}{x^{2} + y^{2}} - 3 x - y$ for every other point of $\\mathbb R^2$. Which statement is correct?",
+  "choices": {
+   "A": "Both first partials exist, but the function is not continuous at the origin.",
+   "B": "Neither first partial exists, and the function is not continuous at the origin.",
+   "C": "Both first partials exist, and the function is differentiable at the origin.",
+   "D": "Exactly one first partial exists, and the function is continuous at the origin.",
+   "E": "The function is continuous but not differentiable at the origin."
+  }
+ },
+ {
+  "id": "int_order.recover_reversed_params#0",
+  "family": "int_order.recover_reversed_params",
+  "question": "Let $b>3$ and $0<p<q$ be constants such that for every continuous function $f(x,y)$, $\\int_{0}^{3} \\int_{4 x}^{5 x} f(x,y)\\,dy\\,dx + \\int_{3}^{b} \\int_{4 x}^{15} f(x,y)\\,dy\\,dx$ equals $\\int_0^{15} \\int_{py}^{qy} f(x,y)\\,dx\\,dy$. Find the ordered triple $(b, p, q)$.",
+  "choices": {
+   "A": "$\\left( 15, \\  \\frac{1}{5}, \\  \\frac{1}{4}\\right)$",
+   "B": "$\\left( \\frac{15}{4}, \\  \\frac{1}{5}, \\  \\frac{1}{4}\\right)$",
+   "C": "$\\left( 6, \\  \\frac{1}{5}, \\  \\frac{1}{4}\\right)$",
+   "D": "$\\left( \\frac{15}{4}, \\  4, \\  5\\right)$",
+   "E": "$\\left( \\frac{15}{4}, \\  \\frac{1}{4}, \\  \\frac{1}{5}\\right)$"
+  }
+ },
+ {
+  "id": "geom_quadrics.circular_trace#0",
+  "family": "geom_quadrics.circular_trace",
+  "question": "In real three-dimensional space, find the radius of the circular trace of $x^{2} + y^{2} + 9 \\left(z - 2\\right)^{2}=676$ in the horizontal plane $z=10$.",
+  "choices": {
+   "A": "$2$",
+   "B": "$10$",
+   "C": "$2 \\sqrt{313}$",
+   "D": "$100$",
+   "E": "$26$"
+  }
+ },
+ {
+  "id": "muse_surfaces.swap_cap_divergence_free#0",
+  "family": "muse_surfaces.swap_cap_divergence_free",
+  "question": "Let $\\mathbf F(x,y,z)=\\langle 3 y, 2 x, - x + 3 y - 2\\rangle$ and let $S$ be the quartic cap $z=1\\left(1-\\left(\\dfrac{x^2+y^2}{9}\\right)^2\\right)$ over the disk $x^2+y^2\\le 9$, oriented upward (normal with positive $z$-component). Find the flux of $\\mathbf F$ through $S$.",
+  "choices": {
+   "A": "$- 6 \\sqrt{10} \\pi$",
+   "B": "$- 18 \\pi$",
+   "C": "$18 \\pi$",
+   "D": "$0$",
+   "E": "$- 36 \\pi$"
+  }
+ },
+ {
+  "id": "opt_critical.critical_locus#0",
+  "family": "opt_critical.critical_locus",
+  "question": "Let $f(x,y)=\\left(x - 2\\right)^{2} \\left(y - 3\\right)^{2}$ on $\\mathbb R^2$. Which equation describes exactly all its critical points?",
+  "choices": {
+   "A": "$\\left(x - 2\\right)^{2} + \\left(y - 3\\right)^{2}=0$",
+   "B": "$x - 2=0$",
+   "C": "$y - 3=0$",
+   "D": "$\\left(x - 2\\right) \\left(y - 3\\right)=0$",
+   "E": "$\\left(x - 2\\right) \\left(y - 3\\right) - 1=0$"
+  }
+ },
+ {
+  "id": "muse_optimization.sum_local_minima_values#0",
+  "family": "muse_optimization.sum_local_minima_values",
+  "question": "Let $f(x,y)=x^{4} - 2 x^{2} + y^{4} - 6 y^{2} - 2$ on the whole plane. Find the sum of the values of $f$ at all of its local minima, counting each local minimum point separately.",
+  "choices": {
+   "A": "$-2$",
+   "B": "$-48$",
+   "C": "$-28$",
+   "D": "$-12$",
+   "E": "$-24$"
+  }
+ },
+ {
+  "id": "geom_vectors.sphere_radius#0",
+  "family": "geom_vectors.sphere_radius",
+  "question": "In $\\mathbb R^3$, the equation $x^{2} - 4 x + y^{2} - 4 y + z^{2} + 4 z - 4=0$ describes a sphere. What is its radius?",
+  "choices": {
+   "A": "$8$",
+   "B": "$4$",
+   "C": "$16$",
+   "D": "$2$",
+   "E": "$2 \\sqrt{7}$"
+  }
+ },
+ {
+  "id": "geom_vectors.sheared_area#0",
+  "family": "geom_vectors.sheared_area",
+  "question": "Nonparallel vectors $\\mathbf u,\\mathbf v\\in\\mathbb R^3$ span a parallelogram of area $2$. What is the area of the parallelogram with edges $\\mathbf a=\\mathbf u+(-3)\\mathbf v$ and $\\mathbf b=(3)\\mathbf u+(-1)\\mathbf v$?",
+  "choices": {
+   "A": "$128$",
+   "B": "$8$",
+   "C": "$2$",
+   "D": "$20$",
+   "E": "$16$"
+  }
+ },
+ {
+  "id": "repair.ready_substitution#0",
+  "family": "repair.ready_substitution",
+  "question": "Take $0<x<1$ and let $u=x^2$. Which integral becomes $\\displaystyle c\\int \\frac{1}{1+u^2}\\,du$ for some nonzero constant $c$?",
+  "choices": {
+   "A": "$\\displaystyle\\int \\frac{1}{x \\left(x^{4} + 1\\right)}\\,dx$",
+   "B": "$\\displaystyle\\int \\frac{x}{x^{4} + 1}\\,dx$",
+   "C": "$\\displaystyle\\int \\frac{x}{x^{2} + 1}\\,dx$",
+   "D": "$\\displaystyle\\int \\frac{1}{x^{4} + 1}\\,dx$",
+   "E": "$\\displaystyle\\int \\frac{x^{2}}{x^{4} + 1}\\,dx$"
+  }
+ },
+ {
+  "id": "vec_conservative.ftli_path_equiv#0",
+  "family": "vec_conservative.ftli_path_equiv",
+  "question": "Let $C_0$ be the straight line segment from $A(1, 2)$ to $B(-3, -2)$. Which oriented curve $C$ must satisfy $\\int_C \\mathbf F \\cdot d\\mathbf r = \\int_{C_0} \\mathbf F \\cdot d\\mathbf r$ for every conservative vector field $\\mathbf F$ on $\\mathbb R^2$?",
+  "choices": {
+   "A": "$\\mathbf r(t) = \\langle 1 - 4 t^{2}, - 4 t + 2 \\sin{\\left(\\pi t \\right)} + 2\\rangle$, $0 \\le t \\le 1$",
+   "B": "$\\mathbf r(t) = \\langle 4 t - 3, 2 t \\left(1 - t\\right) + 4 t - 2\\rangle$, $0 \\le t \\le 1$",
+   "C": "$\\mathbf r(t) = \\langle 1 - 4 \\sin{\\left(\\pi t \\right)}, 2 - 4 \\sin{\\left(\\pi t \\right)}\\rangle$, $0 \\le t \\le 1$",
+   "D": "$\\mathbf r(t) = \\langle 1 - 4 t, 4 t + 2\\rangle$, $0 \\le t \\le 1$",
+   "E": "$\\mathbf r(t) = \\langle - 4 t, 4 - 4 t\\rangle$, $0 \\le t \\le 1$"
+  }
+ },
+ {
+  "id": "mixed.reversal_unknown_function#0",
+  "family": "mixed.reversal_unknown_function",
+  "question": "The function $g$ is continuous on $[0,3]$, and\n\n$$\\int_0^{3} g(y)\\,dy=8,\\qquad \\int_0^{3} y\\,g(y)\\,dy=4.$$\n\nFind $\\displaystyle\\int_0^{3}\\!\\int_0^{x}\\bigl(g(y)+2\\bigr)\\,dy\\,dx$.",
+  "choices": {
+   "A": "$42$",
+   "B": "$13$",
+   "C": "$29$",
+   "D": "$21$",
+   "E": "$26$"
+  }
+ },
+ {
+  "id": "opt_critical.count_grid#0",
+  "family": "opt_critical.count_grid",
+  "question": "Let $f(x,y)=\\frac{\\left(x - 1\\right)^{4}}{4} - \\frac{\\left(x - 1\\right)^{2}}{2} + \\frac{\\left(y - 2\\right)^{4}}{4} - \\frac{\\left(y - 2\\right)^{2}}{2}$ on $\\mathbb R^2$. How many critical points does $f$ have?",
+  "choices": {
+   "A": "$4$",
+   "B": "$3$",
+   "C": "$6$",
+   "D": "$9$",
+   "E": "$1$"
+  }
+ },
+ {
+  "id": "pd_partials.coordinate_slice#0",
+  "family": "pd_partials.coordinate_slice",
+  "question": "Let $f(x,y)=- x^{2} y - 2 x + y^{2}$ on $\\mathbb R^2$, and let $t$ be real near $0$. Which choice has $g'(0)=f_x(-2,-2)$?",
+  "choices": {
+   "A": "$g(t)=f\\!\\left(-2,t - 2\\right)$",
+   "B": "$g(t)=f\\!\\left(2 t - 2,-2\\right)$",
+   "C": "$g(t)=f\\!\\left(- t - 2,-2\\right)$",
+   "D": "$g(t)=f\\!\\left(t - 2,-2\\right)$",
+   "E": "$g(t)=f\\!\\left(t - 2,t - 2\\right)$"
+  }
+ },
+ {
+  "id": "vec_conservative.radial_work_3d#0",
+  "family": "vec_conservative.radial_work_3d",
+  "question": "Let $\\mathbf F(x,y,z) = -\\frac{5}{(x^2 + y^2 + z^2)^{2}}\\langle x, y, z \\rangle$ on $\\mathbb R^3 \\setminus \\{(0,0,0)\\}$, and let $C$ be any smooth curve in $\\mathbb R^3 \\setminus \\{(0,0,0)\\}$ from $A(-4, 2, 4)$ to $B(0, 0, 3)$. Find $\\int_C \\mathbf F \\cdot d\\mathbf r$.",
+  "choices": {
+   "A": "$\\frac{5}{18}$",
+   "B": "$- \\frac{5}{24}$",
+   "C": "$\\frac{35}{648}$",
+   "D": "$\\frac{5}{24}$",
+   "E": "$\\frac{5}{12}$"
+  }
+ },
+ {
+  "id": "geom_quadrics.cylinder_direction#0",
+  "family": "geom_quadrics.cylinder_direction",
+  "question": "The surface $2 \\left(x - 2\\right)^{2} + 3 \\left(y + 1\\right)^{2}=4$ lies in real three-dimensional space. Which direction is parallel to its straight-line rulings?",
+  "choices": {
+   "A": "Parallel to $\\langle 1, 1, 1\\rangle$.",
+   "B": "Parallel to $\\langle 1, 1, 2\\rangle$.",
+   "C": "Parallel to $\\langle 1, 0, 0\\rangle$.",
+   "D": "Parallel to $\\langle 0, 1, 0\\rangle$.",
+   "E": "Parallel to $\\langle 0, 0, 1\\rangle$."
+  }
+ },
+ {
+  "id": "muse_optimization.rectangle_edge_minimum#0",
+  "family": "muse_optimization.rectangle_edge_minimum",
+  "question": "Find the absolute minimum value of $f(x,y)=\\left(x - 6\\right)^{2} + \\left(y - 5\\right)^{2}$ on the rectangle $0\\le x\\le 3$, $0\\le y\\le 6$.",
+  "choices": {
+   "A": "$0$",
+   "B": "$34$",
+   "C": "$36$",
+   "D": "$10$",
+   "E": "$9$"
+  }
+ },
+ {
+  "id": "geom_lines_planes.closest_point_on_plane#0",
+  "family": "geom_lines_planes.closest_point_on_plane",
+  "question": "Find the point on the plane $3x - 6y - 2z = -11$ that is closest to the point $P(-7, 13, 5)$.",
+  "choices": {
+   "A": "$\\left( -13, \\  25, \\  9\\right)$",
+   "B": "$\\left( -1, \\  1, \\  1\\right)$",
+   "C": "$\\left( 5, \\  -11, \\  -3\\right)$",
+   "D": "$\\left( 35, \\  -71, \\  -23\\right)$",
+   "E": "$\\left( - \\frac{16}{49}, \\  - \\frac{17}{49}, \\  \\frac{27}{49}\\right)$"
+  }
+ },
+ {
+  "id": "vec_curl_div.source_sink#0",
+  "family": "vec_curl_div.source_sink",
+  "question": "A fluid moves in $\\mathbb{R}^3$ with velocity field $\\mathbf{F}(x,y,z)=\\langle 2 x^{2} - y, - y^{2} + 2 z, - 2 x - z^{2}\\rangle$. At which of the following points does the flow have a source?",
+  "choices": {
+   "A": "$(1, 1, 1)$",
+   "B": "$(0, 0, 2)$",
+   "C": "$(1, -2, -1)$",
+   "D": "$(-1, 2, -1)$",
+   "E": "$(-2, 0, 2)$"
+  }
+ },
+ {
+  "id": "int_double.crossing_surfaces#0",
+  "family": "int_double.crossing_surfaces",
+  "question": "Over every point of $R=[0,15]\\times[0,3]$, a solid contains all heights between $z=x$ and $z=5$. Which expression gives its ordinary geometric volume?",
+  "choices": {
+   "A": "$3\\int_0^{15}(x+5)\\,dx$",
+   "B": "$3\\int_0^{5}(5-x)\\,dx$",
+   "C": "$3\\int_0^{15}(x-5)\\,dx$",
+   "D": "$3\\int_0^{15}(5-x)\\,dx$",
+   "E": "$3\\int_0^{5}(5-x)\\,dx+3\\int_{5}^{15}(x-5)\\,dx$"
+  }
+ },
+ {
+  "id": "muse_line_integrals.hole_not_enclosed#0",
+  "family": "muse_line_integrals.hole_not_enclosed",
+  "question": "Let $F(x,y)=\\langle \\frac{3 y}{x^{2} + y^{2}}, - \\frac{3 x}{x^{2} + y^{2}}\\rangle$, defined on the plane with the origin removed. $C$ is the circle of radius $2$ centered at $(5,0)$, traversed clockwise. Compute $\\oint_C F\\cdot dr$.",
+  "choices": {
+   "A": "$6 \\pi$",
+   "B": "$3 \\pi$",
+   "C": "$0$",
+   "D": "$- 6 \\pi$",
+   "E": "$24 \\pi$"
+  }
+ },
+ {
+  "id": "geom_vectors.unit_displacement#0",
+  "family": "geom_vectors.unit_displacement",
+  "question": "In $\\mathbb R^3$, let $P=\\left( -1, \\  -1, \\  2\\right)$ and $Q=\\left( -4, \\  -3, \\  8\\right)$. Find the unit vector directed from $P$ toward $Q$.",
+  "choices": {
+   "A": "$\\left( - \\frac{3}{49}, \\  - \\frac{2}{49}, \\  \\frac{6}{49}\\right)$",
+   "B": "$\\left( -3, \\  -2, \\  6\\right)$",
+   "C": "$\\left( - \\frac{3}{11}, \\  - \\frac{2}{11}, \\  \\frac{6}{11}\\right)$",
+   "D": "$\\left( - \\frac{3}{7}, \\  - \\frac{2}{7}, \\  \\frac{6}{7}\\right)$",
+   "E": "$\\left( \\frac{3}{7}, \\  \\frac{2}{7}, \\  - \\frac{6}{7}\\right)$"
+  }
+ },
+ {
+  "id": "int_double.plane_tetrahedron#0",
+  "family": "int_double.plane_tetrahedron",
+  "question": "Find the ordinary geometric volume of the solid in the first octant bounded by the coordinate planes and $x/6+y/5+z/3=1$.",
+  "choices": {
+   "A": "$15$",
+   "B": "$90$",
+   "C": "$30$",
+   "D": "$45$",
+   "E": "$-15$"
+  }
+ },
+ {
+  "id": "mixed.cylinder_in_spherical#0",
+  "family": "mixed.cylinder_in_spherical",
+  "question": "The solid cylinder $x^2+y^2\\le 75$, $0\\le z\\le 5$ is described in spherical coordinates with $0\\le\\theta\\le2\\pi$. The angle $\\varphi$ is measured from the positive $z$-axis. Which bounds describe the solid?",
+  "choices": {
+   "A": "$0\\le\\rho\\le 5\\sec\\varphi$ for $0\\le\\varphi\\le\\frac{\\pi}{6}$, and $0\\le\\rho\\le 5 \\sqrt{3}\\csc\\varphi$ for $\\frac{\\pi}{6}\\le\\varphi\\le\\frac{\\pi}{2}$",
+   "B": "$0\\le\\rho\\le 5\\sec\\varphi$ for $0\\le\\varphi\\le\\frac{\\pi}{3}$, and $0\\le\\rho\\le 5 \\sqrt{3}\\csc\\varphi$ for $\\frac{\\pi}{3}\\le\\varphi\\le\\frac{\\pi}{2}$",
+   "C": "$0\\le\\rho\\le 5\\cos\\varphi$ for $0\\le\\varphi\\le\\frac{\\pi}{3}$, and $0\\le\\rho\\le 5 \\sqrt{3}\\sin\\varphi$ for $\\frac{\\pi}{3}\\le\\varphi\\le\\frac{\\pi}{2}$",
+   "D": "$0\\le\\rho\\le 5 \\sqrt{3}\\sec\\varphi$ for $0\\le\\varphi\\le\\frac{\\pi}{3}$, and $0\\le\\rho\\le 5\\csc\\varphi$ for $\\frac{\\pi}{3}\\le\\varphi\\le\\frac{\\pi}{2}$",
+   "E": "$0\\le\\rho\\le 5\\sec\\varphi$ for $0\\le\\varphi\\le\\frac{\\pi}{3}$, and $0\\le\\rho\\le 10$ for $\\frac{\\pi}{3}\\le\\varphi\\le\\frac{\\pi}{2}$"
+  }
+ }
+]

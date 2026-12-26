@@ -1,0 +1,15 @@
+- `vec_green.constant_curl`: ok
+- `vec_green.clockwise`: ok
+- `vec_green.loop_area`: ok
+- `vec_green.annulus`: ok
+- `vec_green.close_the_curve`: ok
+- `vec_green.flux_integrand`: ok
+- `vec_green.flux_triangle`: ok
+- `vec_green.recover_coefficients`: ok
+- `vec_green.flux_circ_profile`: fixed mathematical overstatement in solution step 1 (nonzero integral on all $C$ does not require a general integrand to be strictly positive/negative at every point; qualified to the constant integrands of the given fields)
+- `vec_green.singular_point`: fixed false causal "because" in the two nonzero-circulation options (`hole` and `neg`), defined $\mathbf F=\langle f,g\rangle$ in the stem since options reference $g_x-f_y$, and simplified the distance $\sqrt{d^2}$ with `tex(sp.sqrt(d2))` in the solution so perfect squares do not print as $\sqrt{4}$ or $\sqrt{9}$
+- `vec_green.find_wrong_step`: ok
+- `vec_green.inner_to_outer`: ok
+- `vec_green.zero_on_one_curve`: defined $\mathbf F=\langle f,g\rangle$ in the stem since it references $f_x+g_y$ / $g_x-f_y$, and sharpened the 4th distractor reason ("keeps one sign" -> "does not change sign and is zero only along one axis") since $3kx^2$ or $-3ky^2$ vanishes on an axis
+- `vec_green.area_form`: ok
+- `vec_green.two_loops`: ok

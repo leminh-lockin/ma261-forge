@@ -1,0 +1,217 @@
+{
+  "f2017-final-1": {
+    "answer": "E",
+    "skills": ["lines-space", "line-plane-relations"],
+    "steps": [
+      "Read the direction vector $\\mathbf{v} = \\langle 3, -1, 3 \\rangle$ from the given line.",
+      "Write parametric equations for $L$ through $(1, 4, -3)$: $x = 1 + 3s$, $y = 4 - s$, $z = -3 + 3s$.",
+      "Intersect $L$ with the plane $y = 0$: $4 - s = 0 \\implies s = 4$.",
+      "Substitute $s = 4$ to get $(1 + 12, 0, -3 + 12) = (13, 0, 9)$, which is E."
+    ],
+    "note": ""
+  },
+  "f2017-final-2": {
+    "answer": "A",
+    "skills": ["planes"],
+    "steps": [
+      "A plane parallel to $x + y + 2z = 3$ has the same normal vector $\\mathbf{n} = \\langle 1, 1, 2 \\rangle$, so its equation is $x + y + 2z = d$.",
+      "Plug in $(0, 1, -1)$ to find $d = 0 + 1 + 2(-1) = -1$, giving $x + y + 2z = -1$.",
+      "On the $x$-axis, $y = 0$ and $z = 0$, so $x = -1$.",
+      "The intersection point is $(-1, 0, 0)$, which is A."
+    ],
+    "note": ""
+  },
+  "f2017-final-3": {
+    "answer": "D",
+    "skills": ["arc-length", "arc-parameter"],
+    "steps": [
+      "Differentiate to find the velocity $\\mathbf{r}'(t) = \\langle 2, -2, 1 \\rangle$.",
+      "Compute the constant speed $|\\mathbf{r}'(t)| = \\sqrt{2^2 + (-2)^2 + 1^2} = \\sqrt{9} = 3$.",
+      "The distance traveled from $t = 0$ is $s(t) = \\int_0^t 3\\,du = 3t$; setting $3t = 3$ gives $t = 1$.",
+      "At $t = 1$, the $x$-coordinate is $x(1) = 2(1) = 2$, which is D."
+    ],
+    "note": ""
+  },
+  "f2017-final-4": {
+    "answer": "C",
+    "skills": ["tangent-planes", "gradient"],
+    "steps": [
+      "Let $F(x, y, z) = x^2 + 4xy + z^4$. Its gradient is $\\nabla F = \\langle 2x + 4y, 4x, 4z^3 \\rangle$.",
+      "Evaluate at $(2, -2, 1)$ to get the normal vector $\\nabla F(2, -2, 1) = \\langle -4, 8, 4 \\rangle$.",
+      "Write the tangent plane equation: $-4(x - 2) + 8(y + 2) + 4(z - 1) = 0$.",
+      "Divide by $-4$ and simplify to obtain $x - 2y - z = 5$, which is C."
+    ],
+    "note": ""
+  },
+  "f2017-final-5": {
+    "answer": "B",
+    "skills": ["continuity-2d", "differentiability"],
+    "steps": [
+      "For (i), along $y = x$ ($x \\neq 0$), $f(x, x) = \\frac{x^2}{2x^2} = \\frac{1}{2} \\neq 0 = f(0, 0)$, so $f$ is not continuous at $(0, 0)$; (i) is false.",
+      "For (ii), by definition $\\frac{\\partial f}{\\partial x}(0, 0) = \\lim_{h \\to 0} \\frac{f(h, 0) - f(0, 0)}{h} = \\lim_{h \\to 0} \\frac{0 - 0}{h} = 0$; (ii) is true.",
+      "For (iii), for $(x, y) \\neq (0, 0)$, $f(x, y) = \\frac{xy}{x^2 + y^2}$ is a rational function with nonzero denominator, so its partial derivatives are continuous and $f$ is differentiable outside $(0, 0)$; (iii) is true.",
+      "Only (ii) and (iii) are true, which is B."
+    ],
+    "note": ""
+  },
+  "f2017-final-6": {
+    "answer": "E",
+    "skills": ["linear-approx", "partials"],
+    "steps": [
+      "Evaluate $f$ and its partial derivatives at $(1, 2)$: $f(1, 2) = g(1)h(2) = 2(5) = 10$.",
+      "Find $f_x(1, 2) = g'(1)h(2) = 3(5) = 15$ and $f_y(1, 2) = g(1)h'(2) = 2(-1) = -2$.",
+      "Apply the linear approximation with $\\Delta x = 0.1$ and $\\Delta y = 0.2$: $f(1.1, 2.2) \\approx 10 + 15(0.1) + (-2)(0.2)$.",
+      "Compute $10 + 1.5 - 0.4 = 11.1$, which is E."
+    ],
+    "note": ""
+  },
+  "f2017-final-7": {
+    "answer": "E",
+    "skills": ["absolute-extrema", "lagrange"],
+    "steps": [
+      "Find interior critical points: $f_x = 2x - y = 0$ and $f_y = -x + 2y = 0$ give only $(0, 0)$, where $f(0, 0) = 0$.",
+      "On the boundary circle $x^2 + y^2 = \\frac{1}{2}$, parametrize $x = \\frac{1}{\\sqrt{2}}\\cos\\theta$, $y = \\frac{1}{\\sqrt{2}}\\sin\\theta$.",
+      "Substitute into $f$: $f = x^2 + y^2 - xy = \\frac{1}{2} - \\frac{1}{4}\\sin(2\\theta)$.",
+      "The maximum occurs when $\\sin(2\\theta) = -1$, i.e., $\\theta = \\frac{3\\pi}{4}$ and $\\theta = \\frac{7\\pi}{4}$, giving two absolute maxima at $\\left(-\\frac{1}{2}, \\frac{1}{2}\\right)$ and $\\left(\\frac{1}{2}, -\\frac{1}{2}\\right)$ with value $\\frac{1}{2} + \\frac{1}{4} = \\frac{3}{4}$, which is E."
+    ],
+    "note": ""
+  },
+  "f2017-final-8": {
+    "answer": "A",
+    "skills": ["double-rect"],
+    "steps": [
+      "Set up the iterated integral: $\\int_0^\\pi \\int_0^\\pi \\cos(x + y)\\,dx\\,dy$.",
+      "Evaluate the inner integral: $[\\sin(x + y)]_0^\\pi = \\sin(\\pi + y) - \\sin(y) = -2\\sin(y)$.",
+      "Evaluate the outer integral: $\\int_0^\\pi (-2\\sin y)\\,dy = [2\\cos y]_0^\\pi = 2(-1) - 2(1) = -4$, which is A."
+    ],
+    "note": ""
+  },
+  "f2017-final-9": {
+    "answer": "B",
+    "skills": ["triple-integrals"],
+    "steps": [
+      "Describe the tetrahedron $E$ bounded by $z = 0$, $y = z$, $y = x$, and $x = 1$ as $0 \\le z \\le y \\le x \\le 1$.",
+      "Set up the triple integral: $\\int_0^1 \\int_0^x \\int_0^y yz\\,dz\\,dy\\,dx$.",
+      "Integrate with respect to $z$, then $y$: $\\int_0^y yz\\,dz = \\frac{y^3}{2}$, and $\\int_0^x \\frac{y^3}{2}\\,dy = \\frac{x^4}{8}$.",
+      "Integrate with respect to $x$: $\\int_0^1 \\frac{x^4}{8}\\,dx = \\frac{1}{40}$, which is B."
+    ],
+    "note": ""
+  },
+  "f2017-final-10": {
+    "answer": "D",
+    "skills": ["spherical", "mass-center"],
+    "steps": [
+      "Write the density as $\\delta(\\rho) = k\\rho$ in spherical coordinates, where $k > 0$ is a proportionality constant.",
+      "Compute the mass of a solid sphere of radius $R$: $M(R) = \\int_0^{2\\pi} \\int_0^\\pi \\int_0^R (k\\rho)\\,\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta = 4\\pi k \\int_0^R \\rho^3\\,d\\rho = \\pi k R^4$.",
+      "Take the ratio of the mass for $R = 1$ to $R = 2$: $\\frac{M(1)}{M(2)} = \\frac{\\pi k (1)^4}{\\pi k (2)^4} = \\frac{1}{16}$, which is D."
+    ],
+    "note": ""
+  },
+  "f2017-final-11": {
+    "answer": "C",
+    "skills": ["surface-area"],
+    "steps": [
+      "Solve the plane equation for $z$: $z = 1 - \\frac{1}{2}x - y$, so $z_x = -\\frac{1}{2}$ and $z_y = -1$.",
+      "Compute the surface area factor $\\sqrt{1 + z_x^2 + z_y^2} = \\sqrt{1 + \\frac{1}{4} + 1} = \\frac{3}{2}$.",
+      "In the first octant, the projection onto the $xy$-plane is the triangle $x \\ge 0$, $y \\ge 0$, $x + 2y \\le 2$, with intercepts $(2, 0)$ and $(0, 1)$, so its area is $\\frac{1}{2}(2)(1) = 1$.",
+      "Multiply to get the surface area: $\\iint_D \\frac{3}{2}\\,dA = \\frac{3}{2}(1) = \\frac{3}{2}$, which is C."
+    ],
+    "note": ""
+  },
+  "f2017-final-12": {
+    "answer": "B",
+    "skills": ["ftli", "potentials"],
+    "steps": [
+      "Find a potential function for $\\mathbf{F} = \\langle ye^x, e^x, 2z \\rangle$: $f(x, y, z) = ye^x + z^2$ satisfies $\\nabla f = \\mathbf{F}$.",
+      "Since $\\mathbf{F}$ is conservative, apply the Fundamental Theorem for Line Integrals from the start point $(0, 0, 2)$ to the end point $(0, 3, 0)$.",
+      "Evaluate $f(0, 3, 0) - f(0, 0, 2) = (3e^0 + 0^2) - (0\\cdot e^0 + 2^2) = 3 - 4 = -1$, which is B."
+    ],
+    "note": ""
+  },
+  "f2017-final-13": {
+    "answer": "E",
+    "skills": ["greens-circulation"],
+    "steps": [
+      "The curve $C$ is the circle of radius $3$ centered at the origin, oriented counterclockwise.",
+      "By Green's Theorem, $\\oint_C \\mathbf{F} \\cdot d\\mathbf{r} = \\iint_D \\left(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\right) dA = \\iint_D 2\\,dA$.",
+      "Since $D$ is a disk of radius $3$, $\\mathrm{Area}(D) = \\pi(3^2) = 9\\pi$, giving $2(9\\pi) = 18\\pi$, which is E."
+    ],
+    "note": ""
+  },
+  "f2017-final-14": {
+    "answer": "A",
+    "skills": ["curl-div-identities", "curl"],
+    "steps": [
+      "Use the vector calculus identity $\\mathrm{grad}(\\mathrm{div}\\,\\mathbf{F}) - \\mathrm{curl}(\\mathrm{curl}\\,\\mathbf{F}) = \\nabla^2 \\mathbf{F} = \\langle \\nabla^2 P, \\nabla^2 Q, \\nabla^2 R \\rangle$.",
+      "Compute the Laplacian of each component of $\\mathbf{F} = \\langle x^2yz, xy^2z, xyz^2 \\rangle$: $\\nabla^2(x^2yz) = 2yz$, $\\nabla^2(xy^2z) = 2xz$, and $\\nabla^2(xyz^2) = 2xy$.",
+      "(Alternatively, $\\mathrm{grad}(\\mathrm{div}\\,\\mathbf{F}) = \\nabla(6xyz) = \\langle 6yz, 6xz, 6xy \\rangle$ and $\\mathrm{curl}(\\mathrm{curl}\\,\\mathbf{F}) = \\langle 4yz, 4xz, 4xy \\rangle$.)",
+      "Thus the result is $\\langle 2yz, 2xz, 2xy \\rangle$, which is A."
+    ],
+    "note": ""
+  },
+  "f2017-final-15": {
+    "answer": "E",
+    "skills": ["surface-param", "tangent-planes"],
+    "steps": [
+      "Match $\\mathbf{r}(u, v) = \\langle u, v, uv^2 \\rangle = (1, 2, 4)$ to get $u = 1$ and $v = 2$.",
+      "Compute tangent vectors at $(1, 2)$: $\\mathbf{r}_u = \\langle 1, 0, v^2 \\rangle = \\langle 1, 0, 4 \\rangle$ and $\\mathbf{r}_v = \\langle 0, 1, 2uv \\rangle = \\langle 0, 1, 4 \\rangle$.",
+      "Take their cross product to find a normal vector: $\\mathbf{r}_u \\times \\mathbf{r}_v = \\langle -4, -4, 1 \\rangle$.",
+      "Write the tangent plane $-4(x - 1) - 4(y - 2) + (z - 4) = 0$, which simplifies to $4x + 4y - z = 8$, choice E."
+    ],
+    "note": ""
+  },
+  "f2017-final-16": {
+    "answer": "B",
+    "skills": ["surface-scalar", "polar-integrals"],
+    "steps": [
+      "For $z = xy$, we have $z_x = y$ and $z_y = x$, so $dS = \\sqrt{1 + x^2 + y^2}\\,dA$ over the disk $D: x^2 + y^2 \\le 3$.",
+      "Rewrite the integral as $\\iint_D (xy + 1)\\sqrt{1 + x^2 + y^2}\\,dA$. By symmetry, $\\iint_D xy\\sqrt{1 + x^2 + y^2}\\,dA = 0$.",
+      "Convert the remaining integral to polar coordinates: $\\int_0^{2\\pi} \\int_0^{\\sqrt{3}} r\\sqrt{1 + r^2}\\,dr\\,d\\theta$.",
+      "Substitute $u = 1 + r^2$: $2\\pi \\cdot \\frac{1}{2}\\int_1^4 u^{1/2}\\,du = \\pi \\left[\\frac{2}{3}u^{3/2}\\right]_1^4 = \\frac{2\\pi}{3}(8 - 1) = \\frac{14\\pi}{3}$, which is B."
+    ],
+    "note": ""
+  },
+  "f2017-final-17": {
+    "answer": "A",
+    "skills": ["stokes", "curl"],
+    "steps": [
+      "Apply Stokes' Theorem with $S$ the portion of the plane $z = 1 - x - y$ inside $x^2 + y^2 \\le 1$.",
+      "Since $C$ is traversed counterclockwise when viewed from above, orient $S$ upward with $d\\mathbf{S} = \\langle -z_x, -z_y, 1 \\rangle\\,dA = \\langle 1, 1, 1 \\rangle\\,dA$.",
+      "Compute $\\mathrm{curl}\\,\\mathbf{F} = \\langle 0 - 1, 0 - 1, 0 - 1 \\rangle = \\langle -1, -1, -1 \\rangle$.",
+      "Evaluate $\\iint_S (\\mathrm{curl}\\,\\mathbf{F}) \\cdot d\\mathbf{S} = \\iint_{x^2+y^2 \\le 1} (-3)\\,dA = -3\\pi(1^2) = -3\\pi$, which is A."
+    ],
+    "note": ""
+  },
+  "f2017-final-18": {
+    "answer": "C",
+    "skills": ["divergence-theorem", "divergence"],
+    "steps": [
+      "Compute the divergence of $\\mathbf{F} = \\langle z^2, xy, y^2 \\rangle$: $\\mathrm{div}\\,\\mathbf{F} = 0 + x + 0 = x$.",
+      "By the Divergence Theorem, the outward flux is $\\iiint_E x\\,dV$ over the box $E = [0, 1] \\times [0, 2] \\times [0, 3]$.",
+      "Evaluate $\\left(\\int_0^1 x\\,dx\\right)\\left(\\int_0^2 dy\\right)\\left(\\int_0^3 dz\\right) = \\left(\\frac{1}{2}\\right)(2)(3) = 3$, which is C."
+    ],
+    "note": ""
+  },
+  "f2017-final-19": {
+    "answer": "A",
+    "skills": ["surface-flux", "spherical"],
+    "steps": [
+      "On the sphere $x^2 + y^2 + z^2 = 4$, the unit normal pointing toward the origin is $\\mathbf{n} = -\\frac{\\mathbf{x}}{|\\mathbf{x}|}$.",
+      "Compute $\\mathbf{F} \\cdot \\mathbf{n} = \\left(z\\frac{\\mathbf{x}}{|\\mathbf{x}|}\\right) \\cdot \\left(-\\frac{\\mathbf{x}}{|\\mathbf{x}|}\\right) = -z$.",
+      "Using spherical coordinates on the upper hemisphere of radius $2$ ($z = 2\\cos\\phi$, $dS = 4\\sin\\phi\\,d\\phi\\,d\\theta$), set up $\\iint_S (-z)\\,dS = -\\int_0^{2\\pi} \\int_0^{\\pi/2} 8\\sin\\phi\\cos\\phi\\,d\\phi\\,d\\theta$.",
+      "Evaluate $-8(2\\pi)\\left[\\frac{1}{2}\\sin^2\\phi\\right]_0^{\\pi/2} = -16\\pi \\cdot \\frac{1}{2} = -8\\pi$, which is A."
+    ],
+    "note": ""
+  },
+  "f2017-final-20": {
+    "answer": "D",
+    "skills": ["divergence-open", "ftli"],
+    "steps": [
+      "On $\\mathbb{R}^3 \\setminus \\{\\mathbf{0}\\}$, direct differentiation with $r = |\\mathbf{x}|$ gives $\\mathrm{div}\\,\\mathbf{F} = \\frac{3r^2 - 3(x^2 + y^2 + z^2)}{r^5} = 0$, so (i) is true.",
+      "Notice $\\mathbf{F} = \\nabla\\left(-\\frac{1}{|\\mathbf{x}|}\\right)$ on $\\mathbb{R}^3 \\setminus \\{\\mathbf{0}\\}$, so $\\mathbf{F}$ is conservative everywhere on its domain; hence $\\mathrm{curl}\\,\\mathbf{F} = \\mathbf{0}$ and $\\int_C \\mathbf{F} \\cdot d\\mathbf{r} = 0$ on every closed smooth curve avoiding the origin, making (ii) and (iv) true.",
+      "For (iii), take $S$ to be the unit sphere $|\\mathbf{x}| = 1$ with outward normal $\\mathbf{n} = \\mathbf{x}$; then $\\iint_S \\mathbf{F} \\cdot d\\mathbf{S} = \\iint_S 1\\,dS = 4\\pi \\neq 0$, so (iii) is false.",
+      "Therefore (i), (ii), and (iv) are true, which is D."
+    ],
+    "note": ""
+  }
+}

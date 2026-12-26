@@ -1,0 +1,302 @@
+[
+ {
+  "id": "repair.symmetry_zero#0",
+  "family": "repair.symmetry_zero",
+  "question": "The functions $(x+x^4)$, $x^3\\sin x$, $\\sin x$, $x^2\\cos^2 x$ and $x\\cos x$ are integrated over the intervals shown in the options, each ending at $x=\\frac{\\pi}{2}$. Exactly one of the integrals is equal to $0$. Which one?",
+  "choices": {
+   "A": "$\\displaystyle\\int_{- \\frac{\\pi}{2}}^{\\frac{\\pi}{2}}x^3\\sin x\\,dx$",
+   "B": "$\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}\\sin x\\,dx$",
+   "C": "$\\displaystyle\\int_{- \\frac{\\pi}{2}}^{\\frac{\\pi}{2}}x^2\\cos^2 x\\,dx$",
+   "D": "$\\displaystyle\\int_{- \\frac{\\pi}{2}}^{\\frac{\\pi}{2}}x\\cos x\\,dx$",
+   "E": "$\\displaystyle\\int_{- \\frac{\\pi}{2}}^{\\frac{\\pi}{2}}(x+x^4)\\,dx$"
+  }
+ },
+ {
+  "id": "surf_divergence.reverse_param#0",
+  "family": "surf_divergence.reverse_param",
+  "question": "Let $D$ be the closed solid bounded below by $z=0$ and above by the paraboloid $z=4-x^2-y^2$, and let $S$ be its complete boundary oriented outward. The vector field $\\mathbf{F}(x,y,z)=\\langle k x + 2 y z, - 2 x z + 3 y, x y + 2 z^{2}\\rangle$ has outward flux $\\iint_S \\mathbf{F}\\cdot\\mathbf{n}\\,dS = \\frac{224 \\pi}{3}$ for a real constant $k$. Find $k$.",
+  "choices": {
+   "A": "$4$",
+   "B": "$-1$",
+   "C": "$- \\frac{53}{3}$",
+   "D": "$1$",
+   "E": "$\\frac{11}{3}$"
+  }
+ },
+ {
+  "id": "vec_green.clockwise#0",
+  "family": "vec_green.clockwise",
+  "question": "Let $C$ be the boundary of the region $R$ between $y=x^2$ and $y=2x$, for $0\\le x\\le 2$, traversed once in the clockwise direction. Find $\\oint_C \\left(x y + y\\right)dx+4 x^{2}\\,dy$.",
+  "choices": {
+   "A": "$- \\frac{32}{3}$",
+   "B": "$- \\frac{40}{3}$",
+   "C": "$- \\frac{32}{15}$",
+   "D": "$8$",
+   "E": "$-8$"
+  }
+ },
+ {
+  "id": "curves_motion.parametric_orientation#0",
+  "family": "curves_motion.parametric_orientation",
+  "question": "Which description matches the plane curve $x(t) = \\cos{\\left(t \\right)}$, $y(t) = 3 - 3 \\sin{\\left(t \\right)}$ for $- \\frac{\\pi}{2} \\le t \\le \\frac{\\pi}{2}$ as $t$ increases?",
+  "choices": {
+   "A": "The entire ellipse $x^2 + \\frac{(y - 3)^2}{9} = 1$, traced once clockwise.",
+   "B": "The right half of the ellipse $x^2 + \\frac{(y - 3)^2}{9} = 1$, traced counterclockwise.",
+   "C": "The right half of the ellipse $x^2 + \\frac{(y - 3)^2}{9} = 1$, traced clockwise.",
+   "D": "The left half of the ellipse $x^2 + \\frac{(y - 3)^2}{9} = 1$, traced clockwise.",
+   "E": "The left half of the ellipse $x^2 + \\frac{(y - 3)^2}{9} = 1$, traced counterclockwise."
+  }
+ },
+ {
+  "id": "vec_conservative.potential_find_error#0",
+  "family": "vec_conservative.potential_find_error",
+  "question": "A student looks for a potential function of $\\mathbf F(x,y) = \\langle 6 x y + 2 x, 3 x^{2} - 2 y\\rangle$ on $\\mathbb R^2$: Step 1: $\\int f\\,dx = 3 x^{2} y + x^{2} + h(y)$. Step 2: $\\int g\\,dy = 3 x^{2} y - y^{2} + k(x)$. Step 3: Adding both antiderivatives gives $\\psi(x,y) = 6 x^{2} y + x^{2} - y^{2}$. Which statement correctly evaluates the student's work?",
+  "choices": {
+   "A": "Step 3 double-counts $3 x^{2} y$; a valid potential is $\\varphi(x,y) = 3 x^{2} y + x^{2} - y^{2}$.",
+   "B": "The field $\\mathbf F$ is not conservative on $\\mathbb R^2$, so no potential function exists.",
+   "C": "Step 3 should keep only the shared term, giving $\\varphi(x,y) = 3 x^{2} y$.",
+   "D": "The work is correct; $\\psi(x,y) = 6 x^{2} y + x^{2} - y^{2}$ satisfies $\\nabla\\psi = \\mathbf F$.",
+   "E": "Step 3 should subtract the two integrals instead, giving $\\varphi(x,y) = x^{2} + y^{2}$."
+  }
+ },
+ {
+  "id": "pd_gradient.directional_missing_info#0",
+  "family": "pd_gradient.directional_missing_info",
+  "question": "A function $f(x,y)$ defined on $\\mathbb R^2$ satisfies $f_x(-2,3)=-3$ and $f_y(-2,3)=5$. Let $\\mathbf u=\\langle - \\frac{3}{5}, \\frac{4}{5}\\rangle$. Which additional condition guarantees that $D_{\\mathbf u}f(-2,3)=\\frac{29}{5}$?",
+  "choices": {
+   "A": "The pure second partial derivatives $f_{xx}(-2,3)$ and $f_{yy}(-2,3)$ exist.",
+   "B": "No additional condition is needed because $f_x(-2,3)$ and $f_y(-2,3)$ both exist.",
+   "C": "$f(-2,3)=0$.",
+   "D": "$f$ is differentiable at $(-2,3)$.",
+   "E": "$f$ is continuous at $(-2,3)$."
+  }
+ },
+ {
+  "id": "vec_line.scalar_circle_symmetry#0",
+  "family": "vec_line.scalar_circle_symmetry",
+  "question": "Evaluate the scalar line integral $\\int_C \\left(4 x^{2} - \\frac{2 x}{y^{2} + 1} + y^{2}\\right)\\,ds$, where $C$ is the circle $x^2+y^2=9$.",
+  "choices": {
+   "A": "$45 \\pi$",
+   "B": "$135 \\pi$",
+   "C": "$\\frac{135 \\pi}{2}$",
+   "D": "$270 \\pi$",
+   "E": "$405 \\pi$"
+  }
+ },
+ {
+  "id": "muse_optimization.count_saddles_separable#0",
+  "family": "muse_optimization.count_saddles_separable",
+  "question": "Let $f(x,y)=x^{3} - 3 x + y^{4} - 4 y^{2}$ on the whole plane. A saddle point is a critical point that is neither a local maximum nor a local minimum. How many saddle points does $f$ have?",
+  "choices": {
+   "A": "$6$",
+   "B": "$2$",
+   "C": "$0$",
+   "D": "$4$",
+   "E": "$3$"
+  }
+ },
+ {
+  "id": "surf_param.quadratic_area#0",
+  "family": "surf_param.quadratic_area",
+  "question": "Find the area of the part of the surface $z=2 x y+2$ that lies inside the cylinder $x^2+y^2=6$.",
+  "choices": {
+   "A": "$6 \\pi$",
+   "B": "$\\frac{125 \\pi}{6}$",
+   "C": "$\\frac{124 \\pi}{3}$",
+   "D": "$78 \\pi$",
+   "E": "$\\frac{62 \\pi}{3}$"
+  }
+ },
+ {
+  "id": "vec_green.area_form#0",
+  "family": "vec_green.area_form",
+  "question": "Let $C$ be any simple closed curve, oriented counterclockwise, that encloses a region $R$. Which line integral equals $6$ times the area of $R$ for every such $C$?",
+  "choices": {
+   "A": "$\\oint_C 3 y\\,dx- 3 x\\,dy$",
+   "B": "$\\oint_C - 3 y\\,dx+3 x\\,dy$",
+   "C": "$\\oint_C - 6 y\\,dx+6 x\\,dy$",
+   "D": "$\\oint_C - 3 y\\,dx- 3 x\\,dy$",
+   "E": "$\\oint_C - 3 y\\,dx+9 x\\,dy$"
+  }
+ },
+ {
+  "id": "muse_line_integrals.one_loop_zero#0",
+  "family": "muse_line_integrals.one_loop_zero",
+  "question": "A smooth field $F=\\langle P,Q\\rangle$ on the whole plane has $\\oint_C F\\cdot dr=0$ for the circle $C$ of radius $4$ centered at the origin, traversed counterclockwise. Which conclusion is justified by this information alone?",
+  "choices": {
+   "A": "$Q_x-P_y=0$ at every point inside $C$.",
+   "B": "$F$ is conservative on the plane.",
+   "C": "This information does not decide whether $F$ is conservative on the plane.",
+   "D": "The work of $F$ is path independent between any two points of the plane.",
+   "E": "$P_x+Q_y=0$ at every point inside $C$."
+  }
+ },
+ {
+  "id": "mixed.spherical_student_error#0",
+  "family": "mixed.spherical_student_error",
+  "question": "$D$ is the solid inside the sphere $x^2+y^2+z^2=1$, below the cone $z=\\frac{1}{\\sqrt3}\\sqrt{x^2+y^2}$ and above the plane $z=0$. A student computes the outward flux of $\\mathbf F=\\langle 2 x^{3}, 2 y^{3}, 2 z^{3}\\rangle$ through the whole boundary of $D$.\n\n**Step 1.** The boundary is closed, so the flux is $\\iiint_D\\nabla\\cdot\\mathbf F\\,dV$ with $\\nabla\\cdot\\mathbf F=6(x^2+y^2+z^2)=6\\rho^{2}$.\n\n**Step 2.** In spherical coordinates $D$ is $0\\le\\rho\\le1$, $\\frac{\\pi}{3}\\le\\varphi\\le\\frac{\\pi}{2}$, $0\\le\\theta\\le2\\pi$.\n\n**Step 3.** So the flux is $\\int_0^{2\\pi}\\int_{\\frac{\\pi}{3}}^{\\frac{\\pi}{2}}\\int_0^{1}6\\rho^{4}\\sin\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta$.\n\n**Step 4.** The value of this integral is $\\frac{6 \\pi}{5}$.\n\nWhich is the first wrong step? A step is wrong if it does not follow from the problem and the steps before it.",
+  "choices": {
+   "A": "Step 1",
+   "B": "Step 4",
+   "C": "Step 2",
+   "D": "No step is wrong",
+   "E": "Step 3"
+  }
+ },
+ {
+  "id": "vec_curl_div.zero_curl_domain#0",
+  "family": "vec_curl_div.zero_curl_domain",
+  "question": "Consider the vector field $\\mathbf{F}(x,y,z)=\\langle \\frac{- 4 x - 4}{\\left(z^{2} + \\left(x + 1\\right)^{2} + \\left(y - 1\\right)^{2}\\right)^{\\frac{3}{2}}}, \\frac{4 - 4 y}{\\left(z^{2} + \\left(x + 1\\right)^{2} + \\left(y - 1\\right)^{2}\\right)^{\\frac{3}{2}}}, - \\frac{4 z}{\\left(z^{2} + \\left(x + 1\\right)^{2} + \\left(y - 1\\right)^{2}\\right)^{\\frac{3}{2}}}\\rangle$ on its natural domain $D=\\mathbb{R}^3\\setminus\\{(-1, 1, 0)\\}$. Which statement is true?",
+  "choices": {
+   "A": "$\\nabla\\times\\mathbf{F}=\\mathbf{0}$ on $D$, and $\\mathbf{F}$ is not conservative on $D$ because $\\nabla\\cdot\\mathbf{F}\\neq 0$ on $D$.",
+   "B": "$\\nabla\\times\\mathbf{F}\\neq\\mathbf{0}$ on $D$, yet $\\mathbf{F}$ is still conservative on $D$.",
+   "C": "$\\nabla\\times\\mathbf{F}\\neq\\mathbf{0}$ on $D$, so $\\mathbf{F}$ is not conservative on $D$.",
+   "D": "$\\nabla\\times\\mathbf{F}=\\mathbf{0}$ on $D$, and $\\mathbf{F}$ is conservative on $D$ because $D$ is simply connected.",
+   "E": "$\\nabla\\times\\mathbf{F}=\\mathbf{0}$ on $D$, yet $\\mathbf{F}$ is not conservative on $D$ because $D$ is not simply connected."
+  }
+ },
+ {
+  "id": "curves_motion.projectile_missing_info#0",
+  "family": "curves_motion.projectile_missing_info",
+  "question": "A projectile is launched horizontally ($\\theta = 0$) from height $h_0 = 144\\text{ ft}$ above level ground with unknown initial speed $v_0 > 0$ under gravity $g = 32\\text{ ft/s}^2$ (neglecting air resistance). Which quantity is uniquely determined by this information?",
+  "choices": {
+   "A": "The angle at which the projectile hits the ground.",
+   "B": "The speed of the projectile when it hits the ground.",
+   "C": "The horizontal component of velocity at impact.",
+   "D": "The horizontal distance traveled before hitting the ground.",
+   "E": "The time until the projectile hits the ground."
+  }
+ },
+ {
+  "id": "vec_line.work_sign_and_reversal#0",
+  "family": "vec_line.work_sign_and_reversal",
+  "question": "A particle moves once counterclockwise around the circle $C: x^2+y^2=4$ under the rotational force field $\\mathbf F(x,y)=5\\langle -y,x\\rangle$. What is true about the work $W=\\int_C \\mathbf F\\cdot d\\mathbf r$ and the effect of reversing $C$?",
+  "choices": {
+   "A": "$W=0$, because $\\mathbf F$ is orthogonal to the unit tangent $\\mathbf T$ at every point of $C$, and reversing $C$ still gives $0$.",
+   "B": "$W<0$, because $\\mathbf F\\cdot\\mathbf T<0$ at every point of $C$, and reversing $C$ makes the work positive.",
+   "C": "$W>0$, because $\\mathbf F\\cdot\\mathbf T>0$ at every point of $C$, and reversing $C$ makes the work negative.",
+   "D": "$W<0$, because reversing the orientation of $C$ keeps the sign of a vector line integral unchanged.",
+   "E": "$W>0$, because work integrates $\\lVert\\mathbf F\\rVert\\,ds$ and stays positive when $C$ is reversed."
+  }
+ },
+ {
+  "id": "surf_flux.radial_sphere#0",
+  "family": "surf_flux.radial_sphere",
+  "question": "Compute the flux $\\iint_S \\mathbf F \\cdot \\mathbf n\\,dS$ of the radial field $\\mathbf F(x, y, z) = -\\frac{\\langle x, y, z \\rangle}{\\sqrt{x^2 + y^2 + z^2}}$ across the sphere $S$: $x^2 + y^2 + z^2 = 16$, oriented outward; the field is defined for $x^2 + y^2 + z^2 > 0$.",
+  "choices": {
+   "A": "$- 64 \\pi$",
+   "B": "$64 \\pi$",
+   "C": "$- 32 \\pi$",
+   "D": "$- 16 \\pi$",
+   "E": "$- 256 \\pi$"
+  }
+ },
+ {
+  "id": "muse_surfaces.curl_flux_cap_swap#0",
+  "family": "muse_surfaces.curl_flux_cap_swap",
+  "question": "Let $\\mathbf F(x,y,z)=\\langle - 3 y, 3 x + 2 z, 2 x\\rangle$ and let $S$ be the paraboloid $z=2\\left(1-\\dfrac{x^2+y^2}{9}\\right)$ over $x^2+y^2\\le 9$, oriented upward. Find the flux of $\\nabla\\times\\mathbf F$ through $S$.",
+  "choices": {
+   "A": "$0$",
+   "B": "$54 \\pi$",
+   "C": "$- 54 \\pi$",
+   "D": "$18 \\pi$",
+   "E": "$27 \\pi$"
+  }
+ },
+ {
+  "id": "pd_functions.continuity_repair_value#0",
+  "family": "pd_functions.continuity_repair_value",
+  "question": "Let $f(x,y) = \\begin{cases} \\dfrac{-2(e^{2(x^2 + y^2)} - 1) - x^{3}}{3(x^2 + y^2)}, & (x,y) \\ne (0,0), \\\\ c, & (x,y) = (0,0). \\end{cases}$ Find the value of $c$ that makes $f$ continuous at $(0,0)$.",
+  "choices": {
+   "A": "$- \\frac{2}{3}$",
+   "B": "$- \\frac{5}{3}$",
+   "C": "$-4$",
+   "D": "$- \\frac{4}{3}$",
+   "E": "$0$"
+  }
+ },
+ {
+  "id": "geom_lines_planes.distance_skew_lines#0",
+  "family": "geom_lines_planes.distance_skew_lines",
+  "question": "Find the shortest distance between the two skew lines $L_1: \\mathbf{r}_1(t) = \\langle 2 - t, -3 + t, -t \\rangle$ and $L_2: \\mathbf{r}_2(s) = \\langle -1 - s, -1 - s, 3 + 2s \\rangle$.",
+  "choices": {
+   "A": "$9$",
+   "B": "$\\frac{\\sqrt{186}}{3}$",
+   "C": "$\\sqrt{22}$",
+   "D": "$\\frac{9}{14}$",
+   "E": "$\\frac{9 \\sqrt{14}}{14}$"
+  }
+ },
+ {
+  "id": "pd_partials.linear_approximation#0",
+  "family": "pd_partials.linear_approximation",
+  "question": "Let $f(x,y)=\\sqrt{x + 2 y + 1}$ on the open domain $x + 2 y + 1>0$. Using the linearization at $(-1,2)$, estimate $f\\!\\left(- \\frac{11}{10},\\frac{11}{5}\\right)$. Give the linear estimate, not the exact function value.",
+  "choices": {
+   "A": "$\\frac{23}{10}$",
+   "B": "$\\frac{81}{40}$",
+   "C": "$\\frac{43}{20}$",
+   "D": "$\\frac{83}{40}$",
+   "E": "$\\frac{3}{40}$"
+  }
+ },
+ {
+  "id": "surf_flux.cylinder_lateral#0",
+  "family": "surf_flux.cylinder_lateral",
+  "question": "Compute the flux $\\iint_S \\mathbf F \\cdot \\mathbf n\\,dS$ of $\\mathbf F = \\langle - 3 x z, y, 2 z\\rangle$ across the lateral surface of the cylinder $x^2 + y^2 = 25$, $0 \\le z \\le 3$, oriented outward (away from the $z$-axis).",
+  "choices": {
+   "A": "$- 600 \\pi$",
+   "B": "$- \\frac{525 \\pi}{2}$",
+   "C": "$- \\frac{105 \\pi}{2}$",
+   "D": "$\\frac{525 \\pi}{2}$",
+   "E": "$- 525 \\pi$"
+  }
+ },
+ {
+  "id": "vec_line.equiv_flux_form#0",
+  "family": "vec_line.equiv_flux_form",
+  "question": "Let $\\mathbf F(x,y)=\\langle 3 x^{2} y, 3 x + 4 y^{2}\\rangle$. For every smooth simple closed curve $C$ in the plane oriented counterclockwise with outward unit normal $\\mathbf n$, which vector field $\\mathbf G(x,y)$ satisfies $\\oint_C \\mathbf F\\cdot\\mathbf n\\,ds = \\oint_C \\mathbf G\\cdot d\\mathbf r$?",
+  "choices": {
+   "A": "$\\mathbf G(x,y)=\\langle - 3 x^{2} y, - 3 x - 4 y^{2}\\rangle$",
+   "B": "$\\mathbf G(x,y)=\\langle 3 x + 4 y^{2}, 3 x^{2} y\\rangle$",
+   "C": "$\\mathbf G(x,y)=\\langle 3 x^{2} y, - 3 x - 4 y^{2}\\rangle$",
+   "D": "$\\mathbf G(x,y)=\\langle 3 x + 4 y^{2}, - 3 x^{2} y\\rangle$",
+   "E": "$\\mathbf G(x,y)=\\langle - 3 x - 4 y^{2}, 3 x^{2} y\\rangle$"
+  }
+ },
+ {
+  "id": "muse_transfer.singular_flux_through_sphere#0",
+  "family": "muse_transfer.singular_flux_through_sphere",
+  "question": "Let $\\mathbf F=\\dfrac{\\langle x,y,z\\rangle}{(x^2+y^2+z^2)^{3/2}}$, defined for $(x,y,z)\\ne(0,0,0)$. Find the outward flux of $\\mathbf F$ through the sphere $x^2+y^2+z^2=4$.",
+  "choices": {
+   "A": "$16 \\pi$",
+   "B": "$8 \\pi$",
+   "C": "$- 4 \\pi$",
+   "D": "$0$",
+   "E": "$4 \\pi$"
+  }
+ },
+ {
+  "id": "muse_integrals.reverse_under_parabola#0",
+  "family": "muse_integrals.reverse_under_parabola",
+  "question": "For a continuous function $f$, which integral equals $\\int_{0}^{3} \\int_{0}^{x^{2}} f(x,y)\\,dy\\,dx$?",
+  "choices": {
+   "A": "$\\int_{0}^{3} \\int_{\\sqrt{y}}^{3} f(x,y)\\,dx\\,dy$",
+   "B": "$\\int_{0}^{9} \\int_{\\sqrt{y}}^{3} f(x,y)\\,dx\\,dy$",
+   "C": "$\\int_{0}^{9} \\int_{0}^{3} f(x,y)\\,dx\\,dy$",
+   "D": "$\\int_{0}^{9} \\int_{0}^{\\sqrt{y}} f(x,y)\\,dx\\,dy$",
+   "E": "$\\int_{0}^{9} \\int_{\\frac{y}{3}}^{3} f(x,y)\\,dx\\,dy$"
+  }
+ },
+ {
+  "id": "int_double.missing_cross_term#0",
+  "family": "int_double.missing_cross_term",
+  "question": "On $R=[0,2]\\times[0,2]$, a student replaces the integrand $f(x,y)=\\left(x + 7 y\\right)^{2}$ by $g(x,y)=x^{2} + 49 y^{2}$. Which correction makes $g(x,y)+C(x,y)=f(x,y)$ at every point of $R$?",
+  "choices": {
+   "A": "$C(x,y)=14 x + 14 y$",
+   "B": "$C(x,y)=0$",
+   "C": "$C(x,y)=14 x y$",
+   "D": "$C(x,y)=14 x^{2} y^{2}$",
+   "E": "$C(x,y)=7 x y$"
+  }
+ }
+]

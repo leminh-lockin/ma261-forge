@@ -1,0 +1,2508 @@
+[
+ {
+  "term": "Fall",
+  "year": 1998,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f1998.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f1998.pdf",
+   "pages": 6,
+   "text_layer": true,
+   "sha256": "9c378dc5115cad21f3d64eda56b91860db42035743dbb148f46f490bbd0a95a9",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100e1-f1998.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f1998.pdf",
+   "pages": 6,
+   "text_layer": false,
+   "sha256": "ea025669a42c2ac5b5a79a630478d7f1ff8566a075418d17c17406fa1b678e42",
+   "from_cache": true
+  },
+  "id": "f1998-1"
+ },
+ {
+  "term": "Fall",
+  "year": 1998,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f1998.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f1998.pdf",
+   "pages": 6,
+   "text_layer": true,
+   "sha256": "74bcc421d2937509a81fdcd75ed3aca734291bec85b7fc134243541f7345b93e",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100e2-f1998.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-f1998.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "e75c587f894e5b2571e4c4f292cb3acb393141db23f2aceba2f187892c3aa658",
+   "from_cache": true
+  },
+  "id": "f1998-2"
+ },
+ {
+  "term": "Fall",
+  "year": 1998,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f1998.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f1998.pdf",
+   "pages": 12,
+   "text_layer": true,
+   "sha256": "f2f713c0f30e354b9880504138bb002563f51b99d6bf5dbc8ae98714ad266d14",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": null,
+  "id": "f1998-final"
+ },
+ {
+  "term": "Fall",
+  "year": 1999,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f1999.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f1999.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "33910e1984ceaf9144fa507c96341fdb8a1638a62d9a2324b5a5cf3f1480ba72",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100e1-f1999.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f1999.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "5f3b4c8125f6943eff04939d4045d2d5276e348d8827335b62a078da5113b984",
+   "from_cache": true
+  },
+  "id": "f1999-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2000,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2000.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2000.pdf",
+   "pages": 5,
+   "text_layer": true,
+   "sha256": "cce69924dbc6c6118aba6f0724367be72254f200fe2e2daf6f4eec21e10eff23",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100e1-f2000.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f2000.pdf",
+   "pages": 5,
+   "text_layer": false,
+   "sha256": "1b25e5f16a280a7fb2b33adca7b089dcd1fa062eb610d124ee6430353371345f",
+   "from_cache": true
+  },
+  "id": "f2000-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2000,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2000.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2000.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "66521e030e05eca9dab36929f9baa4965bf7e7ebd45cca54f9595183551e2884",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100e2-f2000.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-f2000.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "abb73d8762b7c5259605dbbdc2e5493e084d59963444f06b792d00004a1cc601",
+   "from_cache": true
+  },
+  "id": "f2000-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2000,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2000.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2000.pdf",
+   "pages": 14,
+   "text_layer": true,
+   "sha256": "d57bc43475c573e1d1aeeb5ec36815b842e965ac3a18cb46c5a9d419bb69094d",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100fe-f2000.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100fe-f2000.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "7408b259b99af41d8154edb4fc4054fbb33aeaa94d4e5e5a250fbb289f5d109c",
+   "from_cache": true
+  },
+  "id": "f2000-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2001,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2001.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2001.pdf",
+   "pages": 6,
+   "text_layer": true,
+   "sha256": "065275d40ae24a23426523d918401d6e944da751946c5f6d6bcbb7b4c57daebb",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100e1-f2001.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f2001.pdf",
+   "pages": 5,
+   "text_layer": false,
+   "sha256": "51be660afee1136d0bbff9a10f2be76120effa7c97d3ba0e0333aca77746a70d",
+   "from_cache": true
+  },
+  "id": "f2001-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2001,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2001.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2001.pdf",
+   "pages": 6,
+   "text_layer": true,
+   "sha256": "df10e1bffc43acb15b74638ec395242b41119f61ba4e8accfdde98391f86fd99",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": null,
+  "id": "f2001-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2001,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2001.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2001.pdf",
+   "pages": 11,
+   "text_layer": true,
+   "sha256": "ab70c3d5a53a73e94772bfdce4463e4aa242bcc5dc06a0aa2d9938d6af13d0eb",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2001.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2001.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "2a3c007be4bd9dbf6a4404704d9322da1f381e6693b37500305ac1ed015bbda0",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2001-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2002,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2002.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2002.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "55a9e860425505e7b1f49f1b2b9128c243dbbf564457888c609e43f685744d35",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": null,
+  "id": "f2002-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2002,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2002.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2002.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "5e924576f624d1273b05a33fd85fa3a4f7b4fd5b76241cb562bd88d4a3cb170b",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": null,
+  "id": "f2002-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2002,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2002.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2002.pdf",
+   "pages": 11,
+   "text_layer": false,
+   "sha256": "92348ba7bc19e2c6bd3d24d2f226d714eded512139cc91e909d48c55747dd8d3",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2002.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2002.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "fd38bf6ee02483bb611fe76ff5cc2dbcf54c5b6e8752c719348ee69782aa6ec2",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2002-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2005,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2005.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2005.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "7470b16b6ecbba8fae3070d366082bcfe8b779447ebd77f2271f2a1a1123aa75",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-f2005.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2005.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "83ec5302cad35ec398ed38063ffeb03a9eddc7deeed8f892d81a56eef3c34fe5",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2005-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2005,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2005.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2005.pdf",
+   "pages": 6,
+   "text_layer": false,
+   "sha256": "8555148f0996deb0b5de8faadb9e8224782340717733e3fedb794d8fdc04b304",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-f2005.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2005.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "4653ce4391b077b1a7336b555830a6e2bcc9bf8dfaa38680e604197af01d6241",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2005-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2005,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2005.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2005.pdf",
+   "pages": 12,
+   "text_layer": false,
+   "sha256": "5459c568ccdba72a6e45e676488e6073aad5fddbe31b8e396741b9c8b914450c",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2005.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2005.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "a06426ac814d006261c0d3e2160887af665a43ab61fda6797c1e24484cfdd8d9",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2005-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2006,
+  "exam": "1",
+  "paper": null,
+  "key": null,
+  "solution": {
+   "file": "sol-26100e1-f2006.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f2006.pdf",
+   "pages": 11,
+   "text_layer": false,
+   "sha256": "e803be25f41b57caac8065cc2075df7acdeff77ca438fa9551f8baea03fd67d0",
+   "from_cache": true
+  },
+  "id": "f2006-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2006,
+  "exam": "2",
+  "paper": null,
+  "key": null,
+  "solution": {
+   "file": "sol-26100e2-f2006.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-f2006.pdf",
+   "pages": 11,
+   "text_layer": false,
+   "sha256": "8186efb0d0d5d6f244a01848c41fe68117a50bec698dbc16d48c827f04e6f228",
+   "from_cache": true
+  },
+  "id": "f2006-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2007,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2007.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2007.pdf",
+   "pages": 8,
+   "text_layer": false,
+   "sha256": "4d909429f7e159140108f302fc33b13bc774387b9666a0cc4241f3ae8e13444a",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-f2007.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2007.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "3d1a5a07a16b5759779a542b58ca47e81fa4a89d9a8036b56f00f2f4fe59e3d9",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2007-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2007,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2007.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2007.pdf",
+   "pages": 9,
+   "text_layer": false,
+   "sha256": "1650d91222cff8ca486ee677f24154f316733d0290118d4afbc5641887187901",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-f2007.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2007.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "93ae2a3cf4996715ce9e7398142cf6a96bff4001943ebbff4606236f1a512ffa",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2007-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2007,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2007.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2007.pdf",
+   "pages": 14,
+   "text_layer": false,
+   "sha256": "7187a4a417832d7368125ee38dce78b45a6e89642f7dc32f209e47eb9447d3a0",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2007.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2007.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "5630fd89bb7a1ec438d46cd620b717afb2aa6c9adcc4dd27f9325d3350ec4c12",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2007-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2008,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2008.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2008.pdf",
+   "pages": 8,
+   "text_layer": false,
+   "sha256": "8393ba889b274b774db6381241c90e729717adc53b2dee65845574b74bb5c9a3",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-f2008.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2008.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "994060f11729c2252b5af62a217352b385c9df5be6eb1a538c7ea64c26ad549f",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2008-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2008,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2008.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2008.pdf",
+   "pages": 9,
+   "text_layer": false,
+   "sha256": "c0a47e8021b49c72e6cb747432605298ab18bde233c85e85be919a668eafda60",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": null,
+  "id": "f2008-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2008,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2008.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2008.pdf",
+   "pages": 12,
+   "text_layer": false,
+   "sha256": "27099ed0b90a24f745735ff93d9e99fb23a9b98c7f692887d17da20e16494923",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2008.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2008.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "d321d242f766675f5cfe7e13536646527d98326bb3856a05177995a6417f53ab",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2008-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2011,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2011.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2011.pdf",
+   "pages": 8,
+   "text_layer": false,
+   "sha256": "c62b985174a8e5e5d307c1db0f96ac7faa429d9014f4f563d0d4a435311a1bda",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": null,
+  "id": "f2011-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2011,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2011.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2011.pdf",
+   "pages": 10,
+   "text_layer": false,
+   "sha256": "233e9850d4c7e847fe5eb2b67c2eaf17da4906148d3348b5e86bbdaf49d05914",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-f2011.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2011.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "b75058814be39fc222c3d6114c30643c27b1a13fb3cb40da9651c618a0250b2a",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2011-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2011,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2011.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2011.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "ec646d38769efa742c956222b33fb6b547696bbc0f2c20b8a74bbf87687e3e06",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2011.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2011.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "ddb83ebb9e7f60a35081c7a511f3b122ec89e5f5a67f3219d3147c8c791806af",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2011-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2013,
+  "exam": "1",
+  "paper": null,
+  "key": null,
+  "solution": {
+   "file": "sol-26100e1-f2013.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f2013.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "eab262752bf88e89ef80077f763e59062716178484a2c07832ebba530163d291",
+   "from_cache": true
+  },
+  "id": "f2013-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2013,
+  "exam": "2",
+  "paper": null,
+  "key": null,
+  "solution": {
+   "file": "sol-26100e2-f2013.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-f2013.pdf",
+   "pages": 6,
+   "text_layer": false,
+   "sha256": "7b5546e1dd2439c2f8b0aea5110a41217a7655e78c821e4dead3d0b5a8ac814b",
+   "from_cache": true
+  },
+  "id": "f2013-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2013,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2013.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2013.pdf",
+   "pages": 12,
+   "text_layer": false,
+   "sha256": "df5810d5392494fa2e77ccdc0d52744fb201f3e48cbd2b02f3d9a9d1e252fe6c",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2013.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2013.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "8dcf43e564b6fb9c31578680db95d669cc0aeadd03546b523d57171fc1b18928",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2013-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2014,
+  "exam": "1",
+  "paper": null,
+  "key": null,
+  "solution": {
+   "file": "sol-26100e1-f2014.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f2014.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "1f89c8aef30de4108fc3c3bed5ac679018fbd54dfe186ed17cb99b566821b0fb",
+   "from_cache": true
+  },
+  "id": "f2014-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2014,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2014.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2014.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "14ce19bdeb5d44f74d6e68e362e8db175ebba3c5ef1270d8c48c8e5b4b8e957b",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-f2014.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2014.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "81b38c3cc68cf3dfcfe286caca8dc502f5c5936b4f708fb8ab8a43a03d266ab2",
+   "from_cache": true
+  },
+  "solution": {
+   "file": "sol-26100e2-f2014.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-f2014.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "73335535bd86e5c2019501894fba2f8c75073ceb700ed7e177aa61974042137d",
+   "from_cache": true
+  },
+  "id": "f2014-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2014,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2014.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2014.pdf",
+   "pages": 14,
+   "text_layer": true,
+   "sha256": "156fa8865b3a759a85c962536acb0da8b5f8cf007fcaa8e61469929f7e8e5d9f",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2014.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2014.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "316a3d93e9640c96b2d199cf1b4c99d827849e1f4a28714ef8edb809a5907746",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2014-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2015,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2015.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2015.pdf",
+   "pages": 8,
+   "text_layer": true,
+   "sha256": "c3536c7eb10d8376a7f716f497d355fa7c0beda544f093654cb8abc9fb15192f",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100e1-f2015.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f2015.pdf",
+   "pages": 5,
+   "text_layer": false,
+   "sha256": "4ec6cc89d4dd846572e19459fb86f39fa083428f8d6d50978d3553cb98580d27",
+   "from_cache": true
+  },
+  "id": "f2015-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2015,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2015.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2015.pdf",
+   "pages": 8,
+   "text_layer": true,
+   "sha256": "ae5c4f99ad13b1abad4026e31e3cf1a2d03cbf953f0908d76dc8cd8dd7ea79fc",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-f2015.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2015.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "aeae78975d8d4010703c7e2624d165e2c8c461760e1ebe509259efb97baf399d",
+   "from_cache": true
+  },
+  "solution": {
+   "file": "sol-26100e2-f2015.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-f2015.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "4578a1fa2d7feb25c39f74081766becd882116e39068d41bfcbd1c2c0dd37cee",
+   "from_cache": true
+  },
+  "id": "f2015-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2015,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2015.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2015.pdf",
+   "pages": 15,
+   "text_layer": true,
+   "sha256": "8e7e3fcef4b4e65a7fe8cbb2076a6df66082cb2aecebfdd8d044fb24440bf715",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2015.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2015.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "72dc5f20f1a3f678cf877831518f5a8df75d3c99783e52fd849c64f4f6289a61",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2015-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2016,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2016.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2016.pdf",
+   "pages": 8,
+   "text_layer": true,
+   "sha256": "3e2e74dbccabdb792fe1b51969509196e5f99ae677faa2353cbef02c923b834b",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-f2016.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2016.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "3d2842eed2d52566330dd46db929d777c2e2d6f783f2b9381340b3713b0baf7a",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2016-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2016,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2016.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2016.pdf",
+   "pages": 8,
+   "text_layer": true,
+   "sha256": "b2b9f412028f7f05994ff641e507fd02cb465e948b6500a877e0b618ffb4896d",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-f2016.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2016.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "2de54c1efba651fddb3d1926c77feef52da05986d851154ebef93b5ce0689734",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2016-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2017,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2017.pdf",
+   "pages": 8,
+   "text_layer": true,
+   "sha256": "0822191990f8285ab9c504db7875e2638a40615f5580f2e4d466b93ef891a530",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-f2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2017.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "ae70999881819aebbc13d515dbe7564f3dcf45f92a2f81d98cb1d3b92c20bee5",
+   "from_cache": true
+  },
+  "solution": {
+   "file": "sol-26100e1-f2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-f2017.pdf",
+   "pages": 6,
+   "text_layer": false,
+   "sha256": "195ebcf0d3bc0e9db456931b58fe19d2ecad754c3ab4144afe44a1676bd4455b",
+   "from_cache": true
+  },
+  "id": "f2017-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2017,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2017.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "343cca518883f1a4e3463fa36414a3c71e7ff1bf77d2be650a7b2dd2009b5454",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-f2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2017.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "d82671ddc7ab188b8c1406788d54b3c969fd9a519ca7da578c18008e56ddfd1b",
+   "from_cache": true
+  },
+  "solution": {
+   "file": "sol-26100e2-f2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-f2017.pdf",
+   "pages": 5,
+   "text_layer": false,
+   "sha256": "d0f3a9505b3dd0f8d2b8d50b1d4b08c9d22f6db9fdfa5e0fd1b4ee3f32279ba2",
+   "from_cache": true
+  },
+  "id": "f2017-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2017,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2017.pdf",
+   "pages": 13,
+   "text_layer": true,
+   "sha256": "5d89e1492d00e1dddf72018d5da1955df53fb138408a8f28e751bc84edb242b9",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2017.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "c33f8f12cea6312cf6a9467af4e3ab4ea6ff7414f3284718d6eb8af2c70b7291",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2017-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2018,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2018.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2018.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "89900ae6b04af0cdc293105ea40219de24c5b14040188a2e2f95a9b4df0e72d5",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-f2018.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2018.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "acd3777c733525940842bdbec900acd5cd3eb3dddf0859ef0e41dec0fa64e73a",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2018-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2018,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2018.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2018.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "df3e6680bbbfacceeb19422e18c87a436463f258a7e037c85d6e05572bdb9d17",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-f2018.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2018.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "078d98d1474c830e1718ed82f5ad68efc310ffdd88fb34b2ac3f56a976d62e3d",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2018-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2018,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2018.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2018.pdf",
+   "pages": 11,
+   "text_layer": true,
+   "sha256": "9ec6725030a4ce64d69ec6031e942fb9719523fd2ce91858f30a54a5d546f98d",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2018.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2018.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "9735c9ef602ed2bac9126d787ba635e61e51f2b6dedc7bcd26ed902bdf46852f",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2018-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2019,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2019.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2019.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "45d72e4bec17633edf9945ad9ad84a3766702cf9f4e58c6d14bc48295e359526",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-f2019.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2019.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "2ea813464d3d28e3666b8bf44d833c578074feef6b02605fcbfd1377bfe52c76",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2019-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2019,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2019.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2019.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "eee15295cd1b561471e443d6cd880ad962ae3c946b00de5bd6ca1985bb57d8fb",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-f2019.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2019.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "80818053214c25937b5197fe530cc65d65bd7317f33ca4d29983c55c7408f2b5",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2019-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2019,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2019.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2019.pdf",
+   "pages": 11,
+   "text_layer": true,
+   "sha256": "974fc5d80f72faa959e1ac4e84976a75415e5bbe2bc2cc01c956a2e32326639a",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2019.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2019.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "89d771982dba302c33727e0fc33a68bdb028edb7cc76d4dc86bd313eff9c5c1b",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2019-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2022,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2022.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2022.pdf",
+   "pages": 14,
+   "text_layer": false,
+   "sha256": "beebfbc5cec63738c0c08bb213746a99d685cb9ddca9da4a1ea1a1b6fdb18d99",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-f2022.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2022.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "dd6348677065d02855a5a8f4147d1c8f5820eff63d83813c02e570d537bd2c44",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2022-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2022,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2022.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2022.pdf",
+   "pages": 14,
+   "text_layer": false,
+   "sha256": "adbd597a20b0bbfc31dcf2c252e8bda1c8e63f067424e29f3b172ef4ce24cf93",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-f2022.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2022.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "e7a2fd2219daf9ce2e5b82db04db3271c790c59c01ad018c45428d6a84a85d13",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2022-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2022,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2022.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2022.pdf",
+   "pages": 22,
+   "text_layer": true,
+   "sha256": "296c97b39bb53b886667b29bfaab08207ad73ad5ea8cefd3ba97f44c66f2fe3c",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2022.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2022.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "8a8b317a2137cf443f76d8626480b3a5abd05e6411a37b1dc362a23383200b58",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2022-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2023,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2023.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2023.pdf",
+   "pages": 8,
+   "text_layer": true,
+   "sha256": "d5280c9a6afdab78a8843bc6cc8c11276b9597336fcb6476cb88fdd8de5d05fd",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-f2023.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2023.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "ede274d89286327b34677023c62aa49d3ce609c696989e2ba526fe7e94da8c97",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2023-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2023,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2023.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2023.pdf",
+   "pages": 14,
+   "text_layer": true,
+   "sha256": "6de55d685884b3abbe7dabed260459275fd660d7ffca6445190bec524f3628ff",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-f2023.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2023.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "8947172bb149296b14932d09988fc56743fde74a1706d41762627f1289420c0c",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2023-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2023,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2023.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2023.pdf",
+   "pages": 21,
+   "text_layer": true,
+   "sha256": "896ea76ac8f780eba9933c60b0bee2ef86e4d89dd8943bd156b4d180273254e5",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2023.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2023.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "ace7bf35cf75992f66c9ce604d37034ff7c0a3437dfeb8edd64e0d89b8ac1212",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2023-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2024,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2024.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2024.pdf",
+   "pages": 14,
+   "text_layer": true,
+   "sha256": "9b5751b4af8a1aac6d46207b120153cf7463536354fc958bfa4f57c859492752",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-f2024.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2024.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "2dd9fd90eb325a7a1b7ba3ee2a5ad584237f8b3ec8c0782dbd0064a5afa781f0",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2024-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2024,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2024.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2024.pdf",
+   "pages": 14,
+   "text_layer": true,
+   "sha256": "3cf7e128dbfba26e05e59382f7ebb6c8b6008993bb9875ae64dc5da853ba2dfa",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-f2024.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2024.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "d7110bc152c07c45dad43e067017bc49f8220c4ae405f771e6f56a57f001188d",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2024-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2024,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2024.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2024.pdf",
+   "pages": 22,
+   "text_layer": true,
+   "sha256": "925238012b9fb9e3dce9cc026da7630deba94e16b66ac2c1e889ce3a31705b00",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-f2024.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2024.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "89c529a0266dff84a2dbcf28ef19dc11f479035641d25ce1d86dc5b89bb8c177",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "f2024-final"
+ },
+ {
+  "term": "Fall",
+  "year": 2025,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-f2025.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-f2025.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "5cfa2d6e4552e167708c36c80fefdcddca868a3f68daed5d5e29a756020f7808",
+   "from_cache": false
+  },
+  "key": {
+   "file": "ans-26100e1-f2025.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-f2025.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "9173979ab84c823a9a99a296860781d6cad8e23804f4aa2a971605e8b250cbbd",
+   "from_cache": false
+  },
+  "solution": null,
+  "id": "f2025-1"
+ },
+ {
+  "term": "Fall",
+  "year": 2025,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-f2025.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-f2025.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "e120b4ed729da611a248eb5c43a929c2ebfe671fd6053cd876959b7f8583b511",
+   "from_cache": false
+  },
+  "key": {
+   "file": "ans-26100e2-f2025.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-f2025.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "8928eb6c8304b499aaf28105e3e44766599879f35465f8b16575729921ead96e",
+   "from_cache": false
+  },
+  "solution": null,
+  "id": "f2025-2"
+ },
+ {
+  "term": "Fall",
+  "year": 2025,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-f2025.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-f2025.pdf",
+   "pages": 11,
+   "text_layer": true,
+   "sha256": "dda8e279cdbb6a50f3f964318e32b26976705f8397ece1d72f792da119f48754",
+   "from_cache": false
+  },
+  "key": {
+   "file": "ans-26100fe-f2025.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-f2025.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "8fc38c6491de366e1f6bb9d31f819113dc050bbde968f7bb787f97a3465efe90",
+   "from_cache": false
+  },
+  "solution": null,
+  "id": "f2025-final"
+ },
+ {
+  "term": "Spring",
+  "year": 1998,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s1998.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s1998.pdf",
+   "pages": 6,
+   "text_layer": true,
+   "sha256": "871f80cb2e6a1c245dc8ea6fb530d2292dd2725002178378b548ad6ac9b6ed88",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100e1-s1998.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-s1998.pdf",
+   "pages": 6,
+   "text_layer": false,
+   "sha256": "82d315dc33d91fdbaf15880313ce28138f25ce36a85c2f55d19f4bbeb6ee96bd",
+   "from_cache": true
+  },
+  "id": "s1998-1"
+ },
+ {
+  "term": "Spring",
+  "year": 1999,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s1999.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s1999.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "1df1ed0348f65ed27c6019af5b0ac8fda8e52dd058d028be5cad5f923ea99bc6",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100e2-s1999.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-s1999.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "ddc7e2763d91556c1814800c7dd709bd4a08c991f6e1531cb4e8ac2f90bd138c",
+   "from_cache": true
+  },
+  "id": "s1999-2"
+ },
+ {
+  "term": "Spring",
+  "year": 1999,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s1999.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s1999.pdf",
+   "pages": 14,
+   "text_layer": true,
+   "sha256": "d116049af30da98075c34d7549b8e66fe301ef493d4866382c27287c91fc29d6",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": null,
+  "id": "s1999-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2000,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2000.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2000.pdf",
+   "pages": 9,
+   "text_layer": true,
+   "sha256": "9f202c31ff1144db6e19b40c58c6f2e8b278f8f77f97c63d746b748f2b13bad7",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100e1-s2000.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-s2000.pdf",
+   "pages": 9,
+   "text_layer": false,
+   "sha256": "66430dd743d5946219b89d90b7742ba8fa9b26a6b3a92144627847306d86951c",
+   "from_cache": true
+  },
+  "id": "s2000-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2000,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2000.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2000.pdf",
+   "pages": 8,
+   "text_layer": true,
+   "sha256": "af74d3f9c6e1d1efc3baee978df69f415d58753bbcb2d805f8001ab496566d19",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100e2-s2000.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-s2000.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "53ec5458309ee15c6c827cc4ae47c0387593e94d7e0517bf86d501202d53aa22",
+   "from_cache": true
+  },
+  "id": "s2000-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2000,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2000.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2000.pdf",
+   "pages": 9,
+   "text_layer": true,
+   "sha256": "647f609fc81174522021758c383386735019c4932d97061123a65c50ac74ca02",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100fe-s2000.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100fe-s2000.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "766e0786bbe4f5dc045559bb536858d60deef98e1c30c0be68ed473ffe3c63fd",
+   "from_cache": true
+  },
+  "id": "s2000-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2001,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2001.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2001.pdf",
+   "pages": 6,
+   "text_layer": true,
+   "sha256": "6991bcdd6742247a98e5b014c71c2b4bb9ef8ae65d87d3942d29c3970333c7b0",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100e1-s2001.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-s2001.pdf",
+   "pages": 6,
+   "text_layer": false,
+   "sha256": "1b1cdde2c61841dca0145e28505a57274fa7e8aab34ddba5d16360f021136ca8",
+   "from_cache": true
+  },
+  "id": "s2001-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2001,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2001.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2001.pdf",
+   "pages": 6,
+   "text_layer": true,
+   "sha256": "a15024fc87b212cedd7a86f9ac50d989510da0c1c17a80549fa015b099afe2c6",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100e2-s2001.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-s2001.pdf",
+   "pages": 6,
+   "text_layer": false,
+   "sha256": "a39003fa2c0b0fcd9c22ac287dab815fccaf841536539ff81ea818ec65ec9d3d",
+   "from_cache": true
+  },
+  "id": "s2001-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2001,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2001.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2001.pdf",
+   "pages": 11,
+   "text_layer": true,
+   "sha256": "93a866596215278a6cb1313652f9619fe087f5ecb70b8536799e180efbbda253",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100fe-s2001.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100fe-s2001.pdf",
+   "pages": 11,
+   "text_layer": false,
+   "sha256": "11aa9e129e9e131d60ed806cbd260fd937ed95aa23fb4335bc7ca14480aef476",
+   "from_cache": true
+  },
+  "id": "s2001-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2002,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2002.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2002.pdf",
+   "pages": 6,
+   "text_layer": false,
+   "sha256": "188a9ae75d3a42de893a0165aef3338fbd3ae373d1a9d98ae4182a369702b73a",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": null,
+  "id": "s2002-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2002,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2002.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2002.pdf",
+   "pages": 6,
+   "text_layer": false,
+   "sha256": "33ef815bdbbafec49a138b231917ff2c0b1088ca9bc5c8461ab932bfb4873b7e",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": null,
+  "id": "s2002-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2002,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2002.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2002.pdf",
+   "pages": 11,
+   "text_layer": false,
+   "sha256": "1db7c32a3b911f82807a5f601c199add5367bdc894beeea0051db03145f87abb",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-s2002.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2002.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "b74fc0d59a7fe30d729110f7b653872dfe1eef1b3e29216204bf2f48193eabd1",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2002-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2003,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2003.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2003.pdf",
+   "pages": 8,
+   "text_layer": false,
+   "sha256": "b502a3fd2b3e90cb06217c82aa5c27a631dc849087ddec4877e80034195046fc",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": null,
+  "id": "s2003-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2003,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2003.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2003.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "1761d3edfbe1ac623f31b94a6fc8ebf654b982920f9845653f8cc787a4aa65d4",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": null,
+  "id": "s2003-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2003,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2003.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2003.pdf",
+   "pages": 9,
+   "text_layer": false,
+   "sha256": "c3e7b0a4922c776fe5379be9921de52ec37596206c4300ac47320be2c5f92f0e",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-s2003.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2003.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "f102d809246d6aa6d33fcb6ff51c3851c3d59d4825c3d03a72f635ce35b1c63d",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2003-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2006,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2006.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2006.pdf",
+   "pages": 8,
+   "text_layer": false,
+   "sha256": "50c686e144ec226c9b18ed4ee347e996eab296e03c88190ee4ebc8a70e9dfaee",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-s2006.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2006.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "951637b6ee1b33a89f7d9b482c55c836d052e9ea5564da6b2754ebc5ff50ffc8",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2006-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2006,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2006.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2006.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "f921d2a21d0496495e411728137b32da84f645612f1a6a82071c2e5148a2446e",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-s2006.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2006.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "894df1ee0985d3b3cd086c4a7efea50cf7cfa0556db1985f293a839b6ce6da14",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2006-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2006,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2006.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2006.pdf",
+   "pages": 14,
+   "text_layer": false,
+   "sha256": "9a0fbd7f84a39e5c479a44a7082dc8127bf8b65b85dcb646d0cd4faeaab008a0",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-s2006.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2006.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "9ce51f6b12dd14e87d527b071e992d15fcb36f76760c827de403ba2874a3f4af",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2006-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2008,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2008.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2008.pdf",
+   "pages": 5,
+   "text_layer": true,
+   "sha256": "71bc0eb1a6b40a2e104abb61b12c43198d0cd587b36194a054b475ac8444feab",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": null,
+  "id": "s2008-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2008,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2008.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2008.pdf",
+   "pages": 5,
+   "text_layer": false,
+   "sha256": "ac919dd46baa978b307ab092feb91c7de7dedd11b63d7faee0742f624da93e45",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-s2008.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2008.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "e93942b584de45ba4cfbdf48b8f4afafbdc03e2799a0b48f30303af75b365d22",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2008-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2008,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2008.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2008.pdf",
+   "pages": 11,
+   "text_layer": true,
+   "sha256": "58903602462b482ae88e7a29525dbdf486593d6274f3ce8bd6917cb6df7725c3",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-s2008.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2008.pdf",
+   "pages": 11,
+   "text_layer": true,
+   "sha256": "f68a9a4a0994aea44d31cefa8aee8ea919f4651c5f9718f3e99c1b85b5e4330a",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2008-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2009,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2009.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2009.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "a15b9bce0318791cf1bf82d2c55c1f892d470d2eb88a919a41e3ab514225a3e4",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-s2009.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2009.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "d73d8c59f198a2ef675c15575a2598210121207abc96d6e05be7723cd8650876",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2009-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2009,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2009.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2009.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "1c83b2ae755d7a1d7394e0ae13f7f43e810902f4b2ba5b10b9d29dab7ccd0d1e",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-s2009.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2009.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "5c745f25925b13c47a7f36fa424efd5b5b45d629fe94400f8ad0adb9b2e10f24",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2009-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2014,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2014.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2014.pdf",
+   "pages": 8,
+   "text_layer": false,
+   "sha256": "a9e0000025ff8f978ba82cd6b5ea73de698b026287a530638503de45f0fa86bf",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-s2014.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2014.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "4cb6175e2aa9afef4006085b259afe76525ff0a4dc6d9d48aec40e214d16f768",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2014-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2014,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2014.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2014.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "006f4552f7c4245c6b4d74189fec49dbc20e327f398fec91a3b242ce7f5296f2",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-s2014.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2014.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "dc50dcd0d199928e94d4137686d8bf5565dbfa01187ed1c2c6a8fc368b626fe6",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2014-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2014,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2014.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2014.pdf",
+   "pages": 13,
+   "text_layer": false,
+   "sha256": "f744ae905131bd28a20a946d7fd6ae96d57ad10e959654a328ffac95abe7abc5",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": null,
+  "id": "s2014-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2015,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2015.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2015.pdf",
+   "pages": 7,
+   "text_layer": false,
+   "sha256": "5924476367c7aa82f237277dd6329e62df6fbf2f9c371135e0e42176ba6be356",
+   "from_cache": true
+  },
+  "key": null,
+  "solution": {
+   "file": "sol-26100e1-s2015.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-s2015.pdf",
+   "pages": 6,
+   "text_layer": false,
+   "sha256": "8eb2041e85186261eb8b37a1f60b995d06053aecedfac4ffb426f13c9af6a88f",
+   "from_cache": true
+  },
+  "id": "s2015-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2015,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2015.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2015.pdf",
+   "pages": 8,
+   "text_layer": false,
+   "sha256": "94cdbbbf3d2d582e34bc666122a355db83bd76c9663ba1dad6ccb81bcaa24872",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-s2015.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2015.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "c7484398bb79a48297b3ba0fa9016ae220e430862841f0ed17c51faa21e7445b",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2015-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2015,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2015.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2015.pdf",
+   "pages": 10,
+   "text_layer": true,
+   "sha256": "9743e8ce70b01b19e7084737adebc5b9353dd5122cdc04e9a0724d459a3c568d",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-s2015.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2015.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "04c945a003cbe240cb83e81b51da4f3c6247f929b02dfa0c83133cde4b38d827",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2015-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2016,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2016.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2016.pdf",
+   "pages": 8,
+   "text_layer": true,
+   "sha256": "91200c3050cef7b98a69f18a45b33651af651dd917160e4f5e7cbda463ab4a29",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-s2016.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2016.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "e0466096b87fba29dc9a7c4056ed89578d993b56395c0e84354bd4d8ba3ac6f8",
+   "from_cache": true
+  },
+  "solution": {
+   "file": "sol-26100e1-s2016.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-s2016.pdf",
+   "pages": 6,
+   "text_layer": false,
+   "sha256": "9cb2650e46e9b21a125b3037f7778a081c75b1c16d77a06446993195dfb30a18",
+   "from_cache": true
+  },
+  "id": "s2016-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2016,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2016.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2016.pdf",
+   "pages": 6,
+   "text_layer": false,
+   "sha256": "adf01bf6c553aa9ecf0635bcfa13c3f3df71f2624268ee82cbea35ae404851ee",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-s2016.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2016.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "53be64e6e5e48af5235089374c9dcc6f253907aadffe3c3e3f867e500adcbb4c",
+   "from_cache": true
+  },
+  "solution": {
+   "file": "sol-26100e2-s2016.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e2-s2016.pdf",
+   "pages": 5,
+   "text_layer": false,
+   "sha256": "01885d6b68a78a3cb38e0a9be76d2b2952f3d9b63869a765713a83c8e7b3a685",
+   "from_cache": true
+  },
+  "id": "s2016-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2016,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2016.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2016.pdf",
+   "pages": 11,
+   "text_layer": true,
+   "sha256": "67de529e010d3194333b73b7efc05ed2d857ee349c2601eafc95a76872826b86",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-s2016.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2016.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "79296c45ccbe6067f5dab81bbf695344dd30826ee90f0275c8d889040a029f55",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2016-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2017,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2017.pdf",
+   "pages": 8,
+   "text_layer": true,
+   "sha256": "7da7f434aa6214a02d9d8bdaa3b8f38bf09ead598e0c271c34506824ed48a167",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-s2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2017.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "36f49dec11756f78b8ee89c63b5a0844378e23f282897c8113a846a0df558f03",
+   "from_cache": true
+  },
+  "solution": {
+   "file": "sol-26100e1-s2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-s2017.pdf",
+   "pages": 8,
+   "text_layer": false,
+   "sha256": "0f228ea0ab987aee9a62e539e9dbae9cb623dd2fd888150b1ce3a1b2c0136277",
+   "from_cache": true
+  },
+  "id": "s2017-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2017,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2017.pdf",
+   "pages": 9,
+   "text_layer": true,
+   "sha256": "7a40cb7328febd4669de70d1e5a45772fd438d207019fdc84cd558205d0180ac",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-s2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2017.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "ffd88f2d26e57cdb1e8eaf4d2efec2767cb3e7d4df3e28fddd8d7426a27e1269",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2017-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2017,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2017.pdf",
+   "pages": 14,
+   "text_layer": true,
+   "sha256": "c28bc827d67bb4abe88afbbf8f6718ca51ac710943bd8c68f5aacd0585edaed8",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-s2017.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2017.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "46b73dd81bf0f023fbc349e62175f647eafd8dfdc345e175e08ecbca66519f91",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2017-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2018,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2018.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2018.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "e1c31009ce57996617eb4bbfae61e52df185ab4efd9e14a03c3d338a81ec1455",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-s2018.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2018.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "2ed9a3ac25533307d4fc34c27f90c8df7d8832b558b9857d4a611f4826b71868",
+   "from_cache": true
+  },
+  "solution": {
+   "file": "sol-26100e1-s2018.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/sol-26100e1-s2018.pdf",
+   "pages": 6,
+   "text_layer": false,
+   "sha256": "72a608c10055bae7b9971fa3d0a0adf7a12ef6f30677d08a36ebfc06c13f65f5",
+   "from_cache": true
+  },
+  "id": "s2018-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2018,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2018.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2018.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "9d2ed2165ac78691a9e7b7b8993f6c380423c7baf89b695f0526eeff70fca8dd",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-s2018.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2018.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "db178bec26d4e0f3059af1471950f8223d00a73adaafc1b9695b26fb250e3e0b",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2018-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2018,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2018.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2018.pdf",
+   "pages": 11,
+   "text_layer": true,
+   "sha256": "18c08c2f10f3671d3e80d99d67f7e75ee1eab3e6b10b9d5c395c047a6378dcbd",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-s2018.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2018.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "0bc9b3006584cb0462aea3eebdf0a07b9fdd305fff4d99dcb818ce1c7a47a7ce",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2018-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2019,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2019.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2019.pdf",
+   "pages": 8,
+   "text_layer": true,
+   "sha256": "a9eacf715b2fd13268faf09ed01cadc5e3fbc4f77ec05fd7acd47584c3bc4e58",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-s2019.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2019.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "051ffec4ce41f5ea77940b6ff127d5377ac03656101e531f28a898507a2c0738",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2019-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2019,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2019.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2019.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "20276a62a0f47ea5c0d650b2f52bc4c6239d73a7b9567e8224ace80d88432e91",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-s2019.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2019.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "e5739d2bba9c3ff9ce4cb27838fb362128cdeb239083c2adcb6656545b7b7d8d",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2019-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2019,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2019.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2019.pdf",
+   "pages": 11,
+   "text_layer": true,
+   "sha256": "2e3deaca2394b1a2847d81b84a06ba5ce686f8af2f311530d9380aafb0534396",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-s2019.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2019.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "c67744160e760f40f784648cb3b9d0aedea54fdda1221e1f9c89fc159eac2ba6",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2019-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2020,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2020.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2020.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "e6f7e4cbe313ee23693f7badd0cab94f01719a86f90fd44604383d69ec0a54d2",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-s2020.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2020.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "4587cb7a4ad869a9f86187b9201c0ca4b3b92bc58c6d60b59a95e9b1116d39c9",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2020-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2022,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2022.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2022.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "8a1460ea670f6ed248e0e437921abc2dc30e254c14e5ad6c1177c8cc2d0d02e1",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-s2022.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2022.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "f6ef41f2d1873a74dc7bfd2bae764fb4d689233c48de4690f16eec0bcbe97962",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2022-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2022,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2022.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2022.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "c99645add6b5b8888836a3aaca2bb6d9357971475d40d318affae803512566d4",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-s2022.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2022.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "136613c7a5fee5c8dec396c8319195274ca7b2004aa8e47ae8f8c3a6afb54bce",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2022-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2023,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2023.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2023.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "c6ddd0a6c12c8e03637fb73fcd807c211cb41a19316299ba818ad4f421dbd4d1",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-s2023.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2023.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "87b42255c69e4542068e210b78207f61dcdb0b4380a48aef5fc4ec507b43e683",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2023-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2023,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2023.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2023.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "624396acf56989c99f400463885b1195fe77c23f287e4589bfd2fc4b66cdb8f7",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-s2023.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2023.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "0258366102e4b3847cbcb31d34dfd3c604bb233c0b9dcc01f1c03f76e866b297",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2023-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2023,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2023.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2023.pdf",
+   "pages": 11,
+   "text_layer": true,
+   "sha256": "8e990b619c704ff89ec4722fe080173aaf83fe259f3cf4a828246dd8c5d90bc5",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-s2023.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2023.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "2d8012a27a29ea697a08126177a9b65ee842d52d5d6150ba6697bc8b3f440d7a",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2023-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2024,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2024.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2024.pdf",
+   "pages": 14,
+   "text_layer": true,
+   "sha256": "e365f17185b93612946c909304024a88d10d433e913c69262bf4566cb18d2088",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-s2024.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2024.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "61663f6772671633540e87b3426c90e2e5e31fe22bedca0cbd1f835abab40681",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2024-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2024,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2024.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2024.pdf",
+   "pages": 14,
+   "text_layer": true,
+   "sha256": "82f943a4b3cb9ebef41cd977d8360a7614e104a4fe11a23f139bc10a665abdb1",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-s2024.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2024.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "7421eac091beb272ba02c910de70c90600c64e45e90aedd30aa3cb60974e503c",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2024-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2024,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2024.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2024.pdf",
+   "pages": 22,
+   "text_layer": true,
+   "sha256": "f28dab14c0122c424b43ea4ef37c5024a2d81eb5f13795f57931aafd75a0781b",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-s2024.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2024.pdf",
+   "pages": 1,
+   "text_layer": true,
+   "sha256": "5e02886ce694819d7b67f44f7aaafa154cad322faf678432593de238fa8bedfc",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2024-final"
+ },
+ {
+  "term": "Spring",
+  "year": 2025,
+  "exam": "1",
+  "paper": {
+   "file": "26100e1-s2025.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e1-s2025.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "306b90427ed2780b486ad02d981951f5a20809db901852b93ab4365655b3321a",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e1-s2025.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e1-s2025.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "7d54dc16e6ca739d26bd0d2638c167a90838340c40d59eff4b6849e56f723882",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2025-1"
+ },
+ {
+  "term": "Spring",
+  "year": 2025,
+  "exam": "2",
+  "paper": {
+   "file": "26100e2-s2025.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100e2-s2025.pdf",
+   "pages": 7,
+   "text_layer": true,
+   "sha256": "805028cdb18ab160c079e0c41f097abae4e354ee47c59efce4c976cebfe7a934",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100e2-s2025.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100e2-s2025.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "5d20a9a2aa98d3de6a0ca5965cd5d22bf7ce93bcd82507c15acdff02a25465b8",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2025-2"
+ },
+ {
+  "term": "Spring",
+  "year": 2025,
+  "exam": "Final",
+  "paper": {
+   "file": "26100fe-s2025.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/26100fe-s2025.pdf",
+   "pages": 11,
+   "text_layer": true,
+   "sha256": "d5101a78bdfe3d19391c8eed0892f381a55ef8ababf319265f056ee2eb41c9ce",
+   "from_cache": true
+  },
+  "key": {
+   "file": "ans-26100fe-s2025.pdf",
+   "url": "https://www.math.purdue.edu/academic/courses/past-exams/ans-26100fe-s2025.pdf",
+   "pages": 1,
+   "text_layer": false,
+   "sha256": "184a3e91ecc76b102204f2cee1be410b472201d165e809483057c21d0e3b0ca1",
+   "from_cache": true
+  },
+  "solution": null,
+  "id": "s2025-final"
+ }
+]

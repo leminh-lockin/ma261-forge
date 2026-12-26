@@ -1,0 +1,13 @@
+- `muse_partials.chain_table_path`: ok
+- `muse_partials.gradient_from_two_directional`: fixed badly printed `+-` signs in the linear system equations in `solution` when `u[1] < 0` or `v[1] < 0` using `_signed_term`.
+- `muse_partials.contour_gradient_vector`: fixed awkward phrasing ("so the sign is $+\langle\dots\rangle$") in `solution` and computed `q_t` from `T` in `check` so it uses only stated data.
+- `muse_partials.linear_approx_from_table`: fixed badly printed `x--a`/`y--b` and `+(-c)` signs in the linearisation formula in `solution` using `_shift` and `_signed_term`.
+- `muse_partials.implicit_surface_partial`: added missing differentiability hypothesis on $G$ in `stem` and lowered `level` from 4 to 3 to match a single-step Purdue-style table formula.
+- `muse_partials.chain_missing_info`: ok
+- `muse_partials.max_rate_from_perp_directional`: ok
+- `muse_partials.table_central_diff_directional`: added missing differentiability hypothesis on $f$ in `stem` and replaced the formula-repeating `check` with the 1D slice derivative $\frac{d}{dt}f(a+tu_1,b+tu_2)|_{t=0}$.
+- `muse_partials.chain_reverse_partial`: ok
+- `muse_partials.implicit_tangent_approx`: added missing differentiability hypothesis on $F$ and $y(x)$ in `stem`, and fixed badly printed `+-` and `x--a` signs in the tangent-line equation in `solution` using `_shift` and `_signed_term`.
+- `muse_partials.chain_two_variable_partial`: removed unrelated `gradient` skill, changed `level` from 5 to 3, and changed `kind` from `multi-topic` to `compute` for a standard two-variable chain-rule table calculation.
+- `muse_partials.contour_spacing_directional`: ok
+- `muse_partials.linear_approx_reverse_partial`: clarified `stem` phrasing to attribute $f(a,b), f_x(a,b)$ to $f$ and introduce $L(x,y)$, fixed badly printed `x--a`/`y--b` signs in `solution`, and replaced the formula-repeating `check` with an independent 3D tangent-plane cross-product normal computation.

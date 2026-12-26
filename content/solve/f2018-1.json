@@ -1,0 +1,160 @@
+{
+  "f2018-1-1": {
+    "answer": "E",
+    "skills": [
+      "lines-space",
+      "line-plane-relations"
+    ],
+    "steps": [
+      "Find the direction vector from $A(1,-2,1)$ to $B(2,3,-1)$: $\\vec{v} = \\langle 2-1, 3-(-2), -1-1 \\rangle = \\langle 1, 5, -2 \\rangle$.",
+      "Write parametric equations for the line: $x = 1 + t$, $y = -2 + 5t$, $z = 1 - 2t$.",
+      "Set $z = 0$ for the $xy$-plane: $1 - 2t = 0 \\implies t = \\frac{1}{2}$.",
+      "Substitute $t = \\frac{1}{2}$ to get $x = \\frac{3}{2}$ and $y = -2 + \\frac{5}{2} = \\frac{1}{2}$, giving the point $\\left(\\frac{3}{2}, \\frac{1}{2}, 0\\right)$."
+    ],
+    "note": ""
+  },
+  "f2018-1-2": {
+    "answer": "B",
+    "skills": [
+      "line-plane-relations",
+      "planes"
+    ],
+    "steps": [
+      "Take the cross product of the normal vectors $\\vec{n}_1 = \\langle 1, 1, 1 \\rangle$ and $\\vec{n}_2 = \\langle 1, -2, 2 \\rangle$ to get the direction vector $\\vec{v} = \\vec{n}_1 \\times \\vec{n}_2 = \\langle 4, -1, -3 \\rangle$.",
+      "Find a point on both planes by setting $z = 0$: $x + y = 1$ and $x - 2y = 4$.",
+      "Subtracting gives $3y = -3$, so $y = -1$ and $x = 2$, yielding the point $(2, -1, 0)$.",
+      "Combine the point and direction vector: $x = 2 + 4t$, $y = -1 - t$, $z = -3t$."
+    ],
+    "note": ""
+  },
+  "f2018-1-3": {
+    "answer": "C",
+    "skills": [
+      "quadrics"
+    ],
+    "steps": [
+      "Multiply $x^2 - 2y^2 + z^2 = -1$ by $-1$ to get $2y^2 - x^2 - z^2 = 1$, or $\\frac{y^2}{1/2} - x^2 - z^2 = 1$.",
+      "This standard form has one positive squared term and two negative squared terms equal to $1$, requiring $|y| \\ge \\frac{1}{\\sqrt{2}}$.",
+      "Therefore, the surface is a hyperboloid of two sheets opening along the $y$-axis."
+    ],
+    "note": ""
+  },
+  "f2018-1-4": {
+    "answer": "C",
+    "skills": [
+      "curvature",
+      "vector-derivatives"
+    ],
+    "steps": [
+      "Differentiate $\\vec{r}(t) = \\langle 1, 5t^2, 4t \\rangle$ twice to get $\\vec{r}'(t) = \\langle 0, 10t, 4 \\rangle$ and $\\vec{r}''(t) = \\langle 0, 10, 0 \\rangle$.",
+      "Evaluate at $t = 0$: $\\vec{r}'(0) = \\langle 0, 0, 4 \\rangle$ with $|\\vec{r}'(0)| = 4$, and $\\vec{r}''(0) = \\langle 0, 10, 0 \\rangle$.",
+      "Compute the cross product: $\\vec{r}'(0) \\times \\vec{r}''(0) = \\langle -40, 0, 0 \\rangle$, so $|\\vec{r}'(0) \\times \\vec{r}''(0)| = 40$.",
+      "Find the curvature: $\\kappa(0) = \\frac{|\\vec{r}'(0) \\times \\vec{r}''(0)|}{|\\vec{r}'(0)|^3} = \\frac{40}{4^3} = \\frac{40}{64} = \\frac{5}{8}$."
+    ],
+    "note": ""
+  },
+  "f2018-1-5": {
+    "answer": "B",
+    "skills": [
+      "motion",
+      "arc-length"
+    ],
+    "steps": [
+      "Integrate $\\vec{a}(t) = \\langle 0, 2t, \\sqrt{2} \\rangle$ using $\\vec{v}(0) = \\langle 1, 0, 0 \\rangle$ to get $\\vec{v}(t) = \\langle 1, t^2, \\sqrt{2}t \\rangle$.",
+      "Compute the speed: $|\\vec{v}(t)| = \\sqrt{1^2 + t^4 + (\\sqrt{2}t)^2} = \\sqrt{(1 + t^2)^2} = 1 + t^2$.",
+      "Integrate the speed over $0 \\le t \\le 3$: $\\int_0^3 (1 + t^2)\\,dt = \\left[t + \\frac{t^3}{3}\\right]_0^3 = 3 + 9 = 12$."
+    ],
+    "note": ""
+  },
+  "f2018-1-6": {
+    "answer": "D",
+    "skills": [
+      "motion",
+      "vector-derivatives"
+    ],
+    "steps": [
+      "Differentiate $\\vec{r}(t) = \\langle t\\cos t, t\\sin t, 9 - t^2 \\rangle$ to get $\\vec{v}(t) = \\langle \\cos t - t\\sin t, \\sin t + t\\cos t, -2t \\rangle$.",
+      "Compute $|\\vec{v}(t)|^2 = (\\cos t - t\\sin t)^2 + (\\sin t + t\\cos t)^2 + (-2t)^2 = (1 + t^2) + 4t^2 = 1 + 5t^2$.",
+      "Evaluate the speed at $t = 1$: $|\\vec{v}(1)| = \\sqrt{1 + 5(1)^2} = \\sqrt{6}$."
+    ],
+    "note": ""
+  },
+  "f2018-1-7": {
+    "answer": "E",
+    "skills": [
+      "domains-levels"
+    ],
+    "steps": [
+      "Set $f(x, y) = k$, where $k > 0$ since $\\sqrt{x^2 + y^2 + 1} > |x| \\ge -x$: $\\sqrt{x^2 + y^2 + 1} = k - x$.",
+      "Square both sides to get $x^2 + y^2 + 1 = k^2 - 2kx + x^2$, which simplifies to $2kx = k^2 - 1 - y^2$.",
+      "Solve for $x$: $x = -\\frac{1}{2k}y^2 + \\frac{k^2 - 1}{2k}$, which satisfies $k - x = \\frac{k^2 + 1 + y^2}{2k} > 0$ for all $y$.",
+      "Thus every level curve is a parabola."
+    ],
+    "note": ""
+  },
+  "f2018-1-8": {
+    "answer": "D",
+    "skills": [
+      "limits-2d"
+    ],
+    "steps": [
+      "Factor $x^4 - y^4 = (x^2 - y^2)(x^2 + y^2)$ in the numerator.",
+      "For $(x, y) \\neq (0, 0)$, cancel $x^2 + y^2$: $\\frac{(x^2 - y^2)(x^2 + y^2) - 3a(x^2 + y^2)}{x^2 + y^2} = x^2 - y^2 - 3a$.",
+      "Take the limit as $(x, y) \\to (0, 0)$ to get $-3a = 12$, so $a = -4$."
+    ],
+    "note": ""
+  },
+  "f2018-1-9": {
+    "answer": "D",
+    "skills": [
+      "tangent-planes",
+      "partials"
+    ],
+    "steps": [
+      "Compute partial derivatives of $z = x^2 + xy + 2y^2$: $z_x = 2x + y$ and $z_y = x + 4y$.",
+      "Evaluate at $(1, 1)$: $z_x(1, 1) = 3$ and $z_y(1, 1) = 5$.",
+      "Write the tangent plane at $(1, 1, 4)$: $z - 4 = 3(x - 1) + 5(y - 1)$, or $3x + 5y - z = 4$.",
+      "Substitute $(a, 0, 0)$ into the plane equation: $3a = 4 \\implies a = \\frac{4}{3}$."
+    ],
+    "note": ""
+  },
+  "f2018-1-10": {
+    "answer": "C",
+    "skills": [
+      "chain-rule"
+    ],
+    "steps": [
+      "Let $x(u, v) = (u + 2v)^3 + 1$ and $y(u, v) = e^{uv} - 1$; at $(u, v) = (-1, 0)$, we get $(x, y) = (0, 0)$.",
+      "Compute the partial derivatives with respect to $v$: $x_v(u, v) = 6(u + 2v)^2$ and $y_v(u, v) = u e^{uv}$.",
+      "Evaluate at $(-1, 0)$: $x_v(-1, 0) = 6(-1)^2 = 6$ and $y_v(-1, 0) = (-1)e^0 = -1$.",
+      "Apply the chain rule using the table at $(0, 0)$: $g_v(-1, 0) = f_x(0, 0)x_v(-1, 0) + f_y(0, 0)y_v(-1, 0) = 5(6) + 7(-1) = 23$."
+    ],
+    "note": ""
+  },
+  "f2018-1-11": {
+    "answer": "A",
+    "skills": [
+      "directional",
+      "gradient"
+    ],
+    "steps": [
+      "Compute the gradient $\\nabla f(x, y, z) = \\langle 2xy, x^2 + 2yz, y^2 \\rangle$ and evaluate at $(1, 2, 3)$: $\\nabla f(1, 2, 3) = \\langle 4, 13, 4 \\rangle$.",
+      "Find the direction vector from $(1, 2, 3)$ to $(3, 1, 5)$: $\\vec{v} = \\langle 2, -1, 2 \\rangle$, with length $|\\vec{v}| = \\sqrt{4 + 1 + 4} = 3$.",
+      "Normalize to the unit vector $\\vec{u} = \\frac{1}{3}\\langle 2, -1, 2 \\rangle$.",
+      "Compute the directional derivative: $D_{\\vec{u}} f(1, 2, 3) = \\langle 4, 13, 4 \\rangle \\cdot \\frac{1}{3}\\langle 2, -1, 2 \\rangle = \\frac{8 - 13 + 8}{3} = 1$."
+    ],
+    "note": ""
+  },
+  "f2018-1-12": {
+    "answer": "A",
+    "skills": [
+      "second-derivative-test"
+    ],
+    "steps": [
+      "Use the second derivative test discriminant $D = g_{xx}g_{yy} - (g_{xy})^2$.",
+      "At $(2, 2)$: $D = (-2)(-2) - (-1)^2 = 3 > 0$ and $g_{xx}(2, 2) = -2 < 0$, so $(2, 2)$ is a local maximum.",
+      "At $(-3, 0)$: $D = (0)(-6) - (-3)^2 = -9 < 0$, so $(-3, 0)$ is a saddle point."
+    ],
+    "note": ""
+  }
+}

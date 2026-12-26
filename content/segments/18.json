@@ -1,0 +1,11 @@
+[
+  {"skill": "double-rect", "start": 469.29, "end": 989.49, "type": "explain", "what": "The double integral over a rectangle as the volume under a surface, built from a sum of thin rectangular boxes."},
+  {"skill": "double-rect", "start": 989.49, "end": 1132.4, "type": "explain", "what": "Why the order of integration does not matter over a rectangle, and how the bounds match dx and dy."},
+  {"skill": "double-rect", "start": 1164.53, "end": 1426.68, "type": "example", "what": "Integrating 3 - x - y with y from 0 to 2 and x from 0 to 1, working from the inside out and holding x constant."},
+  {"skill": "double-rect", "start": 1447.96, "end": 1704.61, "type": "example", "what": "The same integral of 3 - x - y in the reversed order gives the same answer 3; includes a pause to try it yourself."},
+  {"skill": "double-rect", "start": 1718.37, "end": 1827.2, "type": "explain", "what": "Interpreting the integral of 3 - x - y as the volume under a plane above a rectangle."},
+  {"skill": "double-rect", "start": 1811.39, "end": 2342.16, "type": "example", "what": "Integrating y^5 x^2 e^(x^3 y^3) with x first, using substitution while y is held constant."},
+  {"skill": "double-rect", "start": 2346.52, "end": 2543.75, "type": "explain", "what": "Choosing the easier order: the same exponential integral with y first would need integration by parts."},
+  {"skill": "average-value", "start": 2558.58, "end": 2784.06, "type": "explain", "what": "Average value of f(x,y) over a rectangle as the double integral divided by the area, extended from the one-variable formula."},
+  {"skill": "double-rect", "start": 2854.07, "end": 3148.68, "type": "example", "what": "Switching the order for x^2 cos(xy) so that two rounds of integration by parts become one; the last integral is set up but not finished."}
+]

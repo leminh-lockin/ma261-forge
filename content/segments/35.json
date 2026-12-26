@@ -1,0 +1,10 @@
+[
+ {"skill": "stokes-surface-choice", "start": 2618.25, "end": 2826.04, "type": "explain", "what": "Why only the boundary matters: the half ellipsoid always ends in the same unit circle, so the surface integral of the curl does not depend on its height a."},
+ {"skill": "stokes-surface-choice", "start": 1356.6, "end": 1683.91, "type": "example", "what": "Poses the problem of choosing a to maximize the surface integral of the curl over the upper half of z^2 = a^2(1 - x^2 - y^2), and shows how a changes the ellipsoid."},
+ {"skill": "stokes-surface-choice", "start": 2175.8, "end": 2617.87, "type": "example", "what": "Computes the surface integral of the curl of (x - y, y + z, z - x) over the half ellipsoid and finds pi for every a."},
+ {"skill": "stokes-surface-choice", "start": 2852.28, "end": 3071.43, "type": "example", "what": "Checks the half ellipsoid result with the line integral around the unit circle, which contains no a."},
+ {"skill": "surface-param", "start": 1773.76, "end": 2162.46, "type": "example", "what": "Parametrizes the upper half of the ellipsoid z^2 = a^2(1 - x^2 - y^2) with cylindrical parameters and finds the bounds, with a pause to try it first."},
+ {"skill": "stokes", "start": 1069.37, "end": 1310.54, "type": "explain", "what": "What the curl side of Stokes' theorem accumulates: the part of the field's spin that lines up with the surface normal."},
+ {"skill": "curl", "start": 175.06, "end": 632.92, "type": "explain", "what": "Pictures curl with a paddle wheel placed in an outward field and in a rotating field, and tilts its axis to change the spin."},
+ {"skill": "curl", "start": 632.92, "end": 988.94, "type": "explain", "what": "How to read the components of a curl vector as the axis and speed of a paddle wheel's fastest spin, using three fields."}
+]

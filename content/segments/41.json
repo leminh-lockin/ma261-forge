@@ -1,0 +1,21 @@
+[
+ {"skill": "curl", "start": 187.96, "end": 295.92, "type": "example", "what": "Compute the curl of F = (2y, -x, 3) with a determinant, giving (0,0,-3)."},
+ {"skill": "conservative-test", "start": 302.37, "end": 438.77, "type": "explain", "what": "A conservative field is the gradient of a potential and has zero curl, so a field with nonzero curl has no potential function."},
+ {"skill": "conservative-test", "start": 187.96, "end": 581.16, "type": "example", "what": "Decide which statements about F = (2y, -x, 3) are true: zero curl, being a gradient, path independence and zero closed-loop integrals."},
+ {"skill": "ftli", "start": 462.07, "end": 581.16, "type": "explain", "what": "Line integrals are path independent only for gradient fields, and zero integrals around all closed curves follow from path independence."},
+ {"skill": "greens-circulation", "start": 763.9, "end": 854.09, "type": "explain", "what": "Green's theorem needs a closed path and turns the line integral into the double integral of g_x - f_y over the enclosed region."},
+ {"skill": "greens-circulation", "start": 638.18, "end": 897.5, "type": "example", "what": "Evaluate the integral of y dx + cos y dy around the rectangle (0,0), (1,0), (1,2), (0,2) with Green's theorem, giving -2."},
+ {"skill": "quadrics", "start": 938.3, "end": 1374.7, "type": "example", "what": "Identify 2x^2+3z^2 = 4x+2y^2 as a hyperboloid of one sheet by completing the square, checking signs and sketching traces."},
+ {"skill": "pre-algebra", "start": 957.71, "end": 1056.87, "type": "example", "what": "Complete the square in 2x^2-4x and balance the added constant to put the surface equation in standard form."},
+ {"skill": "cylinders-traces", "start": 1209.34, "end": 1347.85, "type": "example", "what": "Find the three coordinate-plane traces of w^2 - y^2 + (3/2)z^2 = 1, two hyperbolas and an ellipse, and combine them into a sketch."},
+ {"skill": "quadrics", "start": 1348.51, "end": 1426.43, "type": "explain", "what": "How the one-sheet hyperboloid, the detached two-sheet hyperboloid and the saddle-shaped hyperbolic paraboloid differ in shape."},
+ {"skill": "divergence-theorem", "start": 1646.38, "end": 1746.72, "type": "explain", "what": "The divergence theorem requires a closed surface and a field defined throughout the volume, and replaces flux by the triple integral of divergence."},
+ {"skill": "divergence-theorem", "start": 1448.96, "end": 1802.66, "type": "example", "what": "Find the outward flux of F = (x,y,z) through the unit sphere with the divergence theorem, giving 4 pi."},
+ {"skill": "divergence-open", "start": 1822.1, "end": 1902.27, "type": "explain", "what": "What to do when the normal points inward (flip the sign) or the field is undefined at a point inside (cut out a small bubble and shrink it)."},
+ {"skill": "planes", "start": 1924.92, "end": 2295.16, "type": "example", "what": "Find the plane containing (1,2,-3) and the line x-2 = y-1 = (z+2)/2 by crossing two vectors in the plane."},
+ {"skill": "lines-space", "start": 1942.76, "end": 2011.74, "type": "explain", "what": "Turn symmetric equations of a line into parametric form by setting each part equal to t; the z-coordinate of the point is misspoken as 2 and corrected to -2 later."},
+ {"skill": "cross-product", "start": 2163.01, "end": 2248.19, "type": "example", "what": "Compute the cross product of (-1,1,-1) and (1,1,2) to get the normal vector (3,1,-2)."},
+ {"skill": "mass-center", "start": 2417.73, "end": 2902.27, "type": "example", "what": "Set up the mass of the solid between the cone z = sqrt(x^2+y^2) and the sphere of radius sqrt(32) with density equal to the distance z from the xy-plane."},
+ {"skill": "triple-integrals", "start": 2614.54, "end": 2902.27, "type": "example", "what": "Find Cartesian bounds for the solid between a cone and a sphere by projecting their intersection onto the xy-plane as a circle of radius 4."},
+ {"skill": "spherical", "start": 2921.24, "end": 3108.72, "type": "example", "what": "Set up the same cone-and-sphere mass integral in spherical coordinates, with phi from 0 to pi/4, rho from 0 to sqrt(32) and z = rho cos phi."}
+]

@@ -1,0 +1,11 @@
+[
+  {"skill": "curl", "start": 148.13, "end": 453.11, "type": "explain", "what": "The del operator behaves like a vector of partial derivatives and is the tool used to define gradient, curl and divergence."},
+  {"skill": "curl", "start": 453.11, "end": 877.34, "type": "explain", "what": "Curl is defined as del cross F, and for a two-dimensional field the cross product reduces to g_x - f_y in the k component."},
+  {"skill": "curl", "start": 877.34, "end": 1198.74, "type": "example", "what": "Computing the curl of F = <x y^2 z^3, x^3 y z^2, x^2 y^3 z> with the determinant, then why the order del cross F matters and what a nonzero curl means."},
+  {"skill": "curl-div-identities", "start": 1226.67, "end": 1635.9, "type": "explain", "what": "Proof that the curl of a gradient is the zero vector, so every conservative field has zero curl and a field with nonzero curl is not conservative."},
+  {"skill": "divergence", "start": 1647.54, "end": 1763.75, "type": "explain", "what": "Divergence is defined as del dot F, which gives f_x + g_y in two dimensions."},
+  {"skill": "divergence", "start": 1765.09, "end": 1905.39, "type": "example", "what": "Computing the divergence of F = <x y^2 z^3, x^3 y z^2, x^2 y^3 z> and noting that the result is a scalar."},
+  {"skill": "divergence", "start": 1912.87, "end": 2199.98, "type": "explain", "what": "Divergence as the volume change of a small imaginary box that travels with the field, read from a picture with positive divergence."},
+  {"skill": "divergence", "start": 2403.6, "end": 2566.07, "type": "example", "what": "The divergence of F = <x^2 - y^2 - 4, 2xy> is 4x, so a small box grows where x is positive and shrinks where x is negative."},
+  {"skill": "curl", "start": 2566.07, "end": 2676.55, "type": "example", "what": "Checking the answer <0, 0, 4y> for the curl of F = <x^2 - y^2 - 4, 2xy>, and what it says about rotation and not being conservative."}
+]

@@ -1,0 +1,10 @@
+[
+  {"skill": "lagrange", "start": 179.27, "end": 347.56, "type": "explain", "what": "What constrained optimization means, and how to name the objective function and the constraint function."},
+  {"skill": "lagrange", "start": 240.62, "end": 616.54, "type": "example", "what": "Minimizing x^2 + y^2 subject to xy = 1 by substitution, as preparation for Lagrange multipliers."},
+  {"skill": "lagrange", "start": 622.88, "end": 1195.92, "type": "explain", "what": "Geometric reason for the method: at a constrained extremum the level curve of f is tangent to the constraint, so the gradients are multiples of each other."},
+  {"skill": "lagrange", "start": 1201.52, "end": 1271.04, "type": "explain", "what": "Short statement of the method: solve grad f = lambda grad g together with g = 0."},
+  {"skill": "lagrange", "start": 1278.8, "end": 1951.55, "type": "example", "what": "Maximum and minimum of 4 - x^2 - y^2 subject to 4x^2 + y^2 = 4 with Lagrange multipliers."},
+  {"skill": "lagrange", "start": 1951.55, "end": 2200.74, "type": "explain", "what": "Picture of the previous example: circular level curves are tangent to the constraint ellipse at the four points found."},
+  {"skill": "lagrange", "start": 2251.3, "end": 3010.32, "type": "example", "what": "Maximum and minimum of xyz on the sphere x^2 + y^2 + z^2 = 3, solving the system by eliminating lambda."},
+  {"skill": "lagrange", "start": 3067.67, "end": 3198.84, "type": "explain", "what": "Dividing by a variable assumes it is not zero, so the zero case must be checked separately."}
+]

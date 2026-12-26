@@ -1,0 +1,127 @@
+{
+  "muse_partials.contour_gradient_vector#0": {
+    "answer": "E",
+    "why": "The unit normal to the contour direction <-5, 12> with positive dot product with <7, 17> is <12/13, 5/13>, and multiplying by the rate of change 3/(1/2) = 6 gives <72/13, 30/13>.",
+    "issue": ""
+  },
+  "muse_curves.curvature_from_constant_speed#0": {
+    "answer": "E",
+    "why": "With constant speed v = 6 the tangential acceleration is zero, so ||a|| = kappa * v^2 gives kappa = 8 / 36 = 2/9.",
+    "issue": ""
+  },
+  "vec_green.constant_curl#0": {
+    "answer": "E",
+    "why": "By Green's Theorem, Q_x - P_y = 3 - (-2) = 5 over the 3-by-5 rectangle of area 15, yielding 5 * 15 = 75.",
+    "issue": ""
+  },
+  "vec_conservative.find_param_3d#0": {
+    "answer": "C",
+    "why": "Setting curl(F) = 0 requires Q_x = P_y (2ax = 4x, so a = 2) and R_y = Q_z (3by^2 = 9y^2, so b = 3), while P_z = 6xz = R_x already holds.",
+    "issue": ""
+  },
+  "curves_length.inward_offset#0": {
+    "answer": "A",
+    "why": "We get q(s) = <2 cos(s/5), 2 sin(s/5)>, which has speed ||q'(s)|| = 2/5 and traces a circle of radius 2 with curvature kappa_q = 1/2.",
+    "issue": ""
+  },
+  "int_spherical.shifted_sphere_volume#0": {
+    "answer": "C",
+    "why": "In spherical coordinates 0 <= theta <= pi, 0 <= phi <= pi/6, 0 <= rho <= 4 cos(phi), the volume is pi * (64/3) * int_0^(pi/6) cos^3(phi) sin(phi) dphi = (64 pi / 3) * (1 - 9/16)/4 = 7 pi / 3.",
+    "issue": ""
+  },
+  "vec_curl_div.div_product_rule#0": {
+    "answer": "D",
+    "why": "By the product rule, div(phi F) = grad(phi) . F + phi div(F) = (-2 - 4 - 2) + (-3)(-4) = -8 + 12 = 4.",
+    "issue": ""
+  },
+  "surf_stokes.zero_circulation_counterexample#0": {
+    "answer": "D",
+    "why": "For F = <2y^2, 0, 0>, curl(F) = <0, 0, -4y> is nonzero, yet by Stokes' Theorem its circulation around x^2 + y^2 = 4 in z = 0 is the integral of -4y over the symmetric disk, which equals 0.",
+    "issue": ""
+  },
+  "opt_lagrange.min_no_max#0": {
+    "answer": "E",
+    "why": "Substituting y = 4/x gives f(x, 4/x) = 3x + 16/x on (0, infinity), which achieves an absolute minimum of 8 sqrt(3) at x = 4/sqrt(3) and diverges to +infinity as x -> 0+ or infinity.",
+    "issue": ""
+  },
+  "muse_line_integrals.annulus_boundary#0": {
+    "answer": "A",
+    "why": "By Green's Theorem on the annulus, Q_x - P_y = 1 - (-1) = 2 integrated over area pi(3^2 - 1^2) = 8 pi gives 16 pi.",
+    "issue": ""
+  },
+  "pd_gradient.differential_max_error#0": {
+    "answer": "D",
+    "why": "From dh/h = dV/V - 2 dr/r, the maximum estimated percentage error is |dV/V| + 2|dr/r| = 2% + 2(0.5%) = 3%.",
+    "issue": ""
+  },
+  "surf_divergence.find_error_flux#0": {
+    "answer": "B",
+    "why": "Steps 1 and 2 correctly describe the shared oriented boundary, whereas Step 3 fails because div(F) = -3 + 2 - 2 = -3 != 0 so F is not a curl field and Stokes' Theorem cannot swap surfaces for its flux.",
+    "issue": ""
+  },
+  "surf_stokes.dome_to_disk#0": {
+    "answer": "B",
+    "why": "By Stokes' Theorem, replacing the paraboloid with the upward disk x^2 + y^2 <= 16 in z = 0 gives (curl F) . k = 1 - 5 = -4 over area 16 pi, so the flux is -64 pi.",
+    "issue": ""
+  },
+  "surf_param.sphere_cap#0": {
+    "answer": "C",
+    "why": "A spherical cap of radius R = 8 and height h = 8 - 1 = 7 has surface area 2 pi R h = 2 pi (8)(7) = 112 pi.",
+    "issue": ""
+  },
+  "vec_green.close_the_curve#0": {
+    "answer": "D",
+    "why": "Closing C with the segment L from (-2, 0) to (2, 0) gives Green's integral int_D 2 dA = 4 pi minus int_L (-3x^2) dx = -16, so int_C F . dr = 4 pi - (-16) = 4 pi + 16.",
+    "issue": ""
+  },
+  "mixed.extremum_from_velocity#0": {
+    "answer": "B",
+    "why": "A local extremum of f(r(t)) requires r'(t) . grad f(r(t)) = 0, which holds only at t = 4 where <1, -2> . <-4, -2> = -4 + 4 = 0.",
+    "issue": ""
+  },
+  "muse_integrals.polar_annulus_reciprocal#0": {
+    "answer": "E",
+    "why": "In polar coordinates 2 <= r <= 4 and 0 <= theta <= pi/2, the integral is int_0^(pi/2) int_2^4 (2/r^2) r dr dtheta = (pi/2) * 2 ln(4/2) = pi log(2).",
+    "issue": ""
+  },
+  "repair.exact_point#0": {
+    "answer": "E",
+    "why": "With r = 10 and theta = 5pi/3, x = 10 cos(5pi/3) = 5 and y = 10 sin(5pi/3) = -5 sqrt(3).",
+    "issue": ""
+  },
+  "int_double.affine_centroid#0": {
+    "answer": "B",
+    "why": "The area average of an affine function over a triangle equals its value at the centroid ((0 + 5 + 0)/3, (0 + 0 + 3)/3) = (5/3, 1).",
+    "issue": ""
+  },
+  "int_double.odd_symmetry#0": {
+    "answer": "C",
+    "why": "The term x^5(y + 2)^2 is odd in x on [-1, 1] and integrates to 0, leaving (int_{-1}^1 dx)(int_{-3}^3 y^2 dy) = 2 * 18 = 36.",
+    "issue": ""
+  },
+  "vec_curl_div.curl_missing_info#0": {
+    "answer": "D",
+    "why": "The curl of <u(x), v(y), w(z)> is identically zero for all C^1 functions u, v, w, so curl(F) = curl(B) is completely determined.",
+    "issue": ""
+  },
+  "vec_green.two_loops#0": {
+    "answer": "A",
+    "why": "Here Q_x - P_y = -3 - (-4) = 1, and Green's Theorem over the counterclockwise triangle of area 5/2 and the clockwise triangle of area 3 gives 5/2 - 3 = -1/2.",
+    "issue": ""
+  },
+  "surf_divergence.cavity_symmetry_flux#0": {
+    "answer": "E",
+    "why": "By the Divergence Theorem, div(F) = 6x - 1 integrates to (-1)(256 pi / 3) on the outer ball of radius 4 minus (6(-2) - 1)(4 pi / 3) = -52 pi / 3 on the cavity ball centered at (-2, 0, 0), giving -204 pi / 3 = -68 pi.",
+    "issue": ""
+  },
+  "int_polar.cartesian_eval_polar#0": {
+    "answer": "E",
+    "why": "Converting the upper half-disk of radius 2 to polar coordinates gives int_0^pi int_0^2 4 e^(-r^2) r dr dtheta = pi [-2 e^(-r^2)]_0^2 = -2 pi / e^4 + 2 pi.",
+    "issue": ""
+  },
+  "muse_integrals.spherical_cone_setup#0": {
+    "answer": "D",
+    "why": "The ball gives 0 <= rho <= 2, the cone z = r / sqrt(3) gives tan(phi) = sqrt(3) so 0 <= phi <= pi/3, 0 <= theta <= 2 pi, and the volume element is rho^2 sin(phi) d rho d phi d theta.",
+    "issue": ""
+  }
+}

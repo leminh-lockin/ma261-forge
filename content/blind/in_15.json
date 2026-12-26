@@ -1,0 +1,302 @@
+[
+ {
+  "id": "int_order.find_error_3d#0",
+  "family": "int_order.find_error_3d",
+  "question": "Let $f(x,y,z)$ be continuous on space. To rewrite $I = \\int_{0}^{2} \\int_{0}^{3 x} \\int_{0}^{y + 2} f(x,y,z)\\,dz\\,dy\\,dx$ in a new order, a student writes $J = \\int_{0}^{6} \\int_{0}^{2} \\int_{0}^{y + 2} f(x,y,z)\\,dz\\,dx\\,dy$. Which statement accurately describes $J$?",
+  "choices": {
+   "A": "The upper and lower limits of one integral are reversed, so $J=-I$ for every continuous function $f$.",
+   "B": "The middle limits depend on the innermost variable, which has already been integrated out.",
+   "C": "$J$ is equivalent to $I$ for every continuous function $f$.",
+   "D": "A middle limit uses a constant from the bounding box instead of the projection boundary, so $J$ integrates over a strictly larger solid than $D$.",
+   "E": "The outer limits contain a variable instead of constants."
+  }
+ },
+ {
+  "id": "repair.root_of_square#0",
+  "family": "repair.root_of_square",
+  "question": "A student claims that $\\sqrt{x^2-10x+25}=x-5$ for every real $x$. Which value of $x$ shows that the claim is false?",
+  "choices": {
+   "A": "$x=7$",
+   "B": "$x=9$",
+   "C": "$x=4$",
+   "D": "$x=13$",
+   "E": "$x=5$"
+  }
+ },
+ {
+  "id": "surf_flux.hemisphere_cap_open#0",
+  "family": "surf_flux.hemisphere_cap_open",
+  "question": "Compute the flux $\\iint_S \\mathbf F \\cdot \\mathbf n\\,dS$ of $\\mathbf F = \\langle 3 x, 3 y, 2 z^{2} + 1\\rangle$ across the upper hemisphere $S$: $x^2 + y^2 + z^2 = 9$, $z \\ge 0$, oriented inward (toward the origin).",
+  "choices": {
+   "A": "$- 66 \\pi$",
+   "B": "$- 189 \\pi$",
+   "C": "$- 198 \\pi$",
+   "D": "$198 \\pi$",
+   "E": "$- 18 \\pi$"
+  }
+ },
+ {
+  "id": "pd_gradient.directional_angle_range#0",
+  "family": "pd_gradient.directional_angle_range",
+  "question": "A differentiable function $f(x,y)$ satisfies $\\nabla f(-1,2)=\\langle 6, 8\\rangle$ at $P(-1,2)$. Which statement about directional derivatives of $f$ at $P$ is false?",
+  "choices": {
+   "A": "There is a unit vector $\\mathbf u$ such that $D_{\\mathbf u}f(P)=-11$.",
+   "B": "There is a unit vector $\\mathbf u$ such that $D_{\\mathbf u}f(P)=-10$.",
+   "C": "There is a unit vector $\\mathbf u$ such that $D_{\\mathbf u}f(P)=0$.",
+   "D": "There are two distinct unit vectors $\\mathbf u_1,\\mathbf u_2$ with $D_{\\mathbf u_1}f(P)=D_{\\mathbf u_2}f(P)=8$.",
+   "E": "The directional derivative of $f$ at $P$ in the direction of $\\mathbf v=\\langle 12, 16\\rangle$ equals $10$."
+  }
+ },
+ {
+  "id": "pd_gradient.normal_line_intersect#0",
+  "family": "pd_gradient.normal_line_intersect",
+  "question": "Find the point $(x,y,z)$ where the normal line to the surface $z=- x^{2} + x y - 2 y^{2}$ at $P(-2,2,-16)$ intersects the $yz$-plane ($x=0$).",
+  "choices": {
+   "A": "$\\left( 0, \\  \\frac{16}{3}, \\  - \\frac{47}{3}\\right)$",
+   "B": "$\\left( 0, \\  -4, \\  -49\\right)$",
+   "C": "$\\left( 0, \\  -1, \\  - \\frac{33}{2}\\right)$",
+   "D": "$\\left( 0, \\  -18, \\  -18\\right)$",
+   "E": "$\\left( 0, \\  - \\frac{4}{3}, \\  - \\frac{49}{3}\\right)$"
+  }
+ },
+ {
+  "id": "pd_partials.implicit_function_test#0",
+  "family": "pd_partials.implicit_function_test",
+  "question": "Let $F(x,y,z)=\\left(x - 3\\right)^{2} + \\left(y - 2\\right)^{2} + \\left(z - 2\\right)^{2} - 16$ on $\\mathbb R^3$. At which listed point $P$ do the hypotheses of the implicit function theorem certify that the level set $F=0$ is locally the graph of a continuously differentiable function $z=z(x,y)$ through $P$?",
+  "choices": {
+   "A": "$P=\\left( 3, \\  2, \\  7\\right)$",
+   "B": "$P=\\left( 7, \\  6, \\  6\\right)$",
+   "C": "$P=\\left( 3, \\  6, \\  2\\right)$",
+   "D": "$P=\\left( 3, \\  2, \\  6\\right)$",
+   "E": "$P=\\left( 7, \\  2, \\  2\\right)$"
+  }
+ },
+ {
+  "id": "muse_curves.time_from_distance_traveled#0",
+  "family": "muse_curves.time_from_distance_traveled",
+  "question": "A particle moves along a curve with speed $v(t)=4 t + 5$ for $t\\ge 0$. Starting at $t=0$, how long does it take to travel a distance of $18$ along the curve?",
+  "choices": {
+   "A": "$- \\frac{5}{8} + \\frac{\\sqrt{313}}{8}$",
+   "B": "$2$",
+   "C": "$\\frac{18}{5}$",
+   "D": "$3$",
+   "E": "$\\frac{18}{13}$"
+  }
+ },
+ {
+  "id": "curves_motion.parametric_second_deriv#0",
+  "family": "curves_motion.parametric_second_deriv",
+  "question": "A curve in the plane is parametrized by $x(t) = t^{2} - 4 t - 2$ and $y(t) = - 2 t^{3} + t^{2} - 3 t + 2$ for $t \\in \\mathbb{R}$. Compute $\\left.\\frac{d^2 y}{dx^2}\\right|_{t = 1}$.",
+  "choices": {
+   "A": "$\\frac{17}{2}$",
+   "B": "$-5$",
+   "C": "$- \\frac{17}{4}$",
+   "D": "$- \\frac{5}{2}$",
+   "E": "$\\frac{17}{4}$"
+  }
+ },
+ {
+  "id": "muse_transfer.gradient_potential_line_integral#0",
+  "family": "muse_transfer.gradient_potential_line_integral",
+  "question": "Let $\\mathbf F=\\langle -4xy,\\ -2x^2,\\ 9z^2\\rangle$ and let $C$ be any piecewise smooth curve from $P(0,-1,1)$ to $Q(-1,2,-2)$. Find $\\int_C\\mathbf F\\cdot d\\mathbf r$.",
+  "choices": {
+   "A": "$31$",
+   "B": "$-31$",
+   "C": "$5$",
+   "D": "$-4$",
+   "E": "$-25$"
+  }
+ },
+ {
+  "id": "vec_line.work_find_error#0",
+  "family": "vec_line.work_find_error",
+  "question": "A student evaluates $\\int_C \\mathbf F\\cdot d\\mathbf r$ for $\\mathbf F(x,y)=\\langle 2 y, 5 x\\rangle$ along the parabola $y=2x^2$ from $(1,2)$ to $(0,0)$ using these four steps:\n- Step 1: Parametrize $C$ as $\\mathbf r(t)=\\langle t, 2 t^{2}\\rangle$ for $0\\le t\\le 1$.\n- Step 2: Differentiate to get $\\mathbf r'(t)=\\langle 1, 4 t\\rangle$.\n- Step 3: Substitute into the field to get $\\mathbf F(\\mathbf r(t))=\\langle 4 t^{2}, 5 t\\rangle$.\n- Step 4: Evaluate $\\int_0^1 \\langle 4 t^{2}, 5 t\\rangle\\cdot \\langle 1, 4 t\\rangle\\,dt = \\int_0^1 (24 t^{2})\\,dt = 8$.\nWhich statement accurately identifies the error in this work?",
+  "choices": {
+   "A": "Step 1 traces the curve in the opposite direction to the given orientation, so the final sign is reversed.",
+   "B": "Step 4 takes the dot product $\\mathbf F(\\mathbf r(t))\\cdot\\mathbf r(t)$ instead of $\\mathbf F(\\mathbf r(t))\\cdot\\mathbf r'(t)$.",
+   "C": "Step 3 substitutes $y(t)$ incorrectly when evaluating $\\mathbf F(\\mathbf r(t))$.",
+   "D": "Step 4 replaces $\\mathbf F(\\mathbf r(t))\\cdot\\mathbf r'(t)$ with a scalar arc-length integrand involving $\\lVert\\mathbf r'(t)\\rVert$.",
+   "E": "Step 2 differentiates $\\mathbf r(t)$ incorrectly."
+  }
+ },
+ {
+  "id": "opt_critical.closest_plane_distance#0",
+  "family": "opt_critical.closest_plane_distance",
+  "question": "In Euclidean space, find the shortest distance from $P=(-2,-1,-2)$ to the entire plane $x + 2 y + 2 z=4$.",
+  "choices": {
+   "A": "$12$",
+   "B": "$\\frac{4}{3}$",
+   "C": "$-4$",
+   "D": "$4$",
+   "E": "$16$"
+  }
+ },
+ {
+  "id": "muse_line_integrals.flux_not_circulation#0",
+  "family": "muse_line_integrals.flux_not_circulation",
+  "question": "Let $F(x,y)=\\langle - x + 2 y, - 2 x - y\\rangle$ and let $C$ be the circle of radius $3$ centered at the origin, with $n$ the outward unit normal. Compute the outward flux $\\oint_C F\\cdot n\\,ds$.",
+  "choices": {
+   "A": "$- 36 \\pi$",
+   "B": "$- 9 \\pi$",
+   "C": "$- 6 \\pi$",
+   "D": "$18 \\pi$",
+   "E": "$- 18 \\pi$"
+  }
+ },
+ {
+  "id": "surf_param.same_area#0",
+  "family": "surf_param.same_area",
+  "question": "Let $f(x,y)=x^2+y^2$ and let $R$ be the rectangle $0\\le x\\le 3$, $0\\le y\\le 2$. Which surface over $R$ has the same area as the surface $z=f(x,y)$ over $R$?",
+  "choices": {
+   "A": "$z=4f(x,y)$",
+   "B": "$z=7-f(x,y)$",
+   "C": "$z=[f(x,y)]^2$",
+   "D": "$z=\\frac{1}{4}f(x,y)$",
+   "E": "$z=f(x,y)+2x$"
+  }
+ },
+ {
+  "id": "opt_lagrange.divide_by_variable_error#0",
+  "family": "opt_lagrange.divide_by_variable_error",
+  "question": "A student tries to find the absolute extrema of $f(x,y) = 4 x + y^{2}$ on the circle $x^2 + y^2 = 16$:\n- Step 1: Set $\\nabla f = \\lambda \\nabla g$, giving $4 = 2\\lambda x$ and $2y = 2\\lambda y$.\n- Step 2: Divide $2y = 2\\lambda y$ by $2y$ to get $\\lambda = 1$.\n- Step 3: Plug $\\lambda = 1$ into $4 = 2\\lambda x$ to get $x = 2$ and $y = \\pm\\sqrt{12}$.\n- Step 4: Both points give $f = 20$, so conclude there are no other candidates.\n\nWhat is the error in this solution?",
+  "choices": {
+   "A": "In Step 1, the constant $16$ on the right side of the constraint should have contributed a nonzero term to $\\nabla g$.",
+   "B": "Lagrange multipliers do not apply because the circle $x^2 + y^2 = 16$ is not closed and bounded.",
+   "C": "In Step 2, dividing by $2y$ assumed $y \\neq 0$ and dropped the $y = 0$ candidates, including the absolute minimum.",
+   "D": "In Step 1, the Lagrange condition should be $\\nabla g = \\lambda \\nabla f$ instead of $\\nabla f = \\lambda \\nabla g$.",
+   "E": "In Step 2, dividing out the variable missed a second multiplier value $\\lambda = -1$."
+  }
+ },
+ {
+  "id": "int_double.triangle_setup#0",
+  "family": "int_double.triangle_setup",
+  "question": "Let $R$ be the filled triangle with vertices $(0,0)$, $(5,0)$ and $(0,2)$. Assume $f$ is continuous on $[0,5]\\times[0,4]$. Which integral equals $\\iint_R f\\,dA$ for every such $f$, using $dy\\,dx$?",
+  "choices": {
+   "A": "$\\int_0^{5}\\int_{0}^{\\frac{2 x}{5} + 2} f(x,y)\\,dy\\,dx$",
+   "B": "$\\int_0^{5}\\int_{0}^{2} f(x,y)\\,dy\\,dx$",
+   "C": "$\\int_0^{5}\\int_{0}^{\\frac{2 x}{5}} f(x,y)\\,dy\\,dx$",
+   "D": "$\\int_0^{5}\\int_{0}^{2 - \\frac{2 x}{5}} f(x,y)\\,dy\\,dx$",
+   "E": "$\\int_0^{5}\\int_{2 - \\frac{2 x}{5}}^{0} f(x,y)\\,dy\\,dx$"
+  }
+ },
+ {
+  "id": "geom_quadrics.ruled_level_line#0",
+  "family": "geom_quadrics.ruled_level_line",
+  "question": "Let $f(x,y,z)=\\frac{\\left(x + 1\\right)^{2}}{4} + \\frac{\\left(y - 1\\right)^{2}}{4} - \\frac{\\left(z + 1\\right)^{2}}{4}$ on $\\mathbb{R}^3$. A student claims that a curved level surface cannot contain an entire straight line. Which parameterization lies wholly on $f(x,y,z)=1$ and disproves the claim? Use the full real parameter range shown.",
+  "choices": {
+   "A": "$(x,y,z)=\\left( -3, \\  2 t + 1, \\  -1\\right),\\quad t\\in\\mathbb{R}$",
+   "B": "$(x,y,z)=\\left( -3, \\  2 t + 1, \\  4 t - 1\\right),\\quad t\\in\\mathbb{R}$",
+   "C": "$(x,y,z)=\\left( -3, \\  2 t + 1, \\  2 t - 1\\right),\\quad t\\in\\mathbb{R}$",
+   "D": "$(x,y,z)=\\left( -3, \\  4 t + 1, \\  2 t - 1\\right),\\quad t\\in\\mathbb{R}$",
+   "E": "$(x,y,z)=\\left( 2 t - 3, \\  2 t + 1, \\  2 t - 1\\right),\\quad t\\in\\mathbb{R}$"
+  }
+ },
+ {
+  "id": "opt_critical.rectangle_outside_center#0",
+  "family": "opt_critical.rectangle_outside_center",
+  "question": "Find $(\\text{absolute minimum value},\\text{absolute maximum value})$ of $f(x,y)=\\left(x - 8\\right)^{2} + 2 \\left(y - 1\\right)^{2} + 2$ on $0\\le x\\le 5$, $0\\le y\\le 4$.",
+  "choices": {
+   "A": "$\\left( 2, \\  84\\right)$",
+   "B": "$\\left( 11, \\  84\\right)$",
+   "C": "$\\left( 13, \\  84\\right)$",
+   "D": "$\\left( 84, \\  11\\right)$",
+   "E": "$\\left( 9, \\  82\\right)$"
+  }
+ },
+ {
+  "id": "repair.trig_solve#0",
+  "family": "repair.trig_solve",
+  "question": "Find all solutions of $2\\sin\\theta=\\sqrt{3}$ with $0\\le\\theta<2\\pi$. Give them as $(\\theta_1,\\theta_2)$ with $\\theta_1<\\theta_2$.",
+  "choices": {
+   "A": "$\\left( \\frac{\\pi}{6}, \\  \\frac{5 \\pi}{6}\\right)$",
+   "B": "$\\left( \\frac{\\pi}{3}, \\  \\frac{2 \\pi}{3}\\right)$",
+   "C": "$\\left( \\frac{4 \\pi}{3}, \\  \\frac{5 \\pi}{3}\\right)$",
+   "D": "$\\left( \\frac{2 \\pi}{3}, \\  \\frac{4 \\pi}{3}\\right)$",
+   "E": "$\\left( \\frac{\\pi}{3}, \\  \\frac{5 \\pi}{3}\\right)$"
+  }
+ },
+ {
+  "id": "vec_conservative.potential_3d#0",
+  "family": "vec_conservative.potential_3d",
+  "question": "The vector field $\\mathbf F(x,y,z) = \\langle 2 x + y z, x z - z^{2}, x y - 2 y z - 4\\rangle$ is conservative on $\\mathbb R^3$. Find the potential function $\\varphi(x,y,z)$ satisfying $\\varphi(0,0,0) = 1$.",
+  "choices": {
+   "A": "$x^{2} + x y z - y z^{2} + 1$",
+   "B": "$x^{2} + x y z - y z^{2} + y \\left(x z - z^{2}\\right) + z \\left(x y - 4\\right) + 1$",
+   "C": "$x^{2} + x y z - y z^{2} + 4 z + 1$",
+   "D": "$x^{2} + x y z - y z^{2} - 4 z$",
+   "E": "$x^{2} + x y z - y z^{2} - 4 z + 1$"
+  }
+ },
+ {
+  "id": "geom_lines_planes.skew_intersect_parallel#0",
+  "family": "geom_lines_planes.skew_intersect_parallel",
+  "question": "Consider the two lines in space $L_1: \\mathbf{r}_1(t) = \\langle -1 + t, -1 - t, -2 - t \\rangle$ and $L_2: \\mathbf{r}_2(s) = \\langle 1 - s, 9 - 3s, 2 - s \\rangle$. Which statement accurately describes their relationship?",
+  "choices": {
+   "A": "The lines are parallel and distinct.",
+   "B": "The lines are skew (neither parallel nor intersecting).",
+   "C": "The lines intersect at a single point and are not perpendicular.",
+   "D": "The lines intersect at a single point and are perpendicular.",
+   "E": "The lines are identical (coincident)."
+  }
+ },
+ {
+  "id": "muse_line_integrals.hole_enclosed#0",
+  "family": "muse_line_integrals.hole_enclosed",
+  "question": "Let $F(x,y)=\\langle \\frac{3 y}{x^{2} + y^{2}}, - \\frac{3 x}{x^{2} + y^{2}}\\rangle$, defined on the plane with the origin removed. $C$ is the circle of radius $3$ centered at the origin, traversed clockwise. Compute $\\oint_C F\\cdot dr$.",
+  "choices": {
+   "A": "$6 \\pi$",
+   "B": "$3 \\pi$",
+   "C": "$0$",
+   "D": "$- 6 \\pi$",
+   "E": "$54 \\pi$"
+  }
+ },
+ {
+  "id": "surf_divergence.constant_div_concept#0",
+  "family": "surf_divergence.constant_div_concept",
+  "question": "Let $\\mathbf{F}(x,y,z)=\\langle - 3 x + \\sin{\\left(y z \\right)}, - 4 y + \\cos{\\left(x z \\right)}, x y - z\\rangle$. Let $\\Sigma$ be any closed, piecewise-smooth surface bounding a solid region $E$ of volume $V$, oriented with its outward unit normal $\\mathbf{n}$. Which statement must be true?",
+  "choices": {
+   "A": "The outward flux $\\iint_{\\Sigma}\\mathbf{F}\\cdot\\mathbf{n}\\,dS$ is always $0$ because $\\Sigma$ is a closed surface.",
+   "B": "The outward flux $\\iint_{\\Sigma}\\mathbf{F}\\cdot\\mathbf{n}\\,dS$ equals $8V$, regardless of the shape or position of $\\Sigma$.",
+   "C": "The outward flux $\\iint_{\\Sigma}\\mathbf{F}\\cdot\\mathbf{n}\\,dS$ equals $-8A$, where $A$ is the surface area of $\\Sigma$.",
+   "D": "The outward flux $\\iint_{\\Sigma}\\mathbf{F}\\cdot\\mathbf{n}\\,dS$ equals $-8V$, regardless of the shape or position of $\\Sigma$.",
+   "E": "Translating $\\Sigma$ to a new center changes the outward flux because the components of $\\mathbf{F}$ vary with $(x,y,z)$."
+  }
+ },
+ {
+  "id": "surf_flux.dome_constant_flux#0",
+  "family": "surf_flux.dome_constant_flux",
+  "question": "Compute the flux $\\iint_S \\mathbf F \\cdot \\mathbf n\\,dS$ of the constant vector field $\\mathbf F = \\langle 1, 2, -1\\rangle$ across the surface $S$: $z = 3x(3 - x)y(4 - y)$ over the rectangle $D = [0, 3] \\times [0, 4]$, oriented upward.",
+  "choices": {
+   "A": "$-12$",
+   "B": "$12$",
+   "C": "$0$",
+   "D": "$-24$",
+   "E": "$24$"
+  }
+ },
+ {
+  "id": "pd_functions.continuity_repairable_or_not#0",
+  "family": "pd_functions.continuity_repairable_or_not",
+  "question": "Let $f(x,y) = \\begin{cases} \\dfrac{- x^{2} + 4 y^{2}}{x^2 + y^2}, & (x,y) \\ne (0,0), \\\\ c, & (x,y) = (0,0). \\end{cases}$ Can a real number $c$ be chosen to make $f$ continuous at $(0,0)$?",
+  "choices": {
+   "A": "Yes, $c = 4$ makes $f$ continuous at $(0,0)$.",
+   "B": "Yes, $c = 0$ makes $f$ continuous at $(0,0)$.",
+   "C": "Yes, $c = -1$ makes $f$ continuous at $(0,0)$.",
+   "D": "No value of $c$ makes $f$ continuous at $(0,0)$, because $\\lim_{(x,y)\\to(0,0)} f(x,y)$ does not exist.",
+   "E": "Yes, $c = \\frac{3}{2}$ makes $f$ continuous at $(0,0)$."
+  }
+ },
+ {
+  "id": "muse_line_integrals.curl_zero_not_conservative#0",
+  "family": "muse_line_integrals.curl_zero_not_conservative",
+  "question": "Let $F(x,y)=\\langle P,Q\\rangle=\\langle \\frac{2 y}{x^{2} + y^{2}}, - \\frac{2 x}{x^{2} + y^{2}}\\rangle$ on the domain $D$ consisting of the plane with the origin removed, and let $C$ be the circle of radius $2$ centered at the origin, traversed counterclockwise. Which statement is true?",
+  "choices": {
+   "A": "$F$ is not conservative because $P_y\\ne Q_x$ at some point of $D$.",
+   "B": "$F$ is conservative on $D$ with potential $f(x,y)=-2\\arctan(y/x)$, defined at every point of $D$.",
+   "C": "$P_y=Q_x$ at every point of $D$, yet $F$ is not conservative on $D$; the circulation around $C$ is $- 4 \\pi$.",
+   "D": "Green's theorem applied to the disk bounded by $C$ shows the circulation is $0$, since the curl vanishes wherever $F$ is defined.",
+   "E": "$P_y=Q_x$ on $D$, so $F$ must be conservative on $D$ and the circulation around $C$ is $0$."
+  }
+ }
+]

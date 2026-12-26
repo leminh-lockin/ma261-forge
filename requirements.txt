@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sympy
+numpy
+scipy
+mpmath
+pymupdf
+pillow
+httpx
+beautifulsoup4
+pytest
+playwright

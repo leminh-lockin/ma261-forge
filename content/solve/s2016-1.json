@@ -1,0 +1,156 @@
+{
+  "s2016-1-1": {
+    "answer": "E",
+    "skills": [
+      "dot-product"
+    ],
+    "steps": [
+      "Two vectors are perpendicular when their dot product equals $0$: $\\langle x^2, 1, 3 \\rangle \\cdot \\langle 1, -5x, 2 \\rangle = 0$.",
+      "Expand the dot product to obtain $x^2 - 5x + 6 = 0$.",
+      "Factor as $(x - 2)(x - 3) = 0$, giving $x = 2$ and $x = 3$."
+    ],
+    "note": ""
+  },
+  "s2016-1-2": {
+    "answer": "B",
+    "skills": [
+      "planes"
+    ],
+    "steps": [
+      "A plane parallel to $x + y - 2z = 3$ has the same normal vector $\\langle 1, 1, -2 \\rangle$, so its equation has the form $x + y - 2z = d$.",
+      "Substitute the point $(0, 1, 0)$ to find $d = 0 + 1 - 2(0) = 1$, giving the plane $x + y - 2z = 1$.",
+      "Set $y = 0$ and $z = 0$ to find the $x$-axis intersection: $x = 1$, so the point is $(1, 0, 0)$."
+    ],
+    "note": ""
+  },
+  "s2016-1-3": {
+    "answer": "C",
+    "skills": [
+      "arc-length",
+      "vector-derivatives"
+    ],
+    "steps": [
+      "Differentiate $\\vec{r}(t) = \\langle t^3, \\frac{\\sqrt{6}}{2}t^2, t \\rangle$ to get $\\vec{r}'(t) = \\langle 3t^2, \\sqrt{6}t, 1 \\rangle$.",
+      "Compute the speed: $|\\vec{r}'(t)| = \\sqrt{9t^4 + 6t^2 + 1} = \\sqrt{(3t^2 + 1)^2} = 3t^2 + 1$.",
+      "Integrate over $-1 \\le t \\le 1$: $L = \\int_{-1}^{1} (3t^2 + 1)\\,dt = \\left[t^3 + t\\right]_{-1}^{1} = 2 - (-2) = 4$."
+    ],
+    "note": ""
+  },
+  "s2016-1-4": {
+    "answer": "E",
+    "skills": [
+      "limits-2d"
+    ],
+    "steps": [
+      "Along the line $y = 0$ (with $x \\ne 0$), the expression is $\\frac{x^2(0)}{x^4 + 0} = 0$, which approaches $0$ as $x \\to 0$.",
+      "Along the parabola $y = x^2$ (with $x \\ne 0$), the expression becomes $\\frac{x^2(x^2)}{x^4 + (x^2)^2} = \\frac{x^4}{2x^4} = \\frac{1}{2}$, which approaches $\\frac{1}{2}$ as $x \\to 0$.",
+      "Since different paths yield different limits ($0 \\ne \\frac{1}{2}$), the limit does not exist."
+    ],
+    "note": ""
+  },
+  "s2016-1-5": {
+    "answer": "A",
+    "skills": [
+      "vector-derivatives",
+      "lines-space"
+    ],
+    "steps": [
+      "Match $\\vec{r}(t) = \\langle t^2 + 3t + 2, e^t \\cos t, \\ln(t + 1) \\rangle$ with $(2, 1, 0)$: $\\ln(t + 1) = 0$ gives $t = 0$, which satisfies all three components.",
+      "Differentiate to get $\\vec{r}'(t) = \\langle 2t + 3, e^t(\\cos t - \\sin t), \\frac{1}{t + 1} \\rangle$.",
+      "Evaluate at $t = 0$ to obtain the direction vector $\\vec{r}'(0) = \\langle 3, 1, 1 \\rangle$.",
+      "Write the line through $(1, 2, 1)$ parallel to $\\langle 3, 1, 1 \\rangle$: $x = 1 + 3t$, $y = 2 + t$, $z = 1 + t$."
+    ],
+    "note": ""
+  },
+  "s2016-1-6": {
+    "answer": "D",
+    "skills": [
+      "projectiles",
+      "motion"
+    ],
+    "steps": [
+      "Integrate $\\vec{a}(t) = \\langle t, t, 1 \\rangle$ to get $\\vec{v}(t) = \\langle \\frac{1}{2}t^2, \\frac{1}{2}t^2, t \\rangle + \\vec{C}_1$, and apply $\\vec{v}(0) = \\langle 1, -1, 0 \\rangle$ to obtain $\\vec{v}(t) = \\langle \\frac{1}{2}t^2 + 1, \\frac{1}{2}t^2 - 1, t \\rangle$.",
+      "Integrate $\\vec{v}(t)$ and apply $\\vec{r}(0) = \\langle 0, 0, 0 \\rangle$ to get $\\vec{r}(t) = \\langle \\frac{1}{6}t^3 + t, \\frac{1}{6}t^3 - t, \\frac{1}{2}t^2 \\rangle$.",
+      "Evaluate at $t = 1$: $\\vec{r}(1) = \\frac{7}{6}\\vec{i} - \\frac{5}{6}\\vec{j} + \\frac{1}{2}\\vec{k}$."
+    ],
+    "note": ""
+  },
+  "s2016-1-7": {
+    "answer": "E",
+    "skills": [
+      "linear-approx",
+      "partials"
+    ],
+    "steps": [
+      "Evaluate $f(4, 3) = \\sqrt{4^2 + 3(3)} = \\sqrt{25} = 5$.",
+      "Compute the partial derivatives $f_x = \\frac{x}{\\sqrt{x^2 + 3y}}$ and $f_y = \\frac{3}{2\\sqrt{x^2 + 3y}}$, which at $(4, 3)$ give $f_x(4, 3) = \\frac{4}{5} = 0.8$ and $f_y(4, 3) = \\frac{3}{10} = 0.3$.",
+      "With $\\Delta x = 4.02 - 4 = 0.02$ and $\\Delta y = 2.97 - 3 = -0.03$, the linear approximation is $5 + (0.8)(0.02) + (0.3)(-0.03) = 5 + 0.016 - 0.009 = 5.007$."
+    ],
+    "note": ""
+  },
+  "s2016-1-8": {
+    "answer": "B",
+    "skills": [
+      "chain-rule"
+    ],
+    "steps": [
+      "Apply the chain rule: $\\frac{dz}{dt} = \\frac{\\partial z}{\\partial x}\\frac{dx}{dt} + \\frac{\\partial z}{\\partial y}\\frac{dy}{dt} = y\\cos(xy)(2\\pi t) + x\\cos(xy)h'(t)$.",
+      "At $t = 1$, we have $x = \\pi$, $y = h(1) = \\frac{1}{3}$, $\\frac{dx}{dt} = 2\\pi$, $h'(1) = 2$, and $\\cos(xy) = \\cos\\left(\\frac{\\pi}{3}\\right) = \\frac{1}{2}$.",
+      "Substitute these values: $\\frac{dz}{dt} = \\frac{1}{3}\\left(\\frac{1}{2}\\right)(2\\pi) + \\pi\\left(\\frac{1}{2}\\right)(2) = \\frac{\\pi}{3} + \\pi = \\frac{4\\pi}{3}$."
+    ],
+    "note": ""
+  },
+  "s2016-1-9": {
+    "answer": "D",
+    "skills": [
+      "directional",
+      "gradient"
+    ],
+    "steps": [
+      "Find the gradient $\\nabla f(x, y, z) = \\langle y^2 e^{x-z}, 2y e^{x-z}, -y^2 e^{x-z} \\rangle$ and evaluate at $(3, 1, 2)$ to get $\\nabla f(3, 1, 2) = \\langle e, 2e, -e \\rangle$.",
+      "Normalize the direction vector $\\vec{v} = \\langle 2, 5, 1 \\rangle$ by its length $|\\vec{v}| = \\sqrt{2^2 + 5^2 + 1^2} = \\sqrt{30}$ to get $\\vec{u} = \\frac{1}{\\sqrt{30}}\\langle 2, 5, 1 \\rangle$.",
+      "Take the dot product: $D_{\\vec{u}}f(3, 1, 2) = \\nabla f(3, 1, 2) \\cdot \\vec{u} = \\frac{2e + 10e - e}{\\sqrt{30}} = \\frac{11e}{\\sqrt{30}}$."
+    ],
+    "note": ""
+  },
+  "s2016-1-10": {
+    "answer": "A",
+    "skills": [
+      "order-reversal",
+      "double-general"
+    ],
+    "steps": [
+      "The region $0 \\le x \\le 2$, $x \\le y \\le 2$ is equivalent to $0 \\le y \\le 2$, $0 \\le x \\le y$.",
+      "Rewrite and evaluate the inner integral: $\\int_0^2 \\int_0^y e^{y^2}\\,dx\\,dy = \\int_0^2 y e^{y^2}\\,dy$.",
+      "Substitute $u = y^2$ ($du = 2y\\,dy$) to obtain $\\frac{1}{2}\\int_0^4 e^u\\,du = \\frac{1}{2}(e^4 - 1)$."
+    ],
+    "note": ""
+  },
+  "s2016-1-11": {
+    "answer": "C",
+    "skills": [
+      "second-derivative-test",
+      "critical-points"
+    ],
+    "steps": [
+      "Set the first partials to $0$: $f_x = 6x^2 + 6y = 0$ and $f_y = 6x + 6y = 0$, giving $y = -x^2 = -x$, so $x = 0$ or $x = 1$ and the critical points are $(0, 0)$ and $(1, -1)$.",
+      "Compute the second partials $f_{xx} = 12x$, $f_{yy} = 6$, $f_{xy} = 6$, and the discriminant $D(x, y) = f_{xx}f_{yy} - f_{xy}^2 = 72x - 36$.",
+      "At $(0, 0)$, $D = -36 < 0$, which gives a saddle point.",
+      "At $(1, -1)$, $D = 36 > 0$ and $f_{xx} = 12 > 0$, which gives a local minimum; thus $f$ has one local minimum and one saddle point."
+    ],
+    "note": ""
+  },
+  "s2016-1-12": {
+    "answer": "B",
+    "skills": [
+      "lagrange"
+    ],
+    "steps": [
+      "Set $\\nabla f = \\lambda \\nabla g$ for $g(x, y) = x^2 + 2y^2 = 8$: $2x = 2\\lambda x$ and $2y + 2 = 4\\lambda y$.",
+      "From $2x(1 - \\lambda) = 0$, either $x = 0$ or $\\lambda = 1$.",
+      "If $x = 0$, the constraint gives $y = \\pm 2$ with $f(0, 2) = 8$ and $f(0, -2) = 0$; if $\\lambda = 1$, then $2y + 2 = 4y$ gives $y = 1$ and $x = \\pm\\sqrt{6}$ with $f(\\pm\\sqrt{6}, 1) = 9$.",
+      "Comparing all candidate values shows the absolute maximum is $9$ and the absolute minimum is $0$."
+    ],
+    "note": ""
+  }
+}

@@ -1,0 +1,16 @@
+[
+ {"skill": "vector-ops", "start": 1355.7, "end": 1480.72, "type": "explain", "what": "How to write the vector from one point to another: destination minus start, in brackets or with i and j"},
+ {"skill": "vector-ops", "start": 1480.72, "end": 1637.07, "type": "example", "what": "Vector from P(1,2) to Q(3,-5), what its components mean as steps, and why QP is the negative of PQ"},
+ {"skill": "vector-ops", "start": 1672.47, "end": 1801.04, "type": "explain", "what": "Magnitude of a vector as the hypotenuse of a triangle, computed for u = <1,2>"},
+ {"skill": "vector-ops", "start": 1801.04, "end": 2003.58, "type": "explain", "what": "Adding and subtracting vectors component by component, and the head-to-tail picture"},
+ {"skill": "vector-ops", "start": 2040.73, "end": 2244.92, "type": "explain", "what": "What a unit vector is and how dividing by the magnitude produces one"},
+ {"skill": "vector-ops", "start": 2099.52, "end": 2244.92, "type": "example", "what": "Unit vector along v = <1,2,3>, then the opposite direction, then a vector of length 3 along v"},
+ {"skill": "spheres-space", "start": 2456.3, "end": 2524.92, "type": "explain", "what": "Equation of a sphere with center (h,k,l) and radius r, built up from the circle equation"},
+ {"skill": "spheres-space", "start": 2291.48, "end": 2456.3, "type": "explain", "what": "How shapes change from the plane to space: x = 5 is a line in 2D but a plane in 3D"},
+ {"skill": "dot-product", "start": 2542.54, "end": 2757.44, "type": "explain", "what": "The dot product: how to compute it, why it is a scalar, its link to the angle, and the test for perpendicular vectors"},
+ {"skill": "dot-product", "start": 2678.87, "end": 2757.44, "type": "explain", "what": "The formula |u||v|cos(theta) and why a zero dot product means perpendicular vectors"},
+ {"skill": "dot-product", "start": 2565.7, "end": 2644.43, "type": "example", "what": "Dot product of <1,2,3> and <4,5,6>, which gives 32"},
+ {"skill": "projection", "start": 2644.43, "end": 2695.67, "type": "explain", "what": "Brief remark that the dot product is tied to projection, the shadow of one vector on another (no projection formula is given)"},
+ {"skill": "cross-product", "start": 2827.84, "end": 3120.53, "type": "explain", "what": "Cross product as a 3 by 3 determinant with i, j, k, including the minus sign on j and what reversing the order does"},
+ {"skill": "cross-product", "start": 2838.31, "end": 3089.95, "type": "example", "what": "Cross product of <2,1,1> and <5,0,1> worked step by step to get <1,3,-5>"}
+]

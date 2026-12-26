@@ -1,0 +1,12 @@
+[
+ {"skill": "chain-rule", "start": 639.91, "end": 959.24, "type": "explain", "what": "Chain rule for z(x,y) with x and y depending on t: go down each branch of the tree, multiply along it, and add the branches."},
+ {"skill": "chain-rule", "start": 361.5, "end": 517.84, "type": "explain", "what": "Tree diagrams for tracking which variable depends on which, where each step down is a derivative."},
+ {"skill": "chain-rule", "start": 210.68, "end": 355.8, "type": "explain", "what": "Review of the one-variable chain rule dy/dt = dy/dx times dx/dt."},
+ {"skill": "chain-rule", "start": 558.31, "end": 1073.24, "type": "example", "what": "Find dz/dt for z = x^3 + y^2 with x = cos t and y = ln t, using a tree diagram."},
+ {"skill": "chain-rule", "start": 1080.6, "end": 1194.89, "type": "example", "what": "Check dz/dt for z = x^3 + y^2 by substituting x = cos t and y = ln t before differentiating."},
+ {"skill": "chain-rule", "start": 1275.16, "end": 1714.8, "type": "example", "what": "Find the partial of z with respect to u for z = sin(x + y), x = u^2 + v, y = 1 - 2uv."},
+ {"skill": "chain-rule", "start": 1893.7, "end": 2028.92, "type": "example", "what": "Find the partial of z with respect to v for z = sin(x + y), x = u^2 + v, y = 1 - 2uv."},
+ {"skill": "implicit-diff", "start": 2267.28, "end": 2658.72, "type": "explain", "what": "Move everything to one side as F(x,y) = 0 and use the tree to derive dy/dx = -F_x/F_y, shown on x^2 + 2y^2 = 4."},
+ {"skill": "implicit-diff", "start": 2081.14, "end": 2210.93, "type": "example", "what": "Find dy/dx for x^2 + 2y^2 = 4 with ordinary single-variable implicit differentiation."},
+ {"skill": "implicit-diff", "start": 2748.45, "end": 3168.97, "type": "example", "what": "Find the partial of z with respect to y when xy + yz + xz = 3 defines z as a function of x and y."}
+]

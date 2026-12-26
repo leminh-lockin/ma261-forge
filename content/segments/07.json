@@ -1,0 +1,6 @@
+[
+ {"skill": "projectiles", "start": 2216.62, "end": 2526.09, "type": "explain", "what": "Integrate the acceleration to get velocity and again to get position, using the initial velocity and initial position to fix each vector constant."},
+ {"skill": "projectiles", "start": 1901.16, "end": 2231.64, "type": "explain", "what": "Projectile setup with gravity only, and what time of flight, range and maximum height mean."},
+ {"skill": "projectiles", "start": 2499.42, "end": 2935.26, "type": "example", "what": "Object launched from the origin with initial velocity (1.25, 2.5, 5) and g = 10: find the time of flight, range and maximum height (the lecturer says 1.5 m, but the height formula gives 1.25 m)."},
+ {"skill": "projectiles", "start": 2941.18, "end": 3172.49, "type": "example", "what": "Same launch with the initial velocity doubled: the time of flight doubles and the range becomes four times as large."}
+]

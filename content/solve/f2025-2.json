@@ -1,0 +1,161 @@
+{
+  "f2025-2-1": {
+    "answer": "C",
+    "skills": [
+      "double-rect",
+      "pre-integration"
+    ],
+    "steps": [
+      "Because $R$ is a rectangle and the integrand factors into a function of $x$ times a function of $y$, separate the double integral: $\\iint_R xy\\sin(x^2)\\,dA = \\left(\\int_0^{\\sqrt{\\pi/2}} x\\sin(x^2)\\,dx\\right)\\left(\\int_0^1 y\\,dy\\right)$.",
+      "For the $x$-integral, substitute $u = x^2$ ($du = 2x\\,dx$) to get $\\frac{1}{2}\\int_0^{\\pi/2} \\sin(u)\\,du = \\frac{1}{2}\\bigl[-\\cos(u)\\bigr]_0^{\\pi/2} = \\frac{1}{2}(0 + 1) = \\frac{1}{2}$.",
+      "For the $y$-integral, compute $\\int_0^1 y\\,dy = \\left[\\frac{y^2}{2}\\right]_0^1 = \\frac{1}{2}$.",
+      "Multiply the two results: $\\frac{1}{2} \\cdot \\frac{1}{2} = \\frac{1}{4}$."
+    ],
+    "note": ""
+  },
+  "f2025-2-2": {
+    "answer": "F",
+    "skills": [
+      "greens-circulation",
+      "double-rect"
+    ],
+    "steps": [
+      "Identify $P(x,y) = x^2y$ and $Q(x,y) = xy^2$, so $\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} = y^2 - x^2$.",
+      "Since $C$ is oriented counterclockwise around the rectangle $R = [0,2] \\times [0,3]$, Green's Theorem gives $\\int_C x^2y\\,dx + xy^2\\,dy = \\int_0^2 \\int_0^3 (y^2 - x^2)\\,dy\\,dx$.",
+      "Integrate with respect to $y$: $\\int_0^3 (y^2 - x^2)\\,dy = \\left[\\frac{y^3}{3} - x^2y\\right]_0^3 = 9 - 3x^2$.",
+      "Integrate with respect to $x$: $\\int_0^2 (9 - 3x^2)\\,dx = \\left[9x - x^3\\right]_0^2 = 18 - 8 = 10$."
+    ],
+    "note": ""
+  },
+  "f2025-2-3": {
+    "answer": "C",
+    "skills": [
+      "lagrange"
+    ],
+    "steps": [
+      "Let $g(x,y) = x^2 + xy + y^2 = 9$. The Lagrange equations $\\nabla f = \\lambda \\nabla g$ give $ye^{xy} = \\lambda(2x + y)$ and $xe^{xy} = \\lambda(x + 2y)$.",
+      "If $\\lambda = 0$, then $x = y = 0$, which violates the constraint, so $\\lambda \\neq 0$. Multiplying the first equation by $x$ and the second by $y$ gives $\\lambda x(2x+y) = \\lambda y(x+2y)$, which simplifies to $2\\lambda(x^2 - y^2) = 0$, so $y = x$ or $y = -x$.",
+      "For $y = x$, the constraint $3x^2 = 9$ gives $x^2 = 3$, so $xy = 3$ and $f(x,y) = e^3$.",
+      "For $y = -x$, the constraint $x^2 = 9$ gives $x^2 = 9$, so $xy = -9$ and $f(x,y) = e^{-9}$. Thus the absolute maximum is $e^3$ and the absolute minimum is $e^{-9}$."
+    ],
+    "note": ""
+  },
+  "f2025-2-4": {
+    "answer": "B",
+    "skills": [
+      "scalar-line",
+      "pre-integration"
+    ],
+    "steps": [
+      "Parametrize $C$ as $\\vec{r}(t) = \\langle t, \\frac{1}{2}t^2 \\rangle$ for $1 \\le t \\le \\sqrt{3}$, giving $\\vec{r}'(t) = \\langle 1, t \\rangle$ and $ds = \\sqrt{1 + t^2}\\,dt$.",
+      "Evaluate $f$ along the curve: $f\\left(t, \\frac{1}{2}t^2\\right) = \\frac{3t^3}{\\frac{1}{2}t^2} = 6t$.",
+      "Set up the integral and substitute $u = 1 + t^2$ ($du = 2t\\,dt$): $\\int_1^{\\sqrt{3}} 6t\\sqrt{1 + t^2}\\,dt = \\int_2^4 3\\sqrt{u}\\,du$.",
+      "Evaluate to get $\\left[2u^{3/2}\\right]_2^4 = 2(8 - 2\\sqrt{2}) = 16 - 4\\sqrt{2}$."
+    ],
+    "note": ""
+  },
+  "f2025-2-5": {
+    "answer": "F",
+    "skills": [
+      "curl"
+    ],
+    "steps": [
+      "Write $\\vec{F} = \\langle P, Q, R \\rangle = \\langle xy, yz, xyz \\rangle$ and use $\\nabla \\times \\vec{F} = \\langle R_y - Q_z,\\; P_z - R_x,\\; Q_x - P_y \\rangle$.",
+      "Compute the partial derivatives to obtain $\\nabla \\times \\vec{F} = \\langle xz - y,\\; 0 - yz,\\; 0 - x \\rangle = \\langle xz - y, -yz, -x \\rangle$.",
+      "Evaluate at $(1,1,1)$: $\\nabla \\times \\vec{F}(1,1,1) = \\langle 1 - 1, -1, -1 \\rangle = \\langle 0, -1, -1 \\rangle$."
+    ],
+    "note": ""
+  },
+  "f2025-2-6": {
+    "answer": "D",
+    "skills": [
+      "triple-integrals"
+    ],
+    "steps": [
+      "The plane through $(1,0,0)$, $(0,1,0)$, and $(0,0,1)$ has equation $x + y + z = 1$, so $D$ is defined by $x \\ge 0$, $y \\ge 0$, $z \\ge 0$, and $x + y + z \\le 1$.",
+      "For fixed $(x,y)$ in the base triangle, $z$ runs from $0$ to $1 - x - y$.",
+      "The base triangle in the $xy$-plane satisfies $0 \\le x \\le 1$ and $0 \\le y \\le 1 - x$, giving $\\int_0^1 \\int_0^{1-x} \\int_0^{1-x-y} f(x,y,z)\\,dz\\,dy\\,dx$."
+    ],
+    "note": ""
+  },
+  "f2025-2-7": {
+    "answer": "C",
+    "skills": [
+      "spherical"
+    ],
+    "steps": [
+      "Convert the sphere $x^2 + y^2 + (z - 1)^2 = 1$ (i.e., $x^2 + y^2 + z^2 = 2z$) to spherical coordinates: $\\rho^2 = 2\\rho\\cos(\\varphi)$, so $\\rho = 2\\cos(\\varphi)$.",
+      "Convert the plane $z = \\frac{1}{2}$ to spherical coordinates: $\\rho\\cos(\\varphi) = \\frac{1}{2}$, so $\\rho = \\frac{1}{2}\\sec(\\varphi)$. Above the plane and inside the sphere, $\\frac{1}{2}\\sec(\\varphi) \\le \\rho \\le 2\\cos(\\varphi)$.",
+      "Find where the surfaces intersect: $\\frac{1}{2}\\sec(\\varphi) = 2\\cos(\\varphi) \\implies \\cos^2(\\varphi) = \\frac{1}{4}$. Since $z > 0$, $\\cos(\\varphi) = \\frac{1}{2}$, so $0 \\le \\varphi \\le \\frac{\\pi}{3}$ and $0 \\le \\theta \\le 2\\pi$.",
+      "Using $dV = \\rho^2\\sin(\\varphi)\\,d\\rho\\,d\\varphi\\,d\\theta$, the volume is $\\int_0^{2\\pi} \\int_0^{\\pi/3} \\int_{\\frac{1}{2}\\sec(\\varphi)}^{2\\cos(\\varphi)} \\rho^2\\sin(\\varphi)\\,d\\rho\\,d\\varphi\\,d\\theta$."
+    ],
+    "note": ""
+  },
+  "f2025-2-8": {
+    "answer": "D",
+    "skills": [
+      "work-integrals"
+    ],
+    "steps": [
+      "Parametrize the segment from $(2,3)$ to $(3,7)$ by $\\vec{r}(t) = \\langle 2 + t, 3 + 4t \\rangle$ for $0 \\le t \\le 1$, so $\\vec{r}'(t) = \\langle 1, 4 \\rangle$.",
+      "Evaluate $\\vec{F} = \\langle y, 1 \\rangle$ along $C$: $\\vec{F}(\\vec{r}(t)) = \\langle 3 + 4t, 1 \\rangle$.",
+      "Compute the dot product: $\\vec{F}(\\vec{r}(t)) \\cdot \\vec{r}'(t) = (3 + 4t)(1) + (1)(4) = 7 + 4t$.",
+      "Integrate over $0 \\le t \\le 1$: $\\int_0^1 (7 + 4t)\\,dt = \\left[7t + 2t^2\\right]_0^1 = 9$."
+    ],
+    "note": ""
+  },
+  "f2025-2-9": {
+    "answer": "F",
+    "skills": [
+      "cylindrical",
+      "triple-integrals"
+    ],
+    "steps": [
+      "In cylindrical coordinates, the first-octant region inside $x^2 + y^2 = 1$ and below $z = 1$ is $0 \\le \\theta \\le \\frac{\\pi}{2}$, $0 \\le r \\le 1$, and $0 \\le z \\le 1$, with $dV = r\\,dz\\,dr\\,d\\theta$.",
+      "Set up the integral and integrate with respect to $z$: $\\int_0^1 (r\\cos\\theta + r\\sin\\theta + z)r\\,dz = r^2(\\cos\\theta + \\sin\\theta) + \\frac{1}{2}r$.",
+      "Integrate with respect to $r$: $\\int_0^1 \\left(r^2(\\cos\\theta + \\sin\\theta) + \\frac{1}{2}r\\right)dr = \\frac{1}{3}(\\cos\\theta + \\sin\\theta) + \\frac{1}{4}$.",
+      "Integrate with respect to $\\theta$: $\\int_0^{\\pi/2} \\left(\\frac{1}{3}(\\cos\\theta + \\sin\\theta) + \\frac{1}{4}\\right)d\\theta = \\left[\\frac{1}{3}(\\sin\\theta - \\cos\\theta) + \\frac{\\theta}{4}\\right]_0^{\\pi/2} = \\frac{2}{3} + \\frac{\\pi}{8}$."
+    ],
+    "note": ""
+  },
+  "f2025-2-10": {
+    "answer": "B",
+    "skills": [
+      "mass-center",
+      "polar-integrals"
+    ],
+    "steps": [
+      "In polar coordinates, the quarter disk is $0 \\le r \\le 1$, $0 \\le \\theta \\le \\frac{\\pi}{2}$, and the density is $\\delta(x,y) = r^2$.",
+      "Compute the moment $M_y = \\iint_R x\\delta(x,y)\\,dA = \\int_0^{\\pi/2} \\int_0^1 (r\\cos\\theta)(r^2)r\\,dr\\,d\\theta = \\left(\\int_0^{\\pi/2} \\cos\\theta\\,d\\theta\\right)\\left(\\int_0^1 r^4\\,dr\\right) = 1 \\cdot \\frac{1}{5} = \\frac{1}{5}$.",
+      "Divide by the given mass $m = \\frac{\\pi}{8}$ to find $\\bar{x} = \\frac{M_y}{m} = \\frac{1/5}{\\pi/8} = \\frac{8}{5\\pi}$.",
+      "By symmetry of the region and density across $y = x$, $\\bar{y} = \\bar{x} = \\frac{8}{5\\pi}$, so $(\\bar{x}, \\bar{y}) = \\left(\\frac{8}{5\\pi}, \\frac{8}{5\\pi}\\right)$."
+    ],
+    "note": ""
+  },
+  "f2025-2-11": {
+    "answer": "B",
+    "skills": [
+      "order-reversal",
+      "pre-integration"
+    ],
+    "steps": [
+      "The region of integration is $0 \\le y \\le 1$ and $\\sqrt{y} \\le x \\le 1$, which is equivalent to $0 \\le x \\le 1$ and $0 \\le y \\le x^2$.",
+      "Reverse the order of integration: $\\int_0^1 \\int_0^{x^2} e^{x^3}\\,dy\\,dx = \\int_0^1 x^2 e^{x^3}\\,dx$.",
+      "Substitute $u = x^3$ ($du = 3x^2\\,dx$) to evaluate $\\frac{1}{3}\\int_0^1 e^u\\,du = \\frac{1}{3}\\bigl[e^u\\bigr]_0^1 = \\frac{e - 1}{3}$."
+    ],
+    "note": ""
+  },
+  "f2025-2-12": {
+    "answer": "D",
+    "skills": [
+      "conservative-test",
+      "vector-fields"
+    ],
+    "steps": [
+      "For a 2D vector field $\\vec{F} = \\langle P, Q \\rangle$ with continuous partial derivatives to be a gradient field, it must satisfy $\\frac{\\partial Q}{\\partial x} = \\frac{\\partial P}{\\partial y}$.",
+      "Testing statement D, $\\vec{F} = \\langle y, 0 \\rangle$ has $\\frac{\\partial Q}{\\partial x} = 0$ and $\\frac{\\partial P}{\\partial y} = 1$, which are unequal, so $\\vec{F}$ is not a gradient field.",
+      "The remaining statements are true: $\\varphi = \\frac{1}{2}(x^2+y^2)$ gives circles (A), linear potentials give lines (B), $\\varphi = \\frac{1}{2}(x^2-y^2)$ gives hyperbolas (C), $\\nabla(xe^{yz}+\\cos(xy))$ matches $\\vec{F}$ (E), and $\\varphi = x^2+y$ gives parabolas (F). Thus D is false."
+    ],
+    "note": ""
+  }
+}

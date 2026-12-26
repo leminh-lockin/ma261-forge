@@ -1,0 +1,127 @@
+{
+  "muse_partials.linear_approx_reverse_partial#0": {
+    "answer": "E",
+    "why": "Using L(-3.3,-0.2) = 1 + (-5)(-0.3) + f_y(-3,0)(-0.2) = 2.9 gives 2.5 - 0.2 f_y(-3,0) = 2.9, so f_y(-3,0) = -2.",
+    "issue": ""
+  },
+  "surf_flux.find_error_setup#0": {
+    "answer": "B",
+    "why": "For z = -2x^2 - 2y^2 + 18, N = <4x, 4y, 1> is the upward normal rather than the requested downward normal <-4x, -4y, -1>, while Steps 2 and 3 follow consistently from Step 1.",
+    "issue": ""
+  },
+  "surf_stokes.largest_circulation#0": {
+    "answer": "E",
+    "why": "Since curl F = <-8, -1, -4> is constant with magnitude sqrt(64+1+16) = 9, Stokes' theorem gives a maximum circulation of ||curl F|| * pi*3^2 = 9 * 9pi = 81pi.",
+    "issue": ""
+  },
+  "int_spherical.variable_density_mass#0": {
+    "answer": "C",
+    "why": "In spherical coordinates on the first octant, M = (int_0^{pi/2} dtheta)(int_0^{pi/2} sin phi dphi)(int_3^4 4rho^3 drho) = (pi/2)(1)(4^4 - 3^4) = 175pi/2.",
+    "issue": ""
+  },
+  "int_spherical.reverse_cone_angle#0": {
+    "answer": "D",
+    "why": "The spherical sector volume 2pi(1 - cos phi_0)(6^3/3) = 144pi(1 - cos phi_0) equals 144pi/25, so cos phi_0 = 24/25, sin phi_0 = 7/25, and m = cot phi_0 = 24/7.",
+    "issue": ""
+  },
+  "int_polar.cyl_center_of_mass#0": {
+    "answer": "C",
+    "why": "Horizontal cross-sections at height z in [0,18] have area A(z) = pi*z/2, so z_bar = (int_0^{18} z^2 dz)/(int_0^{18} z dz) = (2/3)*18 = 12.",
+    "issue": ""
+  },
+  "geom_vectors.work_broken_path#0": {
+    "answer": "C",
+    "why": "Because F = <3, -3, -2> is constant, the total work is F dot (R - P) = <3, -3, -2> dot <-3, 0, -4> = -9 + 0 + 8 = -1.",
+    "issue": ""
+  },
+  "int_spherical.point_to_spherical#0": {
+    "answer": "C",
+    "why": "For P(-6, 2sqrt(3), -4), rho = sqrt(36+12+16) = 8, cos phi = -4/8 = -1/2 gives phi = 2pi/3, and (x, y) in QII with tan theta = -1/sqrt(3) gives theta = 5pi/6.",
+    "issue": ""
+  },
+  "vec_line.grad_field_eval#0": {
+    "answer": "C",
+    "why": "grad phi = <-2xy + z, -x^2 - 4yz, x - 2y^2>, which at (-2, -1, -1) evaluates to (-4 - 1, -4 - 4, -2 - 2) = (-5, -8, -4).",
+    "issue": ""
+  },
+  "surf_flux.cone_flux#0": {
+    "answer": "B",
+    "why": "With upward normal N = <-2x/r, -2y/r, 1> on z = 2r (0 <= r <= 2), the flux is int_0^{2pi} int_0^2 ((-2cos^2 theta - 6sin^2 theta + 2)r^2 - r) dr dtheta = int_0^2 (-4pi r^2 - 2pi r) dr = -44pi/3.",
+    "issue": ""
+  },
+  "pd_gradient.recover_from_directional#0": {
+    "answer": "C",
+    "why": "With unit directions u_1 = <-4/5, -3/5> and u_2 = <-4/5, 3/5>, solving -4a - 3b = -25 and -4a + 3b = -55 yields grad f(P) = (10, -5).",
+    "issue": ""
+  },
+  "int_order.split_one_to_two#0": {
+    "answer": "A",
+    "why": "The curves x = sqrt(y) and x = 6 - y/8 meet at (4, 16), so reversing order yields 0 <= y <= x^2 for 0 <= x <= 4 and 0 <= y <= 48 - 8x for 4 <= x <= 6.",
+    "issue": ""
+  },
+  "muse_curves.rate_of_speed_change#0": {
+    "answer": "B",
+    "why": "The signed rate of change of speed is (v dot a)/||v|| = (4(-1) + 1(3))/sqrt(4^2 + 1^2) = -1/sqrt(17) = -sqrt(17)/17.",
+    "issue": ""
+  },
+  "muse_transfer.constrained_direction_on_sphere#0": {
+    "answer": "E",
+    "why": "Projecting grad f = <-6, 1, -8> onto the tangent plane y = 4 (normal <0, 1, 0>) at P(0, 4, 0) gives <-6, 0, -8>, whose unit vector is <-3/5, 0, -4/5>.",
+    "issue": ""
+  },
+  "vec_green.loop_area#0": {
+    "answer": "A",
+    "why": "By Green's theorem for the counterclockwise loop, A = -oint y dx = -int_{-1}^1 (t - t^3)(-4t) dt = int_{-1}^1 (4t^2 - 4t^4) dt = 2(4/3 - 4/5) = 16/15.",
+    "issue": ""
+  },
+  "curves_motion.motion_counterexample#0": {
+    "answer": "D",
+    "why": "q(t) = <2cos(2t), 2sin(2t), 0> is smooth with constant speed ||v(t)|| = 4 for all t, yet has nonzero centripetal acceleration a(t) = <-8cos(2t), -8sin(2t), 0>.",
+    "issue": ""
+  },
+  "geom_quadrics.radical_level_equation#0": {
+    "answer": "D",
+    "why": "Squaring sqrt(4x^2 + 2y^2 + 3z^2 + 2) = 7 gives the equivalent equation 4x^2 + 2y^2 + 3z^2 + 2 = 49, or 4x^2 + 2y^2 + 3z^2 = 47.",
+    "issue": ""
+  },
+  "muse_curves.velocity_from_speed_and_direction#0": {
+    "answer": "D",
+    "why": "Since ||<-5, 12>|| = 13, the velocity is 11 * <-5/13, 12/13>, whose y-component is 132/13.",
+    "issue": ""
+  },
+  "geom_lines_planes.angle_line_plane#0": {
+    "answer": "B",
+    "why": "With line direction v = <-1, -2, 1> and plane normal n = <2, 1, 1>, sin alpha = |v dot n|/(||v|| ||n||) = |-3|/(sqrt(6)*sqrt(6)) = 1/2, so alpha = pi/6.",
+    "issue": ""
+  },
+  "muse_geometry.parallelogram_from_diagonals#0": {
+    "answer": "B",
+    "why": "The area from diagonals d_1 = <1, -2, -2> and d_2 = <1, 2, 3> is (1/2)||d_1 x d_2|| = (1/2)||<-2, -5, 4>|| = sqrt(45)/2 = 3sqrt(5)/2.",
+    "issue": ""
+  },
+  "muse_transfer.gradient_field_must_hold#0": {
+    "answer": "B",
+    "why": "By the Fundamental Theorem for Line Integrals, the line integral of F = grad f around every closed piecewise smooth curve equals f(P) - f(P) = 0.",
+    "issue": ""
+  },
+  "repair.sub_limits#0": {
+    "answer": "C",
+    "why": "With u = x^2 + 2, x dx = (1/2) du and x in [2, 4] maps to u in [6, 18], yielding (1/2) int_6^{18} u^3 du.",
+    "issue": ""
+  },
+  "surf_stokes.sphere_pieces#0": {
+    "answer": "C",
+    "why": "By Stokes' theorem on the equator C (counterclockwise from above), oint_C F dot dr = 8, so the upward disk gives A = 8, the outward lower hemisphere reverses boundary orientation to B = -8, and the whole sphere gives E = 8 + (-8) = 0.",
+    "issue": ""
+  },
+  "vec.zero_products#0": {
+    "answer": "D",
+    "why": "From (u dot v)^2 + ||u x v||^2 = ||u||^2 ||v||^2 = 0, we must have ||u|| = 0 or ||v|| = 0, so at least one vector is the zero vector.",
+    "issue": ""
+  },
+  "opt_lagrange.geometric_tangency#0": {
+    "answer": "D",
+    "why": "At P_0 = (-3, -2), grad f(P_0) = <-3, -2> and grad g(P_0) = <-6, -4> are parallel (with lambda = 1/2), so the level curve of f is tangent to the constraint curve g(x, y) = 13.",
+    "issue": ""
+  }
+}

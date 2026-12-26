@@ -1,0 +1,12 @@
+[
+  {"skill": "linear-approx", "start": 264.92, "end": 421.68, "type": "explain", "what": "Review of the one-variable case: the tangent line approximates a curve near the point of tangency."},
+  {"skill": "tangent-planes", "start": 421.68, "end": 603.28, "type": "explain", "what": "Picture of the tangent plane as the surface version of the tangent line."},
+  {"skill": "tangent-planes", "start": 583.91, "end": 1327.82, "type": "explain", "what": "Why the gradient of F = f(x,y) - z is normal to the tangent plane, using curves on the surface and the chain rule."},
+  {"skill": "tangent-planes", "start": 1316.25, "end": 1611.77, "type": "explain", "what": "Writing the tangent plane equation from the normal vector, both with F = 0 and directly for z = f(x,y)."},
+  {"skill": "tangent-planes", "start": 1591.15, "end": 1926.2, "type": "example", "what": "Tangent plane to the cone z = sqrt(x^2+y^2) at the point (3,4,5)."},
+  {"skill": "linear-approx", "start": 1941.8, "end": 2096.16, "type": "explain", "what": "Near the point of tangency the tangent plane is close to the surface and is easier to evaluate than the function."},
+  {"skill": "linear-approx", "start": 1966.84, "end": 2238.98, "type": "example", "what": "Approximating sqrt(x^2+y^2) at (3.01, 3.99) with the tangent plane at (3,4,5) and comparing with the true value."},
+  {"skill": "linear-approx", "start": 2327.8, "end": 2504.21, "type": "explain", "what": "Rewriting the tangent plane equation as the differential dz = f_x dx + f_y dy to estimate a change in z."},
+  {"skill": "linear-approx", "start": 2472.43, "end": 2788.7, "type": "example", "what": "Estimating the change in z = x^2 y when x goes from 1 to 1.01 and y goes from 3 to 2.91."},
+  {"skill": "linear-approx", "start": 2788.7, "end": 2859.87, "type": "explain", "what": "What a differential is good for: measuring how sensitive an output is to small changes, with an aircraft illustration."}
+]

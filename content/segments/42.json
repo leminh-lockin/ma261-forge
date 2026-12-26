@@ -1,0 +1,19 @@
+[
+ {"skill": "divergence-theorem", "start": 216.5, "end": 338.6, "type": "explain", "what": "When the divergence theorem applies (closed surface, field defined everywhere inside, outward normal) and what it says."},
+ {"skill": "divergence-theorem", "start": 177.16, "end": 434.16, "type": "example", "what": "Find the flux of F = (4x, -z, x) out of the closed upper unit hemisphere with its base disk, giving 8 pi/3."},
+ {"skill": "divergence-theorem", "start": 439.48, "end": 607.25, "type": "explain", "what": "When the divergence is 1 the flux integral equals the enclosed volume, just as Green's theorem can give an area."},
+ {"skill": "greens-flux", "start": 485.62, "end": 573.03, "type": "explain", "what": "Use Green's theorem to find area: when g_x - f_y = 1, the circulation integral equals the area of the enclosed region."},
+ {"skill": "divergence-open", "start": 864.15, "end": 909.4, "type": "explain", "what": "The divergence theorem for a hollowed-out solid: integrate the divergence over the outer volume and subtract the inner volume."},
+ {"skill": "divergence-open", "start": 639.01, "end": 1030.93, "type": "example", "what": "Find the flux for the region between a capped cylinder of radius 2 along the y-axis and the unit sphere inside it, for a field with divergence 6, giving 88 pi."},
+ {"skill": "arc-parameter", "start": 1086.16, "end": 1321.39, "type": "example", "what": "Find the x-coordinate of a particle on r(t) = (2t, 1-2t, 5+t) after it has traveled a distance of 3, using the arc length function s(t) = 3t."},
+ {"skill": "directional", "start": 1448.35, "end": 1514.77, "type": "explain", "what": "The directional derivative is the gradient dotted with a unit vector that specifies the direction."},
+ {"skill": "directional", "start": 1390.2, "end": 1628.37, "type": "example", "what": "Find the directional derivative of f = 5 - 4x^2 - 3y at (x,y) toward the origin by normalizing the vector (-x,-y)."},
+ {"skill": "gradient", "start": 1628.37, "end": 1814.31, "type": "explain", "what": "What the gradient tells you: direction of greatest increase, magnitude as the maximum directional derivative, and being perpendicular to level curves."},
+ {"skill": "critical-points", "start": 1879.85, "end": 2095.29, "type": "example", "what": "Find the critical points (0,0) and (-1,1) of f = 2x^3 - 6xy - 3y^2 by setting both partial derivatives to zero."},
+ {"skill": "second-derivative-test", "start": 2095.29, "end": 2253.09, "type": "example", "what": "Classify the critical points of f = 2x^3 - 6xy - 3y^2 with the discriminant: a saddle at (0,0) and a maximum at (-1,1)."},
+ {"skill": "second-derivative-test", "start": 2258.29, "end": 2309.36, "type": "explain", "what": "When D = 0 the test is inconclusive, so you check how the function behaves at neighboring points."},
+ {"skill": "higher-partials", "start": 2334.13, "end": 2554.79, "type": "example", "what": "Compute the mixed second partial of f = cos(xy), differentiating in y first and then in x with the product rule."},
+ {"skill": "potentials", "start": 2603.9, "end": 2965.68, "type": "example", "what": "Find the potential function of F = (3x^2 y + 2xy, x^3 + x^2) by integrating in x and matching the y component, giving x^3 y + x^2 y + C."},
+ {"skill": "ftli", "start": 2965.68, "end": 3079.67, "type": "explain", "what": "Why potentials matter: for a conservative field the line integral is phi at the end minus phi at the start, whatever the path."},
+ {"skill": "conservative-test", "start": 3021.21, "end": 3079.67, "type": "explain", "what": "Check whether a field is conservative by testing that its curl is the zero vector, which makes the path irrelevant."}
+]

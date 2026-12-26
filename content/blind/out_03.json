@@ -1,0 +1,127 @@
+{
+  "surf_stokes.find_parameter#0": {
+    "answer": "E",
+    "why": "By Stokes' theorem, curl F = <k, 2, 1> dotted with the plane normal <-1, 2, 1> equals 5 - k, which vanishes when k = 5.",
+    "issue": ""
+  },
+  "surf_flux.equivalent_setup#0": {
+    "answer": "C",
+    "why": "With positive y-oriented normal vector N = <-2x, 1, -1> and y = x^2 + z, F . N = (-3)(-2x) + (-2(x^2 + z))(1) + (-3x)(-1) = -2x^2 + 9x - 2z over 0 <= x <= 3, 0 <= z <= 1.",
+    "issue": ""
+  },
+  "surf_stokes.surface_with_rim#0": {
+    "answer": "E",
+    "why": "Setting z = 1 in the cone z = 5 - sqrt(x^2 + y^2) gives sqrt(x^2 + y^2) = 4, so the piece z >= 1 has boundary solely the circle x^2 + y^2 = 16 in z = 1.",
+    "issue": ""
+  },
+  "geom_lines_planes.missing_info_plane#0": {
+    "answer": "C",
+    "why": "With PQ = <-1, -1, 1>, only R(2, -2, -3) gives a noncollinear vector PR = <-1, -3, -5> (whereas A is not orthogonal to PQ, B and D are parallel to PQ, and E's normal is -PQ).",
+    "issue": ""
+  },
+  "repair.power_reduction_integral#0": {
+    "answer": "B",
+    "why": "Using 6 cos^2(3t) = 3 + 3 cos(6t), the integral equals [3t + (1/2) sin(6t)] from 0 to pi/12, which is pi/4 + 1/2.",
+    "issue": ""
+  },
+  "int_order.combine_two_to_one#0": {
+    "answer": "C",
+    "why": "The union of 0 <= y <= 2, 0 <= x <= 2y and 2 <= y <= 6, 0 <= x <= 6 - y is the triangle with 0 <= x <= 4 and x/2 <= y <= 6 - x.",
+    "issue": ""
+  },
+  "surf_param.symmetry_zero#0": {
+    "answer": "D",
+    "why": "The cone z = sqrt(x^2 + y^2), 0 <= z <= 3 is symmetric across the yz-plane while xy^2 is odd in x, so its surface integral is 0.",
+    "issue": ""
+  },
+  "pd_gradient.tangent_plane_parallel#0": {
+    "answer": "D",
+    "why": "Matching <z_x, z_y, -1> = <-4x - 4, -4y + 2, -1> to <4, -6, -1> from 8x - 12y - 2z = -7 gives x = -2, y = 2, and z = -8 + 8 - 8 + 4 - 1 = -5.",
+    "issue": ""
+  },
+  "muse_surfaces.cylinder_side_close#0": {
+    "answer": "E",
+    "why": "On the cylinder r = 3 with outward normal <cos t, sin t, 0> and dS = 3 dt dz, the flux is int_0^4 int_0^(2pi) (6 cos^2 t - 9 sin^2 t) * 3 dt dz = 4 * 3 * (-3pi) = -36pi.",
+    "issue": ""
+  },
+  "geom_lines_planes.line_of_intersection#0": {
+    "answer": "B",
+    "why": "Setting z = t in x + y = 2 - t and 3x + 2y = 8 + t yields x = 4 + 3t and y = -2 - 4t, giving r(t) = <4 + 3t, -2 - 4t, t>.",
+    "issue": ""
+  },
+  "repair.parts_exponential#0": {
+    "answer": "A",
+    "why": "Integrating by parts with u = 9x and dv = e^(-2x) dx gives [-(9/2) x e^(-2x) - (9/4) e^(-2x)] from 0 to 1, which equals 9/4 - 27/(4 e^2).",
+    "issue": ""
+  },
+  "int_polar.cyl_symmetry_vanish#0": {
+    "answer": "C",
+    "why": "The region x^2 + (y - 3)^2 <= 9, 0 <= z <= 4 is symmetric under x -> -x and the integrand x(x^2 + y^2 + z) is odd in x, so its triple integral is 0.",
+    "issue": ""
+  },
+  "muse_transfer.stokes_gradient_plus_rotation#0": {
+    "answer": "C",
+    "why": "By Stokes' theorem on the disk x^2 + y^2 <= 16 in z = 0 with upward normal k, curl F = <0, 0, -6> gives flux (-6)(16pi) = -96pi.",
+    "issue": ""
+  },
+  "pd_gradient.direction_no_change#0": {
+    "answer": "D",
+    "why": "Since grad f(1, 2) = <4xy - 3, 2x^2 + 10>|_{1,2} = <5, 12>, the orthogonal unit vector with u_1 > 0 is <12/13, -5/13>.",
+    "issue": ""
+  },
+  "muse_geometry.symmetric_line_meets_plane#0": {
+    "answer": "E",
+    "why": "Substituting x = 1 + t, y = -1, z = 3t into -x - y - 2z = -21 gives -7t = -21, so t = 3 and x = 4.",
+    "issue": ""
+  },
+  "surf_flux.up_down_normal#0": {
+    "answer": "C",
+    "why": "For z = g(x, y) = 4xy - 4x + 5 oriented downward, the area-weighted normal is N = <g_x, g_y, -1> = <4y - 4, 4x, -1>.",
+    "issue": ""
+  },
+  "geom_quadrics.logarithmic_levels#0": {
+    "answer": "E",
+    "why": "On (x - 2)^2 + y^2 + z^2 < 16, the argument 16 - (x - 2)^2 - y^2 - z^2 takes every value in (0, 16], so its logarithm takes every value in (-infinity, ln(16)].",
+    "issue": ""
+  },
+  "muse_geometry.line_as_two_planes_distance#0": {
+    "answer": "C",
+    "why": "Solving the two planes gives L(t) = <t, t - 2, t - 4>, whose closest point to P(0, 3, 0) occurs at t = 3 with L(3) - P = <3, -2, -1> of length sqrt(14).",
+    "issue": ""
+  },
+  "vec_conservative.noncons_missing_info#0": {
+    "answer": "A",
+    "why": "Since f_y = 4x does not equal g_x = -2y, F is not conservative and the line integral depends on the choice of path C from A to B.",
+    "issue": ""
+  },
+  "int_double.reverse_parabola#0": {
+    "answer": "A",
+    "why": "The region 0 <= x <= 3, 0 <= y <= 4x^2 has y ranging from 0 to 36 and, for each y, x ranging from sqrt(y)/2 to 3.",
+    "issue": ""
+  },
+  "pd_partials.implicit_gradient#0": {
+    "answer": "A",
+    "why": "Implicitly differentiating x^2 + 4y^2 + 4z^2 = 24 gives z_x = -x/(4z) = -1/4 and z_y = -y/z = -1/2 at (2, 1, 2).",
+    "issue": ""
+  },
+  "curves_length.helix_turns#0": {
+    "answer": "E",
+    "why": "The speed is ||r'(t)|| = sqrt((-32 sin 4t)^2 + (32 cos 4t)^2 + 24^2) = sqrt(1600) = 40, so the arc length over [0, 3pi/2] is 40 * (3pi/2) = 60pi.",
+    "issue": ""
+  },
+  "surf_stokes.tilted_ellipse#0": {
+    "answer": "A",
+    "why": "By Stokes' theorem on z = 2x + 3y + 8 over x^2 + y^2 <= 9, curl F = <2, -2, 1> dotted with upward normal <-2, -3, 1> equals 3, giving 3 * 9pi = 27pi.",
+    "issue": ""
+  },
+  "opt_lagrange.equivalent_scaling#0": {
+    "answer": "E",
+    "why": "Scaling the constraint equation by 5 leaves the feasible set and maximizer P_0 unchanged, while grad G = 5 grad g forces the multiplier to become lambda_0 / 5.",
+    "issue": ""
+  },
+  "mixed.gradient_flow#0": {
+    "answer": "A",
+    "why": "By the chain rule, d/dt c(r(t)) = grad c(r(t)) . r'(t) = <c_x, c_y> . <-c_y, c_x> = 0.",
+    "issue": ""
+  }
+}

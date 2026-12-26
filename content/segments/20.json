@@ -1,0 +1,11 @@
+[
+ {"skill": "polar-integrals", "start": 129.7, "end": 337.32, "type": "explain", "what": "Quick review of polar coordinates: what r and theta mean and the conversion formulas to and from x and y"},
+ {"skill": "polar-integrals", "start": 460.57, "end": 899.34, "type": "explain", "what": "Why dA becomes r dr d(theta) in polar: the area of a small curved patch, with its extra r"},
+ {"skill": "polar-integrals", "start": 978.42, "end": 1032.87, "type": "explain", "what": "When to choose polar over Cartesian: circles and parts of circles call for polar"},
+ {"skill": "polar-integrals", "start": 2026.85, "end": 2341.81, "type": "explain", "what": "How to find the r bounds by drawing a line from the origin through the region, shown for a region between two circles"},
+ {"skill": "polar-integrals", "start": 904.34, "end": 1596.9, "type": "example", "what": "Integrate cos(x^2 + y^2) over the third-quadrant part of a circle of radius 2, set up in Cartesian and then in polar"},
+ {"skill": "polar-integrals", "start": 1639.22, "end": 2561.72, "type": "example", "what": "Convert a hard Cartesian integral of (x^2 + y^2)^(3/2) to polar, over the region between r = cos(theta) and r = 1"},
+ {"skill": "polar-integrals", "start": 2656.26, "end": 3107.29, "type": "example", "what": "Use polar coordinates to find the volume below the paraboloid z = 4 - x^2 - y^2 and above the plane z = 3"},
+ {"skill": "volume-between", "start": 2803.82, "end": 3107.29, "type": "explain", "what": "Volume between two surfaces: find the shadow from where they intersect, then integrate top minus bottom over it"},
+ {"skill": "volume-between", "start": 2656.26, "end": 3107.29, "type": "example", "what": "Volume between the paraboloid z = 4 - x^2 - y^2 and the plane z = 3, from sketch to answer"}
+]

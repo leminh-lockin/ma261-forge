@@ -1,0 +1,127 @@
+{
+  "surf_param.cover_once#0": {
+    "answer": "D",
+    "why": "Since z = 8 cos(phi) <= 0 with sin(phi) >= 0 on [pi/2, pi], taking pi/2 <= phi <= pi and 0 <= theta <= 2*pi covers the lower hemisphere exactly once up to boundary curves.",
+    "issue": ""
+  },
+  "repair.circle_condition#0": {
+    "answer": "C",
+    "why": "Completing the square gives (x - 1)^2 + (y + 2)^2 = 5 - d, which has positive radius iff 5 - d > 0, i.e., d < 5.",
+    "issue": ""
+  },
+  "opt_lagrange.missing_info_sign_lambda#0": {
+    "answer": "B",
+    "why": "The Lagrange equation grad f(P_0) = -3 grad g(P_0) is only a first-order necessary condition; without second or higher derivatives of f, P_0 can be a constrained local maximum, minimum, or neither.",
+    "issue": ""
+  },
+  "muse_geometry.reflection_across_plane#0": {
+    "answer": "E",
+    "why": "Moving along n = <1, -2, -2> from (-2, 2, 1) hits the plane at t = 1 ((-1, 0, -1)), so the reflection is at t = 2, giving (0, -2, -3) with coordinate sum 0 - 2 - 3 = -5.",
+    "issue": ""
+  },
+  "int_double.triangle_moment#0": {
+    "answer": "A",
+    "why": "Integrating 5xy for 0 <= y <= 4(1 - x/5) and 0 <= x <= 5 yields 40 * int_0^5 x(1 - x/5)^2 dx = 1000 * (1/2 - 2/3 + 1/4) = 250/3.",
+    "issue": ""
+  },
+  "muse_optimization.open_disk_no_maximum#0": {
+    "answer": "B",
+    "why": "The open disk x^2 + y^2 < 4 is not closed, so f(x, y) = 2(x^2 + y^2) < 8 approaches 8 without attaining a maximum, while its absolute minimum 0 is attained at (0, 0).",
+    "issue": ""
+  },
+  "muse_curves.chord_from_curvature_and_arc#0": {
+    "answer": "A",
+    "why": "Constant curvature kappa = 1/8 gives a circle of radius R = 8, so arc length 16*pi/3 subtends angle 2*pi/3 and chord length 2 * 8 * sin(pi/3) = 8*sqrt(3).",
+    "issue": ""
+  },
+  "muse_integrals.cylindrical_paraboloid_setup#0": {
+    "answer": "D",
+    "why": "The paraboloid z = 2r^2 meets z = 8 at r = 2, giving limits 0 <= theta <= 2*pi, 0 <= r <= 2, 2r^2 <= z <= 8 with cylindrical volume element r dz dr dtheta.",
+    "issue": ""
+  },
+  "int_polar.cartesian_to_polar_setup#0": {
+    "answer": "E",
+    "why": "The Cartesian region 0 <= x <= 2*sqrt(2), x <= y <= sqrt(16 - x^2) is the polar sector pi/4 <= theta <= pi/2, 0 <= r <= 4, and 2x dy dx becomes 2(r cos theta) r dr dtheta = 2r^2 cos(theta) dr dtheta.",
+    "issue": ""
+  },
+  "pd_functions.limit_polar_squeeze#0": {
+    "answer": "D",
+    "why": "In polar coordinates the quotient is -5(1 - cos(4r))/(2r^2) = -40 * (1 - cos(4r))/(4r)^2, which tends to -40 * (1/2) = -20 as r -> 0+.",
+    "issue": ""
+  },
+  "muse_geometry.projection_onto_plane#0": {
+    "answer": "E",
+    "why": "With n = <2, -1, 1>, ||v||^2 = 14, ||n||^2 = 6, and v . n = 5, the projection onto the plane has length sqrt(14 - 25/6) = sqrt(59/6) = sqrt(354)/6.",
+    "issue": ""
+  },
+  "mixed.flux_ice_cream#0": {
+    "answer": "B",
+    "why": "The cone is phi = pi/3 where F . n = 0, and on the unit spherical cap F . n = 1, giving flux 2*pi*(1 - cos(pi/3)) = pi (matching the divergence integral of 4*rho over D).",
+    "issue": ""
+  },
+  "geom_vectors.dot_cross_constraints#0": {
+    "answer": "D",
+    "why": "Using w = ((u . w) u - u x (u x w)) / ||u||^2 with ||u||^2 = 3 and u x <3, -4, -1> = <5, 2, 7> gives w = (<-4, -4, 4> - <5, 2, 7>)/3 = <-3, -2, -1>.",
+    "issue": ""
+  },
+  "pd_partials.missing_chain_data#0": {
+    "answer": "B",
+    "why": "By the chain rule, w'(0) = f_x(-1, 2) x'(0) + f_y(-1, 2) y'(0) = 1 - 3 f_y(-1, 2), which cannot be determined without f_y(-1, 2).",
+    "issue": ""
+  },
+  "surf_stokes.valid_swap#0": {
+    "answer": "E",
+    "why": "Only G = <-2y, 4z, -2x> has div G = 0 so that the flux difference equals the triple integral of div G = 0, whereas the other four fields have strictly positive or negative divergence throughout the enclosed solid.",
+    "issue": ""
+  },
+  "pd_partials.cylinder_rates#0": {
+    "answer": "A",
+    "why": "Differentiating V = pi r^2 h gives dV/dt = pi(2rh dr/dt + r^2 dh/dt) = pi(2(2)(5)(1) + 4(-3)) = 8*pi.",
+    "issue": ""
+  },
+  "muse_optimization.monkey_saddle_d_zero#0": {
+    "answer": "D",
+    "why": "At the critical point (0, 0) we have D = 0 so the second derivative test is inconclusive, and f(x, 0) = x^3 takes both signs near 0, proving (0, 0) is neither a local maximum nor a local minimum.",
+    "issue": ""
+  },
+  "muse_geometry.line_plane_angle_sin#0": {
+    "answer": "D",
+    "why": "With direction d = <-2, 2, 1> (||d|| = 3) and normal n = <2, 1, 1> (||n|| = sqrt(6)), sin(theta) = |d . n| / (||d|| ||n||) = |-1| / (3*sqrt(6)) = sqrt(6)/18.",
+    "issue": ""
+  },
+  "pd_functions.limit_algebraic#0": {
+    "answer": "D",
+    "why": "Factoring gives (3x^2 - 27y^2)/(x - 3y) = 3(x + 3y) on the domain x != 3y, which approaches 3(-12 + 3(-4)) = -72.",
+    "issue": ""
+  },
+  "vec.triangle_area#0": {
+    "answer": "E",
+    "why": "Using PA = <2, 4, 2> and PB = <1, 0, 2>, we get PA x PB = <8, -2, -4>, so the triangle area is (1/2)*sqrt(64 + 4 + 16) = sqrt(21).",
+    "issue": ""
+  },
+  "pd_functions.continuity_implications#0": {
+    "answer": "B",
+    "why": "Separate continuity directly guarantees continuity along the lines y = 0 and x = -3 at (-3, 0), whereas joint continuity, boundedness, and diagonal continuity can all fail.",
+    "issue": ""
+  },
+  "int_polar.jacobian_compare_concept#0": {
+    "answer": "B",
+    "why": "Because f > 0 and 0 <= r <= 1/2 < 1 on R, J - I = int_0^{2*pi} int_0^{1/2} f(r cos theta, r sin theta)(1 - r) dr dtheta > 0, so I < J for every such f.",
+    "issue": ""
+  },
+  "muse_integrals.cylindrical_tilted_top#0": {
+    "answer": "E",
+    "why": "Since x + 6 > 0 on the disk x^2 + y^2 <= 9, the volume is iint_D (x + 6) dA = 0 + 6*(9*pi) = 54*pi by symmetry of x.",
+    "issue": ""
+  },
+  "surf_param.normal_vector#0": {
+    "answer": "C",
+    "why": "At (u, v) = (-1, 3), t_u = <1, 2, -v> = <1, 2, -3> and t_v = <3, 1, -u> = <3, 1, 1>, so t_u x t_v = <5, -10, -5>.",
+    "issue": ""
+  },
+  "repair.sub_radial#0": {
+    "answer": "E",
+    "why": "Substituting u = r^2 + 64 gives (1/2) int_{64}^{100} u^{1/2} du = (1/3)(100^{3/2} - 64^{3/2}) = (1000 - 512)/3 = 488/3.",
+    "issue": ""
+  }
+}

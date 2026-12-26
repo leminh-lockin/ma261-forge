@@ -1,0 +1,11 @@
+[
+ {"skill": "mass-center", "start": 165.36, "end": 241.78, "type": "explain", "what": "Mass is the integral of density, over a region for a plate or over a volume for a solid"},
+ {"skill": "mass-center", "start": 277.56, "end": 508.4, "type": "explain", "what": "The moment of a point mass about an axis: mass times distance, so the moment about the y-axis uses x"},
+ {"skill": "mass-center", "start": 508.4, "end": 965.54, "type": "explain", "what": "Moments of a flat plate: cut it into small rectangles and integrate x or y times the density"},
+ {"skill": "mass-center", "start": 965.54, "end": 1343.88, "type": "explain", "what": "What the centre of mass is and where its formulas come from: moments divided by mass"},
+ {"skill": "mass-center", "start": 2251.91, "end": 2390.66, "type": "explain", "what": "Mass and centre of mass formulas in 3D: the same idea with triple integrals and dV"},
+ {"skill": "mass-center", "start": 2928.99, "end": 3083.14, "type": "explain", "what": "First moments compared with second moments, and what the moment of inertia tells you"},
+ {"skill": "mass-center", "start": 1322.61, "end": 1729.29, "type": "example", "what": "Centre of mass of a 1 by 5 rectangular plate with density 2e^(-y/2)"},
+ {"skill": "mass-center", "start": 1752.29, "end": 2251.91, "type": "example", "what": "Centre of mass of the first-quadrant plate between circles of radius 1 and 2, with density r, using polar coordinates"},
+ {"skill": "mass-center", "start": 2390.66, "end": 2928.99, "type": "example", "what": "Centre of mass of the solid bounded by 3x + 2y + z = 6 and the coordinate planes, with density 1 + x"}
+]

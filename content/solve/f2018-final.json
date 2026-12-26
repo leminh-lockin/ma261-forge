@@ -1,0 +1,276 @@
+{
+ "f2018-final-1": {
+  "answer": "A",
+  "skills": [
+   "planes",
+   "line-plane-relations"
+  ],
+  "steps": [
+   "Two planes are orthogonal when the dot product of their normal vectors is $0$.",
+   "For choice A, the normal vectors are $\\vec{n}_1 = \\langle 1, 10, -1 \\rangle$ and $\\vec{n}_2 = \\langle -9, -1, -19 \\rangle$.",
+   "Compute $\\vec{n}_1 \\cdot \\vec{n}_2 = (1)(-9) + (10)(-1) + (-1)(-19) = -9 - 10 + 19 = 0$, while the other pairs have nonzero dot products.",
+   "Therefore, the orthogonal pair of planes is A."
+  ],
+  "note": ""
+ },
+ "f2018-final-2": {
+  "answer": "D",
+  "skills": [
+   "quadrics"
+  ],
+  "steps": [
+   "Match each shown quadric surface to its equation: top-left is a hyperboloid of two sheets along the $y$-axis, $-x^2 + y^2 - z^2 = 1$ (A).",
+   "Top-right is an ellipsoid longest along the $z$-axis, $9x^2 + 4y^2 + z^2 = 1$ (B).",
+   "Bottom-left is a hyperbolic paraboloid $y = x^2 - z^2$ (C), and bottom-right is an elliptic paraboloid opening along $+y$, $y = 2x^2 + z^2$ (E).",
+   "The remaining equation $x^2 - y^2 + z^2 = 1$ is a hyperboloid of one sheet, which is not shown, so the answer is D."
+  ],
+  "note": ""
+ },
+ "f2018-final-3": {
+  "answer": "D",
+  "skills": [
+   "tangent-planes",
+   "partials"
+  ],
+  "steps": [
+   "Compute the partial derivatives of $z = e^{xy} - 4x^2y + 3y^2$: $z_x = ye^{xy} - 8xy$ and $z_y = xe^{xy} - 4x^2 + 6y$.",
+   "Evaluate at $(0, 1)$: $z_x(0, 1) = 1$ and $z_y(0, 1) = 6$.",
+   "Write the tangent plane at $(0, 1, 4)$: $z - 4 = 1(x - 0) + 6(y - 1)$, or $z = x + 6y - 2$.",
+   "Substitute $(3, a, 1)$: $1 = 3 + 6a - 2$, which gives $6a = 0$ and $a = 0$ (D)."
+  ],
+  "note": ""
+ },
+ "f2018-final-4": {
+  "answer": "C",
+  "skills": [
+   "directional",
+   "gradient"
+  ],
+  "steps": [
+   "Find the gradient of $f(x, y) = \\sqrt{4x^2 + 3y}$: $\\nabla f(x, y) = \\left\\langle \\frac{4x}{\\sqrt{4x^2 + 3y}}, \\frac{3}{2\\sqrt{4x^2 + 3y}} \\right\\rangle$.",
+   "Evaluate at $(2, 3)$, where $\\sqrt{4(2)^2 + 3(3)} = 5$: $\\nabla f(2, 3) = \\left\\langle \\frac{8}{5}, \\frac{3}{10} \\right\\rangle$.",
+   "Normalize the direction vector $\\vec{v} = \\langle 1, -2 \\rangle$ to get $\\vec{u} = \\frac{1}{\\sqrt{5}} \\langle 1, -2 \\rangle$.",
+   "Compute $D_{\\vec{u}} f(2, 3) = \\nabla f(2, 3) \\cdot \\vec{u} = \\frac{1}{\\sqrt{5}}\\left(\\frac{8}{5} - \\frac{6}{10}\\right) = \\frac{1}{\\sqrt{5}}$ (C)."
+  ],
+  "note": ""
+ },
+ "f2018-final-5": {
+  "answer": "C",
+  "skills": [
+   "implicit-diff",
+   "partials"
+  ],
+  "steps": [
+   "Set $F(x, y, z) = 3y^2z + xz^2 - 10 = 0$ and compute $F_x = z^2$, $F_y = 6yz$, and $F_z = 3y^2 + 2xz$.",
+   "Evaluate at $(1, -1, 2)$: $F_x = 4$, $F_y = -12$, and $F_z = 3 + 4 = 7$.",
+   "By implicit differentiation, $\\frac{\\partial z}{\\partial x} = -\\frac{F_x}{F_z} = -\\frac{4}{7}$ and $\\frac{\\partial z}{\\partial y} = -\\frac{F_y}{F_z} = \\frac{12}{7}$.",
+   "Combine them: $2\\frac{\\partial z}{\\partial x} + \\frac{\\partial z}{\\partial y} = 2\\left(-\\frac{4}{7}\\right) + \\frac{12}{7} = \\frac{4}{7}$ (C)."
+  ],
+  "note": ""
+ },
+ "f2018-final-6": {
+  "answer": "D",
+  "skills": [
+   "lagrange"
+  ],
+  "steps": [
+   "Apply Lagrange multipliers to $f(x, y) = 2x + 3y + 2$ with $g(x, y) = 2x^2 + 5xy + 4y^2 = 28$: $2 = \\lambda(4x + 5y)$ and $3 = \\lambda(5x + 8y)$.",
+   "Eliminate $\\lambda$: $3(4x + 5y) = 2(5x + 8y)$, which simplifies to $2x = y$.",
+   "Substitute $y = 2x$ into the constraint: $2x^2 + 10x^2 + 16x^2 = 28$, so $28x^2 = 28$ and $x = \\pm 1$.",
+   "Evaluate $f$ at $(1, 2)$ and $(-1, -2)$: $f(1, 2) = 10$ and $f(-1, -2) = -6$, so the minimum value is $-6$ (D)."
+  ],
+  "note": ""
+ },
+ "f2018-final-7": {
+  "answer": "E",
+  "skills": [
+   "second-derivative-test",
+   "critical-points"
+  ],
+  "steps": [
+   "Set the first partials to zero: $f_x = (x^2 + 2x + y^2)e^x = 0$ and $f_y = 2ye^x = 0$.",
+   "From $f_y = 0$, $y = 0$; substituting into $f_x = 0$ gives $x(x + 2) = 0$, so the critical points are $(0, 0)$ and $(-2, 0)$.",
+   "Compute the second partials: $f_{xx} = (x^2 + 4x + 2 + y^2)e^x$, $f_{xy} = 2ye^x$, and $f_{yy} = 2e^x$.",
+   "At $(0, 0)$, $D = (2)(2) - 0 = 4 > 0$ and $f_{xx} = 2 > 0$ (local minimum); at $(-2, 0)$, $D = (-2e^{-2})(2e^{-2}) - 0 = -4e^{-4} < 0$ (saddle point), giving E."
+  ],
+  "note": ""
+ },
+ "f2018-final-8": {
+  "answer": "B",
+  "skills": [
+   "polar-integrals"
+  ],
+  "steps": [
+   "Describe the first-quadrant annular region $D$ in polar coordinates: $1 \\le r \\le 2$ and $0 \\le \\theta \\le \\frac{\\pi}{2}$.",
+   "Convert the integrand and area element: $\\frac{x^2 y}{(x^2 + y^2)^{3/2}} \\, dA = \\frac{r^3 \\cos^2\\theta \\sin\\theta}{r^3} \\cdot r \\, dr \\, d\\theta = r \\cos^2\\theta \\sin\\theta \\, dr \\, d\\theta$.",
+   "Separate the integral: $\\left(\\int_1^2 r \\, dr\\right)\\left(\\int_0^{\\pi/2} \\cos^2\\theta \\sin\\theta \\, d\\theta\\right) = \\left[\\frac{r^2}{2}\\right]_1^2 \\left[-\\frac{\\cos^3\\theta}{3}\\right]_0^{\\pi/2}$.",
+   "Evaluate to get $\\frac{3}{2} \\cdot \\frac{1}{3} = \\frac{1}{2}$ (B)."
+  ],
+  "note": ""
+ },
+ "f2018-final-9": {
+  "answer": "C",
+  "skills": [
+   "triple-integrals"
+  ],
+  "steps": [
+   "In the first octant, $x \\ge 0$, $y \\ge 0$, and $z \\ge 0$.",
+   "The solid lies below $x^2 + y^2 + z = 4$, giving $0 \\le z \\le 4 - x^2 - y^2$.",
+   "Its projection onto the $xy$-plane is the first-quadrant quarter-disk of $x^2 + y^2 \\le 4$, so $0 \\le y \\le \\sqrt{4 - x^2}$ and $0 \\le x \\le 2$.",
+   "Thus the volume is $\\int_0^2 \\int_0^{\\sqrt{4 - x^2}} \\int_0^{4 - x^2 - y^2} dz \\, dy \\, dx$ (C)."
+  ],
+  "note": ""
+ },
+ "f2018-final-10": {
+  "answer": "E",
+  "skills": [
+   "cylindrical",
+   "triple-integrals"
+  ],
+  "steps": [
+   "The region $-2 \\le x \\le 2$ and $0 \\le y \\le \\sqrt{4 - x^2}$ is the upper half-disk of radius $2$, so $0 \\le r \\le 2$ and $0 \\le \\theta \\le \\pi$.",
+   "With $0 \\le z \\le 4 - r^2$ and $15\\sqrt{x^2 + y^2} \\, dV = 15r \\cdot r \\, dz \\, dr \\, d\\theta$, the integral becomes $\\int_0^{\\pi} \\int_0^2 \\int_0^{4 - r^2} 15r^2 \\, dz \\, dr \\, d\\theta$.",
+   "Integrate in $z$ and $\\theta$: $\\pi \\int_0^2 15r^2(4 - r^2) \\, dr = \\pi \\int_0^2 (60r^2 - 15r^4) \\, dr$.",
+   "Evaluate: $\\pi\\left[20r^3 - 3r^5\\right]_0^2 = \\pi(160 - 96) = 64\\pi$ (E)."
+  ],
+  "note": ""
+ },
+ "f2018-final-11": {
+  "answer": "B",
+  "skills": [
+   "spherical",
+   "triple-integrals"
+  ],
+  "steps": [
+   "In spherical coordinates, the first-octant unit ball $E$ has $0 \\le \\rho \\le 1$, $0 \\le \\phi \\le \\frac{\\pi}{2}$, and $0 \\le \\theta \\le \\frac{\\pi}{2}$.",
+   "Substitute $z = \\rho\\cos\\phi$ and $dV = \\rho^2\\sin\\phi \\, d\\rho \\, d\\phi \\, d\\theta$ to get $\\int_0^{\\pi/2} d\\theta \\int_0^{\\pi/2} \\sin\\phi\\cos\\phi \\, d\\phi \\int_0^1 \\rho^3 \\, d\\rho$.",
+   "Evaluate each factor: $\\int_0^{\\pi/2} d\\theta = \\frac{\\pi}{2}$, $\\int_0^{\\pi/2} \\sin\\phi\\cos\\phi \\, d\\phi = \\left[\\frac{\\sin^2\\phi}{2}\\right]_0^{\\pi/2} = \\frac{1}{2}$, and $\\int_0^1 \\rho^3 \\, d\\rho = \\frac{1}{4}$.",
+   "Multiply to obtain $\\frac{\\pi}{2} \\cdot \\frac{1}{2} \\cdot \\frac{1}{4} = \\frac{\\pi}{16}$ (B)."
+  ],
+  "note": ""
+ },
+ "f2018-final-12": {
+  "answer": "D",
+  "skills": [
+   "work-integrals",
+   "vector-fields"
+  ],
+  "steps": [
+   "Along the line segment $y = x$ from $(0, 0)$ to $(1, 1)$, the tangent vector is $\\vec{r}'(t) = \\langle 1, 1 \\rangle$.",
+   "In plots A, B, C, and E, the force vectors along $y = x$ have a strictly positive dot product with $\\langle 1, 1 \\rangle$, so the work is positive.",
+   "In plot D, every vector points up and to the left in the direction of $\\langle -1, 1 \\rangle$, which is perpendicular to $\\langle 1, 1 \\rangle$.",
+   "Since $\\vec{F} \\cdot d\\vec{r} = 0$ everywhere along the path, the work done is $0$ for D."
+  ],
+  "note": ""
+ },
+ "f2018-final-13": {
+  "answer": "A",
+  "skills": [
+   "ftli",
+   "potentials"
+  ],
+  "steps": [
+   "Integrate $f_x = 3 + 2xy$ and $f_y = x^2 - 3y^2$ to find a potential function $f(x, y) = 3x + x^2y - y^3$.",
+   "Find the endpoints of $C$: $\\vec{r}(0) = (0, 1)$ and $\\vec{r}(\\pi) = (0, -e^{\\pi})$.",
+   "By the Fundamental Theorem for Line Integrals, $\\int_C \\vec{\\nabla} f \\cdot d\\vec{r} = f(0, -e^{\\pi}) - f(0, 1)$.",
+   "Compute $-(-e^{\\pi})^3 - (-(1)^3) = e^{3\\pi} + 1$ (A)."
+  ],
+  "note": ""
+ },
+ "f2018-final-14": {
+  "answer": "E",
+  "skills": [
+   "greens-flux",
+   "greens-circulation"
+  ],
+  "steps": [
+   "By Green's Theorem for a positively oriented simple closed curve $C$ enclosing $D$, $\\oint_C P \\, dx + Q \\, dy = \\iint_D (Q_x - P_y) \\, dA$, which equals $\\text{Area}(D)$ when $Q_x - P_y = 1$.",
+   "Check choices A through D: $\\frac{1}{2}(1 - (-1)) = 1$, $1 - 0 = 1$, $0 - (-1) = 1$, and $\\frac{1}{3}(4 - 1) = 1$.",
+   "For choice E, $\\frac{1}{5} \\int_C 4y \\, dx - x \\, dy$ gives $Q_x - P_y = \\frac{1}{5}(-1 - 4) = -1$, which equals $-\\text{Area}(D)$.",
+   "Therefore, E does not equal the area."
+  ],
+  "note": ""
+ },
+ "f2018-final-15": {
+  "answer": "A",
+  "skills": [
+   "curl",
+   "divergence"
+  ],
+  "steps": [
+   "Compute the divergence of $F = \\langle xy, yz, xz \\rangle$: $\\text{div}(F) = y + z + x$, so $\\text{grad}(\\text{div}(F)) = \\langle 1, 1, 1 \\rangle$.",
+   "Compute the curl: $\\text{curl}(F) = \\langle (xz)_y - (yz)_z, (xy)_z - (xz)_x, (yz)_x - (xy)_y \\rangle = \\langle -y, -z, -x \\rangle$.",
+   "Evaluate at $(1, -1, 2)$: $\\text{curl}(F) = \\langle 1, -2, -1 \\rangle$.",
+   "Take the dot product: $\\langle 1, 1, 1 \\rangle \\cdot \\langle 1, -2, -1 \\rangle = 1 - 2 - 1 = -2$ (A)."
+  ],
+  "note": ""
+ },
+ "f2018-final-16": {
+  "answer": "B",
+  "skills": [
+   "greens-circulation"
+  ],
+  "steps": [
+   "Identify $P = -2y$ and $Q = x + y^3e^y$, so $Q_x - P_y = 1 - (-2) = 3$.",
+   "Since $C$ is oriented clockwise, Green's Theorem gives $\\oint_C P \\, dx + Q \\, dy = -\\iint_D 3 \\, dA = -3 \\cdot \\text{Area}(D)$.",
+   "The trapezoid between $x = 0$ and $x = 2$ has parallel vertical sides of lengths $4$ and $2$ and width $2$, so $\\text{Area}(D) = \\frac{4 + 2}{2} \\cdot 2 = 6$.",
+   "Thus the line integral equals $-3(6) = -18$ (B)."
+  ],
+  "note": ""
+ },
+ "f2018-final-17": {
+  "answer": "E",
+  "skills": [
+   "surface-area",
+   "surface-param"
+  ],
+  "steps": [
+   "For $\\vec{r}(u, v) = \\langle u + v, u - v, 2v \\rangle$, compute $\\vec{r}_u = \\langle 1, 1, 0 \\rangle$ and $\\vec{r}_v = \\langle 1, -1, 2 \\rangle$.",
+   "Take the cross product: $\\vec{r}_u \\times \\vec{r}_v = \\langle 2, -2, -2 \\rangle$.",
+   "Find its magnitude: $\\|\\vec{r}_u \\times \\vec{r}_v\\| = \\sqrt{2^2 + (-2)^2 + (-2)^2} = \\sqrt{12}$.",
+   "Integrate over $0 \\le u \\le 1$, $0 \\le v \\le 1$: $\\int_0^1 \\int_0^1 \\sqrt{12} \\, du \\, dv = \\sqrt{12}$ (E)."
+  ],
+  "note": ""
+ },
+ "f2018-final-18": {
+  "answer": "A",
+  "skills": [
+   "surface-flux",
+   "polar-integrals"
+  ],
+  "steps": [
+   "For $z = x^2 + y^2$ oriented downward, $\\vec{n} \\, dS = \\langle z_x, z_y, -1 \\rangle \\, dA = \\langle 2x, 2y, -1 \\rangle \\, dA$.",
+   "On $S$, $\\vec{F} \\cdot \\vec{n} \\, dS = \\langle x, y, x^2 + y^2 \\rangle \\cdot \\langle 2x, 2y, -1 \\rangle \\, dA = (x^2 + y^2) \\, dA$.",
+   "Integrate over the projection disk $x^2 + y^2 \\le 4$ in polar coordinates: $\\int_0^{2\\pi} \\int_0^2 r^2 \\cdot r \\, dr \\, d\\theta$.",
+   "Evaluate to get $2\\pi\\left[\\frac{r^4}{4}\\right]_0^2 = 8\\pi$ (A)."
+  ],
+  "note": ""
+ },
+ "f2018-final-19": {
+  "answer": "C",
+  "skills": [
+   "stokes"
+  ],
+  "steps": [
+   "By Stokes' Theorem, $\\iint_S \\text{curl}\\vec{F} \\cdot d\\vec{S} = \\oint_C \\vec{F} \\cdot d\\vec{r}$, where $C$ is the circle $x^2 + y^2 = 4$ in $z = 0$ oriented counterclockwise.",
+   "Parametrize $C$ as $\\vec{r}(t) = \\langle 2\\cos t, 2\\sin t, 0 \\rangle$ for $0 \\le t \\le 2\\pi$, giving $\\vec{r}'(t) = \\langle -2\\sin t, 2\\cos t, 0 \\rangle$.",
+   "On $C$, $\\vec{F}(\\vec{r}(t)) = \\langle -2\\sin t, 2\\cos t, 0 \\rangle$, so $\\vec{F}(\\vec{r}(t)) \\cdot \\vec{r}'(t) = 4\\sin^2 t + 4\\cos^2 t = 4$.",
+   "Integrate: $\\int_0^{2\\pi} 4 \\, dt = 8\\pi$ (C)."
+  ],
+  "note": ""
+ },
+ "f2018-final-20": {
+  "answer": "B",
+  "skills": [
+   "divergence-theorem",
+   "spherical"
+  ],
+  "steps": [
+   "Compute the divergence: $\\text{div}(\\vec{F}) = y^2 + z^2 + x^2 = x^2 + y^2 + z^2$.",
+   "By the Divergence Theorem, $\\iint_S \\vec{F} \\cdot d\\vec{S} = \\iiint_E (x^2 + y^2 + z^2) \\, dV$, where $E$ is the first-octant ball of radius $2$.",
+   "Convert to spherical coordinates ($0 \\le \\rho \\le 2$, $0 \\le \\phi \\le \\frac{\\pi}{2}$, $0 \\le \\theta \\le \\frac{\\pi}{2}$): $\\int_0^{\\pi/2} d\\theta \\int_0^{\\pi/2} \\sin\\phi \\, d\\phi \\int_0^2 \\rho^4 \\, d\\rho$.",
+   "Evaluate: $\\frac{\\pi}{2} \\cdot 1 \\cdot \\frac{32}{5} = \\frac{16\\pi}{5}$ (B)."
+  ],
+  "note": ""
+ }
+}

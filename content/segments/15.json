@@ -1,0 +1,10 @@
+[
+  {"skill": "critical-points", "start": 459.67, "end": 596.95, "type": "explain", "what": "A critical point of f(x,y) is where both first partial derivatives equal zero."},
+  {"skill": "second-derivative-test", "start": 597.73, "end": 842.07, "type": "explain", "what": "Statement of the second derivative test with the discriminant D: minimum, maximum, saddle point, or no conclusion."},
+  {"skill": "second-derivative-test", "start": 860.05, "end": 1363.73, "type": "explain", "what": "What the sign of D says about shape, shown on an upward paraboloid, a downward paraboloid and a saddle."},
+  {"skill": "critical-points", "start": 1427.75, "end": 1707.45, "type": "example", "what": "Finding the critical points of x^3 - 48xy + 64y^3 by solving the system of two equations."},
+  {"skill": "second-derivative-test", "start": 1707.45, "end": 1879.08, "type": "example", "what": "Classifying the critical points (0,0) and (4,1) of x^3 - 48xy + 64y^3 with the discriminant."},
+  {"skill": "critical-points", "start": 1918.86, "end": 2498.21, "type": "example", "what": "Finding all five critical points of xy e^(-x^2-y^2) and pairing the x and y values correctly."},
+  {"skill": "second-derivative-test", "start": 2485.37, "end": 2725.25, "type": "example", "what": "Applying the discriminant to the five critical points of xy e^(-x^2-y^2); the maximum and minimum labels said in the video are swapped, since points with equal signs are maxima."},
+  {"skill": "second-derivative-test", "start": 2737.85, "end": 3149.29, "type": "example", "what": "What to do when D = 0: checking the signs of xy^2 around (0,0) to show it is neither a maximum nor a minimum."}
+]

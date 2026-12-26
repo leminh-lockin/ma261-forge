@@ -1,0 +1,130 @@
+{
+  "s2025-2-1": {
+    "answer": "E",
+    "skills": ["spherical", "volume-between"],
+    "steps": [
+      "Convert the region to spherical coordinates: inside $x^2+y^2+z^2=9$ gives $0 \\le \\rho \\le 3$, above the cone $z=\\sqrt{x^2+y^2}$ gives $0 \\le \\phi \\le \\frac{\\pi}{4}$, and the first octant gives $0 \\le \\theta \\le \\frac{\\pi}{2}$.",
+      "Set up the volume integral $V = \\int_0^{\\pi/2} \\int_0^{\\pi/4} \\int_0^3 \\rho^2 \\sin\\phi \\, d\\rho \\, d\\phi \\, d\\theta$.",
+      "Evaluate the separable factors: $\\int_0^{\\pi/2} d\\theta = \\frac{\\pi}{2}$, $\\int_0^3 \\rho^2 \\, d\\rho = \\left[\\frac{\\rho^3}{3}\\right]_0^3 = 9$, and $\\int_0^{\\pi/4} \\sin\\phi \\, d\\phi = [-\\cos\\phi]_0^{\\pi/4} = 1 - \\frac{1}{\\sqrt{2}}$.",
+      "Multiply to obtain $V = \\frac{9}{2}\\pi\\left(1 - \\frac{1}{\\sqrt{2}}\\right)$."
+    ],
+    "note": ""
+  },
+  "s2025-2-2": {
+    "answer": "F",
+    "skills": ["scalar-line"],
+    "steps": [
+      "Differentiate $\\vec{r}(t) = \\langle t, t^2, t^2 \\rangle$ to get $\\vec{r}'(t) = \\langle 1, 2t, 2t \\rangle$.",
+      "Compute the arc length element $ds = \\|\\vec{r}'(t)\\| \\, dt = \\sqrt{1 + 4t^2 + 4t^2} \\, dt = \\sqrt{1 + 8t^2} \\, dt$.",
+      "Substitute $x=t$, $y=t^2$, $z=t^2$ into the integrand: $\\frac{\\sqrt[5]{xyz}}{\\sqrt{1+8y}} \\, ds = \\frac{\\sqrt[5]{t^5}}{\\sqrt{1+8t^2}} \\sqrt{1+8t^2} \\, dt = t \\, dt$.",
+      "Integrate over $0 \\le t \\le 1$: $\\int_0^1 t \\, dt = \\left[\\frac{t^2}{2}\\right]_0^1 = \\frac{1}{2}$."
+    ],
+    "note": ""
+  },
+  "s2025-2-3": {
+    "answer": "D",
+    "skills": ["double-rect"],
+    "steps": [
+      "Separate the double integral over the rectangle $R = [0,1] \\times [-2,2]$ as $\\left(\\int_0^1 \\frac{x}{1+x^2} \\, dx\\right)\\left(\\int_{-2}^2 3y^2 \\, dy\\right)$.",
+      "Evaluate the $x$-integral using $u = 1+x^2$: $\\int_0^1 \\frac{x}{1+x^2} \\, dx = \\left[\\frac{1}{2}\\ln(1+x^2)\\right]_0^1 = \\frac{1}{2}\\ln 2$.",
+      "Evaluate the $y$-integral: $\\int_{-2}^2 3y^2 \\, dy = \\left[y^3\\right]_{-2}^2 = 8 - (-8) = 16$.",
+      "Multiply the two results to get $\\left(\\frac{1}{2}\\ln 2\\right)(16) = 8\\ln 2$."
+    ],
+    "note": ""
+  },
+  "s2025-2-4": {
+    "answer": "B",
+    "skills": ["greens-circulation", "double-rect"],
+    "steps": [
+      "Identify $P(x,y) = 2xy$ and $Q(x,y) = y^2$ on the positively oriented boundary of $R = [0,1] \\times [0,3]$.",
+      "Apply Green's Theorem: $\\oint_C P \\, dx + Q \\, dy = \\iint_R \\left(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\right) dA = \\iint_R (0 - 2x) \\, dA$.",
+      "Evaluate $\\int_0^3 \\int_0^1 (-2x) \\, dx \\, dy = \\left(\\int_0^3 dy\\right)\\left[-x^2\\right]_0^1 = 3(-1) = -3$."
+    ],
+    "note": ""
+  },
+  "s2025-2-5": {
+    "answer": "E",
+    "skills": ["cylindrical"],
+    "steps": [
+      "Describe $D$ in cylindrical coordinates: $0 \\le \\theta \\le 2\\pi$, $1 \\le r \\le 2$, and $0 \\le z \\le 4 - r^2$.",
+      "Using $dV = r \\, dz \\, dr \\, d\\theta$, set up $\\iiint_D \\frac{1}{r^3} \\, dV = \\int_0^{2\\pi} \\int_1^2 \\int_0^{4-r^2} \\frac{1}{r^2} \\, dz \\, dr \\, d\\theta$.",
+      "Integrate in $z$ and $\\theta$: $2\\pi \\int_1^2 \\frac{4 - r^2}{r^2} \\, dr = 2\\pi \\int_1^2 \\left(\\frac{4}{r^2} - 1\\right) dr$.",
+      "Evaluate $2\\pi \\left[-\\frac{4}{r} - r\\right]_1^2 = 2\\pi\\big((-2 - 2) - (-4 - 1)\\big) = 2\\pi(1) = 2\\pi$."
+    ],
+    "note": ""
+  },
+  "s2025-2-6": {
+    "answer": "F",
+    "skills": ["triple-order"],
+    "steps": [
+      "Read the bounds from the original integral: $0 \\le x \\le 2$, $x \\le y \\le 2$, and $2y \\le z \\le 4$.",
+      "Rewrite the $xy$-region $0 \\le x \\le y \\le 2$ with $y$ outside and $x$ inside: $0 \\le y \\le 2$ and $0 \\le x \\le y$.",
+      "Keep the $z$-bounds $2y \\le z \\le 4$, which depend only on $y$.",
+      "Assemble the integral in the order $dx \\, dz \\, dy$: $\\int_0^2 \\int_{2y}^4 \\int_0^y f(x,y,z) \\, dx \\, dz \\, dy$."
+    ],
+    "note": ""
+  },
+  "s2025-2-7": {
+    "answer": "D",
+    "skills": ["potentials", "domains-levels"],
+    "steps": [
+      "Integrate $\\frac{\\partial \\varphi}{\\partial x} = 2x$ and $\\frac{\\partial \\varphi}{\\partial y} = -2y$ to find the potential $\\varphi(x,y) = x^2 - y^2 + C$.",
+      "Set $\\varphi(x,y) = k$ to get the equipotential (level) curves $x^2 - y^2 = c$ for constants $c = k - C$.",
+      "For all $c \\ne 0$, the equation $x^2 - y^2 = c$ defines hyperbolas (and two intersecting lines only at $c = 0$), so the curves are mostly hyperbolas."
+    ],
+    "note": ""
+  },
+  "s2025-2-8": {
+    "answer": "B",
+    "skills": ["polar-integrals"],
+    "steps": [
+      "Express $R$ in polar coordinates: inside $x^2+y^2=4$ gives $0 \\le r \\le 2$, and above $y = -x$ gives $-\\frac{\\pi}{4} \\le \\theta \\le \\frac{3\\pi}{4}$.",
+      "Write the integral with $x = r\\cos\\theta$ and $dA = r \\, dr \\, d\\theta$: $\\int_{-\\pi/4}^{3\\pi/4} \\int_0^2 r^2 \\cos\\theta \\, dr \\, d\\theta$.",
+      "Evaluate the factors: $\\int_0^2 r^2 \\, dr = \\left[\\frac{r^3}{3}\\right]_0^2 = \\frac{8}{3}$ and $\\int_{-\\pi/4}^{3\\pi/4} \\cos\\theta \\, d\\theta = \\sin\\frac{3\\pi}{4} - \\sin\\left(-\\frac{\\pi}{4}\\right) = \\sqrt{2}$.",
+      "Multiply to obtain $\\frac{8\\sqrt{2}}{3}$."
+    ],
+    "note": ""
+  },
+  "s2025-2-9": {
+    "answer": "A",
+    "skills": ["ftli", "potentials"],
+    "steps": [
+      "Check conservativeness for $\\vec{F} = \\langle -e^y\\sin x, e^y\\cos x \\rangle$: $\\frac{\\partial P}{\\partial y} = -e^y\\sin x = \\frac{\\partial Q}{\\partial x}$ on all of $\\mathbb{R}^2$.",
+      "Find a potential function: integrating $f_x = -e^y\\sin x$ and matching $f_y = e^y\\cos x$ gives $f(x,y) = e^y\\cos x$.",
+      "Apply the Fundamental Theorem for Line Integrals from $(0,0)$ to $(0,1)$: $\\int_C \\vec{F} \\cdot d\\vec{r} = f(0,1) - f(0,0) = e^1\\cos 0 - e^0\\cos 0 = e - 1$."
+    ],
+    "note": ""
+  },
+  "s2025-2-10": {
+    "answer": "F",
+    "skills": ["circulation-flux", "work-integrals"],
+    "steps": [
+      "Parametrize the unit circle counterclockwise as $\\vec{r}(t) = \\langle \\cos t, \\sin t \\rangle$ for $0 \\le t \\le 2\\pi$, so $\\vec{r}'(t) = \\langle -\\sin t, \\cos t \\rangle$.",
+      "Evaluate $\\vec{F}(\\vec{r}(t)) = \\langle -y, x \\rangle = \\langle -\\sin t, \\cos t \\rangle$.",
+      "Compute $\\int_C \\vec{F} \\cdot \\vec{T} \\, ds = \\int_0^{2\\pi} \\vec{F}(\\vec{r}(t)) \\cdot \\vec{r}'(t) \\, dt = \\int_0^{2\\pi} (\\sin^2 t + \\cos^2 t) \\, dt = \\int_0^{2\\pi} 1 \\, dt = 2\\pi$."
+    ],
+    "note": ""
+  },
+  "s2025-2-11": {
+    "answer": "B",
+    "skills": ["double-general", "order-reversal"],
+    "steps": [
+      "Describe the triangle with vertices $(1,1)$, $(1,3)$, and $(3,3)$ by the inequalities $1 \\le y \\le 3$ and $1 \\le x \\le y$.",
+      "Integrate with respect to $x$ first so that $\\frac{1}{\\ln(y)}$ is treated as constant: $\\int_1^3 \\int_1^y \\frac{1}{x\\ln(y)} \\, dx \\, dy$.",
+      "Evaluate the inner integral: $\\int_1^y \\frac{1}{x\\ln(y)} \\, dx = \\frac{1}{\\ln(y)}\\left[\\ln x\\right]_1^y = \\frac{\\ln y - 0}{\\ln y} = 1$.",
+      "Evaluate the outer integral: $\\int_1^3 1 \\, dy = 2$."
+    ],
+    "note": ""
+  },
+  "s2025-2-12": {
+    "answer": "B",
+    "skills": ["lagrange"],
+    "steps": [
+      "Set $\\nabla f = \\lambda \\nabla g$ for $f(x,y,z) = 2x+2y-z$ and $g(x,y,z) = x^2+y^2+z^2=9$: $2 = 2\\lambda x$, $2 = 2\\lambda y$, $-1 = 2\\lambda z$.",
+      "Solve for the coordinates in terms of $\\lambda$: $x = \\frac{1}{\\lambda}$, $y = \\frac{1}{\\lambda}$, and $z = -\\frac{1}{2\\lambda}$.",
+      "Substitute into $x^2+y^2+z^2 = 9$: $\\frac{1}{\\lambda^2} + \\frac{1}{\\lambda^2} + \\frac{1}{4\\lambda^2} = \\frac{9}{4\\lambda^2} = 9$, giving $\\lambda = \\pm \\frac{1}{2}$.",
+      "Evaluate $f$ at the critical points $(2,2,-1)$ and $(-2,-2,1)$: $f(2,2,-1) = 9$ and $f(-2,-2,1) = -9$, so the absolute maximum is $9$."
+    ],
+    "note": ""
+  }
+}

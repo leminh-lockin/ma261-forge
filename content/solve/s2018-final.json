@@ -1,0 +1,201 @@
+{
+  "s2018-final-1": {
+    "answer": "D",
+    "skills": ["cross-product"],
+    "steps": [
+      "Take two edge vectors from $(2,1,1)$: $\\vec a=\\langle -1,1,0\\rangle$ and $\\vec b=\\langle -1,0,1\\rangle$.",
+      "Their cross product is $\\vec a\\times\\vec b=\\langle 1,1,1\\rangle$, with length $\\sqrt3$.",
+      "The triangle is half the parallelogram, so its area is $\\frac{\\sqrt3}{2}$."
+    ],
+    "note": ""
+  },
+  "s2018-final-2": {
+    "answer": "D",
+    "skills": ["arc-length"],
+    "steps": [
+      "Differentiate: $\\vec r\\,'(t)=\\langle 2,\\,2t,\\,\\frac1t\\rangle$.",
+      "The speed is a perfect square root: $\\sqrt{4+4t^2+\\frac1{t^2}}=\\sqrt{\\left(2t+\\frac1t\\right)^2}=2t+\\frac1t$ for $t>0$.",
+      "Integrate: $L=\\int_1^2\\left(2t+\\frac1t\\right)dt=\\left[t^2+\\ln t\\right]_1^2=3+\\ln 2$."
+    ],
+    "note": ""
+  },
+  "s2018-final-3": {
+    "answer": "E",
+    "skills": ["motion", "vector-derivatives"],
+    "steps": [
+      "Integrate the acceleration and use $\\vec v(0)=\\langle 1,1,1\\rangle$: $\\vec v(t)=\\langle 1+\\frac{t^2}{2},\\,1,\\,1+t^3\\rangle$.",
+      "Integrate again and use $\\vec r(0)=\\vec 0$: $\\vec r(t)=\\langle t+\\frac{t^3}{6},\\,t,\\,t+\\frac{t^4}{4}\\rangle$.",
+      "Set $t=1$: $\\vec r(1)=\\frac76\\vec\\imath+\\vec\\jmath+\\frac54\\vec k$."
+    ],
+    "note": ""
+  },
+  "s2018-final-4": {
+    "answer": "B",
+    "skills": ["double-rect"],
+    "steps": [
+      "The rectangle $[1,3]\\times[0,1]$ has area $2\\cdot 1=2$.",
+      "Since $4\\le f\\le 5$ on $D$, the integral satisfies $4\\cdot 2\\le\\iint_D f\\,dA\\le 5\\cdot 2$, that is, $8\\le\\iint_D f\\,dA\\le 10$.",
+      "The only listed value between $8$ and $10$ is $8.8$."
+    ],
+    "note": ""
+  },
+  "s2018-final-5": {
+    "answer": "B",
+    "skills": ["implicit-diff"],
+    "steps": [
+      "Differentiate both sides with respect to $y$, holding $x$ fixed: $-\\sin(xyz)\\left(xz+xy\\frac{\\partial z}{\\partial y}\\right)=3+2\\frac{\\partial z}{\\partial y}$.",
+      "At $x=0$ we have $\\sin(xyz)=\\sin 0=0$, so the left side is $0$.",
+      "Then $0=3+2\\frac{\\partial z}{\\partial y}$, so $\\frac{\\partial z}{\\partial y}(0,1)=-\\frac32$."
+    ],
+    "note": ""
+  },
+  "s2018-final-6": {
+    "answer": "A",
+    "skills": ["tangent-planes"],
+    "steps": [
+      "The partials are $z_x=\\frac{1}{x-4y}$ and $z_y=\\frac{-4}{x-4y}$. At $(9,2)$, $x-4y=1$, so $z_x=1$ and $z_y=-4$.",
+      "The tangent plane is $z=(x-9)-4(y-2)$.",
+      "Substitute $(2,1)$: $\\lambda=(2-9)-4(1-2)=-7+4=-3$."
+    ],
+    "note": ""
+  },
+  "s2018-final-7": {
+    "answer": "E",
+    "skills": ["directional", "gradient"],
+    "steps": [
+      "The partials are $f_x=e^{y^2}+e^{x+y}$ and $f_y=2xye^{y^2}+e^{x+y}$, so $\\nabla f(0,0)=\\langle 2,1\\rangle$.",
+      "The vector $\\langle 3,-4\\rangle$ has length $5$, so the unit direction is $\\vec u=\\langle\\frac35,-\\frac45\\rangle$.",
+      "Take the dot product: $D_{\\vec u}f=\\frac{2\\cdot 3-1\\cdot 4}{5}=\\frac25$."
+    ],
+    "note": ""
+  },
+  "s2018-final-8": {
+    "answer": "D",
+    "skills": ["triple-integrals"],
+    "steps": [
+      "The plane $z=1$ meets the cylinder where $x^2=4$, so $-2\\le x\\le 2$, $-1\\le y\\le 2$ and $1\\le z\\le\\sqrt{5-x^2}$.",
+      "Integrate in $z$: $\\int_1^{\\sqrt{5-x^2}}z\\,dz=\\frac{(5-x^2)-1}{2}=\\frac{4-x^2}{2}$.",
+      "The $y$-integral contributes a factor of $3$, so the total is $\\frac32\\int_{-2}^{2}(4-x^2)\\,dx=\\frac32\\cdot\\frac{32}{3}=16$."
+    ],
+    "note": ""
+  },
+  "s2018-final-9": {
+    "answer": "B",
+    "skills": ["second-derivative-test"],
+    "steps": [
+      "The second partials are $f_{xx}=12x-6y$, $f_{xy}=-6x$ and $f_{yy}=-6y$, and $D=f_{xx}f_{yy}-f_{xy}^2$.",
+      "At $P=(0,1)$: $D=(-6)(-6)-0=36>0$ and $f_{xx}=-6<0$, so $P$ is a relative maximum.",
+      "At $Q=\\left(\\frac1{\\sqrt2},\\frac1{\\sqrt2}\\right)$: $D=\\frac{6}{\\sqrt2}\\cdot\\frac{-6}{\\sqrt2}-\\frac{36}{2}=-36<0$, so $Q$ is a saddle point."
+    ],
+    "note": ""
+  },
+  "s2018-final-10": {
+    "answer": "A",
+    "skills": ["mass-center", "double-general"],
+    "steps": [
+      "The region is $0\\le x\\le 1$, $x^2\\le y\\le 1$, and $\\bar y=\\frac1m\\iint_D y\\,\\rho\\,dA$ with $m=\\frac16$.",
+      "The moment is $\\int_0^1\\int_{x^2}^1 xy^2\\,dy\\,dx=\\frac13\\int_0^1(x-x^7)\\,dx=\\frac13\\left(\\frac12-\\frac18\\right)=\\frac18$.",
+      "Divide by the mass: $\\bar y=\\frac{1/8}{1/6}=\\frac34$."
+    ],
+    "note": ""
+  },
+  "s2018-final-11": {
+    "answer": "A",
+    "skills": ["surface-area", "polar-integrals"],
+    "steps": [
+      "Since $z_x=x$ and $z_y=y$, the area element is $dS=\\sqrt{1+x^2+y^2}\\,dA$.",
+      "In polar coordinates the area is $\\int_0^{2\\pi}\\int_{\\sqrt8}^{\\sqrt{24}}\\sqrt{1+r^2}\\,r\\,dr\\,d\\theta$.",
+      "Evaluate: $2\\pi\\cdot\\frac13\\left[(1+r^2)^{3/2}\\right]_{\\sqrt8}^{\\sqrt{24}}=\\frac{2\\pi}{3}(125-27)=\\frac{196\\pi}{3}$."
+    ],
+    "note": ""
+  },
+  "s2018-final-12": {
+    "answer": "C",
+    "skills": ["work-integrals"],
+    "steps": [
+      "On the curve, $\\vec F=\\langle\\cos t,\\,-\\sin t,\\,\\sin t\\cos t\\rangle$ and $\\vec r\\,'(t)=\\langle\\cos t,\\,-\\sin t,\\,1\\rangle$.",
+      "The dot product is $\\cos^2t+\\sin^2t+\\sin t\\cos t=1+\\sin t\\cos t$.",
+      "Integrate: $\\int_0^{\\pi}(1+\\sin t\\cos t)\\,dt=\\left[t+\\frac12\\sin^2t\\right]_0^{\\pi}=\\pi$."
+    ],
+    "note": ""
+  },
+  "s2018-final-13": {
+    "answer": "C",
+    "skills": ["greens-circulation"],
+    "steps": [
+      "Here $P=0$ and $Q=x^2$, so Green's theorem gives $\\int_C x^2\\,dy=\\iint_D(Q_x-P_y)\\,dA=\\iint_D 2x\\,dA$.",
+      "Over the rectangle $0\\le x\\le 2$, $0\\le y\\le 3$ this is $\\int_0^3\\int_0^2 2x\\,dx\\,dy=3\\cdot 4=12$."
+    ],
+    "note": ""
+  },
+  "s2018-final-14": {
+    "answer": "E",
+    "skills": ["divergence", "higher-partials"],
+    "steps": [
+      "The divergence of the gradient is the sum $f_{xx}+f_{yy}+f_{zz}$.",
+      "Compute $f_{xx}=2yz$, $f_{yy}=-2x$ and $f_{zz}=4x$.",
+      "At $(1,1,1)$ the sum is $2-2+4=4$."
+    ],
+    "note": ""
+  },
+  "s2018-final-15": {
+    "answer": "A",
+    "skills": ["surface-param", "quadrics"],
+    "steps": [
+      "Read off $x=v\\cos u$, $y=v\\sin u$ and $z=2v^2$.",
+      "Eliminate $u$: $x^2+y^2=v^2(\\cos^2u+\\sin^2u)=v^2$.",
+      "So $z=2(x^2+y^2)$, which is a circular paraboloid."
+    ],
+    "note": ""
+  },
+  "s2018-final-16": {
+    "answer": "E",
+    "skills": ["surface-area", "surface-param"],
+    "steps": [
+      "The tangent vectors are $\\vec r_u=\\langle 1,0,1\\rangle$ and $\\vec r_v=\\langle 1,1,0\\rangle$.",
+      "Their cross product is $\\vec r_u\\times\\vec r_v=\\langle -1,1,1\\rangle$, with length $\\sqrt3$.",
+      "The parameter rectangle has area $\\pi\\sqrt3$, so the surface area is $\\sqrt3\\cdot\\pi\\sqrt3=3\\pi$."
+    ],
+    "note": ""
+  },
+  "s2018-final-17": {
+    "answer": "D",
+    "skills": ["surface-scalar", "spherical"],
+    "steps": [
+      "On the unit sphere, $z=\\cos\\phi$ and $dS=\\sin\\phi\\,d\\phi\\,d\\theta$.",
+      "The condition $z\\ge\\frac12$ means $0\\le\\phi\\le\\frac{\\pi}{3}$, with $0\\le\\theta\\le 2\\pi$.",
+      "Integrate: $2\\pi\\int_0^{\\pi/3}12\\cos^2\\phi\\sin\\phi\\,d\\phi=2\\pi\\left[-4\\cos^3\\phi\\right]_0^{\\pi/3}=8\\pi\\left(1-\\frac18\\right)=7\\pi$."
+    ],
+    "note": ""
+  },
+  "s2018-final-18": {
+    "answer": "C",
+    "skills": ["surface-flux"],
+    "steps": [
+      "Write the plane as $z=1-x-y$ over the triangle $0\\le x\\le 1$, $0\\le y\\le 1-x$. The upward normal gives $d\\vec S=\\langle 1,1,1\\rangle\\,dA$.",
+      "On the plane, $\\vec F\\cdot\\langle 1,1,1\\rangle=x+(x+y)+z=x+(x+y+z)=1+x$.",
+      "The flux is $\\int_0^1\\int_0^{1-x}(1+x)\\,dy\\,dx=\\int_0^1(1-x^2)\\,dx=\\frac23$."
+    ],
+    "note": ""
+  },
+  "s2018-final-19": {
+    "answer": "B",
+    "skills": ["stokes", "work-integrals"],
+    "steps": [
+      "By Stokes' theorem the integral equals $\\oint_C\\vec F\\cdot d\\vec r$, where $C$ is the circle $x^2+y^2=4$, $z=4$, counterclockwise seen from above.",
+      "Parametrize $C$ by $\\vec r(t)=\\langle 2\\cos t,\\,2\\sin t,\\,4\\rangle$, so $\\vec r\\,'(t)=\\langle -2\\sin t,\\,2\\cos t,\\,0\\rangle$ and $\\vec F=\\langle 0,\\,8\\cos t,\\,8\\sin t\\rangle$.",
+      "Then $\\vec F\\cdot\\vec r\\,'=16\\cos^2t$, and $\\int_0^{2\\pi}16\\cos^2t\\,dt=16\\pi$."
+    ],
+    "note": ""
+  },
+  "s2018-final-20": {
+    "answer": "B",
+    "skills": ["divergence-theorem", "cylindrical"],
+    "steps": [
+      "The divergence is $2y^2+2x^2-(x^2+y^2)=x^2+y^2$.",
+      "Since $S$ is closed and oriented outward, the divergence theorem gives $\\iint_S\\vec F\\cdot d\\vec S=\\iiint_E(x^2+y^2)\\,dV$.",
+      "In cylindrical coordinates this is $\\int_{-1}^1\\int_0^{2\\pi}\\int_0^1 r^2\\cdot r\\,dr\\,d\\theta\\,dz=2\\cdot 2\\pi\\cdot\\frac14=\\pi$."
+    ],
+    "note": ""
+  }
+}

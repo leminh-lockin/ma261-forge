@@ -1,0 +1,105 @@
+import importlib, json, time
+import pytest
+from fastapi.testclient import TestClient
+
+@pytest.fixture
+def c(tmp_path, monkeypatch):
+    from backend import store
+    monkeypatch.setattr(store, "DATA", tmp_path)
+    from backend import app as a
+    with TestClient(a.app) as t: t.mod = a; yield t
+
+def solve(c, item, right=True):
+    o = c.mod.E.b.items[item]["options"]; return next(n for n, x in enumerate(o) if x["ok"] == right)
+
+def play(c, body, n=100, right=lambda k: True, hints=0):
+    s = c.post("/api/session", json=body).json()["id"]; seen = []
+    for k in range(n):
+        q = c.get(f"/api/session/{s}/next").json()
+        if q["done"]: break
+        assert "answer" not in q["item"] and "solution" not in q["item"]
+        assert c.get(f"/api/session/{s}/next").json()["item"]["id"] == q["item"]["id"]  # stable on reload
+        r = c.post(f"/api/session/{s}/answer", json=dict(item=q["item"]["id"], chosen=solve(c, q["item"]["id"], right(k)), seconds=30, hints=hints, confidence=2)).json()
+        assert r["correct"] == right(k); seen.append(q["item"]["id"])
+    return s, seen
+
+def test_no_exam_items_in_practice(c):
+    for m in ("diagnostic", "mixed", "transfer"):
+        _, seen = play(c, dict(mode=m, target=10)); assert not any(c.mod.E.b.items[i]["exam"] for i in seen)
+
+def test_double_answer_rejected(c):
+    s, seen = play(c, dict(mode="mixed", target=2), n=1)
+    assert c.post(f"/api/session/{s}/answer", json=dict(item=seen[0], chosen=0, seconds=1)).status_code == 409
+
+def test_mastery_needs_independence_and_days(c, monkeypatch):
+    E = c.mod.E; sk = next(s for s, f in E.b.by_skill.items() if sum(m for _, m in f) >= 3)
+    play(c, dict(mode="skill", skill=sk, target=6), hints=2); a = E.state()[sk]; assert a["status"] != "mastered" and a["families"] == 0
+    play(c, dict(mode="skill", skill=sk, target=8)); b = E.state()[sk]; assert b["mastery"] > a["mastery"] and b["status"] != "mastered"  # one day is not enough
+    t = time.time(); monkeypatch.setattr(time, "time", lambda: t + 2 * 86400)
+    play(c, dict(mode="skill", skill=sk, target=8)); d = E.state()[sk]; assert d["days"] == 2 and d["delayed"] >= 1
+
+def test_wrong_answer_returns_as_new_variant(c):
+    _, seen = play(c, dict(mode="mixed", target=1), right=lambda k: False); m = c.get("/api/mistakes").json()["mistakes"]; assert len(m) == 1 and not m[0]["resolved"]
+    _, again = play(c, dict(mode="review", target=1)); f = c.mod.E.b.items; assert f[again[0]]["family"] == f[seen[0]]["family"] and again[0] != seen[0]
+
+def test_plan_and_readiness_are_honest(c):
+    t = c.get("/api/today").json(); assert t["tier"] == "Incomplete" and t["plan"]["steps"][0]["id"] == "diagnostic"
+    play(c, dict(mode="diagnostic")); p = c.get("/api/progress").json(); assert p["tier"] != "Near-perfect practice performance" and not all(x["ok"] for x in p["checks"])
+
+def test_settings_validation(c):
+    assert c.post("/api/settings", json=dict(exam="soon")).status_code == 422 and c.post("/api/settings", json=dict(hours=40)).status_code == 422
+    assert c.post("/api/settings", json=dict(exam="2027-01-19T18:30", hours=4)).json()["hours"] == 4
+
+def test_exam_timer_score_and_secrecy(c, monkeypatch):
+    if len(c.mod.E.mock(__import__("random").Random(1))) < 15: pytest.skip("bank too small for a mock")
+    i = c.post("/api/exam", json=dict(kind="mock")).json()["id"]; e = c.get(f"/api/exam/{i}").json(); assert not any(k in q for q in e["questions"] for k in ("solution", "answer", "steps", "accept", "notes")) and all(set(o) <= {"t"} for q in e["questions"] for o in q["options"] if isinstance(o, dict))
+    ids = [q["id"] for q in e["questions"]]; ans = {q: solve(c, q) for q in ids[:-1]}; assert c.post(f"/api/exam/{i}/save", json=dict(answers=ans)).status_code == 200
+    t = time.time(); monkeypatch.setattr(time, "time", lambda: t + 7300); assert c.post(f"/api/exam/{i}/save", json=dict(answers={})).status_code == 409
+    e = c.get(f"/api/exam/{i}").json(); assert e["finished"] and abs(e["score"] - 100 * (len(ids) - 1) / len(ids)) < 1e-6
+
+def test_progress_survives_restart_and_backup(c, tmp_path):
+    play(c, dict(mode="mixed", target=2)); from backend import store
+    n = store.db().execute("select count(*) from attempts").fetchone()[0]; store._l.path = None
+    with TestClient(c.mod.app): assert store.db().execute("select count(*) from attempts").fetchone()[0] == n == 2
+    assert list((tmp_path / "backups").glob("*.db"))
+
+def test_video_range(c):
+    r = c.get("/api/video/01", headers={"Range": "bytes=0-99"})
+    if r.status_code == 404: pytest.skip("lectures not on this machine")
+    assert r.status_code == 206 and len(r.content) == 100
+    assert c.get("/api/video/..%2f..").status_code == 404 and c.get("/api/paperimg/..%2fx.png").status_code == 404
+
+def test_plan_length_and_book_pages(c):
+    c.mod.set_setting("diagnostic_done", True); n = {}
+    for d in (7, 21):
+        assert c.post("/api/settings", json=dict(days=d, hours=10)).status_code == 200
+        c.mod.set_setting("lessons_today", {}); n[d] = sum(s["kind"] == "lesson" for s in c.mod.E.plan()["steps"])
+    assert n[7] > n[21] >= 1
+    assert c.post("/api/settings", json=dict(days=500)).status_code == 422
+    b = c.get("/api/lesson/1").json()["skills"][0]["book"]; assert b["pdf"] - b["page"] == 26
+
+def test_topic_counts_leave_out_heldout_finals(c):
+    d = c.get("/api/exams").json(); P = c.mod.papers()
+    assert d["topic_total"] <= sum(len(p["questions"]) for p in P if not p["heldout"])
+
+def test_every_formula_renders():
+    import pathlib, subprocess
+    r = subprocess.run(["node", "tools/render_check.mjs"], cwd=pathlib.Path(__file__).resolve().parent.parent, capture_output=True, text=True, timeout=120); assert r.returncode == 0, r.stdout[-1500:]
+
+def test_paper_pictures_are_not_cut():
+    import pathlib, subprocess, sys
+    R = pathlib.Path(__file__).resolve().parent.parent
+    if not (R / "content/papers_all.json").exists() or not (R / "data/papers").exists(): pytest.skip("no papers")
+    r = subprocess.run([sys.executable, "tools/check_crops.py"], cwd=R, capture_output=True, text=True, timeout=120); assert r.returncode == 0, r.stdout
+
+def test_briggs_exercises(c):
+    rows = c.mod.briggs_rows()
+    if not rows: pytest.skip("no textbook pictures")
+    import pathlib; R = pathlib.Path(__file__).resolve().parent.parent / "data/briggs"
+    assert all((R / r["solution"]).exists() and r["skill"] in c.mod.E.b.skills for r in rows) and sum(r["core"] for r in rows) > 500
+    ex = next(r for r in rows if r["core"]); before = c.mod.E.state()[ex["skill"]]
+    assert c.post("/api/briggs", json=dict(ex=ex["id"], grade=0)).status_code == 200
+    assert [r["id"] for r in c.get("/api/briggs").json()["redo"]] == [ex["id"]] and c.mod.E.state()[ex["skill"]]["mastery"] < before["mastery"]
+    for _ in range(60): c.post("/api/briggs", json=dict(ex=ex["id"], grade=2))
+    s = c.mod.E.state()[ex["skill"]]; assert s["status"] == "untested" and not c.get("/api/briggs").json()["redo"]  # self-grading alone never proves a skill
+    assert c.post("/api/briggs", json=dict(ex="briggs-1", grade=2)).status_code == 404 and c.get("/api/briggsimg/..%2Findex.json").status_code == 404

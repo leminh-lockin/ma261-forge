@@ -1,0 +1,128 @@
+{
+ "s2025-1-1": {
+  "answer": "E",
+  "skills": ["limits-2d", "pre-algebra"],
+  "steps": [
+   "Group the numerator: $y^4 + x^2y^4 - 16 - 16x^2 = (1+x^2)(y^4-16)$.",
+   "Factor the difference of squares: $y^4-16 = (y^2-4)(y^2+4)$.",
+   "Cancel $y^2-4$, which leaves $(1+x^2)(y^2+4)$, a continuous function.",
+   "Substitute $(1,-2)$: $(1+1)(4+4) = 16$."
+  ],
+  "note": ""
+ },
+ "s2025-1-2": {
+  "answer": "C",
+  "skills": ["second-derivative-test", "higher-partials"],
+  "steps": [
+   "The second partials are $f_{xx} = 2y^2+12y$, $f_{yy} = 2x^2-4x$, $f_{xy} = 4xy+12x-4y-12$.",
+   "At $(0,0)$: $f_{xx}=0$, $f_{yy}=0$, $f_{xy}=-12$, so $D = 0-144 < 0$ and the point is a saddle point.",
+   "At $(1,-3)$: $f_{xx}=-18$, $f_{yy}=-2$, $f_{xy}=0$, so $D = 36 > 0$ with $f_{xx}<0$, a local maximum.",
+   "So there is one local maximum and one saddle point."
+  ],
+  "note": ""
+ },
+ "s2025-1-3": {
+  "answer": "B",
+  "skills": ["cylinders-traces", "quadrics"],
+  "steps": [
+   "A plane parallel to and distinct from the $xy$-plane is $z=k$ with $k \\neq 0$.",
+   "The trace is $x^2 - 4y^2 = k$.",
+   "The squared terms have opposite signs and $k \\neq 0$, so each trace is a hyperbola."
+  ],
+  "note": ""
+ },
+ "s2025-1-4": {
+  "answer": "F",
+  "skills": ["vector-derivatives", "lines-space"],
+  "steps": [
+   "Differentiate: $\\vec r'(t) = \\langle \\cos(\\pi t) - \\pi t\\sin(\\pi t),\\ \\sin(\\pi t) + \\pi t\\cos(\\pi t),\\ 2t\\rangle$.",
+   "At $t=1$: $\\vec r'(1) = \\langle -1, -\\pi, 2\\rangle$.",
+   "The line is $\\ell(t) = \\vec r(1) + t\\,\\vec r'(1) = \\langle -1-t,\\ -\\pi t,\\ 1+2t\\rangle$."
+  ],
+  "note": ""
+ },
+ "s2025-1-5": {
+  "answer": "B",
+  "skills": ["gradient", "directional"],
+  "steps": [
+   "The maximum rate of increase at a point is $|\\nabla f|$.",
+   "$\\nabla f = \\left\\langle \\ln|y|,\\ \\frac{x}{y},\\ -\\frac{1}{z^2}\\right\\rangle$.",
+   "At $(2,1,1)$: $\\nabla f = \\langle 0, 2, -1\\rangle$.",
+   "$|\\nabla f| = \\sqrt{0+4+1} = \\sqrt5$."
+  ],
+  "note": ""
+ },
+ "s2025-1-6": {
+  "answer": "D",
+  "skills": ["partials"],
+  "steps": [
+   "Hold $y$ constant: $x^y$ is a power of $x$ and $y^x$ is an exponential in $x$.",
+   "$f_x = y\\,x^{y-1} + y^x\\ln y$.",
+   "$f_x(2,3) = 3\\cdot 2^2 + 3^2\\ln 3 = 12 + 9\\ln 3$."
+  ],
+  "note": ""
+ },
+ "s2025-1-7": {
+  "answer": "A",
+  "skills": ["cross-product"],
+  "steps": [
+   "Distribute: $\\vec v\\times(|\\vec v|\\vec w - \\vec v) = |\\vec v|(\\vec v\\times\\vec w) - \\vec v\\times\\vec v$.",
+   "A vector crossed with itself is zero: $\\vec v\\times\\vec v = \\vec 0$.",
+   "Swapping the order changes the sign: $\\vec v\\times\\vec w = -(\\vec w\\times\\vec v)$.",
+   "The result is $-|\\vec v|(\\vec w\\times\\vec v)$."
+  ],
+  "note": ""
+ },
+ "s2025-1-8": {
+  "answer": "C",
+  "skills": ["arc-length", "vector-derivatives"],
+  "steps": [
+   "Differentiate and simplify: $\\vec r'(t) = \\langle 2t,\\ t\\sin t,\\ t\\cos t\\rangle$.",
+   "$|\\vec r'(t)| = \\sqrt{4t^2 + t^2(\\sin^2 t+\\cos^2 t)} = \\sqrt5\\,t$ for $t\\ge 0$.",
+   "$L = \\int_0^1 \\sqrt5\\,t\\,dt = \\frac{\\sqrt5}{2}$."
+  ],
+  "note": ""
+ },
+ "s2025-1-9": {
+  "answer": "F",
+  "skills": ["line-plane-relations", "cross-product"],
+  "steps": [
+   "The direction is perpendicular to both normals: $\\langle 1,2,3\\rangle\\times\\langle -2,-1,1\\rangle = \\langle 5,-7,3\\rangle$.",
+   "For a point, set $z=0$: $x+2y=4$ and $-2x-y=1$ give $x=-2$, $y=3$.",
+   "The line is $\\langle -2,3,0\\rangle + t\\langle 5,-7,3\\rangle$."
+  ],
+  "note": ""
+ },
+ "s2025-1-10": {
+  "answer": "E",
+  "skills": ["projection", "dot-product"],
+  "steps": [
+   "Use $\\text{proj}_{\\vec v}\\vec u = \\frac{\\vec u\\cdot\\vec v}{\\vec v\\cdot\\vec v}\\,\\vec v$.",
+   "$\\vec u\\cdot\\vec v = 4-1+2 = 5$ and $\\vec v\\cdot\\vec v = 1+1+1 = 3$.",
+   "The projection is $\\frac53(\\vec\\imath - \\vec\\jmath + \\vec k)$."
+  ],
+  "note": ""
+ },
+ "s2025-1-11": {
+  "answer": "A",
+  "skills": ["chain-rule"],
+  "steps": [
+   "Chain rule: $\\frac{\\partial f}{\\partial t} = f_x\\frac{\\partial x}{\\partial t} + f_y\\frac{\\partial y}{\\partial t} + f_z\\frac{\\partial z}{\\partial t}$.",
+   "$f_x = e^x(y+z)$ and $f_y = f_z = e^x$.",
+   "At $x=0$, $y=1$, $z=2$: $f_x = 3$ and $f_y = f_z = 1$.",
+   "$\\frac{\\partial f}{\\partial t} = 3\\cdot 2 + 1\\cdot 3 + 1\\cdot 4 = 13$."
+  ],
+  "note": ""
+ },
+ "s2025-1-12": {
+  "answer": "C",
+  "skills": ["tangent-planes", "gradient"],
+  "steps": [
+   "Write the cone as the level surface $F = x^2 - y^2 - 4z^2 = 0$.",
+   "$\\nabla F = \\langle 2x, -2y, -8z\\rangle$, so at $(5,3,-2)$ it is $\\langle 10,-6,16\\rangle$, parallel to $\\langle 5,-3,8\\rangle$.",
+   "The plane is $5(x-5) - 3(y-3) + 8(z+2) = 0$.",
+   "Simplify: $5x - 3y + 8z = 0$."
+  ],
+  "note": ""
+ }
+}
