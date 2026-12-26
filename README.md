@@ -8,6 +8,7 @@ New here? Read [START_HERE.md](START_HERE.md).
 ./install.sh    # once
 ./start.sh      # opens http://127.0.0.1:8261
 ./stop.sh
+./reset.sh      # erase progress, keeps a copy
 ```
 
 ## What it contains

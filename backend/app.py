@@ -151,6 +151,13 @@ def finish(i, complete=False):
 @app.post("/api/session/{i}/finish")
 def fin(i: int): return finish(i)
 
+@app.post("/api/session/{i}/discard")
+def session_discard(i: int):
+    """Just looking around: forget the session and every answer in it."""
+    s, _ = sess(i)
+    if s["finished"]: raise HTTPException(409, "This session is already finished")
+    db().executescript(f"begin; delete from attempts where session={i}; delete from sessions where id={i}; commit;"); return dict(ok=True)
+
 
 @app.get("/api/hint/{item}/{n}")
 def hint(item: str, n: int):
@@ -179,7 +186,7 @@ def answer(i: int, a: Answer):
 
 
 def record(it, chosen, seconds, hints=0, confidence=0, scratch="", session=None):
-    o = it["options"][chosen] if 0 <= chosen < len(it["options"]) else None; good = bool(o and o["ok"]); err = None if good else o["err"] if o else "guess"
+    o = it["options"][chosen] if 0 <= chosen < len(it["options"]) else None; good = bool(o and o["ok"]); err = None if good else o.get("err") if o else "guess"
     if not good and confidence == 3: err = err or "overconfidence"
     c = db().execute("insert into attempts(ts,session,item,family,level,correct,chosen,err,seconds,hints,confidence,scratch) values(?,?,?,?,?,?,?,?,?,?,?,?)",
                      (time.time(), session, it["id"], it["family"], it["level"], good, chosen, err, min(seconds, 3600), hints, confidence, scratch))
@@ -211,16 +218,33 @@ def progress(): return E.readiness()
 # ---- exams ------------------------------------------------------------------------------
 def papers(): return load("papers.json", [])
 
+def sweep():
+    """Close exams whose time ran out. One without any answer was only looked at, so it is forgotten instead of scored 0."""
+    for r in db().execute("select id,answers from exams where finished is null and started+seconds<?", (time.time(),)).fetchall(): discard(r["id"]) if r["answers"] == "{}" else grade(r["id"])
+
+def discard(i):
+    r = exam_row(i); day = lambda t: dt.date.fromtimestamp(t).isoformat()
+    # Questions that were on screen are no longer unseen, so a later mock avoids them and a held-out final becomes a normal paper.
+    if r["kind"] == "heldout": set_setting("seen_finals", sorted({*setting("seen_finals", []), r["ref"]}))
+    if r["kind"] in ("mock", "boss"): set_setting("seen_items", sorted({*setting("seen_items", []), *r["items"]}))
+    db().executescript(f"begin; delete from attempts where session={-i}; delete from exams where id={i}; commit;")
+    if r["kind"] == "mock" and r["finished"] and not any(day(x["finished"]) == day(r["finished"]) for x in db().execute("select finished from exams where kind='mock' and finished is not null")):
+        db().execute("delete from steps where day=? and step='mock'", (day(r["finished"]),))
+
+@app.post("/api/exam/{i}/discard")
+def exam_discard(i: int): discard(i); return dict(ok=True)
+
 @app.get("/api/exams")
 def exams():
-    hist = [dict(r) for r in db().execute("select id,kind,ref,title,started,seconds,finished,score from exams order by id desc")]; taken = {h["ref"] for h in hist if h["finished"]}
+    sweep()
+    hist = [dict(r) for r in db().execute("select id,kind,ref,title,started,seconds,finished,score from exams order by id desc")]; taken = {h["ref"] for h in hist if h["finished"]}; seen = set(setting("seen_finals", []))
     n, new = {}, {}  # held-out finals are left out so that this table reveals nothing about them
     for p in papers():
         for q in [] if p["heldout"] else p["questions"]:
             k = q["skills"][0] if q["skills"] else None
             if k in E.b.skills: n[k] = n.get(k, 0) + 1; new[k] = new.get(k, 0) + (p["year"] >= 2022)
     topics = [dict(id=k, name=E.b.skills[k]["name"], n=v, recent=new[k]) for k, v in sorted(n.items(), key=lambda x: -x[1])]
-    return dict(format=EXAM, history=hist, topics=topics, topic_total=sum(n.values()), papers=[dict(id=p["id"], title=p["title"], exam=p["exam"], year=p["year"], n=len(p["questions"]), minutes=p["minutes"], heldout=p["heldout"], taken=p["id"] in taken, source=p["source"]) for p in papers()])
+    return dict(format=EXAM, history=hist, topics=topics, topic_total=sum(n.values()), papers=[dict(id=p["id"], title=p["title"], exam=p["exam"], year=p["year"], n=len(p["questions"]), minutes=p["minutes"], heldout=p["heldout"], seen=p["id"] in seen, taken=p["id"] in taken, source=p["source"]) for p in papers()])
 
 
 class ExamStart(BaseModel):
@@ -229,6 +253,7 @@ class ExamStart(BaseModel):
 
 @app.post("/api/exam")
 def exam_start(x: ExamStart):
+    sweep()
     live = db().execute("select id from exams where finished is null order by id desc").fetchone()
     if live: return dict(id=live["id"], resumed=True)
     if x.kind in ("mock", "boss"):
@@ -238,7 +263,7 @@ def exam_start(x: ExamStart):
         p = next((p for p in papers() if p["id"] == x.ref), None)
         if not p: raise HTTPException(404, "No such exam")
         ids = [q["id"] for q in p["questions"]]; title = p["title"]; secs = p["minutes"] * 60; ref = p["id"]; kind = "heldout" if p["heldout"] else "paper"
-        if kind == "heldout" and db().execute("select 1 from exams where ref=? and finished is not null", (ref,)).fetchone(): kind = "paper"  # a second sitting is no longer held out
+        if kind == "heldout" and (ref in setting("seen_finals", []) or db().execute("select 1 from exams where ref=? and finished is not null", (ref,)).fetchone()): kind = "paper"  # a second sitting is no longer held out
     c = db().execute("insert into exams(kind,ref,title,started,seconds,items) values(?,?,?,?,?,?)", (kind, ref, title, time.time(), secs, json.dumps(ids))); return dict(id=c.lastrowid, resumed=False)
 
 
@@ -256,7 +281,7 @@ def question(r, q):
 @app.get("/api/exam/{i}")
 def exam_get(i: int):
     r = exam_row(i); left = r["started"] + r["seconds"] - time.time()
-    if not r["finished"] and left <= 0: grade(i); r = exam_row(i)
+    if not r["finished"] and left <= 0: sweep(); r = exam_row(i)
     qs = []
     for q in r["items"]:
         x = question(r, q); d = dict(id=q, image=x["image"], options=x["letters"], n=x["n"]) if r["ref"] else {k: v for k, v in public(x).items() if k in ("id", "stem", "options", "viz")}
@@ -296,7 +321,7 @@ def grade(i):
     score = 100 * sum(right(r, q) for q in r["items"]) / len(r["items"])
     if db().execute("update exams set finished=?,score=? where id=? and finished is null", (min(time.time(), r["started"] + r["seconds"]), score, i)).rowcount:
         for q in r["items"]:
-            if q in E.b.items: record(E.b.items[q], r["answers"].get(q, -1), r["times"].get(q, 0))
+            if q in E.b.items: record(E.b.items[q], r["answers"].get(q, -1), r["times"].get(q, 0), session=-i)
     if r["kind"] == "mock": db().execute("insert or ignore into steps values(?,?,?)", (dt.date.today().isoformat(), "mock", time.time()))
 
 @app.post("/api/exam/{i}/submit")

@@ -130,7 +130,7 @@ class Engine:
     def mock(self, rng, n=20, boss=False):
         """Exam-only variants spread over the course in proportion to its official lessons."""
         quota = {"Space geometry": 2, "Curves and motion": 2, "Partial derivatives": 3, "Optimization": 2, "Multiple integrals": 4, "Vector fields and line integrals": 3, "Surfaces and big theorems": 4}
-        seen = {i for r in db().execute("select items from exams where kind in ('mock','boss')") for i in __import__("json").loads(r[0])}; out = []; skills = set()
+        seen = {i for r in db().execute("select items from exams where kind in ('mock','boss')") for i in __import__("json").loads(r[0])} | set(setting("seen_items", [])); out = []; skills = set()
         lv = (4, 5) if boss else (3, 4, 2, 5)
         for area, q in quota.items():
             fams = [f for f, i in self.b.fams.items() if self.b.skills[i[0]["skills"][0]]["area"] == area and any(k["exam"] for k in i)]; rng.shuffle(fams)

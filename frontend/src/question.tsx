@@ -14,7 +14,7 @@ export function Solution({ r }: { r: Solved }) {
   return <><ol className="sol">{r.solution.map((s, i) => <li key={i}><M>{s}</M></li>)}</ol><div className="notice"><b>Remember. </b><M>{r.idea}</M></div></>
 }
 export function Session({ id }: { id: string }) {
-  const [q, setQ] = useState<Next | null>(null), [e, setE] = useState(''), [sel, setSel] = useState(-1), [conf, setConf] = useState(0), [hints, setHints] = useState<string[]>([]), [res, setRes] = useState<Result | null>(null), [scratch, setScratch] = useState(''), [err, setErr] = useState(''), [busy, setBusy] = useState(false)
+  const [q, setQ] = useState<Next | null>(null), [e, setE] = useState(''), [sel, setSel] = useState(-1), [conf, setConf] = useState(0), [hints, setHints] = useState<string[]>([]), [res, setRes] = useState<Result | null>(null), [scratch, setScratch] = useState(''), [err, setErr] = useState(''), [busy, setBusy] = useState(false), [quit, setQuit] = useState(false)
   const t0 = useRef(0), away = useRef(0), hid = useRef(0)
   const load = useCallback(() => { setE(''); api<Next>(`session/${id}/next`).then(d => { setQ(d); setSel(-1); setConf(0); setHints([]); setRes(null); setScratch(''); setErr(''); t0.current = Date.now(); away.current = 0; scrollTo(0, 0) }, x => setE(x.message)) }, [id])
   useEffect(load, [load])
@@ -41,7 +41,8 @@ export function Session({ id }: { id: string }) {
     {!!q.skills.length && <ul className="list">{q.skills.map(s => <li key={s.id} className="row between"><a href={`#/skill/${s.id}`}>{s.name}</a><span className="num">{s.correct}/{s.total}</span></li>)}</ul>}
     <div className="row"><button className="btn main" onClick={() => go('/')}>Continue today's plan</button><button className="btn" onClick={() => go('/mistakes')}>Review mistakes</button></div></div></div>
   const i = q.item, diag = q.mode === 'diagnostic'
-  return <div className="narrow stack"><div className="row between"><span className="soft num">Question {q.n} of {q.target}</span><button className="link" onClick={() => api(`session/${id}/finish`, {}).then(load, x => setE(x.message))}>End session</button></div>
+  return <div className="narrow stack"><div className="row between"><span className="soft num">Question {q.n} of {q.target}</span>{quit ? <span className="row small"><span>Forget this session and its answers?</span><button className="btn small" onClick={() => api(`session/${id}/discard`, {}).then(() => go('/practice'), x => setE(x.message))}>Yes, leave</button><button className="btn small" onClick={() => setQuit(false)}>Stay</button></span>
+    : <span className="row"><button className="link" onClick={() => setQuit(true)}>Leave without counting</button><button className="link" onClick={() => api(`session/${id}/finish`, {}).then(load, x => setE(x.message))}>End session</button></span>}</div>
     {e && <Err e={e} />}
     <article className="card"><div className="row between small soft"><span>{diag ? 'Diagnostic' : i.why}</span><span>Level {i.level}, about {Math.max(1, Math.round(i.seconds / 60))} min</span></div>
       <Stem q={i} />

@@ -103,3 +103,26 @@ def test_briggs_exercises(c):
     for _ in range(60): c.post("/api/briggs", json=dict(ex=ex["id"], grade=2))
     s = c.mod.E.state()[ex["skill"]]; assert s["status"] == "untested" and not c.get("/api/briggs").json()["redo"]  # self-grading alone never proves a skill
     assert c.post("/api/briggs", json=dict(ex="briggs-1", grade=2)).status_code == 404 and c.get("/api/briggsimg/..%2Findex.json").status_code == 404
+
+def test_looking_around_changes_nothing(c, monkeypatch):
+    E = c.mod.E; snap = lambda: ({k: (v["mastery"], v["status"]) for k, v in E.state().items()}, c.get("/api/progress").json()["checks"], c.get("/api/exams").json()["history"], c.get("/api/mistakes").json()["mistakes"]); before = snap(); P = [p for p in c.mod.papers()]
+    def opened(b): i = c.post("/api/exam", json=b).json()["id"]; return i, [q["id"] for q in c.get(f"/api/exam/{i}").json()["questions"]]
+    for b in [dict(kind="mock"), dict(kind="paper", ref=next(p["id"] for p in P if not p["heldout"]))]:
+        for submit in (False, True):  # skipped while running, or removed after submitting
+            i, ids = opened(b); c.post(f"/api/exam/{i}/save", json=dict(answers={ids[0]: 0}))
+            if submit: c.post(f"/api/exam/{i}/submit"); assert snap() != before
+            assert c.post(f"/api/exam/{i}/discard").status_code == 200 and snap() == before and c.get(f"/api/exam/{i}").status_code == 404
+    first = set(opened(dict(kind="mock"))[1]); i = c.get("/api/exams").json()["history"][0]["id"]; c.post(f"/api/exam/{i}/discard"); i, ids = opened(dict(kind="mock")); assert not first & set(ids); c.post(f"/api/exam/{i}/discard")
+    ref = next(p["id"] for p in P if p["heldout"]); i, _ = opened(dict(kind="paper", ref=ref)); assert c.get(f"/api/exam/{i}").json()["kind"] == "heldout"; c.post(f"/api/exam/{i}/discard"); i, _ = opened(dict(kind="paper", ref=ref)); assert c.get(f"/api/exam/{i}").json()["kind"] == "paper"
+    t = time.time()
+    with monkeypatch.context() as m: m.setattr(time, "time", lambda: t + 90000); assert not c.get("/api/exams").json()["history"]  # left open without an answer: forgotten, not 0%
+    s = c.post("/api/session", json=dict(mode="diagnostic")).json()["id"]
+    for _ in range(3): q = c.get(f"/api/session/{s}/next").json()["item"]["id"]; c.post(f"/api/session/{s}/answer", json=dict(item=q, chosen=-1, seconds=5))
+    assert snap() != before and c.post(f"/api/session/{s}/discard").status_code == 200 and snap() == before and c.get(f"/api/session/{s}/next").status_code == 404
+
+def test_wrong_answer_on_a_purdue_question(c):
+    s = c.post("/api/session", json=dict(mode="purdue", target=3)).json()["id"]; q = c.get(f"/api/session/{s}/next").json()
+    if q["done"]: pytest.skip("no past papers")
+    it = c.mod.E.b.items[q["item"]["id"]]; bad = next(n for n, o in enumerate(it["options"]) if not o["ok"])
+    r = c.post(f"/api/session/{s}/answer", json=dict(item=it["id"], chosen=bad, seconds=30)); assert r.status_code == 200 and not r.json()["correct"]
+    assert c.get("/api/mistakes").status_code == 200 and c.get("/api/progress").status_code == 200

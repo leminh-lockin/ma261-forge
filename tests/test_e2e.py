@@ -74,3 +74,21 @@ def test_briggs(server):
         g.click("text=Show the solution"); g.click("button:text-is('Right')"); g.wait_for_selector(".bcells .ok"); g.goto(U + "/#/briggs"); g.wait_for_selector("text=1 of 19 recommended"); assert not g.locator("text=to redo").count()
         assert g.evaluate("document.documentElement.scrollWidth") <= 392; b.close()
     assert not errors, errors[:5]
+
+def test_skip_exam_and_reset(server, tmp_path):
+    errors = []
+    with sync_playwright() as p:
+        b = p.chromium.launch(); g = b.new_page(viewport=dict(width=390, height=800)); g.set_default_timeout(15000); g.on("dialog", lambda d: d.accept())
+        g.on("pageerror", lambda e: errors.append(str(e))); g.on("response", lambda r: errors.append(f"{r.status} {r.url}") if r.status >= 400 else None)
+        def clean(): g.goto(U + "/#/progress"); g.wait_for_selector("text=By area"); return g.inner_text("main")
+        before = clean(); openmock = lambda: (g.goto(U + "/#/exams"), g.locator("text=Full mock exam").wait_for(), g.locator("button:text-is('Start')").first.click(), g.wait_for_selector("[role=timer]"))
+        openmock(); g.locator(".opt").first.click(); g.click("text=Skip, just looking"); assert g.evaluate("document.documentElement.scrollWidth") <= 392; g.click("text=Yes, skip it"); g.wait_for_selector("text=Full mock exam"); g.wait_for_timeout(300)
+        assert not g.locator("text=is still running").count() and not g.locator("text=Your results").count() and clean() == before
+        openmock(); g.goto(U + "/#/exams"); g.click("text=Skip, do not count it"); g.wait_for_selector("text=is still running", state="detached")
+        openmock(); g.locator(".opt").first.click(); g.click("button:text-is('Finish')"); g.click("text=Submit exam"); g.click("text=I was only looking"); g.click("text=Yes, remove it"); g.wait_for_selector("text=Full mock exam"); assert not g.locator("text=Your results").count() and clean() == before
+        if g.goto(U + "/#/exams") or True: g.wait_for_selector("text=Held-out Purdue finals"); g.locator("section", has_text="Held-out Purdue finals").locator("button").first.click(); g.wait_for_selector("text=held out only once"); g.click("text=Not now")
+        g.goto(U + "/#/practice"); g.locator("button:has-text('Start 8')").first.click(); g.wait_for_selector(".opt"); g.click("text=I don't know"); g.click("text=Leave without counting"); g.click("text=Yes, leave"); g.wait_for_selector("text=Not sure what to choose?"); assert clean() == before
+        assert not errors, errors[:5]
+        openmock(); g.click("button:text-is('Finish')"); g.click("text=Submit exam"); g.wait_for_selector("text=Repair these next")
+        subprocess.run([ROOT / "reset.sh", "--yes"], env={**os.environ, "FORGE_DATA": str(tmp_path), "FORGE_PORT": "8263"}, check=True, timeout=40, capture_output=True)
+        g.reload(); assert clean() == before and list((tmp_path / "backups").glob("before-reset-*.db")); b.close()
