@@ -1,20 +1,34 @@
-import datetime as dt, json, os, pathlib, random, re, time
+import datetime as dt, functools, json, os, pathlib, random, re, sqlite3, time
 from contextlib import asynccontextmanager
-from fastapi import FastAPI, HTTPException
+from typing import Annotated
+from fastapi import FastAPI, HTTPException, Path
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from .engine import EXAM, SESSIONS, Engine
-from .store import CONTENT, ROOT, Bank, backup, db, migrate, set_setting, setting
+from .store import CONTENT, LOCK, ROOT, Bank, backup, db, migrate, rescue, set_setting, setting
 
 E: Engine = None
 VIDEO = pathlib.Path(os.environ.get("FORGE_VIDEO", pathlib.Path.home() / "Downloads/Chenflix_MA261"))
 
 
+def safe_backup():
+    try: backup()
+    except (OSError, sqlite3.Error) as e: print("Backup failed:", e)  # never a reason to stop studying
+
+def alone(f):
+    @functools.wraps(f)
+    def g(*a, **k):
+        with LOCK: return f(*a, **k)
+    return g
+
+ID = Annotated[int, Path(ge=1, le=2**53)]
+
+
 @asynccontextmanager
 async def life(_):
     global E
-    migrate(); backup(); E = Engine(Bank()); yield
+    rescue(); migrate(); safe_backup(); E = Engine(Bank()); yield
 
 app = FastAPI(title="MA261 Forge", lifespan=life)
 
@@ -45,6 +59,7 @@ def health(): return dict(ok=True, items=len(E.b.items), families=len(E.b.fams),
 
 @app.get("/api/today")
 def today():
+    safe_backup()  # one copy a day, also when the app stays open for weeks
     r = E.readiness(); st = E.state(); weak = sorted([s for s in st.values() if s["evidence"] > 0 and s["status"] in ("weak", "learning", "fading")], key=lambda s: s["mastery"])[:4]
     week = db().execute("select date(ts,'unixepoch','localtime') d, count(*) n, sum(correct) c, sum(seconds) s from attempts where ts>? group by d order by d", (time.time() - 7 * 86400,)).fetchall()
     return dict(plan=E.plan(), tier=r["tier"], counts=r["counts"], weak=[dict(id=s["id"], name=E.b.skills[s["id"]]["name"], mastery=s["mastery"], status=s["status"]) for s in weak], week=[dict(x) for x in week], sessions=SESSIONS, format=EXAM)
@@ -62,7 +77,7 @@ def settings(s: Settings):
         except ValueError: raise HTTPException(422, "Use a date such as 2027-01-16T10:00")
         set_setting("exam", s.exam)
     if s.hours: set_setting("hours", s.hours)
-    if s.days is not None: set_setting("plan_days", s.days); set_setting("plan_start", dt.date.today().isoformat())
+    if s.days is not None: set_setting("plan_days", s.days); set_setting("plan_start", dt.date.today().isoformat()); set_setting("lessons_today", {})
     return dict(exam=setting("exam", SESSIONS[0]), hours=setting("hours", 5))
 
 
@@ -98,6 +113,7 @@ class Start(BaseModel):
     step: str | None = None
 
 @app.post("/api/session")
+@alone
 def start(s: Start):
     if s.mode not in ("diagnostic", "review", "mixed", "skill", "lesson", "transfer", "purdue"): raise HTTPException(422, "Unknown mode")
     if s.skill and s.skill not in E.b.skills: raise HTTPException(404, "Unknown skill")
@@ -120,7 +136,8 @@ def sess(i):
 
 
 @app.get("/api/session/{i}/next")
-def nxt(i: int):
+@alone
+def nxt(i: ID):
     s, done = sess(i); meta = json.loads(s["meta"]); item = None; why = ""; skill = s["skill"]
     if not s["finished"] and len(done) < s["target"]:
         if s["mode"] == "lesson":
@@ -149,10 +166,12 @@ def finish(i, complete=False):
     return dict(done=True, mode=s["mode"], total=len(done), correct=sum(a["correct"] for a in done), minutes=round(sum(a["seconds"] for a in done) / 60), skills=[dict(id=k, name=E.b.skills[k]["name"], correct=v[0], total=v[1]) for k, v in by.items()])
 
 @app.post("/api/session/{i}/finish")
-def fin(i: int): return finish(i)
+@alone
+def fin(i: ID): return finish(i)
 
 @app.post("/api/session/{i}/discard")
-def session_discard(i: int):
+@alone
+def session_discard(i: ID):
     """Just looking around: forget the session and every answer in it."""
     s, _ = sess(i)
     if s["finished"]: raise HTTPException(409, "This session is already finished")
@@ -175,7 +194,8 @@ class Answer(BaseModel):
     scratch: str = Field("", max_length=20000)
 
 @app.post("/api/session/{i}/answer")
-def answer(i: int, a: Answer):
+@alone
+def answer(i: ID, a: Answer):
     s, done = sess(i); it = E.b.items.get(a.item)
     if not it or a.item != json.loads(s["meta"]).get("pending"): raise HTTPException(409, "This question is no longer active")
     old = next((d for d in done if d["item"] == a.item), None)
@@ -198,7 +218,7 @@ class Note(BaseModel):
     note: str | None = Field(None, max_length=4000)
 
 @app.post("/api/attempt/{i}")
-def annotate(i: int, n: Note):
+def annotate(i: ID, n: Note):
     db().execute("update attempts set err=coalesce(?,err), note=coalesce(?,note) where id=?", (n.err, n.note, i)); return dict(ok=True)
 
 
@@ -232,9 +252,11 @@ def discard(i):
         db().execute("delete from steps where day=? and step='mock'", (day(r["finished"]),))
 
 @app.post("/api/exam/{i}/discard")
-def exam_discard(i: int): discard(i); return dict(ok=True)
+@alone
+def exam_discard(i: ID): discard(i); return dict(ok=True)
 
 @app.get("/api/exams")
+@alone
 def exams():
     sweep()
     hist = [dict(r) for r in db().execute("select id,kind,ref,title,started,seconds,finished,score from exams order by id desc")]; taken = {h["ref"] for h in hist if h["finished"]}; seen = set(setting("seen_finals", []))
@@ -252,6 +274,7 @@ class ExamStart(BaseModel):
     ref: str | None = None
 
 @app.post("/api/exam")
+@alone
 def exam_start(x: ExamStart):
     sweep()
     live = db().execute("select id from exams where finished is null order by id desc").fetchone()
@@ -269,20 +292,23 @@ def exam_start(x: ExamStart):
 
 def exam_row(i):
     r = db().execute("select * from exams where id=?", (i,)).fetchone()
-    if not r: raise HTTPException(404, "No such exam")
+    if not r: raise HTTPException(404, "This exam is not here any more. It was removed, or its time ran out before any question was answered.")
     r = dict(r)
     for k in ("items", "answers", "flags", "times"): r[k] = json.loads(r[k])
     return r
 
 def question(r, q):
-    if r["ref"]: p = next(p for p in papers() if p["id"] == r["ref"]); return next(x for x in p["questions"] if x["id"] == q)
-    return E.b.items[q]
+    """None when the question bank was rebuilt and no longer has it."""
+    if r["ref"]: return next((x for p in papers() if p["id"] == r["ref"] for x in p["questions"] if x["id"] == q), None)
+    return E.b.items.get(q)
 
 @app.get("/api/exam/{i}")
-def exam_get(i: int):
+@alone
+def exam_get(i: ID):
     r = exam_row(i); left = r["started"] + r["seconds"] - time.time()
     if not r["finished"] and left <= 0: sweep(); r = exam_row(i)
-    qs = []
+    qs = []; r["items"] = [q for q in r["items"] if question(r, q)]
+    if not r["items"]: raise HTTPException(410, "The questions of this exam are no longer in the app.")
     for q in r["items"]:
         x = question(r, q); d = dict(id=q, image=x["image"], options=x["letters"], n=x["n"]) if r["ref"] else {k: v for k, v in public(x).items() if k in ("id", "stem", "options", "viz")}
         if r["finished"]:
@@ -307,25 +333,28 @@ class Save(BaseModel):
     times: dict[str, float] = {}
 
 @app.post("/api/exam/{i}/save")
-def exam_save(i: int, s: Save):
+@alone
+def exam_save(i: ID, s: Save):
     r = exam_row(i)
     if r["finished"]: raise HTTPException(409, "This exam is finished")
     if time.time() > r["started"] + r["seconds"] + 15: grade(i); raise HTTPException(409, "Time is up")
-    ok = set(r["items"]); n = {q: len(question(r, q)["letters"] if r["ref"] else question(r, q)["options"]) for q in ok}
+    ok = {q for q in r["items"] if question(r, q)}; n = {q: len(question(r, q)["letters"] if r["ref"] else question(r, q)["options"]) for q in ok}
     if any(q not in ok or not 0 <= v < n[q] for q, v in s.answers.items()): raise HTTPException(422, "Bad answer")
     db().execute("update exams set answers=?,flags=?,times=? where id=?", (json.dumps(s.answers), json.dumps(s.flags), json.dumps(s.times), i)); return dict(left=r["started"] + r["seconds"] - time.time())
 
 def grade(i):
     r = exam_row(i)
     if r["finished"]: return
-    score = 100 * sum(right(r, q) for q in r["items"]) / len(r["items"])
+    r["items"] = [q for q in r["items"] if question(r, q)]
+    score = 100 * sum(right(r, q) for q in r["items"]) / max(1, len(r["items"]))
     if db().execute("update exams set finished=?,score=? where id=? and finished is null", (min(time.time(), r["started"] + r["seconds"]), score, i)).rowcount:
         for q in r["items"]:
             if q in E.b.items: record(E.b.items[q], r["answers"].get(q, -1), r["times"].get(q, 0), session=-i)
     if r["kind"] == "mock": db().execute("insert or ignore into steps values(?,?,?)", (dt.date.today().isoformat(), "mock", time.time()))
 
 @app.post("/api/exam/{i}/submit")
-def exam_submit(i: int): grade(i); return exam_get(i)
+@alone
+def exam_submit(i: ID): grade(i); return exam_get(i)
 
 
 @app.get("/api/paperimg/{name}")
@@ -363,6 +392,7 @@ class BriggsGrade(BaseModel):
     seconds: float = Field(0, ge=0)
 
 @app.post("/api/briggs")
+@alone
 def briggs_grade(g: BriggsGrade):
     r = next((r for r in load("briggs.json", []) if r["id"] == g.ex), None)
     if not r: raise HTTPException(404, "No such exercise")
@@ -413,4 +443,4 @@ if DIST.exists():
     @app.get("/{path:path}")
     def spa(path: str):
         if path.startswith("api/"): raise HTTPException(404)
-        f = (DIST / path).resolve(); return FileResponse(f if path and f.is_file() and DIST in f.parents else DIST / "index.html")
+        f = (DIST / path).resolve(); return FileResponse(f if path and f.is_file() and DIST in f.parents else DIST / "index.html", headers={"Cache-Control": "no-cache"})  # an update shows on the next load

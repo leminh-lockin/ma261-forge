@@ -33,3 +33,4 @@ video{width:100%;border-radius:10px;background:#000;display:block}.vgrid{display
 .tbl{overflow-x:auto;margin:10px 0}.tbl table{width:auto}.tbl td,.tbl th{padding:6px 14px}
 .bcells{display:flex;flex-wrap:wrap;gap:6px}.bcells .cell{width:auto;min-width:42px;padding:6px 9px}.bcells .cell.ok{border-color:var(--good);color:var(--good)}.bcells .cell.no{border-color:var(--bad);color:var(--bad)}.bcells .cell[aria-current]{outline:2px solid var(--acc);outline-offset:1px}
 .page.fit{width:auto;max-width:100%;justify-self:start;padding:8px}
+.sol .math,.why .math{display:block;overflow-x:auto;overflow-y:hidden;padding:2px 0}p.math{overflow-x:auto;overflow-y:hidden;padding:2px 0}.notice{overflow-x:auto}

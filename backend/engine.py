@@ -18,7 +18,9 @@ def day(ts): return dt.date.fromtimestamp(ts).isoformat()
 
 
 class Engine:
-    def __init__(self, bank=None): self.b = bank or Bank()
+    def __init__(self, bank=None):
+        self.b = bank or Bank()  # a basic skill without exam-level questions must still be masterable
+        self.has_hard = {s for s, fs in self.b.by_skill.items() for f, main in fs if main and self.b.fams[f][0]["level"] >= 3 and any(not i["exam"] for i in self.b.fams[f])}
 
     # ---- evidence -------------------------------------------------------------
     def attempts(self):
@@ -51,7 +53,7 @@ class Engine:
             m = x["a"] / (x["a"] + x["b"]); sd = math.sqrt(m * (1 - m) / (x["a"] + x["b"] + 1)); have = len([1 for f, main in self.b.by_skill[s] if main])
             keep = .9 ** ((now - x["last"]) / DAY / x["stab"]) if x["last"] else None
             # Independent success on different question families, on two days, including a hard one.
-            mastered = m - sd >= .72 and len(x["fams"]) >= min(3, max(1, have)) and len(x["days"]) >= 2 and (x["high"] >= 1 or not self.b.skills[s]["official"])
+            mastered = m - sd >= .72 and len(x["fams"]) >= min(3, max(1, have)) and len(x["days"]) >= 2 and (x["high"] >= 1 or s not in self.has_hard or not self.b.skills[s]["official"])
             status = "untested" if not x["n"] else "mastered" if mastered and keep >= .75 else "fading" if mastered else "weak" if m < .5 and x["n"] >= 1.2 else "learning"
             out[s] = dict(id=s, mastery=round(m, 3), low=round(max(0, m - sd), 3), evidence=round(x["n"], 2), status=status, retention=keep and round(keep, 3), due=bool(x["last"] and keep < .9 and x["n"] >= 1),
                           last=x["last"], families=len(x["fams"]), days=len(x["days"]), high=x["high"], wrong=x["wrong"], recent=x["recent"], delayed=x["delayed"])
@@ -86,7 +88,8 @@ class Engine:
         seen = {r["item"]: r["ts"] for r in rows}; used = [self.b.items[r["item"]] for r in done if r["item"] in self.b.items]; used_f = {i["family"] for i in used}
         if mode == "review":
             for e in self.mistakes(rows):
-                if e["due"] and e["family"] not in used_f: return self.fresh(e["family"], seen, rng), "You missed this type before. This is a new version."
+                if e["due"] and e["family"] not in used_f and (i := self.fresh(e["family"], seen, rng)):
+                    return i, "You missed this type before. This is a new version." if i["id"] not in seen else "You missed this question before."
         fam_last = {}
         for r in rows: fam_last[r["family"]] = (r["ts"], r["correct"])
         best = []
@@ -125,7 +128,9 @@ class Engine:
             f = [f for f, i in self.b.fams.items() if f not in used_f and i[0]["level"] in (1, 2)]
             if f: return self.fresh(rng.choice(f), seen, rng), "A starting point."
         if not best: return None, ""
-        _, f, why = max(best); return self.fresh(f, seen, rng), why
+        for _, f, why in sorted(best, reverse=True):
+            if i := self.fresh(f, seen, rng): return i, why
+        return None, ""
 
     def mock(self, rng, n=20, boss=False):
         """Exam-only variants spread over the course in proportion to its official lessons."""

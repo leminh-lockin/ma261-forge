@@ -17,6 +17,7 @@ create table briggs(id integer primary key, ts real, ex text, skill text, grade 
 create index bg_ex on briggs(ex);
 """]
 _l = threading.local()
+LOCK = threading.RLock()  # one change at a time, so a double click or a second tab cannot record twice
 
 
 def db():
@@ -25,6 +26,26 @@ def db():
         _l.c = sqlite3.connect(DATA / "learner.db", timeout=20, isolation_level=None); _l.c.row_factory = sqlite3.Row; _l.path = DATA
         _l.c.execute("pragma journal_mode=wal")
     return _l.c
+
+
+def rescue():
+    """If a crash or full disk damaged the progress file, set it aside and return to the newest good copy."""
+    f = DATA / "learner.db"
+    try:
+        if not f.exists() or db().execute("pragma quick_check").fetchone()[0] == "ok": return None
+    except sqlite3.DatabaseError as e:
+        if "locked" in str(e): raise
+    try: _l.c.close()
+    except (AttributeError, sqlite3.Error): pass
+    _l.path = None; t = time.strftime("%Y%m%d-%H%M%S")
+    for x in ("", "-wal", "-shm"):
+        if (g := DATA / f"learner.db{x}").exists(): g.rename(DATA / f"damaged-{t}.db{x}")
+    for b in sorted((DATA / "backups").glob("learner-*.db"), reverse=True):
+        try:
+            s = sqlite3.connect(b); ok = s.execute("pragma quick_check").fetchone()[0] == "ok"
+            if ok: d = sqlite3.connect(f); s.backup(d); d.close(); s.close(); print("Progress restored from", b.name); return b.name
+        except sqlite3.DatabaseError: continue
+    return "empty"
 
 
 def migrate():
@@ -36,6 +57,7 @@ def migrate():
 def backup(keep=14):
     d = DATA / "backups"; d.mkdir(exist_ok=True); dst = d / f"learner-{time.strftime('%Y%m%d')}.db"
     if not dst.exists():
+        dst.with_suffix(".tmp").unlink(missing_ok=True)  # left by an interrupted copy
         t = sqlite3.connect(dst.with_suffix(".tmp")); db().backup(t); t.close(); os.replace(dst.with_suffix(".tmp"), dst)
         for old in sorted(d.glob("learner-*.db"))[:-keep]: old.unlink()
     return dst

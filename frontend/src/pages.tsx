@@ -33,7 +33,7 @@ export function Today() {
 
 export function Learn() {
   const { data: d, error, reload } = useApi('course'), [q, setQ] = useState(''), [hits, setHits] = useState<any[] | null>(null)
-  useEffect(() => { if (q.trim().length < 3) { setHits(null); return } const t = setTimeout(() => api('search?q=' + encodeURIComponent(q)).then(setHits, () => setHits([])), 250); return () => clearTimeout(t) }, [q])
+  useEffect(() => { if (q.trim().length < 3) { setHits(null); return } let on = true; const t = setTimeout(() => api('search?q=' + encodeURIComponent(q)).then(h => { if (on) setHits(h) }, () => { if (on) setHits([]) }), 250); return () => { on = false; clearTimeout(t) } }, [q])
   if (error) return <Err e={error} retry={reload} />
   if (!d) return <Wait />
   const by = (n: number) => d.skills.filter((s: any) => s.lesson === n)
@@ -115,8 +115,8 @@ export function Exam({ id }: { id: string }) {
   useEffect(() => { if (data) { setD(data); setAns(data.answers); setFlags(data.flags); times.current = data.times; end.current = Date.now() + data.left * 1000; setLeft(data.left) } }, [data])
   const live = d && !d.finished; cur.current = d?.questions[k]?.id
   const skip = () => { gone.current = true; api(`exam/${id}/discard`, {}).then(() => go('/exams'), x => { gone.current = false; setE(x.message) }) }
-  const save = async () => gone.current ? undefined : api(`exam/${id}/save`, { answers: latest.current.ans, flags: latest.current.flags, times: times.current }).then(() => setE(''), x => { if (!gone.current) setE(x.message) })
-  const submit = async () => { await save(); try { setD(await api(`exam/${id}/submit`, {})); setAsk(''); scrollTo(0, 0) } catch (x: any) { setE(x.message) } }
+  const save = async () => gone.current ? undefined : api(`exam/${id}/save`, { answers: latest.current.ans, flags: latest.current.flags, times: times.current }).then(() => setE(''), x => { if (!gone.current && !/is finished|Time is up/.test(x.message)) setE(x.message) })
+  const submit = async () => { await save(); try { setD(await api(`exam/${id}/submit`, {})); setAsk(''); setE(''); scrollTo(0, 0) } catch (x: any) { setE(x.message) } }
   useEffect(() => { if (!live) return; let n = 0; const t = setInterval(() => { const l = (end.current - Date.now()) / 1000; setLeft(l); if (cur.current) times.current[cur.current] = (times.current[cur.current] || 0) + 1; if (l <= 0) { clearInterval(t); submit() } else if (++n % 15 === 0) save() }, 1000); return () => clearInterval(t) }, [live])
   useEffect(() => { if (live) save() }, [ans, flags])
   const list = d?.questions

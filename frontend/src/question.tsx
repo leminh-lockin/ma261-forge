@@ -21,9 +21,9 @@ export function Session({ id }: { id: string }) {
   useEffect(() => { const f = () => { if (document.hidden) hid.current = Date.now(); else if (hid.current) { away.current += Date.now() - hid.current; hid.current = 0 } }; document.addEventListener('visibilitychange', f); return () => document.removeEventListener('visibilitychange', f) }, [])
   const submit = async (pick = sel, skip = false) => {
     if (!q || q.done || busy || (pick < 0 && !skip)) return; setBusy(true)
-    try { setRes(await api<Result>(`session/${id}/answer`, { item: q.item.id, chosen: pick, seconds: (Date.now() - t0.current - away.current) / 1000, hints: hints.length, confidence: conf, scratch })) } catch (x: any) { setE(x.message) } setBusy(false)
+    try { setRes(await api<Result>(`session/${id}/answer`, { item: q.item.id, chosen: pick, seconds: (Date.now() - t0.current - away.current) / 1000, hints: hints.length, confidence: conf, scratch })); setE('') } catch (x: any) { if (/no longer active|Already answered/.test(x.message)) load(); else setE(x.message) } setBusy(false)
   }
-  const hint = () => q && !q.done && hints.length < q.item.nhints && api(`hint/${encodeURIComponent(q.item.id)}/${hints.length}`).then(h => setHints(a => [...a, h.hint]), x => setE(x.message))
+  const hint = () => q && !q.done && hints.length < q.item.nhints && api(`hint/${encodeURIComponent(q.item.id)}/${hints.length}`).then(h => { setE(''); setHints(a => a.length < q.item.nhints && !a.includes(h.hint) ? [...a, h.hint] : a) }, x => setE(x.message))
   useEffect(() => {
     const k = (ev: KeyboardEvent) => {
       if (!q || q.done || ev.ctrlKey || ev.metaKey || ev.altKey || /TEXTAREA|INPUT|SELECT/.test((ev.target as HTMLElement).tagName)) return
@@ -31,7 +31,7 @@ export function Session({ id }: { id: string }) {
       if (!res && ev.key.length === 1 && n >= 0 && n < q.item.options.length) setSel(n)
       else if (!res && '123'.includes(ev.key)) setConf(+ev.key)
       else if (!res && ev.key === 'h' && q.mode !== 'diagnostic') hint()
-      else if (ev.key === 'Enter' && (ev.target as HTMLElement).tagName !== 'A') { ev.preventDefault(); res ? load() : submit() }
+      else if (ev.key === 'Enter' && !ev.repeat && !(ev.target as HTMLElement).closest('a,summary,button:not([role=radio])')) { ev.preventDefault(); res ? load() : submit() }
     }; addEventListener('keydown', k); return () => removeEventListener('keydown', k)
   })
   if (e && !q) return <Err e={e} retry={load} />

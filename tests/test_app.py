@@ -126,3 +126,41 @@ def test_wrong_answer_on_a_purdue_question(c):
     it = c.mod.E.b.items[q["item"]["id"]]; bad = next(n for n, o in enumerate(it["options"]) if not o["ok"])
     r = c.post(f"/api/session/{s}/answer", json=dict(item=it["id"], chosen=bad, seconds=30)); assert r.status_code == 200 and not r.json()["correct"]
     assert c.get("/api/mistakes").status_code == 200 and c.get("/api/progress").status_code == 200
+
+def test_every_skill_can_be_mastered(c, monkeypatch):
+    """No skill may ask for something its questions cannot give, or the top readiness level is out of reach."""
+    E = c.mod.E; t = time.time()
+    for d in range(5):
+        monkeypatch.setattr(time, "time", lambda: t + d * 86400)
+        for s in E.b.skills:
+            fams = [f for f, main in E.b.by_skill[s] if main]
+            for f in (fams * 5)[d * 3:d * 3 + 3] + sorted(fams, key=lambda f: -E.b.fams[f][0]["level"])[:1]:
+                i = E.fresh(f, {r["item"]: r["ts"] for r in E.attempts()} if len(fams) < 8 else {}, __import__("random").Random(d)); c.mod.record(i, solve(c, i["id"]), 60)
+    assert not [s for s, x in E.state().items() if E.b.by_skill[s] and x["status"] != "mastered"]
+
+def test_simultaneous_clicks_count_once(c):
+    from concurrent.futures import ThreadPoolExecutor as T
+    n = lambda q: c.mod.db().execute(q).fetchone()[0]
+    s = c.post("/api/session", json=dict(mode="mixed", target=5)).json()["id"]; q = c.get(f"/api/session/{s}/next").json()["item"]["id"]
+    with T(8) as p: r = list(p.map(lambda _: c.post(f"/api/session/{s}/answer", json=dict(item=q, chosen=0, seconds=1)).status_code, range(8)))
+    assert sorted(r) == [200] + [409] * 7 and n("select count(*) from attempts") == 1
+    with T(8) as p: ids = {x.json()["id"] for x in p.map(lambda _: c.post("/api/exam", json=dict(kind="mock")), range(8))}
+    assert len(ids) == 1; i = ids.pop()
+    with T(8) as p: assert {x.status_code for x in p.map(lambda _: c.post(f"/api/exam/{i}/submit"), range(8))} == {200}
+    assert n("select count(*) from attempts") == 21
+
+def test_damaged_progress_is_rescued(tmp_path, monkeypatch):
+    from backend import app as a, store
+    monkeypatch.setattr(store, "DATA", tmp_path)
+    with TestClient(a.app) as t: t.post("/api/settings", json=dict(hours=9)); (tmp_path / "backups").glob; [p.unlink() for p in (tmp_path / "backups").glob("*")]; store.backup()
+    store._l.path = None
+    (tmp_path / "backups/learner-20990101.db").write_bytes(b"broken copy"); (tmp_path / f"backups/learner-{time.strftime('%Y%m%d')}.tmp").write_bytes(b"half a copy")
+    for x in ("-wal", "-shm"): (tmp_path / f"learner.db{x}").unlink(missing_ok=True)
+    (tmp_path / "learner.db").write_bytes(b"not a database" * 500)
+    with TestClient(a.app) as t: assert t.get("/api/today").json()["plan"]["hours"] == 9 and list(tmp_path.glob("damaged-*.db"))
+
+def test_exam_survives_a_rebuilt_bank(c):
+    i = c.post("/api/exam", json=dict(kind="mock")).json()["id"]; ids = json.loads(c.mod.db().execute("select items from exams").fetchone()[0])
+    c.mod.db().execute("update exams set items=?", (json.dumps(ids[:-2] + ["gone-1", "gone-2"]),)); e = c.get(f"/api/exam/{i}").json(); assert len(e["questions"]) == 18
+    assert c.post(f"/api/exam/{i}/save", json=dict(answers={q["id"]: solve(c, q["id"]) for q in e["questions"]})).status_code == 200 and c.post(f"/api/exam/{i}/submit").json()["score"] == 100
+    assert c.get("/api/progress").status_code == 200 and c.get("/api/exam/99999999999999999999").status_code == 422
