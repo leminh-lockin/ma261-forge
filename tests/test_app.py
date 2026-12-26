@@ -164,3 +164,12 @@ def test_exam_survives_a_rebuilt_bank(c):
     c.mod.db().execute("update exams set items=?", (json.dumps(ids[:-2] + ["gone-1", "gone-2"]),)); e = c.get(f"/api/exam/{i}").json(); assert len(e["questions"]) == 18
     assert c.post(f"/api/exam/{i}/save", json=dict(answers={q["id"]: solve(c, q["id"]) for q in e["questions"]})).status_code == 200 and c.post(f"/api/exam/{i}/submit").json()["score"] == 100
     assert c.get("/api/progress").status_code == 200 and c.get("/api/exam/99999999999999999999").status_code == 422
+
+def test_daily_plan_does_not_grow(c):
+    E = c.mod.E; c.mod.set_setting("diagnostic_done", True)
+    for s in list(E.b.skills)[:12]:
+        for f in [f for f, m in E.b.by_skill[s] if m][:3]: i = E.fresh(f, {}, __import__("random").Random(1)); c.mod.record(i, solve(c, i["id"], False), 60)
+    rep = lambda: [s for s in E.plan()["steps"] if s["id"].startswith("repair-")]; assert len(rep()) == 2
+    for s in rep(): c.mod.db().execute("insert into steps values(?,?,0)", (E.plan()["day"], s["id"]))
+    assert len(rep()) == 2 and all(s["done"] for s in rep())
+    i = c.post("/api/exam", json=dict(kind="mock")).json()["id"]; assert [c.post(f"/api/exam/{i}/discard").status_code for _ in range(2)] == [200, 200]

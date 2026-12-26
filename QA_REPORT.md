@@ -40,6 +40,7 @@ Results of the last delivery check are in `state/gate.log`.
 - "Vector operations" has no exam-level question, so it could never become Mastered and the top readiness level was out of reach.
 - Two simultaneous clicks could record an answer twice. Changes now happen one at a time.
 - A half-written backup could stop the app from starting. A damaged progress file is now set aside and the newest good copy restored.
+- Finishing a repair could add another one to the same day, so the daily plan might never end. It now holds two at most.
 - Changing the study pace had no effect until the next day.
 - Enter did nothing on some focused buttons, and the "not responding" message stayed after the app came back.
 - One long formula made a results page scroll sideways on phones.

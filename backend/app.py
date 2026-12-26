@@ -253,7 +253,9 @@ def discard(i):
 
 @app.post("/api/exam/{i}/discard")
 @alone
-def exam_discard(i: ID): discard(i); return dict(ok=True)
+def exam_discard(i: ID):
+    if db().execute("select 1 from exams where id=?", (i,)).fetchone(): discard(i)  # a second click finds nothing left to remove
+    return dict(ok=True)
 
 @app.get("/api/exams")
 @alone

@@ -167,8 +167,10 @@ class Engine:
             fixed = started.get("ids") if started.get("day") == today.isoformat() else None
             pick = [l for l in lessons if l["lesson"] in fixed] if fixed else todo[:per]
             for l in pick: steps.append(dict(id=f"lesson-{l['lesson']}", kind="lesson", lesson=l["lesson"], title=l["title"], detail=f"Lesson {l['lesson']}", minutes=40, done=l["lesson"] in covered))
-            weak = [s for s in self.b.skills.values() if st[s["id"]]["status"] == "weak"][:2]
-            for s in weak: steps.append(dict(id=f"repair-{s['id']}", kind="skill", skill=s["id"], title=f"Repair: {s['name']}", detail="Recent answers show a gap here", minutes=20, target=6))
+            # Two repairs a day at most. Finished ones stay on the list, so the plan never grows while you work through it.
+            fixed_now = [s for s in self.b.skills.values() if f"repair-{s['id']}" in done]
+            weak = [s for s in self.b.skills.values() if st[s["id"]]["status"] == "weak" and s not in fixed_now][:max(0, 2 - len(fixed_now))]
+            for s in fixed_now + weak: steps.append(dict(id=f"repair-{s['id']}", kind="skill", skill=s["id"], title=f"Repair: {s['name']}", detail="Recent answers show a gap here", minutes=20, target=6))
             steps.append(dict(id="mixed", kind="mixed", title="Mixed practice", detail="Skills you have met, in random order", minutes=30, target=12))
             if len(covered) >= 12: steps.append(dict(id="transfer", kind="transfer", title="Unfamiliar problems", detail="Known ideas in a new form", minutes=25, target=6))
             if len(covered) >= 30 and (left % 2 == 0 or left <= 4) and left > 1: steps.append(dict(id="mock", kind="mock", title="Timed mock exam", detail="20 questions, 120 minutes", minutes=150))
